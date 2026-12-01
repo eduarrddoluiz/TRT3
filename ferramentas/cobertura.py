@@ -188,6 +188,7 @@ LOG = [
  'Histórico do controle',
  'Lotes 1 a 6 (até 22/11/2026): 1.254 questões; todos os tópicos com questões próprias, exceto t074 a t079 (usavam as de Legislação).',
  'Lote 7 (24/11/2026): 141 questões escritas para as lacunas: 43 subitens sem questão, níveis que faltavam em 99 tópicos e 18 questões próprias para t074 a t079. Código de Ética do TRT3 atualizado para a Resolução GP 434/2026 (oito questões reescritas).',
+ 'Lote 8 (01/12/2026): 179 questões; segunda questão difícil nos 122 tópicos que só tinham uma e segunda questão em subitens que só tinham uma; mais afirmativas com uma só certa ou com todas certas; 14 adaptações de provas da FGV (TRT16 2022, TRF1 2024, TJAP 2024). Corrigidas pelo texto vigente: DT6-027 (abono do art. 239, § 3º, da CF, EC 135/2024).',
  'Critério de nível: fácil = um fato direto da lei ou da definição; média = aplicar a regra a um caso ou distinguir conceitos próximos; difícil = combinar regras, exceções e números, ou três afirmativas que exigem o tópico inteiro.',
  'A cada lote: rodar ferramentas/cobertura.py, escrever primeiro para os tópicos e subitens incompletos e atualizar esta planilha.',
 ]
