@@ -165,7 +165,7 @@ T('t047', ('Bens e competências da União', r'bens da uniao|competencia (privat
           ('Estados federados', r'estados|governador|assembleia legislativa'),
           ('Municípios', r'municip|camara municipal|prefeito|vereador'),
           ('Distrito Federal e Territórios', r'distrito federal|territorio'),
-          ('Intervenção federal e estadual', r'interven'))
+          ('Intervenção federal e estadual', r'interven|intervir|art\. 3[456]\b'))
 T('t048', ('Princípios do art. 37, caput', r'legalidade|impessoalidade|moralidade|publicidade|eficiencia|limpe|caput'),
           ('Acesso a cargos, concurso e validade', r'concurso|acesso|validade|prorrog|estrangeiro'),
           ('Cargos em comissão, funções de confiança e contratação temporária', r'comissao|confianca|temporari|excepcional interesse'),
@@ -187,7 +187,7 @@ T('t053', ('Emendas constitucionais', r'emenda|art\. 60|proposta de emenda'),
           ('Leis complementares e ordinárias (iniciativa, quórum)', r'lei complementar|lei ordinaria|iniciativa|quorum|maioria absoluta|maioria simples'),
           ('Sanção, veto e promulgação', r'sancao|veto|promulga'),
           ('Medidas provisórias', r'medida provisoria|art\. 62'),
-          ('Leis delegadas, decretos legislativos e resoluções', r'delegad|decreto legislativo|resoluc'))
+          ('Leis delegadas, decretos legislativos e resoluções', r'delegad|delegac|decreto legislativo|resoluc|sustar os atos'))
 T('t054', ('Eleição, posse e mandato', r'eleic|posse|mandato|reeleic|vacancia|substitu'),
           ('Atribuições do Presidente (art. 84)', r'art\. 84|privativamente ao presidente|atribuic|delegar'),
           ('Crimes de responsabilidade e responsabilidade do Presidente', r'crime de responsabilidade|crimes comuns|impeachment|art\. 85|art\. 86|suspens'),
@@ -262,21 +262,21 @@ L8112 = {
         ('Readaptação, reversão, aproveitamento, reintegração e recondução', r'readapta|revers|aproveitament|reintegr|recondu'),
         ('Vacância', r'vacancia|exoneracao|demissao|falecimento|posse em outro cargo'),
         ('Remoção e redistribuição', r'remoc|redistribu'),
-        ('Substituição', r'substitui')],
+        ('Substituição', r'substitu')],
  'b3': [('Vencimento e remuneração', r'vencimento|remuneracao|desconto|consignac|irredutiv'),
         ('Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia)', r'ajuda de custo|diaria|transporte|auxilio-moradia|indeniz'),
         ('Gratificações e adicionais', r'gratifica|adicional|natalina|insalubr|noturno|servico extraordinario|ferias')],
  'b4': [('Férias', r'ferias'),
         ('Licenças', r'licenc'),
-        ('Afastamentos e concessões', r'afastament|concess|doar sangue|alistamento|casamento|falecimento|horario especial|estudo no exterior|mandato'),
-        ('Tempo de serviço', r'tempo de servico|contad'),
+        ('Afastamentos e concessões', r'afastament|afastad|concess|doar sangue|alistamento|casamento|falecimento|horario especial|estudo no exterior|mandato|eleito|ausentar-se do pais'),
+        ('Tempo de serviço', r'tempo de servico|contad|efetivo exercicio'),
         ('Direito de petição', r'peticao|requerer|recurso|pedido de reconsideracao|prescreve')],
  'b5': [('Deveres', r'dever|art\. 116|zelo|lealdade|assiduidade|sigilo'),
         ('Proibições', r'proib|art\. 117|vedad|gerencia|participar'),
-        ('Acumulação', r'acumula')],
+        ('Acumulação', r'acumula|mais de um cargo')],
  'b6': [('Responsabilidades civil, penal e administrativa', r'responsabil|civil|penal|administrativ'),
         ('Penalidades e prescrição', r'penalidade|advertencia|suspensao|demissao|cassacao|destituic|prescri'),
-        ('Sindicância e afastamento preventivo', r'sindicancia|afastamento preventivo|sessenta dias'),
+        ('Sindicância e afastamento preventivo', r'sindicancia|afastamento preventivo|sessenta dias|obrigatoria a instauracao|art\. 14[5-7]\b'),
         ('PAD: comissão, fases e julgamento', r'processo disciplinar|pad|comissao|inquerito|julgamento|defesa|indiciac|revisao')],
  'b7': [('Benefícios do plano de seguridade do servidor', r'seguridade|aposentadori|pensao|auxilio|salario-familia|licenca para tratamento|assistencia a saude|beneficio')],
 }
@@ -360,7 +360,7 @@ T('t103', ('Grupo econômico (art. 2º, §§ 2º e 3º)', r'grupo economico|§ 2
           ('Sucessão de empregadores (arts. 10, 448 e 448-A)', r'sucess|art\. 10|art\. 448|mudanca na propriedade|sucedid|sucessor'))
 T('t104', ('Responsabilidade solidária', r'solidari'),
           ('Responsabilidade subsidiária (terceirização, Súmula 331)', r'subsidiari|terceiriz|tomador|sumula 331|6\.019|dono da obra'))
-T('t105', ('Conceito e características do contrato de trabalho', r'conceito|caracterist|consensual|sinalagmatic|oneroso|sucessivo|intuitu personae|art\. 442'),
+T('t105', ('Conceito e características do contrato de trabalho', r'conceito|caracterist|consensual|sinalagmatic|oneroso|sucessivo|intuitu personae|arts?\. 442'),
           ('Classificação: prazo determinado e indeterminado; experiência', r'prazo determinado|indeterminad|experiencia|noventa dias|dois anos|prorroga'),
           ('Forma do contrato e anotação na CTPS', r'tacito|expresso|verbal|escrito|ctps|carteira de trabalho|anotac'))
 T('t106', ('Requisitos da alteração lícita (art. 468)', r'art\. 468|mutuo consentimento|prejuizo|nulidade|alteracao'),
@@ -370,7 +370,7 @@ T('t107', ('Interrupção (hipóteses e efeitos)', r'interrup|art\. 473|ferias|d
           ('Suspensão (hipóteses e efeitos)', r'suspens|auxilio|aposentadoria por invalidez|incapacidade|greve|art\. 476'),
           ('Distinção e casos especiais (militar, acidente)', r'servico militar|acidente|deposito do fgts|contagem'))
 T('t108', ('Justas causas do empregado (art. 482)', r'art\. 482|improbidade|incontinencia|desidia|embriaguez|abandono|insubordina|indisciplina'),
-          ('Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem)', r'imediat|proporcional|bis in idem|gradac|perdao tacito'))
+          ('Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem)', r'imediat|proporcional|bis in idem|gradac|perdao tacito|requisitos da justa causa|punida duas vezes'))
 T('t109', ('Despedida (rescisão) indireta (art. 483)', r'indireta|art\. 483'),
           ('Dispensa arbitrária ou sem justa causa; multa do FGTS', r'arbitraria|sem justa causa|quarenta por cento|40%|multa'),
           ('Despedida coletiva (art. 477-A)', r'coletiva|477-a|plurima'),
