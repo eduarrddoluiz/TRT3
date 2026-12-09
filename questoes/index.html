@@ -90,7 +90,7 @@ const LET='ABCDE';
 const LADS={eq:[3,7,15,30,60,120],fr:[2,4,8,15,30,60],es:[4,10,25,60,120,240]};
 const CFG0={meta:30,novasMin:8,maxRev:50,lad:LADS.eq,emb:true,push:true,flash:false,niv:{}};
 const keyOf=(m,a,s)=>((m||'')+'|'+(a||'')+'|'+(s||'')).toLowerCase().replace(/\s+/g,' ').trim();
-const KEY='trt3_questoes_v1',SHK='trt3_tecnico_db_v1';
+const KEY='trt3_questoes_v1',SHK='trt3_tecnico_db_v1',CNTK='trt3_qnovas_v1';
 
 /* ===== utilidades ===== */
 const $=s=>document.querySelector(s);
@@ -111,7 +111,7 @@ function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Ma
 function def(){return {v:1,est:{},hist:[],imp:[],cfg:{},lib:[],nota:{},flag:{},nv:{}}}
 let D=load();
 function load(){try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.est)return Object.assign(def(),o)}catch(e){}return def()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(D));return true}catch(e){toast('Sem espaço no navegador. Baixe um backup em Mais.');return false}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D));cntWrite();return true}catch(e){toast('Sem espaço no navegador. Baixe um backup em Mais.');return false}}
 const cfg=()=>Object.assign({},CFG0,D.cfg);
 
 /* ===== banco compartilhado com o app de estudo (somente leitura, exceto sessões e fechamento) ===== */
@@ -133,11 +133,17 @@ let SEEDQ=[],BANK=[],QM=new Map();
 function setBank(){BANK=[];const seen=new Set();
   for(const q of SEEDQ.concat(D.imp)){if(!q||!q.id||seen.has(q.id)||!Array.isArray(q.a))continue;seen.add(q.id);
     const t=q.t&&TOP.get(q.t);q.m=t?t.m:(q.m||'Outras');q.as=t?t.a:(q.as||'');q.ss=t?t.s:(q.ss||'');BANK.push(q)}
-  QM=new Map(BANK.map(q=>[q.id,q]));lvC.clear()}
+  QM=new Map(BANK.map(q=>[q.id,q]));lvC.clear();cntWrite()}
 async function loadBank(){const out=[];
   try{const ix=await fetch('bancos/index.json',{cache:'no-store'}).then(r=>r.json());
     for(const f of ix.arquivos){try{out.push(...await fetch('bancos/'+f,{cache:'no-store'}).then(r=>r.json()))}catch(e){}}}catch(e){}
   SEEDQ=out;setBank()}
+/* resumo das questões novas (1ª resposta de cada questão), por dia e matéria, para a meta de questões do app de estudo:
+   [feitas, acertos, itens de Certo ou Errado, acertos nesses itens]. Só grava com o banco carregado, para não errar a matéria. */
+function cntWrite(){try{if(!SEEDQ.length)return;const seen=new Set(),d={};
+  for(const h of D.hist){if(!h||seen.has(h.q))continue;seen.add(h.q);const q=QM.get(h.q),m=(q&&q.m)||'Outras',k=iso(h.d),o=d[k]||(d[k]={}),a=o[m]||(o[m]=[0,0,0,0]),ok=h.ok?1:0;
+    a[0]++;a[1]+=ok;if(q&&Array.isArray(q.a)&&q.a.length===2){a[2]++;a[3]+=ok}}
+  localStorage.setItem(CNTK,JSON.stringify({v:1,at:Date.now(),d}))}catch(e){}}
 const msOf=q=>{const s=[q.m];for(const t of (TW.get(q.t)||[])){const i=TOP.get(t);if(i&&!s.includes(i.m))s.push(i.m)}return s};
 const qOpen=q=>!!D.est[q.id]||unlocked(q.t);
 
@@ -430,7 +436,7 @@ function vMais(){const c=cfg(),fl=Object.keys(D.flag).length,pr=provaDay(),lk=Ob
   <div class="sub" style="margin-top:8px">Fila do dia: primeiro as revisões vencidas (as que você errou vêm antes), depois questões novas das duas matérias do dia, até completar a meta.</div></div>
   <h2>Intervalos de revisão</h2><div class="card"><label>Modelo</label><select onchange="setLad(this.value)"><option value="eq" ${lk&&lk[0]==='eq'?'selected':''}>Equilibrado: 3, 7, 15, 30, 60, 120 dias</option><option value="fr" ${lk&&lk[0]==='fr'?'selected':''}>Mais frequente: 2, 4, 8, 15, 30, 60 dias</option><option value="es" ${lk&&lk[0]==='es'?'selected':''}>Mais espaçado: 4, 10, 25, 60, 120, 240 dias</option><option value="x" ${lk?'':'selected'}>Personalizado</option></select>
   <label>Dias entre revisões, em ordem</label><input type="text" value="${esc(c.lad.join(', '))}" onchange="setLadTxt(this.value)">
-  <div class="sub" style="margin-top:8px">Acertou: a questão avança um degrau e volta no intervalo seguinte. Errou: volta amanhã e a escada recomeça. Assunto em que você acerta 80% ou mais nas últimas 12 respostas (mínimo de 8; na falta, vale a disciplina) ganha intervalos até 40% maiores; abaixo de 60%, 25% menores.${pr?` Os intervalos respeitam a data da prova (${fd(pr)}).`:' Defina a data da prova na aba Horas do app de estudo para limitar os intervalos.'}</div></div>
+  <div class="sub" style="margin-top:8px">Acertou: a questão avança um degrau e volta no intervalo seguinte. Errou: volta amanhã e a escada recomeça. Assunto em que você acerta 80% ou mais nas últimas 12 respostas (mínimo de 8; na falta, vale a disciplina) ganha intervalos até 40% maiores; abaixo de 60%, 25% menores.${pr?` Os intervalos respeitam a data da prova (${fd(pr)}).`:' Defina a data da prova em Metas → Horas, no app de estudo, para limitar os intervalos.'}</div></div>
   <h2>Nível por disciplina</h2><div class="card">${MATS.map(m=>`<div class="row sp hist"><div class="grow">${esc(MABR[m])}</div><select style="width:170px" onchange="setNiv('${esc(m)}',this.value)">${[['auto','Automático'],['1','Só básico'],['2','Até intermediário'],['todos','Todos os níveis']].map(([v,l])=>`<option value="${v}" ${((c.niv||{})[m]||'auto')===v?'selected':''}>${l}</option>`).join('')}</select></div>`).join('')}</div>
   <h2>Integração</h2><div class="card"><div class="row"><input type="checkbox" id="c1" ${c.push?'checked':''} onchange="setC('push',this.checked)"><label for="c1" style="margin:0;flex:1">Enviar acertos e erros ao Painel do app de estudo</label></div>
   <div class="row" style="margin-top:10px"><input type="checkbox" id="c2" ${c.flash?'checked':''} onchange="setC('flash',this.checked)"><label for="c2" style="margin:0;flex:1">Marcar “Fechamento” do dia ao concluir a sessão <span class="sub">(o fechamento do app de estudo inclui Anki; deixe desligado se preferir marcar à mão)</span></label></div>

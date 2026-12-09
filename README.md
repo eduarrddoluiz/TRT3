@@ -1,6 +1,6 @@
 # Revisão TRT3 Técnico
 
-App de estudo para o concurso do **TRT da 3ª Região (MG), Técnico Judiciário – Área Administrativa**: plano semanal dia a dia, revisões espaçadas (24 h, 7 e 30 dias), registro de questões, banco de horas (meta de 1.000 h), edital com 172 tópicos e simulados.
+App de estudo para o concurso do **TRT da 3ª Região (MG), Técnico Judiciário – Área Administrativa**: plano semanal dia a dia, revisões espaçadas (24 h, 7 e 30 dias), registro de questões, metas de horas e de questões (1.000 h e 8.000 questões novas), edital com 172 tópicos e simulados.
 
 Tudo roda no navegador, sem servidor. Os dados ficam no `localStorage` do aparelho e do navegador em que você usa o app.
 
@@ -11,11 +11,24 @@ Tudo roda no navegador, sem servidor. Os dados ficam no `localStorage` do aparel
 ## Instalar como atalho
 Abra o endereço no Chrome ou Edge e use **Instalar app** (ícone na barra de endereço). Ele ganha ícone próprio e abre em janela, inclusive offline. O app de questões (`/questoes/`) é instalado separadamente, com ícone verde.
 
+## Metas (aba Metas do app de estudo)
+A aba tem duas telas, **Horas** e **Questões**, e a aba Hoje mostra um cartão de cada uma.
+
+- **Horas:** banco de horas de estudo, lançadas por matéria, com meta (1.000 h por padrão), data estimada da prova e ritmo semanal necessário.
+- **Questões** (desde 08/12/2026): banco de questões **novas**. A meta automática é de 8 questões por hora da meta de horas (1.000 h → 8.000; 1.500 h → 12.000) e pode ser trocada. A divisão por matéria segue o peso da prova de 2022, com Constitucional, Administrativo e Informática um pouco acima, como seguro para o edital novo: D. Trabalho 2.150, Português 1.750, P. Trabalho 1.450, Administrativo + Legislação 1.200, Informática 750 e Constitucional 700 (com 12.000: 3.200, 2.600, 2.200, 1.800, 1.150 e 1.050). Essa divisão e as faixas abaixo são estimativas minhas, não regra de edital.
+  - **O que conta:** no app de questões, só a primeira resposta de cada questão (refazer é revisão); o próprio app grava um resumo por dia e matéria (`trt3_qnovas_v1`). Na aba Registrar, entram as sessões dos tipos “Questões”, “Teoria” e “Simulado”; o tipo “Revisão” fica fora, e as sessões que o app de questões envia ao Painel também, porque já entram pelo resumo. Os simulados da aba Simulados entram sozinhos.
+  - **Certo ou Errado:** dois itens contam como uma questão. No app de questões isso é automático; na aba Registrar (e na edição de uma sessão) há a caixa “Itens de Certo ou Errado”.
+  - **Ritmo da semana:** até o edital, 120 a 160 questões por semana (15 a 20 por dia de estudo e 30 a 40 no domingo); depois do edital, 210 a 240 (25 a 30 por dia e um simulado de 60 no domingo). A fase muda num botão.
+  - **Acerto por matéria:** verde a partir do alvo (80%, ou 85% em Trabalho e Processo), amarelo de 70% até o alvo, vermelho abaixo de 70% (“volte à teoria antes de aumentar o volume”); com menos de 10 questões fica cinza. A **Revisão do mês** compara o feito com o esperado e aponta as matérias abaixo de 70% no mês.
+  - **Projeção:** usa a data estimada da prova da tela Horas para dizer quantas questões por semana faltam.
+- O backup do app de estudo (Mais → Backup) guarda as metas de horas e de questões.
+- A aba Plano mostra o peso de cada bloco na prova de 2022. A contagem do caderno 101 (Conhecimentos Específicos: 18 de Direito do Trabalho, 11 de Processual e 1 do art. 7º da CF, que o app conta em Trabalho) foi feita em 08/12/2026 por ferramenta que resume o PDF e pode errar por uma questão.
+
 ## Questões (`questoes/`)
 App de questões com revisão espaçada, no mesmo site e integrado ao app de estudo (mesmos dados do navegador).
 
 - **Fila do dia:** revisões vencidas (as erradas primeiro) e, depois, questões novas das duas matérias do dia, até a meta (30 por padrão, ajustável).
-- **Revisão:** acertou, a questão avança um degrau e volta em 3, 7, 15, 30, 60 e 120 dias; errou, volta amanhã e a escada recomeça. Não há botão de “fácil/difícil”. Assuntos em que você acerta muito ganham intervalos maiores, e os intervalos respeitam a data da prova (definida na aba Horas do app de estudo).
+- **Revisão:** acertou, a questão avança um degrau e volta em 3, 7, 15, 30, 60 e 120 dias; errou, volta amanhã e a escada recomeça. Não há botão de “fácil/difícil”. Assuntos em que você acerta muito ganham intervalos maiores, e os intervalos respeitam a data da prova (definida em Metas → Horas, no app de estudo).
 - **Liberação:** só aparecem questões de tópicos que você já iniciou no app de estudo, ou que liberou à mão em Banco → Tópicos liberados. Estudar a Lei 8.112 em Direito Administrativo libera também o espelho dela em Legislação.
 - **Nível automático:** básico, intermediário e avançado, por disciplina, conforme seu acerto.
 - **Integração:** cada resposta entra no Painel do app de estudo como sessão “Questões” (uma por dia e por tópico). Essas sessões não consomem a cota diária de assuntos.

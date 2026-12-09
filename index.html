@@ -250,6 +250,7 @@ async function init(){
   S.db.collection('rotina').onSnapshot(sn=>{ const f={}; sn.docs.forEach(d=>{ f[d.id]=clean(d.data()); }); S.rot=f; bgRender(); });
   S.db.collection('horas').onSnapshot(sn=>{ S.hrs=sn.docs.map(d=>({...clean(d.data()),_id:d.id})); bgRender(); });
   S.db.doc('app/horas').onSnapshot(sn=>{ S.hcfg={meta:1000,prova:'',...(sn.exists?clean(sn.data()):{})}; bgRender(); });
+  S.db.doc('app/questoes').onSnapshot(sn=>{ S.qcfg=sn.exists?clean(sn.data()):{}; bgRender(); });
   S.db.collection('simulados').onSnapshot(sn=>{ const dbs=sn.docs.map(d=>({...clean(d.data()),id:d.id})); S.simsDb=dbs; S.sims=simMerge(); bgRender(); });
   simLoadFiles();
   S.db.collection('sim_tent').onSnapshot(sn=>{ const keep=S.simRun&&S.tents.find(x=>x._id===S.simRun.tid); S.tents=sn.docs.map(d=>({...clean(d.data()),_id:d.id})); if(keep){const db=S.tents.find(x=>x._id===keep._id); if(!db) S.tents.push(keep); else if(keep.fim||!db.fim) S.tents=S.tents.map(x=>x._id===keep._id?keep:x)} bgRender(); });
@@ -269,7 +270,7 @@ async function delSes(id){ S.ses=S.ses.filter(x=>x._id!==id); recalc(); render()
 
 /* ---------- navegação ---------- */
 const ICON={hrs:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',sim:'<path d="M9 5h10v14H9zM5 9v10h10M12 9h4M12 12h4"/>',cic:'<path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/>',hoje:'<path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/>',reg:'<path d="M12 5v14M5 12h14"/>',pan:'<path d="M5 20V10M12 20V4M19 20v-8"/>',ass:'<path d="M4 6h16M4 12h16M4 18h10"/>',mais:'<circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/>'};
-const TABS=[['hoje','Hoje'],['cic','Plano'],['hrs','Horas'],['reg','Registrar'],['pan','Painel'],['ass','Edital'],['sim','Simulados'],['mais','Mais']];
+const TABS=[['hoje','Hoje'],['cic','Plano'],['hrs','Metas'],['reg','Registrar'],['pan','Painel'],['ass','Edital'],['sim','Simulados'],['mais','Mais']];
 function go(t){if(S.simRun&&t!=='sim')simFlush();S.tab=t;render();scrollTo(0,0)}
 function render(){
   $('#nav').innerHTML=TABS.map(([k,l])=>`<button class="${S.tab===k?'on':''}" onclick="go('${k}')" ${S.tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>${l}</button>`).join('');
@@ -300,7 +301,7 @@ function vHoje(){
   const d=new Date(t*864e5);
   let h=`<h1>Hoje</h1><div class="sub">${WD[d.getUTCDay()]}, ${fdi(iso(t))} · ${done} de ${lim} assuntos feitos</div>
   <div class="bar" style="margin:12px 0 14px"><i style="width:${Math.min(100,done/lim*100)}%;background:var(--ok)"></i></div>`;
-  h+=planoHojeCard()+qzMini()+hrsMini()+atrasoBanner();
+  h+=planoHojeCard()+qzMini()+hrsMini()+qbMini()+atrasoBanner();
   h+=`<div class="tiles"><div class="tile"><div class="n">${list.length}</div><div class="l">Para revisar</div></div><div class="tile"><div class="n" style="color:${P.kpi.atrasados?'var(--alta)':'inherit'}">${P.kpi.atrasados}</div><div class="l">Atrasados</div></div></div>`;
   h+=`<h2>Revisar hoje</h2>`;
   h+=list.length?list.map(r=>card(r)).join(''):`<div class="empty">${done>=lim?'Meta do dia cumprida. 🎉':'Nada agendado para hoje. As revisões de 24h, 7 e 30 dias aparecem aqui a partir do dia em que você marcar “Estudei hoje” em um tópico da aba Edital ou registrar questões.'}</div>`;
@@ -331,6 +332,7 @@ function vReg(){
   <label>Subassunto</label><select id="rs" onchange="regSet('s',this.value);renderPv()"><option value="">Selecione…</option>${opt(ss,R.s)}</select>
   <div class="g2"><div><label>Questões feitas</label><input id="rq" type="number" inputmode="numeric" min="0" value="${v('q')}" oninput="regSet('q',this.value);renderPv()"></div><div><label>Acertos</label><input id="rac" type="number" inputmode="numeric" min="0" value="${v('ac')}" oninput="regSet('ac',this.value);renderPv()"></div></div>
   <div class="g2"><div><label>Tipo</label><select id="rt" onchange="regSet('t',this.value)">${['Questões','Revisão','Teoria'].map(x=>`<option ${R.t===x?'selected':''}>${x}</option>`).join('')}</select></div><div><label>Data</label><input id="rd" type="date" value="${R.d||iso(td)}" onchange="regSet('d',this.value);renderPv()"></div></div>
+  ${ceBox('rce',R.ce,"regSet('ce',this.checked?1:0)")}
   <label>Motivo / observação</label><input id="ro" type="text" placeholder="opcional" value="${v('o')}" oninput="regSet('o',this.value)">
   <div class="pv" id="pv"></div>
   <button class="btn p" style="width:100%;margin-top:14px" onclick="saveReg()">Salvar sessão</button>
@@ -347,7 +349,7 @@ function hlist(){
   if(!tot)return '<div class="empty">Nenhuma sessão.</div>';
   let h=`<div class="sub" style="margin-bottom:6px">${tot} sessões</div>`,last='';
   for(const s of l){ if(s.d!==last){last=s.d;h+=`<div class="tag" style="margin:12px 0 6px">${fdi(s.d)}</div>`}
-    h+=`<div class="card row sp"><div class="grow"><b>${esc(s.a)}</b><div class="sub">${esc(s.m)} · ${esc(s.s)}</div><div class="sub">${s.ac}/${s.q} · ${pc(s.q?s.ac/s.q:null,0)}${s.obs?' · '+esc(s.obs):''}</div></div><div class="row" style="gap:6px;flex-shrink:0"><button class="btn s" onclick="sesEdit('${s._id}')">Editar</button><button class="btn s d" onclick="delSes('${s._id}')">Excluir</button></div></div>`; }
+    h+=`<div class="card row sp"><div class="grow"><b>${esc(s.a)}</b><div class="sub">${esc(s.m)} · ${esc(s.s)}</div><div class="sub">${s.ac}/${s.q} · ${pc(s.q?s.ac/s.q:null,0)}${s.ce?' · Certo ou Errado':''}${s.obs?' · '+esc(s.obs):''}</div></div><div class="row" style="gap:6px;flex-shrink:0"><button class="btn s" onclick="sesEdit('${s._id}')">Editar</button><button class="btn s d" onclick="delSes('${s._id}')">Excluir</button></div></div>`; }
   if(tot>n) h+=`<button class="btn" style="width:100%" onclick="S.hn=(S.hn||30)+30;hrefresh()">Ver mais</button>`;
   return h;
 }
@@ -360,13 +362,14 @@ function sesEditSheet(){const s=S.ses.find(x=>x._id===S.es);if(!s){S.es=null;$('
    <div class="g2"><div><label>Questões feitas</label><input id="eq" type="number" inputmode="numeric" min="1" value="${+s.q||0}"></div><div><label>Acertos</label><input id="eac" type="number" inputmode="numeric" min="0" value="${+s.ac||0}"></div></div>
    <div class="g2"><div><label>Data</label><input id="ed" type="date" value="${esc(s.d)}"></div><div><label>Tipo</label><select id="et">${['Questões','Revisão','Teoria','Simulado'].map(x=>`<option ${(s.tipo||'Questões')===x?'selected':''}>${x}</option>`).join('')}</select></div></div>
    <label>Motivo / observação</label><input id="eo" type="text" value="${esc(s.obs||'')}">
+   ${ceBox('ece',s.ce,'')}
    <div class="sub" style="margin-top:8px">A próxima revisão do assunto é recalculada.</div>
    <div class="row" style="margin-top:16px;flex-wrap:wrap"><button class="btn p grow" onclick="sesEditSave()">Salvar alterações</button><button class="btn" onclick="sesEditClose()">Cancelar</button></div></div></div>`}
 function sesEditClose(){S.es=null;render()}
 async function sesEditSave(){const id=S.es,s=S.ses.find(x=>x._id===id);if(!s)return sesEditClose();
   const q=+$('#eq').value||0,ac=+$('#eac').value||0,d=$('#ed').value;
   if(!q||!d)return toast('Preencha questões e data');if(ac<0||ac>q)return toast('Acertos inválidos');
-  const {_id,...rest}=s;const nv={...rest,q,ac,d,tipo:$('#et').value,obs:$('#eo').value};
+  const {_id,...rest}=s;const nv={...rest,q,ac,d,tipo:$('#et').value,obs:$('#eo').value};if($('#ece')&&$('#ece').checked)nv.ce=1;else delete nv.ce;
   if(d!==s.d)nv.n=S.ses.filter(x=>x.d===d&&x._id!==id).length+1;
   S.ses=S.ses.map(x=>x._id===id?{...nv,_id:id}:x);S.es=null;recalc();render();
   try{await S.db.collection('sessoes').doc(id).set(clean(nv));toast('Sessão atualizada'+proxTxt(nv.m,nv.a,nv.s))}catch(e){toast('Não foi possível salvar a edição')}}
@@ -413,6 +416,7 @@ function vCad(){const C=cadLoad(),ms=abc(uniq(S.items.map(i=>i.m))),f=(C.f||'').
   <div id="cad-at" style="margin-top:10px">${cadAtivosHtml()}</div>
   <div id="cad-l" style="margin-top:6px;display:flex;flex-direction:column;gap:8px">${cadListaHtml()}</div>
   <label>Observação (vai em todas as sessões)</label><input type="text" placeholder="ex.: caderno de questões FUMARC" value="${esc(C.obs||'')}" oninput="S.cad.obs=this.value;cadSave()">
+  ${ceBox('cce',C.ce,"S.cad.ce=this.checked?1:0;cadSave()")}
   <div style="position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));background:var(--bg);padding:10px 0 4px;margin-top:10px;border-top:1px solid var(--line)">
    <div class="sub" id="cad-tot" style="margin-bottom:8px">${cadTotHtml()}</div>
    <div class="row" style="gap:8px"><button class="btn p grow" onclick="cadSalvar()">Salvar caderno</button><button class="btn" onclick="cadDescartar()">Descartar</button></div></div>`
@@ -423,7 +427,7 @@ function cadDescartar(){if(!cadTot().q){S.cad={m:cadLoad().m,d:iso(T()),cont:{},
   S.cadDel=0;S.cad={m:S.cad.m,d:iso(T()),cont:{},f:'',obs:''};cadSave();render();toast('Rascunho descartado')}
 async function cadSalvar(){const C=cadLoad(),t=cadTot();if(!t.q)return toast('Nenhuma questão marcada');if(!C.d)return toast('Informe a data');
   const l=cadMarcados().map(i=>({i,c:C.cont[keyOf(i.m,i.a,i.s)]}));
-  let n=S.ses.filter(s=>s.d===C.d).length, base=Date.now();const novos=l.map((x,j)=>({_id:'s'+(base+j).toString(36),d:C.d,m:x.i.m,a:x.i.a,s:x.i.s,q:x.c.q,ac:x.c.ac,tipo:'Questões',motivo:'',obs:C.obs?('Caderno · '+C.obs):'Caderno',n:++n}));
+  let n=S.ses.filter(s=>s.d===C.d).length, base=Date.now();const novos=l.map((x,j)=>({_id:'s'+(base+j).toString(36),d:C.d,m:x.i.m,a:x.i.a,s:x.i.s,q:x.c.q,ac:x.c.ac,tipo:'Questões',motivo:'',obs:C.obs?('Caderno · '+C.obs):'Caderno',n:++n,...(C.ce?{ce:1}:{})}));
   S.ses.push(...novos);recalc();
   try{for(const s of novos){const {_id,...d}=s;await S.db.collection('sessoes').doc(_id).set(clean(d))}}catch(e){toast('Falha ao salvar algumas sessões');return render()}
   /* ciclo: compara com o próximo bloco começando pela matéria do caderno com mais questões */
@@ -446,7 +450,7 @@ async function saveReg(){
   if(!R.m||!R.a||!R.s||!q||!d)return toast('Preencha matéria, assunto, subassunto e questões');
   if(ac>q||ac<0)return toast('Acertos inválidos');
   const n=S.ses.filter(s=>s.d===d).length+1;
-  await addSes({d,m:R.m,a:R.a,s:R.s,q,ac,tipo:$('#rt').value,motivo:'',obs:$('#ro').value,n});
+  await addSes({d,m:R.m,a:R.a,s:R.s,q,ac,tipo:$('#rt').value,motivo:'',obs:$('#ro').value,n,...(R.ce?{ce:1}:{})});
   const cq=null;
   S.reg={};regSave();
   if(cq){S.cq=cq;go('cic')} else {toast('Sessão salva'+proxTxt(R.m,R.a,R.s));go('hoje')}
@@ -537,7 +541,7 @@ function vMais(){
   <h2>Exportar</h2><div class="card"><div class="sub">Baixe as suas sessões de questões em CSV.</div>
   <div class="row" style="margin-top:10px;flex-wrap:wrap"><button class="btn" onclick="expCsv()">Baixar sessões (CSV)</button></div>
 </div>
-  <h2>Backup completo</h2><div class="card"><div class="sub">Guarda tópicos, sessões, horas de estudo e parâmetros em um único arquivo. Faça de vez em quando e guarde fora do Claude.</div>
+  <h2>Backup completo</h2><div class="card"><div class="sub">Guarda tópicos, sessões, horas de estudo, metas e parâmetros em um único arquivo. Faça de vez em quando e guarde fora do Claude.</div>
   <div class="row" style="margin-top:10px;flex-wrap:wrap"><button class="btn p" onclick="expBackup()">Baixar backup</button><button class="btn" onclick="$('#bk').click()">Restaurar backup</button></div>
   <input id="bk" type="file" accept=".json,application/json" style="display:none" onchange="impBackup(this)"><div class="sub" style="margin-top:8px">Restaurar substitui todos os dados atuais pelos do arquivo.</div></div>
   ${orph.length?`<h2>Sessões sem assunto cadastrado (${orph.length})</h2>`+orph.map(s=>`<div class="card"><b>${esc(s.a)}</b><div class="sub">${esc(s.m)} · ${esc(s.s)} · ${fdi(s.d)}</div></div>`).join(''):''}`;
@@ -553,7 +557,7 @@ async function expCad(){const f=x=>x==null?'':String(x).replace(/[\t\r\n]+/g,' '
   try{await navigator.clipboard.writeText(t);toast('Cadastro copiado — cole na aba CADASTRO')}catch(e){toast('Não foi possível copiar')}}
 async function expTsv(){const t=rowsExp().map(r=>r.join('\t')).join('\n');try{await navigator.clipboard.writeText(t);toast('Copiado — cole na planilha')}catch(e){toast('Não foi possível copiar')}}
 async function expBackup(){const dl={save:dlSave};
-  const ses=S.ses.map(({_id,...s})=>s);const d={app:'revisao-concursos',versao:1,gerado:new Date().toISOString(),items:S.items,cfg:S.cfg,ses,horas:(S.hrs||[]).map(({_id,...x})=>x)};
+  const ses=S.ses.map(({_id,...s})=>s);const d={app:'revisao-concursos',versao:1,gerado:new Date().toISOString(),items:S.items,cfg:S.cfg,ses,horas:(S.hrs||[]).map(({_id,...x})=>x),hcfg:S.hcfg||null,qcfg:S.qcfg||null};
   const nm='backup_revisao_'+iso(T())+'.json';
   try{await dl.save({filename:nm,data:JSON.stringify(d)});toast('Backup pronto')}catch(e){toast('Download cancelado')}}
 async function impBackup(inp){const f=inp.files[0];inp.value='';if(!f)return;
@@ -567,6 +571,8 @@ async function impBackup(inp){const f=inp.files[0];inp.value='';if(!f)return;
     let i=0;for(const s of d.ses){await S.db.collection('sessoes').doc('r'+Date.now().toString(36)+(i++)).set(s)}
     for(const x of (S.hrs||[])) await S.db.collection('horas').doc(x._id).delete();
     for(const x of (d.horas||[])) await S.db.collection('horas').doc('h'+Date.now().toString(36)+(i++)).set(x);
+    if(d.hcfg&&typeof d.hcfg==='object')await S.db.doc('app/horas').set(d.hcfg);
+    if(d.qcfg&&typeof d.qcfg==='object')await S.db.doc('app/questoes').set(d.qcfg);
     toast('Backup restaurado')}catch(e){toast('Falha ao restaurar')}}
 /* ===== PLANO: rotina semanal do TRT3 (Técnico Administrativo) ===== */
 const STL={nao:'Não iniciado',est:'Estudando',conc:'Concluído'};
@@ -575,7 +581,7 @@ const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const MAT={PT:'Língua Portuguesa',INF:'Noções de Informática',CON:'Noções de Direito Constitucional',ADM:'Noções de Direito Administrativo',LEG:'Legislação',DT:'Noções de Direito do Trabalho',DPT:'Noções de Direito Processual do Trabalho'};
 const MABR={[MAT.PT]:'Português',[MAT.INF]:'Informática',[MAT.CON]:'Constitucional',[MAT.ADM]:'Administrativo',[MAT.LEG]:'Legislação',[MAT.DT]:'D. Trabalho',[MAT.DPT]:'P. Trabalho'};
 const ROT={1:[MAT.DT,MAT.PT],2:[MAT.DPT,MAT.ADM],3:[MAT.DT,MAT.CON],4:[MAT.DPT,MAT.LEG],5:[MAT.PT,MAT.INF],6:[MAT.ADM,MAT.CON]};
-const PROVA22=[['Língua Portuguesa',15,[MAT.PT]],['Noções de Informática',5,[MAT.INF]],['Legislação',5,[MAT.LEG]],['Noções de Direito (Const. + Adm.)',5,[MAT.CON,MAT.ADM]],['Dir. do Trabalho + Proc. do Trabalho',30,[MAT.DT,MAT.DPT]]];
+const PROVA22=[['Língua Portuguesa',15,[MAT.PT]],['Noções de Informática',5,[MAT.INF]],['Legislação',5,[MAT.LEG]],['Noções de Direito (Const. + Adm.)',5,[MAT.CON,MAT.ADM]],['Dir. do Trabalho (com 1 do art. 7º da CF)',19,[MAT.DT]],['Dir. Processual do Trabalho',11,[MAT.DPT]]];
 function planoPool(m){
   const byId=new Map(M.rows.map(r=>[r.it.id,r]));
   const ok=r=>{const tw=r.it.dupId&&byId.get(r.it.dupId);return !(tw&&tw.st==='nao')};
@@ -614,7 +620,7 @@ function atrasoBanner(){const l=M.rows.filter(r=>r.ativo&&r.AT!=null&&r.AT<0).so
 function qzMini(){let n=0,k=0,meta=30,tem=false;
   try{const o=JSON.parse(localStorage.getItem('trt3_questoes_v1')||'null');if(o&&Array.isArray(o.hist)){tem=true;const t=T();for(let i=o.hist.length-1;i>=0;i--){const h=o.hist[i];if(h.d<t)break;if(h.d===t){n++;k+=h.ok}}meta=(o.cfg&&+o.cfg.meta)||30}}catch(e){}
   return `<a class="card row sp" href="questoes/" style="text-decoration:none;color:inherit"><div><b>Questões de hoje</b><div class="sub">${tem?`${n} de ${meta} respondidas${n?' · acerto '+Math.round(k/n*100)+'%':''}`:'Revisão espaçada: o que você acerta volta mais tarde'}</div></div><span class="btn s p">Abrir</span></a>`}
-window.addEventListener('storage',e=>{if(e.key==='trt3_questoes_v1'&&S.ready)bgRender()});
+window.addEventListener('storage',e=>{if((e.key==='trt3_questoes_v1'||e.key==='trt3_qnovas_v1')&&S.ready)bgRender()});
 function flashCard(){const t=T();let dots='';for(let i=6;i>=0;i--){const d=iso(t-i),ok=S.flash&&S.flash[d];dots+=`<span class="cic-dot ${ok?'ok':''}" title="${fdi(d)}"></span>`}
   const ok=S.flash&&S.flash[iso(t)];
   return `<div class="card row sp" style="margin-top:10px"><div><b>Anki (fechamento)</b><div class="row" style="gap:4px;margin-top:4px">${dots}</div></div><button class="btn s ${ok?'':'p'}" onclick="flashToggle()">${ok?'Feito hoje ✓':'Marcar hoje'}</button></div>`}
@@ -639,7 +645,7 @@ function vCic(){
   h+=`<h2>Projeção da 1ª passada</h2><div class="card"><table><tr><th>Disciplina</th><th>Faltam</th><th>Blocos/sem.</th><th>Termina</th></tr>`+pj.map(x=>`<tr><td>${esc(MABR[x.m])}</td><td>${x.rest}/${x.n}</td><td>${x.w}</td><td>${x.rest?fd(x.fim):'feito'}</td></tr>`).join('')+`</table><div class="sub" style="margin-top:8px">Estimativa minha: 1 tópico por bloco de 1h30. Tema pesado pode levar 2 blocos. Primeira passada completa em cerca de ${fdi(iso(fim))}; depois vêm as passadas de revisão e os simulados.</div></div>`;
   const rl=(S.red||[]).slice().sort((a,b)=>dn(b.d)-dn(a.d));
   h+=`<div class="row sp" style="margin:22px 0 10px"><h2 style="margin:0">Redação quinzenal</h2><button class="btn p s" onclick="redOpen()">Registrar</button></div><div class="card"><div class="sub">${planoRedDue().txt}</div></div>`+rl.slice(0,6).map(x=>`<div class="card row sp"><div class="grow"><b>${esc(x.tema||'Redação')}</b><div class="sub">${fdi(x.d)}${x.nota!=null?' · nota '+String(x.nota).replace('.',','):''}</div></div><button class="btn s d" onclick="redDel('${x._id}')">Excluir</button></div>`).join('');
-  h+=`<h2>Peso na prova (referência 2022)</h2><div class="card"><table><tr><th>Bloco</th><th>Quest.</th><th>Tópicos</th></tr>`+PROVA22.map(([l,q,ms])=>`<tr><td>${esc(l)}</td><td>${q}</td><td>${M.rows.filter(r=>ms.includes(r.it.m)).length}</td></tr>`).join('')+`</table><div class="sub" style="margin-top:8px">Prova FUMARC de 2022 para este cargo: 60 objetivas (A a E) e 1 redação, em 4h30. A divisão entre Trabalho e Processual (cerca de 20 e 10) é inferência: confira no caderno oficial. O edital novo pode mudar banca e distribuição.</div></div>`;
+  h+=`<h2>Peso na prova (referência 2022)</h2><div class="card"><table><tr><th>Bloco</th><th>Quest.</th><th>Tópicos</th></tr>`+PROVA22.map(([l,q,ms])=>`<tr><td>${esc(l)}</td><td>${q}</td><td>${M.rows.filter(r=>ms.includes(r.it.m)).length}</td></tr>`).join('')+`</table><div class="sub" style="margin-top:8px">Prova FUMARC de 2022 para este cargo: 60 objetivas (A a E) e 1 redação, em 4h30. Nos Conhecimentos Específicos (30), o caderno 101 tem 18 questões de Direito do Trabalho, 11 de Processual e 1 sobre o art. 7º da CF, que aqui entra em Trabalho (contagem de 08/12/2026, feita por ferramenta que resume o PDF; pode errar por uma questão). O edital novo pode mudar banca e distribuição.</div></div>`;
   return h}
 /* ===== BANCO DE HORAS (meta: 1000 h antes da prova) ===== */
 function hMeta(){return (S.hcfg&&+S.hcfg.meta)||1000}
@@ -653,16 +659,17 @@ function hStats(){const t=T(),H=S.hrs||[],tot=H.reduce((a,x)=>a+(+x.min||0),0),b
   const first=H.length?Math.min(...H.map(x=>dn(x.d))):null;
   return {t,tot,by,sum,hoje:sum(t,t),sem:sum(ini,t),last28:sum(t-27,t),first}}
 function hrsMini(){const st=hStats(),meta=hMeta();
-  return `<div class="card" style="margin-top:10px;cursor:pointer" onclick="go('hrs')"><div class="row sp"><div><div class="tag">Banco de horas</div><div class="ttl">${hDec(st.tot)} <span class="sub">de ${meta.toLocaleString('pt-BR')} h</span></div></div><div style="text-align:right"><div class="sub">hoje <b>${hFmt(st.hoje)}</b></div><div class="sub">semana <b>${hFmt(st.sem)}</b></div></div></div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,st.tot/(meta*60)*100)}%;background:var(--ok)"></i></div></div>`}
+  return `<div class="card" style="margin-top:10px;cursor:pointer" onclick="S.mv='h';go('hrs')"><div class="row sp"><div><div class="tag">Banco de horas</div><div class="ttl">${hDec(st.tot)} <span class="sub">de ${meta.toLocaleString('pt-BR')} h</span></div></div><div style="text-align:right"><div class="sub">hoje <b>${hFmt(st.hoje)}</b></div><div class="sub">semana <b>${hFmt(st.sem)}</b></div></div></div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,st.tot/(meta*60)*100)}%;background:var(--ok)"></i></div></div>`}
 function vHrs(){
+  if(S.mv==='q')return vQst();
   const F=hForm(),st=hStats(),meta=hMeta(),metaMin=meta*60,t=T(),falta=Math.max(0,metaMin-st.tot),pct=Math.min(1,st.tot/metaMin);
   const dias=st.first==null?0:Math.min(28,t-st.first+1),ritmo=dias>=7?st.last28/dias*7:null;
   const fim=r=>r>0&&falta>0?fdi(iso(t+Math.ceil(falta/r*7))):null;
   const prova=S.hcfg&&S.hcfg.prova;let pt='';
   if(prova){const dd=dn(prova)-t;pt=dd>0?`Faltam ${dd} dias para a prova estimada (${fdi(prova)}). Para chegar a ${meta.toLocaleString('pt-BR')} h você precisa de ${hDec(falta/(dd/7))} por semana${ritmo!=null?`; seu ritmo atual é ${hDec(ritmo)}`:''}.`:'A data estimada da prova já passou: atualize-a abaixo.'}
-  else pt='Defina abaixo a data estimada da prova para ver o ritmo semanal necessário.';
+  else pt='Defina abaixo a data estimada da prova para ver o ritmo semanal necessário. A tela Questões usa a mesma data.';
   const mats=Object.values(MAT);
-  let h=`<h1>Horas</h1><div class="sub">Banco de horas de estudo · meta de ${meta.toLocaleString('pt-BR')} h antes da prova</div>
+  let h=metasBar()+`<h1>Horas</h1><div class="sub">Banco de horas de estudo · meta de ${meta.toLocaleString('pt-BR')} h antes da prova</div>
   <div class="card" style="margin-top:12px"><div class="tag">Total estudado</div><div class="row" style="align-items:baseline;gap:8px"><div class="n" style="font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:34px;color:var(--ok)">${hDec(st.tot)}</div><div class="sub">de ${meta.toLocaleString('pt-BR')} h · ${pc(pct,1)}</div></div>
    <div class="bar" style="margin-top:8px;height:12px"><i style="width:${pct*100}%;background:var(--ok)"></i></div><div class="sub" style="margin-top:6px">Faltam <b>${hDec(falta)}</b></div></div>
   <div class="tiles t3" style="margin-top:10px"><div class="tile"><div class="n">${hFmt(st.hoje)}</div><div class="l">Hoje</div></div><div class="tile"><div class="n">${hFmt(st.sem)}</div><div class="l">Semana</div></div><div class="tile"><div class="n">${ritmo==null?'—':hDec(ritmo).replace(' h','')}</div><div class="l">Média h/sem</div></div></div>
@@ -687,6 +694,68 @@ async function hAdd(){const F=hForm(),d=F.d,m=F.m,min=Math.round((+F.h||0)*60+(+
 async function hDel(id){if(S.hDelArm!==id){S.hDelArm=id;setTimeout(()=>{if(S.hDelArm===id){S.hDelArm=null;render()}},4000);return render()}
   S.hDelArm=null;S.hrs=(S.hrs||[]).filter(x=>x._id!==id);render();try{await S.db.collection('horas').doc(id).delete()}catch(e){toast('Não foi possível excluir')}}
 async function hSetCfg(k,v){S.hcfg={...(S.hcfg||{meta:1000,prova:''}),[k]:v};render();try{await S.db.doc('app/horas').set(clean(S.hcfg))}catch(e){toast('Não foi possível salvar')}}
+/* ===== BANCO DE QUESTÕES (meta: 8 questões novas por hora da meta de horas) =====
+   Conta só questões novas. App de questões: a 1ª resposta de cada questão, pelo resumo que o próprio app grava em trt3_qnovas_v1.
+   Aba Registrar: tipos Questões, Teoria e Simulado; "Revisão" fica fora, e as sessões que o app de questões envia (auto) também,
+   porque já entram pelo resumo. Certo ou Errado conta meia questão. */
+const QNK='trt3_qnovas_v1';
+const QGR=[['D. Trabalho',[MAT.DT],2150,3200,.85],['Português',[MAT.PT],1750,2600,.8],['P. Trabalho',[MAT.DPT],1450,2200,.85],['Administrativo + Legislação',[MAT.ADM,MAT.LEG],1200,1800,.8],['Informática',[MAT.INF],750,1150,.8],['Constitucional',[MAT.CON],700,1050,.8]];
+const QFASE={base:{l:'Até o edital',min:120,max:160,dia:'15 a 20 questões por dia de estudo e 30 a 40 no domingo, só do que já estudou.'},edital:{l:'Depois do edital',min:210,max:240,dia:'25 a 30 questões por dia de estudo e um simulado completo de 60 no domingo.'}};
+const MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function qCfg(){return {meta:0,fase:'base',...(S.qcfg||{})}}
+function qMeta(){const m=+qCfg().meta;return m>0?m:8*hMeta()}
+function qGrpMeta(g){const M=qMeta();return M===8000?g[2]:M===12000?g[3]:Math.max(50,Math.round(M*g[2]/8000/50)*50)}
+const qFmt=n=>(Math.round(n*2)/2).toLocaleString('pt-BR',{maximumFractionDigits:1});
+function ceBox(id,on,fn){return `<label for="${id}" style="display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-weight:400;cursor:pointer"><input id="${id}" type="checkbox" style="width:auto;margin:3px 0 0;flex-shrink:0" ${on?'checked':''} ${fn?`onchange="${fn}"`:''}><span>Itens de Certo ou Errado <span class="sub">(na meta de questões, dois itens contam como uma questão)</span></span></label>`}
+function qApp(){try{const o=JSON.parse(localStorage.getItem(QNK)||'null');return o&&o.d&&typeof o.d==='object'?o:null}catch(e){return null}}
+function qRows(){const R=[],A=qApp();
+  if(A)for(const k in A.d){const d=dn(k),o=A.d[k]||{};if(d==null||isNaN(d))continue;for(const m in o){const v=o[m]||[],n=Math.max(0,+v[0]||0),ce=Math.min(n,Math.max(0,+v[2]||0));R.push({d,m,n,ok:Math.min(n,Math.max(0,+v[1]||0)),ce,ceok:Math.min(ce,Math.max(0,+v[3]||0)),src:'app'})}}
+  for(const s of (S.ses||[])){if(s.auto||s.tipo==='Revisão')continue;const q=Math.max(0,+s.q||0),d=dn(s.d);if(!q||d==null||isNaN(d))continue;const ac=Math.min(q,Math.max(0,+s.ac||0));
+    R.push({d,m:s.m,n:q,ok:ac,ce:s.ce?q:0,ceok:s.ce?ac:0,src:s.tipo==='Simulado'?'sim':'reg'})}
+  return {R,app:!!A}}
+function qStats(){const {R,app}=qRows(),t=T(),wd=(new Date(t*DAY).getUTCDay()+6)%7,ini=t-wd,dt=new Date(t*DAY),m0=t-dt.getUTCDate()+1;
+  const sum=f=>{let w=0,a=0;for(const r of R)if(f(r)){w+=r.n-r.ce/2;a+=r.ok-r.ceok/2}return {w,a}};
+  const first=R.length?Math.min(...R.map(r=>r.d)):null;
+  return {t,ini,m0,mes:dt.getUTCMonth(),app,first,tot:sum(()=>true),hoje:sum(r=>r.d===t),sem:sum(r=>r.d>=ini&&r.d<=t),l28:sum(r=>r.d>t-28&&r.d<=t),noMes:sum(r=>r.d>=m0&&r.d<=t),
+    grp:QGR.map(g=>({g,meta:qGrpMeta(g),all:sum(r=>g[1].includes(r.m)),mes:sum(r=>g[1].includes(r.m)&&r.d>=m0&&r.d<=t)})),
+    src:{app:sum(r=>r.src==='app').w,reg:sum(r=>r.src==='reg').w,sim:sum(r=>r.src==='sim').w}}}
+/* faixa do acerto: verde na meta (80%, ou 85% em Trabalho e Processo), amarelo de 70% até a meta, vermelho abaixo de 70% */
+function qFaixa(v,alvo){if(!v||v.w<10)return {c:'var(--neu)',b:'b-neu',l:'pouca amostra'};const p=v.a/v.w;return p>=alvo?{c:'var(--ok)',b:'b-ok',l:'na meta'}:p>=.7?{c:'var(--media)',b:'b-media',l:'abaixo da meta'}:{c:'var(--alta)',b:'b-alta',l:'volte à teoria'}}
+function metasBar(){const v=S.mv==='q'?'q':'h';return `<div class="row" role="group" aria-label="Metas" style="gap:6px;margin:0 0 12px">${[['h','Horas'],['q','Questões']].map(([k,l])=>`<button class="btn s ${v===k?'p':''}" aria-pressed="${v===k}" onclick="S.mv='${k}';render();scrollTo(0,0)">${l}</button>`).join('')}</div>`}
+function qbMini(){const st=qStats(),meta=qMeta(),F=QFASE[qCfg().fase]||QFASE.base;
+  return `<div class="card" style="margin-top:10px;cursor:pointer" onclick="S.mv='q';go('hrs')"><div class="row sp"><div><div class="tag">Banco de questões</div><div class="ttl">${qFmt(st.tot.w)} <span class="sub">de ${meta.toLocaleString('pt-BR')}</span></div></div><div style="text-align:right"><div class="sub">semana <b>${qFmt(st.sem.w)}</b> / ${F.min}–${F.max}</div><div class="sub">acerto <b>${st.tot.w?pc(st.tot.a/st.tot.w,0):'—'}</b></div></div></div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,st.tot.w/meta*100)}%;background:var(--acc)"></i></div></div>`}
+function vQst(){
+  const st=qStats(),meta=qMeta(),C=qCfg(),F=QFASE[C.fase]||QFASE.base,t=st.t,falta=Math.max(0,meta-st.tot.w),pv=Math.min(1,st.tot.w/meta);
+  const dias=st.first==null?0:Math.min(28,t-st.first+1),ritmo=dias>=7?st.l28.w/dias*7:null;
+  const prova=S.hcfg&&S.hcfg.prova;let pt='';
+  if(prova){const dd=dn(prova)-t;pt=dd>0?`Faltam ${dd} dias para a prova estimada (${fdi(prova)}). Para chegar a ${meta.toLocaleString('pt-BR')} questões você precisa de <b>${Math.ceil(falta/(dd/7)).toLocaleString('pt-BR')} por semana</b>${ritmo!=null?`; seu ritmo atual é de ${Math.round(ritmo).toLocaleString('pt-BR')} por semana`:''}.`:'A data estimada da prova já passou: atualize-a na tela Horas.'}
+  else pt='Defina a data estimada da prova na tela Horas para ver o ritmo semanal necessário.';
+  const dm=t-st.m0+1,eMin=Math.round(F.min*dm/7),eMax=Math.round(F.max*dm/7);
+  const fracos=st.grp.filter(x=>x.mes.w>=10&&x.mes.a/x.mes.w<.7);
+  const semCor=st.sem.w>=F.min?'var(--ok)':'var(--acc)';
+  let h=metasBar()+`<h1>Questões</h1><div class="sub">Banco de questões novas · meta de ${meta.toLocaleString('pt-BR')} antes da prova</div>
+  <div class="card" style="margin-top:12px"><div class="tag">Questões novas feitas</div><div class="row" style="align-items:baseline;gap:8px"><div class="n" style="font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:34px;color:var(--acc)">${qFmt(st.tot.w)}</div><div class="sub">de ${meta.toLocaleString('pt-BR')} · ${pc(pv,1)}</div></div>
+   <div class="bar" style="margin-top:8px;height:12px"><i style="width:${pv*100}%;background:var(--acc)"></i></div><div class="sub" style="margin-top:6px">Faltam <b>${qFmt(falta)}</b> · acerto geral <b>${st.tot.w?pc(st.tot.a/st.tot.w,0):'—'}</b></div></div>
+  <div class="tiles t3" style="margin-top:10px"><div class="tile"><div class="n">${qFmt(st.hoje.w)}</div><div class="l">Hoje</div></div><div class="tile"><div class="n">${qFmt(st.sem.w)}</div><div class="l">Semana</div></div><div class="tile"><div class="n">${ritmo==null?'—':Math.round(ritmo).toLocaleString('pt-BR')}</div><div class="l">Média/sem.</div></div></div>
+  <h2>Ritmo da semana</h2><div class="card"><div class="row" role="group" aria-label="Fase" style="gap:6px;flex-wrap:wrap">${Object.entries(QFASE).map(([k,f])=>`<button class="btn s ${C.fase===k?'p':''}" aria-pressed="${C.fase===k}" onclick="qSetCfg('fase','${k}')">${f.l}</button>`).join('')}</div>
+   <div class="row sp" style="margin-top:12px;align-items:baseline"><div><b style="font-size:20px;color:${semCor}">${qFmt(st.sem.w)}</b> <span class="sub">nesta semana (desde ${fd(st.ini)})</span></div><div class="sub">meta <b>${F.min} a ${F.max}</b></div></div>
+   <div class="bar" style="margin-top:6px"><i style="width:${Math.min(100,st.sem.w/F.max*100)}%;background:${semCor}"></i></div>
+   <div class="sub" style="margin-top:8px">${F.dia}</div></div>
+  <h2>Por matéria</h2><div class="card"><table><tr><th>Matéria</th><th>Feitas / meta</th><th>Acerto</th></tr>${st.grp.map(x=>{const f=qFaixa(x.all,x.g[4]);return `<tr><td>${esc(x.g[0])}<div class="bar" style="margin-top:5px"><i style="width:${Math.min(100,x.all.w/x.meta*100)}%;background:var(--acc)"></i></div>${f.l==='volte à teoria'?`<div class="sub" style="color:var(--alta);margin-top:3px">volte à teoria antes de aumentar o volume</div>`:''}</td><td>${qFmt(x.all.w)}<span class="sub"> / ${x.meta.toLocaleString('pt-BR')}</span></td><td><b style="color:${f.c}">${x.all.w?pc(x.all.a/x.all.w,0):'—'}</b><div class="sub">alvo ${Math.round(x.g[4]*100)}%</div></td></tr>`}).join('')}</table>
+   <div class="sub" style="margin-top:8px">Cores do acerto: verde a partir do alvo (80%, ou 85% em Trabalho e Processo); amarelo de 70% até o alvo; vermelho abaixo de 70%. Com menos de 10 questões fica cinza. A divisão segue o peso da prova de 2022, com Constitucional, Administrativo e Informática um pouco acima, como seguro para o edital novo.</div></div>
+  <h2>Revisão do mês</h2><div class="card"><div class="row sp" style="align-items:baseline"><div><b style="font-size:20px">${qFmt(st.noMes.w)}</b> <span class="sub">em ${MESES[st.mes]}</span></div><div class="sub">esperado até hoje: ${eMin} a ${eMax}</div></div>
+   ${fracos.length?`<div class="sub" style="margin-top:8px;color:var(--alta)">Abaixo de 70% neste mês: <b>${fracos.map(x=>esc(x.g[0])+' ('+pc(x.mes.a/x.mes.w,0)+')').join(', ')}</b>. Volte à teoria dessas matérias antes de aumentar o número de questões.</div>`:`<div class="sub" style="margin-top:8px">Nenhuma matéria abaixo de 70% neste mês (contam as que têm 10 questões ou mais).</div>`}</div>
+  <h2>Projeção</h2><div class="card"><div class="sub">${pt}</div>
+   <div class="g2" style="margin-top:4px"><div><label for="qg">Meta (questões)</label><input id="qg" type="number" inputmode="numeric" min="0" step="50" value="${+C.meta>0?+C.meta:''}" placeholder="${(8*hMeta()).toLocaleString('pt-BR')}" onchange="qSetCfg('meta',Math.max(0,Math.round(+this.value||0)))"></div><div class="sub" style="align-self:end;padding-bottom:10px">Vazio = automática: 8 por hora da meta de horas (1.000 h → 8.000; 1.500 h → 12.000).</div></div></div>
+  <h2>Como a conta funciona</h2><div class="card"><div class="sub" style="display:grid;gap:6px">
+   <div><b>App de questões:</b> entra sozinho. Só conta a primeira resposta de cada questão; refazer é revisão.</div>
+   <div><b>Questões de fora</b> (sites de questões, provas): lance na aba Registrar com o tipo “Questões”. O tipo “Revisão” não entra na meta.</div>
+   <div><b>Certo ou Errado:</b> dois itens contam como uma questão. No app de questões isso é automático; na aba Registrar, marque “Itens de Certo ou Errado”.</div>
+   <div><b>Simulados</b> da aba Simulados entram sozinhos.</div></div>
+   <div class="sub" style="margin-top:10px">Até hoje: app de questões <b>${qFmt(st.src.app)}</b> · registradas <b>${qFmt(st.src.reg)}</b> · simulados <b>${qFmt(st.src.sim)}</b>.</div>
+   ${st.app?'':'<div class="sub" style="margin-top:6px;color:var(--media)">Abra o app de questões uma vez neste aparelho para que as questões feitas lá entrem na conta.</div>'}</div>`;
+  return h}
+async function qSetCfg(k,v){S.qcfg={...qCfg(),[k]:v};render();try{await S.db.doc('app/questoes').set(clean(S.qcfg))}catch(e){toast('Não foi possível salvar')}}
 function redOpen(){S.rd=true;render()}
 function redClose(){S.rd=false;render()}
 function redSheet(){$('#ov').innerHTML=`<div class="sheet" onclick="if(event.target===this)redClose()"><div><div class="tag">Redação quinzenal</div><h2 style="margin:4px 0 0">Registrar redação</h2><label for="rd-t">Tema</label><input id="rd-t" type="text" placeholder="tema da redação"><div class="g2"><div><label for="rd-n">Nota (0 a 10, opcional)</label><input id="rd-n" type="text" inputmode="decimal" placeholder="ex.: 7,5" autocomplete="off"></div><div><label for="rd-d">Data</label><input id="rd-d" type="date" value="${iso(T())}"></div></div><div class="row" style="margin-top:16px"><button class="btn p grow" onclick="redSave()">Salvar</button><button class="btn" onclick="redClose()">Cancelar</button></div></div></div>`}
