@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (1833 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 08/12/2026 (lote 11) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (1983 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 122 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -8,14 +8,14 @@ Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Língua Portuguesa | 14 | 14 | 173 | 44 | 96 | 33 | 41 de 41 |
+| Língua Portuguesa | 14 | 14 | 233 | 62 | 124 | 47 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 236 | 68 | 111 | 57 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 248 | 63 | 125 | 60 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 242 | 68 | 113 | 61 | 86 de 86 |
 | Legislação | 13 | 13 | 180 | 42 | 103 | 35 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 393 | 104 | 191 | 98 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 361 | 82 | 180 | 99 | 84 de 84 |
-| **Total** | **172** | **172** | **1833** | **471** | **919** | **443** | **522 de 522** |
+| Noções de Direito do Trabalho | 40 | 40 | 453 | 121 | 199 | 133 | 104 de 104 |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 391 | 95 | 182 | 114 | 84 de 84 |
+| **Total** | **172** | **172** | **1983** | **519** | **957** | **507** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -30,20 +30,20 @@ Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t001 | Interpretação e textualidade | Informações literais | 14 | 8 | 4 | 2 | 3 de 3 | Completo |
-| t002 | Interpretação e textualidade | Inferências | 14 | 3 | 8 | 3 | 3 de 3 | Completo |
-| t003 | Interpretação e textualidade | Expressões referenciais | 12 | 5 | 5 | 2 | 3 de 3 | Completo |
-| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 16 | 3 | 11 | 2 | 4 de 4 | Completo |
-| t005 | Interpretação e textualidade | Coerência e coesão | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
-| t006 | Interpretação e textualidade | Significação contextual | 13 | 4 | 7 | 2 | 2 de 2 | Completo |
-| t007 | Norma-padrão | Crase | 13 | 4 | 7 | 2 | 3 de 3 | Completo |
-| t008 | Norma-padrão | Tempos e modos verbais | 16 | 2 | 10 | 4 | 4 de 4 | Completo |
-| t009 | Norma-padrão | Pronomes (emprego e colocação) | 10 | 2 | 6 | 2 | 4 de 4 | Completo |
-| t010 | Norma-padrão | Regência | 12 | 2 | 8 | 2 | 3 de 3 | Completo |
-| t011 | Norma-padrão | Concordância | 10 | 2 | 6 | 2 | 3 de 3 | Completo |
-| t012 | Norma-padrão | Pontuação | 12 | 2 | 6 | 4 | 3 de 3 | Completo |
-| t013 | Linguística | Variação linguística | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
-| t014 | Linguística | Norma linguística | 11 | 3 | 6 | 2 | 2 de 2 | Completo |
+| t001 | Interpretação e textualidade | Informações literais | 20 | 11 | 7 | 2 | 3 de 3 | Completo |
+| t002 | Interpretação e textualidade | Inferências | 18 | 4 | 9 | 5 | 3 de 3 | Completo |
+| t003 | Interpretação e textualidade | Expressões referenciais | 15 | 5 | 8 | 2 | 3 de 3 | Completo |
+| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 21 | 5 | 13 | 3 | 4 de 4 | Completo |
+| t005 | Interpretação e textualidade | Coerência e coesão | 13 | 3 | 8 | 2 | 2 de 2 | Completo |
+| t006 | Interpretação e textualidade | Significação contextual | 20 | 6 | 11 | 3 | 2 de 2 | Completo |
+| t007 | Norma-padrão | Crase | 17 | 5 | 9 | 3 | 3 de 3 | Completo |
+| t008 | Norma-padrão | Tempos e modos verbais | 21 | 5 | 11 | 5 | 4 de 4 | Completo |
+| t009 | Norma-padrão | Pronomes (emprego e colocação) | 15 | 3 | 8 | 4 | 4 de 4 | Completo |
+| t010 | Norma-padrão | Regência | 15 | 2 | 10 | 3 | 3 de 3 | Completo |
+| t011 | Norma-padrão | Concordância | 14 | 2 | 8 | 4 | 3 de 3 | Completo |
+| t012 | Norma-padrão | Pontuação | 16 | 4 | 7 | 5 | 3 de 3 | Completo |
+| t013 | Linguística | Variação linguística | 14 | 4 | 7 | 3 | 2 de 2 | Completo |
+| t014 | Linguística | Norma linguística | 14 | 3 | 8 | 3 | 2 de 2 | Completo |
 
 ### Noções de Informática
 
@@ -151,84 +151,84 @@ Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t097 | Fundamentos e sujeitos | Princípios e fontes | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
-| t098 | Fundamentos e sujeitos | Art. 7º da CF | 17 | 4 | 9 | 4 | 6 de 6 | Completo |
-| t099 | Fundamentos e sujeitos | Relação de trabalho x relação de emprego | 8 | 4 | 2 | 2 | 2 de 2 | Completo |
+| t097 | Fundamentos e sujeitos | Princípios e fontes | 11 | 3 | 6 | 2 | 2 de 2 | Completo |
+| t098 | Fundamentos e sujeitos | Art. 7º da CF | 22 | 6 | 9 | 7 | 6 de 6 | Completo |
+| t099 | Fundamentos e sujeitos | Relação de trabalho x relação de emprego | 10 | 5 | 3 | 2 | 2 de 2 | Completo |
 | t100 | Fundamentos e sujeitos | Trabalho intermitente | 8 | 2 | 4 | 2 | 2 de 2 | Completo |
 | t101 | Fundamentos e sujeitos | Empregado e empregador | 9 | 4 | 3 | 2 | 2 de 2 | Completo |
-| t102 | Fundamentos e sujeitos | Poderes do empregador | 10 | 5 | 3 | 2 | 3 de 3 | Completo |
+| t102 | Fundamentos e sujeitos | Poderes do empregador | 13 | 5 | 4 | 4 | 3 de 3 | Completo |
 | t103 | Fundamentos e sujeitos | Grupo econômico e sucessão | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t104 | Fundamentos e sujeitos | Responsabilidade solidária e subsidiária | 11 | 2 | 7 | 2 | 2 de 2 | Completo |
-| t105 | Contrato e extinção | Contrato individual de trabalho | 12 | 2 | 7 | 3 | 3 de 3 | Completo |
-| t106 | Contrato e extinção | Alterações e jus variandi | 9 | 2 | 5 | 2 | 3 de 3 | Completo |
-| t107 | Contrato e extinção | Suspensão e interrupção | 11 | 2 | 7 | 2 | 3 de 3 | Completo |
-| t108 | Contrato e extinção | Justas causas | 10 | 4 | 4 | 2 | 2 de 2 | Completo |
-| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 12 | 4 | 6 | 2 | 4 de 4 | Completo |
+| t104 | Fundamentos e sujeitos | Responsabilidade solidária e subsidiária | 12 | 2 | 7 | 3 | 2 de 2 | Completo |
+| t105 | Contrato e extinção | Contrato individual de trabalho | 14 | 4 | 7 | 3 | 3 de 3 | Completo |
+| t106 | Contrato e extinção | Alterações e jus variandi | 11 | 4 | 5 | 2 | 3 de 3 | Completo |
+| t107 | Contrato e extinção | Suspensão e interrupção | 13 | 2 | 7 | 4 | 3 de 3 | Completo |
+| t108 | Contrato e extinção | Justas causas | 11 | 4 | 5 | 2 | 2 de 2 | Completo |
+| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 15 | 5 | 6 | 4 | 4 de 4 | Completo |
 | t110 | Contrato e extinção | Culpa recíproca | 7 | 2 | 2 | 3 | 1 de 1 | Completo |
-| t111 | Contrato e extinção | Aviso-prévio | 8 | 2 | 4 | 2 | 3 de 3 | Completo |
-| t112 | Contrato e extinção | Estabilidades e garantias provisórias | 11 | 3 | 5 | 3 | 4 de 4 | Completo |
-| t113 | Duração e remuneração | Jornada e horas in itinere | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
-| t114 | Duração e remuneração | Intervalos | 7 | 2 | 3 | 2 | 2 de 2 | Completo |
+| t111 | Contrato e extinção | Aviso-prévio | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
+| t112 | Contrato e extinção | Estabilidades e garantias provisórias | 15 | 3 | 6 | 6 | 4 de 4 | Completo |
+| t113 | Duração e remuneração | Jornada e horas in itinere | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
+| t114 | Duração e remuneração | Intervalos | 8 | 2 | 3 | 3 | 2 de 2 | Completo |
 | t115 | Duração e remuneração | DSR | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t116 | Duração e remuneração | Trabalho noturno, extraordinário e compensação | 9 | 3 | 3 | 3 | 3 de 3 | Completo |
-| t117 | Duração e remuneração | Salário mínimo | 9 | 3 | 4 | 2 | 2 de 2 | Completo |
-| t118 | Duração e remuneração | Férias | 13 | 3 | 7 | 3 | 4 de 4 | Completo |
-| t119 | Duração e remuneração | Abono | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
+| t116 | Duração e remuneração | Trabalho noturno, extraordinário e compensação | 11 | 4 | 3 | 4 | 3 de 3 | Completo |
+| t117 | Duração e remuneração | Salário mínimo | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
+| t118 | Duração e remuneração | Férias | 15 | 3 | 7 | 5 | 4 de 4 | Completo |
+| t119 | Duração e remuneração | Abono | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
 | t120 | Duração e remuneração | Salário x remuneração | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t121 | Duração e remuneração | Modalidades e pagamento do salário | 13 | 4 | 6 | 3 | 4 de 4 | Completo |
-| t122 | Duração e remuneração | 13º salário e equiparação | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t123 | Duração e remuneração | FGTS | 10 | 3 | 5 | 2 | 3 de 3 | Completo |
-| t124 | Duração e remuneração | Prescrição e decadência | 10 | 3 | 4 | 3 | 3 de 3 | Completo |
-| t125 | Proteção e temas especiais | Insalubridade e periculosidade | 9 | 2 | 5 | 2 | 3 de 3 | Completo |
-| t126 | Proteção e temas especiais | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | 8 | 2 | 4 | 2 | 3 de 3 | Completo |
-| t127 | Proteção e temas especiais | Gestante e licença-maternidade | 9 | 2 | 5 | 2 | 3 de 3 | Completo |
-| t128 | Proteção e temas especiais | Convenções e acordos coletivos | 12 | 3 | 4 | 5 | 3 de 3 | Completo |
-| t129 | Proteção e temas especiais | Greve | 8 | 2 | 4 | 2 | 3 de 3 | Completo |
-| t130 | Proteção e temas especiais | Teletrabalho e Reforma Trabalhista | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t131 | Proteção e temas especiais | Dano moral | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
-| t132 | Proteção e temas especiais | Súmulas e OJs do TST | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
+| t121 | Duração e remuneração | Modalidades e pagamento do salário | 17 | 5 | 6 | 6 | 4 de 4 | Completo |
+| t122 | Duração e remuneração | 13º salário e equiparação | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
+| t123 | Duração e remuneração | FGTS | 12 | 3 | 5 | 4 | 3 de 3 | Completo |
+| t124 | Duração e remuneração | Prescrição e decadência | 12 | 4 | 4 | 4 | 3 de 3 | Completo |
+| t125 | Proteção e temas especiais | Insalubridade e periculosidade | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
+| t126 | Proteção e temas especiais | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
+| t127 | Proteção e temas especiais | Gestante e licença-maternidade | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
+| t128 | Proteção e temas especiais | Convenções e acordos coletivos | 13 | 3 | 5 | 5 | 3 de 3 | Completo |
+| t129 | Proteção e temas especiais | Greve | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
+| t130 | Proteção e temas especiais | Teletrabalho e Reforma Trabalhista | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
+| t131 | Proteção e temas especiais | Dano moral | 11 | 3 | 5 | 3 | 3 de 3 | Completo |
+| t132 | Proteção e temas especiais | Súmulas e OJs do TST | 11 | 2 | 6 | 3 | 2 de 2 | Completo |
 | t133 | Proteção e temas especiais | Súmulas vinculantes | 9 | 2 | 5 | 2 | 1 de 1 | Completo |
 | t134 | Proteção e temas especiais | Atos normativos do TST | 9 | 2 | 2 | 5 | 1 de 1 | Completo |
-| t135 | Proteção e temas especiais | Acidentes do trabalho | 9 | 3 | 4 | 2 | 2 de 2 | Completo |
-| t136 | Proteção e temas especiais | Responsabilidade civil trabalhista | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
+| t135 | Proteção e temas especiais | Acidentes do trabalho | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
+| t136 | Proteção e temas especiais | Responsabilidade civil trabalhista | 11 | 3 | 5 | 3 | 2 de 2 | Completo |
 
 ### Noções de Direito Processual do Trabalho
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t137 | Estrutura e competência | Justiça do Trabalho | 13 | 3 | 8 | 2 | 3 de 3 | Completo |
-| t138 | Estrutura e competência | Varas, TRTs e TST | 12 | 4 | 6 | 2 | 3 de 3 | Completo |
-| t139 | Estrutura e competência | Serviços auxiliares | 8 | 2 | 4 | 2 | 3 de 3 | Completo |
+| t137 | Estrutura e competência | Justiça do Trabalho | 15 | 3 | 8 | 4 | 3 de 3 | Completo |
+| t138 | Estrutura e competência | Varas, TRTs e TST | 13 | 5 | 6 | 2 | 3 de 3 | Completo |
+| t139 | Estrutura e competência | Serviços auxiliares | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t141 | Estrutura e competência | Ministério Público do Trabalho | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
-| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 9 | 3 | 3 | 3 | 2 de 2 | Completo |
+| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 10 | 3 | 3 | 4 | 2 de 2 | Completo |
 | t143 | Atos, partes e conhecimento | Prescrição e prescrição intercorrente | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t144 | Atos, partes e conhecimento | Atos, termos e prazos | 10 | 3 | 5 | 2 | 3 de 3 | Completo |
+| t144 | Atos, partes e conhecimento | Atos, termos e prazos | 11 | 4 | 5 | 2 | 3 de 3 | Completo |
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 9 | 2 | 4 | 3 | 2 de 2 | Completo |
-| t146 | Atos, partes e conhecimento | Custas | 8 | 2 | 4 | 2 | 3 de 3 | Completo |
+| t146 | Atos, partes e conhecimento | Custas | 9 | 3 | 4 | 2 | 3 de 3 | Completo |
 | t147 | Atos, partes e conhecimento | Partes, procuradores e jus postulandi | 11 | 2 | 7 | 2 | 2 de 2 | Completo |
 | t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 9 | 2 | 4 | 3 | 3 de 3 | Completo |
 | t149 | Atos, partes e conhecimento | Conflitos de competência | 8 | 2 | 4 | 2 | 1 de 1 | Completo |
-| t150 | Atos, partes e conhecimento | Audiências | 11 | 3 | 6 | 2 | 3 de 3 | Completo |
-| t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 12 | 3 | 7 | 2 | 3 de 3 | Completo |
-| t152 | Atos, partes e conhecimento | Provas | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
-| t153 | Atos, partes e conhecimento | Dissídios individuais | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
-| t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 11 | 2 | 4 | 5 | 2 de 2 | Completo |
+| t150 | Atos, partes e conhecimento | Audiências | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
+| t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 13 | 3 | 7 | 3 | 3 de 3 | Completo |
+| t152 | Atos, partes e conhecimento | Provas | 12 | 4 | 5 | 3 | 3 de 3 | Completo |
+| t153 | Atos, partes e conhecimento | Dissídios individuais | 14 | 3 | 6 | 5 | 3 de 3 | Completo |
+| t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 12 | 2 | 5 | 5 | 2 de 2 | Completo |
 | t155 | Atos, partes e conhecimento | Desconsideração da personalidade jurídica | 9 | 2 | 3 | 4 | 1 de 1 | Completo |
-| t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 11 | 2 | 7 | 2 | 3 de 3 | Completo |
+| t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 13 | 2 | 7 | 4 | 3 de 3 | Completo |
 | t157 | Atos, partes e conhecimento | Homologação de acordo extrajudicial | 8 | 2 | 3 | 3 | 1 de 1 | Completo |
 | t158 | Liquidação, execução e recursos | Liquidação | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
-| t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 9 | 2 | 4 | 3 | 2 de 2 | Completo |
-| t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 11 | 2 | 6 | 3 | 3 de 3 | Completo |
-| t161 | Liquidação, execução e recursos | Citação e depósito | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
+| t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 10 | 2 | 4 | 4 | 2 de 2 | Completo |
+| t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 13 | 3 | 6 | 4 | 3 de 3 | Completo |
+| t161 | Liquidação, execução e recursos | Citação e depósito | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t162 | Liquidação, execução e recursos | Garantias da execução | 7 | 2 | 3 | 2 | 2 de 2 | Completo |
-| t163 | Liquidação, execução e recursos | Mandado e penhora | 8 | 2 | 3 | 3 | 2 de 2 | Completo |
-| t164 | Liquidação, execução e recursos | Embargos e impugnação | 10 | 3 | 5 | 2 | 3 de 3 | Completo |
-| t165 | Liquidação, execução e recursos | Praça, leilão e arrematação | 10 | 2 | 6 | 2 | 3 de 3 | Completo |
-| t166 | Liquidação, execução e recursos | Recursos | 21 | 2 | 12 | 7 | 5 de 5 | Completo |
+| t163 | Liquidação, execução e recursos | Mandado e penhora | 9 | 3 | 3 | 3 | 2 de 2 | Completo |
+| t164 | Liquidação, execução e recursos | Embargos e impugnação | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
+| t165 | Liquidação, execução e recursos | Praça, leilão e arrematação | 11 | 2 | 6 | 3 | 3 de 3 | Completo |
+| t166 | Liquidação, execução e recursos | Recursos | 22 | 3 | 12 | 7 | 5 de 5 | Completo |
 | t167 | Liquidação, execução e recursos | PJe | 9 | 2 | 4 | 3 | 2 de 2 | Completo |
-| t168 | Liquidação, execução e recursos | Reforma Trabalhista no processo | 11 | 2 | 7 | 2 | 3 de 3 | Completo |
-| t169 | Liquidação, execução e recursos | Súmulas e OJs | 12 | 2 | 3 | 7 | 2 de 2 | Completo |
+| t168 | Liquidação, execução e recursos | Reforma Trabalhista no processo | 14 | 3 | 7 | 4 | 3 de 3 | Completo |
+| t169 | Liquidação, execução e recursos | Súmulas e OJs | 13 | 3 | 3 | 7 | 2 de 2 | Completo |
 | t170 | Liquidação, execução e recursos | Instruções normativas | 9 | 2 | 3 | 4 | 1 de 1 | Completo |
 | t171 | Liquidação, execução e recursos | Súmulas vinculantes | 8 | 2 | 4 | 2 | 1 de 1 | Completo |
 | t172 | Liquidação, execução e recursos | Lei 6.858/1980 | 8 | 2 | 4 | 2 | 1 de 1 | Completo |
@@ -240,47 +240,47 @@ Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t001 | Localização de informação explícita | 9 | 8 | 1 | 0 | Com questão | LP-001, LP2-001, LP3-001 |
-| t001 | Paráfrase e reescrita fiel ao sentido | 3 | 0 | 1 | 2 | Com questão | LP7-001, LP8-001, LP10-001 |
-| t001 | Ideia central e tema do texto | 3 | 0 | 2 | 1 | Com questão | LP7-002, LP8-001, LP8-002 |
-| t002 | Inferência autorizada pelo texto | 14 | 3 | 8 | 3 | Com questão | LP-002, LP2-003, LP3-002 |
-| t002 | Pressupostos e subentendidos | 3 | 1 | 1 | 1 | Com questão | LP-002, LP8-003, LP10-002 |
-| t002 | Inferência indevida (extrapolação) | 3 | 1 | 1 | 1 | Com questão | LP7-003, LP8-004, LP10-003 |
-| t003 | Retomada por pronome (anáfora) | 11 | 4 | 5 | 2 | Com questão | LP-003, LP2-002, LP2-010 |
-| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 9 | 4 | 3 | 2 | Com questão | LP-003, LP2-002, LP4-003 |
-| t003 | Catáfora e elipse | 3 | 1 | 0 | 2 | Com questão | LP7-004, LP8-005, LP10-004 |
-| t004 | Conectivos de causa, consequência e conclusão | 9 | 0 | 7 | 2 | Com questão | LP-004, LP-005, LP3-015 |
-| t004 | Conectivos de oposição e concessão | 8 | 1 | 5 | 2 | Com questão | LP-004, LP2-009, LP2-018 |
-| t004 | Conectivos de condição, finalidade, tempo e adição | 5 | 0 | 5 | 0 | Com questão | LP2-004, LP3-014, LP4-004 |
-| t004 | Operadores sequenciais e organização do texto | 3 | 1 | 1 | 1 | Com questão | LP-004, LP6-008, LP10-005 |
-| t005 | Coesão referencial e sequencial | 4 | 0 | 3 | 1 | Com questão | LP-014, LP4-005, LP5-008 |
-| t005 | Coerência (lógica e não contradição) | 8 | 2 | 4 | 2 | Com questão | LP3-004, LP3-016, LP4-005 |
-| t006 | Sentido de palavra ou expressão no contexto | 9 | 3 | 4 | 2 | Com questão | LP-016, LP3-005, LP5-010 |
-| t006 | Linguagem figurada e conotação | 4 | 2 | 2 | 0 | Com questão | LP2-008, LP3-005, LP5-011 |
-| t007 | Crase obrigatória | 13 | 4 | 7 | 2 | Com questão | LP-006, LP-007, LP2-012 |
-| t007 | Crase proibida | 13 | 4 | 7 | 2 | Com questão | LP-006, LP-007, LP2-012 |
-| t007 | Crase facultativa | 3 | 1 | 1 | 1 | Com questão | LP-007, LP8-009, LP10-006 |
-| t008 | Modo indicativo (tempos) | 5 | 1 | 4 | 0 | Com questão | LP3-012, LP5-014, LP5-015 |
-| t008 | Modo subjuntivo | 4 | 2 | 1 | 1 | Com questão | LP5-016, LP6-016, LP6-017 |
-| t008 | Futuro do pretérito e correlação verbal | 3 | 0 | 2 | 1 | Com questão | LP3-020, LP6-017, LP10-007 |
-| t008 | Imperativo, formas nominais e locuções | 3 | 0 | 2 | 1 | Com questão | LP7-007, LP8-010, LP10-008 |
-| t009 | Colocação pronominal (próclise, ênclise, mesóclise) | 5 | 0 | 4 | 1 | Com questão | LP-012, LP3-022, LP5-017 |
-| t009 | Pronomes relativos | 6 | 1 | 4 | 1 | Com questão | LP-012, LP2-014, LP5-017 |
-| t009 | Pronomes pessoais, oblíquos e de tratamento | 6 | 1 | 4 | 1 | Com questão | LP2-013, LP3-022, LP3-023 |
-| t009 | Pronomes demonstrativos e indefinidos | 4 | 0 | 3 | 1 | Com questão | LP-012, LP5-017, LP6-018 |
-| t010 | Regência verbal | 12 | 2 | 8 | 2 | Com questão | LP-013, LP2-015, LP3-024 |
-| t010 | Regência nominal | 3 | 1 | 1 | 1 | Com questão | LP7-008, LP8-012, LP10-009 |
-| t010 | Pronome relativo regido por preposição | 7 | 0 | 7 | 0 | Com questão | LP-013, LP2-015, LP3-024 |
-| t011 | Concordância verbal | 10 | 2 | 6 | 2 | Com questão | LP-008, LP-009, LP2-005 |
-| t011 | Concordância nominal | 4 | 1 | 3 | 0 | Com questão | LP-009, LP3-027, LP5-022 |
-| t011 | Casos especiais (haver, fazer, se, coletivos) | 5 | 1 | 2 | 2 | Com questão | LP-008, LP2-005, LP6-022 |
-| t012 | Vírgula | 8 | 2 | 2 | 4 | Com questão | LP-010, LP-011, LP5-023 |
-| t012 | Ponto, ponto e vírgula, dois-pontos | 3 | 0 | 2 | 1 | Com questão | LP3-007, LP7-009, LP10-010 |
-| t012 | Travessão, parênteses, aspas | 3 | 0 | 2 | 1 | Com questão | LP7-009, LP8-014, LP10-011 |
-| t013 | Variação regional, social e situacional | 10 | 2 | 6 | 2 | Com questão | LP2-011, LP2-016, LP3-006 |
-| t013 | Preconceito linguístico e adequação | 4 | 1 | 2 | 1 | Com questão | LP2-016, LP3-006, LP5-026 |
-| t014 | Norma-padrão x norma culta x uso | 9 | 1 | 6 | 2 | Com questão | LP2-017, LP3-030, LP3-031 |
-| t014 | Adequação ao registro formal | 3 | 1 | 1 | 1 | Com questão | LP4-007, LP8-016, LP10-012 |
+| t001 | Localização de informação explícita | 10 | 8 | 2 | 0 | Com questão | LP-001, LP2-001, LP3-001 |
+| t001 | Paráfrase e reescrita fiel ao sentido | 5 | 1 | 2 | 2 | Com questão | LP7-001, LP8-001, LP10-001 |
+| t001 | Ideia central e tema do texto | 6 | 2 | 3 | 1 | Com questão | LP7-002, LP8-001, LP8-002 |
+| t002 | Inferência autorizada pelo texto | 18 | 4 | 9 | 5 | Com questão | LP-002, LP2-003, LP3-002 |
+| t002 | Pressupostos e subentendidos | 4 | 1 | 1 | 2 | Com questão | LP-002, LP8-003, LP10-002 |
+| t002 | Inferência indevida (extrapolação) | 4 | 1 | 1 | 2 | Com questão | LP7-003, LP8-004, LP10-003 |
+| t003 | Retomada por pronome (anáfora) | 13 | 4 | 7 | 2 | Com questão | LP-003, LP2-002, LP2-010 |
+| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 11 | 4 | 5 | 2 | Com questão | LP-003, LP2-002, LP4-003 |
+| t003 | Catáfora e elipse | 4 | 1 | 1 | 2 | Com questão | LP7-004, LP8-005, LP10-004 |
+| t004 | Conectivos de causa, consequência e conclusão | 11 | 1 | 8 | 2 | Com questão | LP-004, LP-005, LP3-015 |
+| t004 | Conectivos de oposição e concessão | 9 | 1 | 6 | 2 | Com questão | LP-004, LP2-009, LP2-018 |
+| t004 | Conectivos de condição, finalidade, tempo e adição | 8 | 2 | 6 | 0 | Com questão | LP2-004, LP3-014, LP4-004 |
+| t004 | Operadores sequenciais e organização do texto | 5 | 1 | 2 | 2 | Com questão | LP-004, LP6-008, LP10-005 |
+| t005 | Coesão referencial e sequencial | 6 | 1 | 4 | 1 | Com questão | LP-014, LP4-005, LP5-008 |
+| t005 | Coerência (lógica e não contradição) | 9 | 2 | 5 | 2 | Com questão | LP3-004, LP3-016, LP4-005 |
+| t006 | Sentido de palavra ou expressão no contexto | 15 | 5 | 8 | 2 | Com questão | LP-016, LP3-005, LP5-010 |
+| t006 | Linguagem figurada e conotação | 6 | 3 | 2 | 1 | Com questão | LP2-008, LP3-005, LP5-011 |
+| t007 | Crase obrigatória | 17 | 5 | 9 | 3 | Com questão | LP-006, LP-007, LP2-012 |
+| t007 | Crase proibida | 17 | 5 | 9 | 3 | Com questão | LP-006, LP-007, LP2-012 |
+| t007 | Crase facultativa | 4 | 1 | 1 | 2 | Com questão | LP-007, LP8-009, LP10-006 |
+| t008 | Modo indicativo (tempos) | 7 | 2 | 5 | 0 | Com questão | LP3-012, LP5-014, LP5-015 |
+| t008 | Modo subjuntivo | 6 | 3 | 1 | 2 | Com questão | LP5-016, LP6-016, LP6-017 |
+| t008 | Futuro do pretérito e correlação verbal | 4 | 1 | 2 | 1 | Com questão | LP3-020, LP6-017, LP10-007 |
+| t008 | Imperativo, formas nominais e locuções | 6 | 2 | 3 | 1 | Com questão | LP7-007, LP8-010, LP10-008 |
+| t009 | Colocação pronominal (próclise, ênclise, mesóclise) | 7 | 0 | 5 | 2 | Com questão | LP-012, LP3-022, LP5-017 |
+| t009 | Pronomes relativos | 7 | 1 | 4 | 2 | Com questão | LP-012, LP2-014, LP5-017 |
+| t009 | Pronomes pessoais, oblíquos e de tratamento | 8 | 1 | 6 | 1 | Com questão | LP2-013, LP3-022, LP3-023 |
+| t009 | Pronomes demonstrativos e indefinidos | 5 | 1 | 3 | 1 | Com questão | LP-012, LP5-017, LP6-018 |
+| t010 | Regência verbal | 15 | 2 | 10 | 3 | Com questão | LP-013, LP2-015, LP3-024 |
+| t010 | Regência nominal | 5 | 1 | 2 | 2 | Com questão | LP7-008, LP8-012, LP10-009 |
+| t010 | Pronome relativo regido por preposição | 9 | 0 | 9 | 0 | Com questão | LP-013, LP2-015, LP3-024 |
+| t011 | Concordância verbal | 14 | 2 | 8 | 4 | Com questão | LP-008, LP-009, LP2-005 |
+| t011 | Concordância nominal | 5 | 1 | 3 | 1 | Com questão | LP-009, LP3-027, LP5-022 |
+| t011 | Casos especiais (haver, fazer, se, coletivos) | 7 | 1 | 3 | 3 | Com questão | LP-008, LP2-005, LP6-022 |
+| t012 | Vírgula | 11 | 3 | 3 | 5 | Com questão | LP-010, LP-011, LP5-023 |
+| t012 | Ponto, ponto e vírgula, dois-pontos | 4 | 1 | 2 | 1 | Com questão | LP3-007, LP7-009, LP10-010 |
+| t012 | Travessão, parênteses, aspas | 4 | 1 | 2 | 1 | Com questão | LP7-009, LP8-014, LP10-011 |
+| t013 | Variação regional, social e situacional | 14 | 4 | 7 | 3 | Com questão | LP2-011, LP2-016, LP3-006 |
+| t013 | Preconceito linguístico e adequação | 5 | 1 | 2 | 2 | Com questão | LP2-016, LP3-006, LP5-026 |
+| t014 | Norma-padrão x norma culta x uso | 11 | 1 | 8 | 2 | Com questão | LP2-017, LP3-030, LP3-031 |
+| t014 | Adequação ao registro formal | 4 | 1 | 1 | 2 | Com questão | LP4-007, LP8-016, LP10-012 |
 
 ### Noções de Informática
 
@@ -600,195 +600,195 @@ Gerado em 08/12/2026 (lote 10) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
 | t097 | Princípios do Direito do Trabalho | 7 | 1 | 5 | 1 | Com questão | DT-001, DT-002, DT-003 |
-| t097 | Fontes do Direito do Trabalho e hierarquia | 4 | 0 | 2 | 2 | Com questão | DT4-001, DT6-002, DT7-001 |
-| t098 | Proteção contra despedida, seguro-desemprego e FGTS (art. 7º, I a III) | 3 | 1 | 1 | 1 | Com questão | DT7-002, DT9-001, DT10-001 |
-| t098 | Salário (mínimo, piso, irredutibilidade, 13º) (art. 7º, IV a X) | 3 | 0 | 2 | 1 | Com questão | DT7-003, DT8-002, DT8-003 |
-| t098 | Jornada, turnos, DSR, férias e horas extras (art. 7º, XIII a XVII) | 3 | 1 | 1 | 1 | Com questão | DT-004, DT3-003, DT10-002 |
-| t098 | Licenças, proteção da mulher e aviso-prévio (art. 7º, XVIII a XXI) | 3 | 1 | 1 | 1 | Com questão | DT-006, DT8-004, DT10-003 |
-| t098 | Saúde, segurança, adicionais e acidente (art. 7º, XXII a XXVIII) | 4 | 0 | 2 | 2 | Com questão | DT3-001, DT7-002, DT8-002 |
-| t098 | Prescrição, igualdade e proibições (art. 7º, XXIX a XXXIV); domésticos | 6 | 1 | 3 | 2 | Com questão | DT-005, DT3-002, DT5-003 |
-| t099 | Requisitos da relação de emprego (pessoalidade, onerosidade, não eventualidade, subordinação) | 3 | 0 | 2 | 1 | Com questão | DT4-002, DT8-005, DT9-002 |
-| t099 | Relação de trabalho x emprego: autônomo, eventual, avulso, estagiário, voluntário | 4 | 1 | 1 | 2 | Com questão | DT-008, DT-014, DT8-005 |
+| t097 | Fontes do Direito do Trabalho e hierarquia | 5 | 1 | 2 | 2 | Com questão | DT4-001, DT6-002, DT7-001 |
+| t098 | Proteção contra despedida, seguro-desemprego e FGTS (art. 7º, I a III) | 4 | 1 | 1 | 2 | Com questão | DT7-002, DT9-001, DT10-001 |
+| t098 | Salário (mínimo, piso, irredutibilidade, 13º) (art. 7º, IV a X) | 5 | 1 | 2 | 2 | Com questão | DT7-003, DT8-002, DT8-003 |
+| t098 | Jornada, turnos, DSR, férias e horas extras (art. 7º, XIII a XVII) | 4 | 1 | 1 | 2 | Com questão | DT-004, DT3-003, DT10-002 |
+| t098 | Licenças, proteção da mulher e aviso-prévio (art. 7º, XVIII a XXI) | 4 | 1 | 1 | 2 | Com questão | DT-006, DT8-004, DT10-003 |
+| t098 | Saúde, segurança, adicionais e acidente (art. 7º, XXII a XXVIII) | 6 | 1 | 2 | 3 | Com questão | DT3-001, DT7-002, DT8-002 |
+| t098 | Prescrição, igualdade e proibições (art. 7º, XXIX a XXXIV); domésticos | 7 | 1 | 3 | 3 | Com questão | DT-005, DT3-002, DT5-003 |
+| t099 | Requisitos da relação de emprego (pessoalidade, onerosidade, não eventualidade, subordinação) | 5 | 1 | 3 | 1 | Com questão | DT4-002, DT8-005, DT9-002 |
+| t099 | Relação de trabalho x emprego: autônomo, eventual, avulso, estagiário, voluntário | 6 | 2 | 2 | 2 | Com questão | DT-008, DT-014, DT8-005 |
 | t100 | Conceito e requisitos do contrato intermitente | 8 | 2 | 4 | 2 | Com questão | DT-009, DT3-004, DT3-005 |
 | t100 | Convocação, recusa e pagamento | 6 | 0 | 4 | 2 | Com questão | DT-009, DT3-004, DT3-005 |
 | t101 | Conceito de empregado (art. 3º) e espécies | 9 | 4 | 3 | 2 | Com questão | DT-010, DT-011, DT3-006 |
 | t101 | Conceito de empregador (art. 2º) e empregador por equiparação | 7 | 3 | 2 | 2 | Com questão | DT-010, DT-011, DT4-004 |
-| t102 | Poder diretivo e regulamentar | 3 | 1 | 0 | 2 | Com questão | DT7-006, DT8-007, DT10-004 |
-| t102 | Poder fiscalizatório (revista, monitoramento) | 3 | 1 | 1 | 1 | Com questão | DT6-007, DT7-006, DT10-005 |
-| t102 | Poder disciplinar (advertência, suspensão) | 4 | 2 | 1 | 1 | Com questão | DT-012, DT-013, DT5-025 |
+| t102 | Poder diretivo e regulamentar | 4 | 1 | 1 | 2 | Com questão | DT7-006, DT8-007, DT10-004 |
+| t102 | Poder fiscalizatório (revista, monitoramento) | 4 | 1 | 1 | 2 | Com questão | DT6-007, DT7-006, DT10-005 |
+| t102 | Poder disciplinar (advertência, suspensão) | 5 | 2 | 1 | 2 | Com questão | DT-012, DT-013, DT5-025 |
 | t103 | Grupo econômico (art. 2º, §§ 2º e 3º) | 5 | 1 | 2 | 2 | Com questão | DT2-038, DT4-007, DT5-026 |
 | t103 | Sucessão de empregadores (arts. 10, 448 e 448-A) | 5 | 0 | 3 | 2 | Com questão | DT2-037, DT3-007, DT6-008 |
-| t104 | Responsabilidade solidária | 3 | 1 | 1 | 1 | Com questão | DT7-008, DT8-009, DT10-006 |
+| t104 | Responsabilidade solidária | 4 | 1 | 1 | 2 | Com questão | DT7-008, DT8-009, DT10-006 |
 | t104 | Responsabilidade subsidiária (terceirização, Súmula 331) | 8 | 2 | 5 | 1 | Com questão | DT2-048, DT3-008, DT5-005 |
-| t105 | Conceito e características do contrato de trabalho | 3 | 1 | 1 | 1 | Com questão | DT7-009, DT9-006, DT10-007 |
+| t105 | Conceito e características do contrato de trabalho | 4 | 2 | 1 | 1 | Com questão | DT7-009, DT9-006, DT10-007 |
 | t105 | Classificação: prazo determinado e indeterminado; experiência | 7 | 1 | 3 | 3 | Com questão | DT2-039, DT3-009, DT3-010 |
-| t105 | Forma do contrato e anotação na CTPS | 4 | 1 | 2 | 1 | Com questão | DT7-009, DT7-010, DT9-006 |
+| t105 | Forma do contrato e anotação na CTPS | 6 | 3 | 2 | 1 | Com questão | DT7-009, DT7-010, DT9-006 |
 | t106 | Requisitos da alteração lícita (art. 468) | 5 | 2 | 2 | 1 | Com questão | DT2-041, DT4-010, DT5-024 |
-| t106 | Jus variandi e reversão ao cargo efetivo | 3 | 0 | 2 | 1 | Com questão | DT2-041, DT5-024, DT6-013 |
-| t106 | Transferência do empregado (art. 469) | 3 | 0 | 2 | 1 | Com questão | DT2-040, DT4-011, DT8-011 |
-| t107 | Interrupção (hipóteses e efeitos) | 4 | 1 | 2 | 1 | Com questão | DT2-044, DT3-013, DT6-015 |
+| t106 | Jus variandi e reversão ao cargo efetivo | 4 | 1 | 2 | 1 | Com questão | DT2-041, DT5-024, DT6-013 |
+| t106 | Transferência do empregado (art. 469) | 4 | 1 | 2 | 1 | Com questão | DT2-040, DT4-011, DT8-011 |
+| t107 | Interrupção (hipóteses e efeitos) | 5 | 1 | 2 | 2 | Com questão | DT2-044, DT3-013, DT6-015 |
 | t107 | Suspensão (hipóteses e efeitos) | 6 | 0 | 5 | 1 | Com questão | DT3-012, DT3-013, DT5-044 |
-| t107 | Distinção e casos especiais (militar, acidente) | 3 | 1 | 1 | 1 | Com questão | DT2-045, DT8-012, DT10-008 |
-| t108 | Justas causas do empregado (art. 482) | 10 | 4 | 4 | 2 | Com questão | DT2-030, DT2-031, DT3-014 |
-| t108 | Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem) | 3 | 1 | 0 | 2 | Com questão | DT7-012, DT8-013, DT10-009 |
+| t107 | Distinção e casos especiais (militar, acidente) | 4 | 1 | 1 | 2 | Com questão | DT2-045, DT8-012, DT10-008 |
+| t108 | Justas causas do empregado (art. 482) | 11 | 4 | 5 | 2 | Com questão | DT2-030, DT2-031, DT3-014 |
+| t108 | Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem) | 4 | 1 | 1 | 2 | Com questão | DT7-012, DT8-013, DT10-009 |
 | t109 | Despedida (rescisão) indireta (art. 483) | 5 | 2 | 3 | 0 | Com questão | DT2-033, DT4-013, DT5-012 |
-| t109 | Dispensa arbitrária ou sem justa causa; multa do FGTS | 3 | 1 | 1 | 1 | Com questão | DT4-015, DT8-014, DT10-010 |
-| t109 | Despedida coletiva (art. 477-A) | 3 | 1 | 1 | 1 | Com questão | DT4-014, DT8-015, DT10-011 |
-| t109 | Extinção por acordo (art. 484-A) e pedido de demissão | 3 | 0 | 2 | 1 | Com questão | DT4-014, DT8-015, DT8-016 |
+| t109 | Dispensa arbitrária ou sem justa causa; multa do FGTS | 4 | 1 | 1 | 2 | Com questão | DT4-015, DT8-014, DT10-010 |
+| t109 | Despedida coletiva (art. 477-A) | 4 | 1 | 1 | 2 | Com questão | DT4-014, DT8-015, DT10-011 |
+| t109 | Extinção por acordo (art. 484-A) e pedido de demissão | 5 | 1 | 2 | 2 | Com questão | DT4-014, DT8-015, DT8-016 |
 | t110 | Culpa recíproca e indenização (art. 484; Súmula 14) | 7 | 2 | 2 | 3 | Com questão | DT2-032, DT4-016, DT4-017 |
-| t111 | Prazo e proporcionalidade (Lei 12.506/2011) | 3 | 1 | 1 | 1 | Com questão | DT2-035, DT4-019, DT5-013 |
-| t111 | Redução de jornada e dispensa do cumprimento (art. 488) | 3 | 1 | 1 | 1 | Com questão | DT2-036, DT4-019, DT10-012 |
+| t111 | Prazo e proporcionalidade (Lei 12.506/2011) | 4 | 1 | 1 | 2 | Com questão | DT2-035, DT4-019, DT5-013 |
+| t111 | Redução de jornada e dispensa do cumprimento (art. 488) | 4 | 1 | 1 | 2 | Com questão | DT2-036, DT4-019, DT10-012 |
 | t111 | Aviso-prévio indenizado, reconsideração e justa causa no curso | 7 | 2 | 3 | 2 | Com questão | DT2-034, DT2-036, DT4-019 |
-| t112 | Dirigente sindical e membro da CIPA | 3 | 1 | 1 | 1 | Com questão | DT3-015, DT5-017, DT6-020 |
-| t112 | Gestante | 3 | 1 | 1 | 1 | Com questão | DT2-022, DT2-023, DT10-013 |
-| t112 | Acidentado (art. 118 da Lei 8.213) | 3 | 1 | 1 | 1 | Com questão | DT3-015, DT3-017, DT10-014 |
-| t112 | Outras garantias e estabilidade decenal | 4 | 1 | 0 | 3 | Com questão | DT2-023, DT6-020, DT10-014 |
-| t113 | Jornada normal e controle de ponto (art. 58, art. 74) | 7 | 2 | 3 | 2 | Com questão | DT2-029, DT3-018, DT3-045 |
-| t113 | Horas in itinere (art. 58, § 2º, após a Reforma) | 3 | 1 | 1 | 1 | Com questão | DT2-029, DT8-017, DT10-016 |
-| t113 | Empregados sem controle de jornada (art. 62) | 3 | 0 | 2 | 1 | Com questão | DT3-019, DT3-045, DT10-017 |
-| t114 | Intervalo intrajornada (art. 71) | 5 | 1 | 2 | 2 | Com questão | DT2-025, DT2-026, DT4-020 |
-| t114 | Intervalo interjornada (art. 66) e outros intervalos | 3 | 1 | 1 | 1 | Com questão | DT4-021, DT6-022, DT8-018 |
+| t112 | Dirigente sindical e membro da CIPA | 5 | 1 | 2 | 2 | Com questão | DT3-015, DT5-017, DT6-020 |
+| t112 | Gestante | 4 | 1 | 1 | 2 | Com questão | DT2-022, DT2-023, DT10-013 |
+| t112 | Acidentado (art. 118 da Lei 8.213) | 4 | 1 | 1 | 2 | Com questão | DT3-015, DT3-017, DT10-014 |
+| t112 | Outras garantias e estabilidade decenal | 5 | 1 | 1 | 3 | Com questão | DT2-023, DT6-020, DT10-014 |
+| t113 | Jornada normal e controle de ponto (art. 58, art. 74) | 8 | 2 | 3 | 3 | Com questão | DT2-029, DT3-018, DT3-045 |
+| t113 | Horas in itinere (art. 58, § 2º, após a Reforma) | 4 | 1 | 1 | 2 | Com questão | DT2-029, DT8-017, DT10-016 |
+| t113 | Empregados sem controle de jornada (art. 62) | 4 | 1 | 2 | 1 | Com questão | DT3-019, DT3-045, DT10-017 |
+| t114 | Intervalo intrajornada (art. 71) | 6 | 1 | 2 | 3 | Com questão | DT2-025, DT2-026, DT4-020 |
+| t114 | Intervalo interjornada (art. 66) e outros intervalos | 4 | 1 | 1 | 2 | Com questão | DT4-021, DT6-022, DT8-018 |
 | t115 | Descanso semanal remunerado (Lei 605/1949; art. 67) | 9 | 2 | 5 | 2 | Com questão | DT3-020, DT3-021, DT3-022 |
 | t115 | Feriados e trabalho em domingo | 6 | 1 | 3 | 2 | Com questão | DT3-020, DT3-021, DT4-022 |
-| t116 | Trabalho noturno (art. 73) | 3 | 1 | 1 | 1 | Com questão | DT3-023, DT6-024, DT10-018 |
-| t116 | Horas extraordinárias (art. 59) | 7 | 2 | 2 | 3 | Com questão | DT2-024, DT2-027, DT2-028 |
-| t116 | Compensação e banco de horas | 3 | 0 | 1 | 2 | Com questão | DT2-027, DT5-021, DT6-024 |
+| t116 | Trabalho noturno (art. 73) | 4 | 1 | 1 | 2 | Com questão | DT3-023, DT6-024, DT10-018 |
+| t116 | Horas extraordinárias (art. 59) | 8 | 3 | 2 | 3 | Com questão | DT2-024, DT2-027, DT2-028 |
+| t116 | Compensação e banco de horas | 4 | 1 | 1 | 2 | Com questão | DT2-027, DT5-021, DT6-024 |
 | t117 | Conceito e garantia do salário mínimo (art. 76) | 8 | 3 | 4 | 1 | Com questão | DT3-025, DT3-026, DT3-027 |
-| t117 | Irredutibilidade e salário mínimo proporcional | 3 | 1 | 0 | 2 | Com questão | DT7-013, DT8-020, DT10-019 |
-| t118 | Período aquisitivo e duração (art. 130) | 6 | 1 | 3 | 2 | Com questão | DT2-006, DT2-010, DT5-027 |
-| t118 | Concessão, época e fracionamento (arts. 134 a 136) | 8 | 1 | 5 | 2 | Com questão | DT2-007, DT2-008, DT2-009 |
-| t118 | Férias coletivas (arts. 139 a 141) | 3 | 1 | 1 | 1 | Com questão | DT6-026, DT8-021, DT10-020 |
-| t118 | Perda do direito e férias em dobro | 3 | 1 | 1 | 1 | Com questão | DT2-011, DT8-022, DT10-021 |
-| t119 | Remuneração das férias e terço constitucional | 4 | 1 | 2 | 1 | Com questão | DT4-024, DT5-041, DT8-023 |
+| t117 | Irredutibilidade e salário mínimo proporcional | 4 | 1 | 1 | 2 | Com questão | DT7-013, DT8-020, DT10-019 |
+| t118 | Período aquisitivo e duração (art. 130) | 8 | 1 | 3 | 4 | Com questão | DT2-006, DT2-010, DT5-027 |
+| t118 | Concessão, época e fracionamento (arts. 134 a 136) | 9 | 1 | 5 | 3 | Com questão | DT2-007, DT2-008, DT2-009 |
+| t118 | Férias coletivas (arts. 139 a 141) | 4 | 1 | 1 | 2 | Com questão | DT6-026, DT8-021, DT10-020 |
+| t118 | Perda do direito e férias em dobro | 4 | 1 | 1 | 2 | Com questão | DT2-011, DT8-022, DT10-021 |
+| t119 | Remuneração das férias e terço constitucional | 5 | 1 | 2 | 2 | Com questão | DT4-024, DT5-041, DT8-023 |
 | t119 | Abono pecuniário (art. 143) | 9 | 2 | 5 | 2 | Com questão | DT3-028, DT4-024, DT4-025 |
 | t120 | Salário x remuneração (art. 457) e gorjetas | 9 | 2 | 5 | 2 | Com questão | DT2-047, DT4-027, DT4-028 |
 | t120 | Parcelas não salariais (diárias, ajuda de custo, prêmios, abonos) | 5 | 1 | 3 | 1 | Com questão | DT2-047, DT4-028, DT5-018 |
-| t121 | Salário in natura (utilidade) e limites | 3 | 1 | 1 | 1 | Com questão | DT3-030, DT8-025, DT10-022 |
-| t121 | Modalidades: por tempo, por produção, por tarefa; comissões | 3 | 1 | 1 | 1 | Com questão | DT7-017, DT8-026, DT10-023 |
-| t121 | Forma, prazo e meios de pagamento (arts. 459 a 465) | 3 | 2 | 1 | 0 | Com questão | DT3-029, DT6-029, DT9-014 |
-| t121 | Proteção do salário (descontos, intangibilidade) | 3 | 0 | 2 | 1 | Com questão | DT3-031, DT5-028, DT10-024 |
-| t122 | 13º salário (Leis 4.090 e 4.749) | 8 | 2 | 5 | 1 | Com questão | DT2-046, DT3-033, DT3-034 |
-| t122 | Equiparação salarial (art. 461) | 4 | 0 | 2 | 2 | Com questão | DT2-046, DT4-030, DT5-049 |
-| t123 | Depósitos e alíquota (8%) | 6 | 1 | 3 | 2 | Com questão | DT3-035, DT3-036, DT4-031 |
-| t123 | Hipóteses de saque | 3 | 1 | 2 | 0 | Com questão | DT3-037, DT5-014, DT9-016 |
-| t123 | Multa rescisória e prescrição do FGTS | 3 | 1 | 1 | 1 | Com questão | DT3-036, DT8-028, DT10-025 |
-| t124 | Prescrição bienal e quinquenal (art. 7º, XXIX; art. 11 da CLT) | 7 | 2 | 3 | 2 | Com questão | DT2-042, DT4-032, DT5-029 |
-| t124 | Prescrição total x parcial; menores; interrupção | 3 | 0 | 1 | 2 | Com questão | DT2-043, DT4-033, DT6-033 |
-| t124 | Decadência | 3 | 1 | 2 | 0 | Com questão | DT4-033, DT8-029, DT10-026 |
+| t121 | Salário in natura (utilidade) e limites | 4 | 1 | 1 | 2 | Com questão | DT3-030, DT8-025, DT10-022 |
+| t121 | Modalidades: por tempo, por produção, por tarefa; comissões | 4 | 1 | 1 | 2 | Com questão | DT7-017, DT8-026, DT10-023 |
+| t121 | Forma, prazo e meios de pagamento (arts. 459 a 465) | 4 | 2 | 1 | 1 | Com questão | DT3-029, DT6-029, DT9-014 |
+| t121 | Proteção do salário (descontos, intangibilidade) | 4 | 1 | 2 | 1 | Com questão | DT3-031, DT5-028, DT10-024 |
+| t122 | 13º salário (Leis 4.090 e 4.749) | 9 | 3 | 5 | 1 | Com questão | DT2-046, DT3-033, DT3-034 |
+| t122 | Equiparação salarial (art. 461) | 5 | 1 | 2 | 2 | Com questão | DT2-046, DT4-030, DT5-049 |
+| t123 | Depósitos e alíquota (8%) | 7 | 1 | 3 | 3 | Com questão | DT3-035, DT3-036, DT4-031 |
+| t123 | Hipóteses de saque | 4 | 1 | 2 | 1 | Com questão | DT3-037, DT5-014, DT9-016 |
+| t123 | Multa rescisória e prescrição do FGTS | 4 | 1 | 1 | 2 | Com questão | DT3-036, DT8-028, DT10-025 |
+| t124 | Prescrição bienal e quinquenal (art. 7º, XXIX; art. 11 da CLT) | 8 | 3 | 3 | 2 | Com questão | DT2-042, DT4-032, DT5-029 |
+| t124 | Prescrição total x parcial; menores; interrupção | 4 | 1 | 1 | 2 | Com questão | DT2-043, DT4-033, DT6-033 |
+| t124 | Decadência | 4 | 1 | 2 | 1 | Com questão | DT4-033, DT8-029, DT10-026 |
 | t125 | Insalubridade (art. 189 e ss.) | 8 | 2 | 4 | 2 | Com questão | DT2-018, DT2-019, DT2-020 |
 | t125 | Periculosidade (art. 193) | 7 | 1 | 4 | 2 | Com questão | DT2-018, DT2-019, DT2-020 |
-| t125 | Normas gerais de segurança (CIPA, EPI, NR) | 4 | 1 | 2 | 1 | Com questão | DT4-034, DT6-034, DT7-020 |
-| t126 | Bancários e telefonistas (arts. 224 a 231) | 3 | 1 | 2 | 0 | Com questão | DT4-035, DT5-050, DT9-018 |
-| t126 | Professores (arts. 317 a 324) | 3 | 1 | 1 | 1 | Com questão | DT4-038, DT6-035, DT8-031 |
+| t125 | Normas gerais de segurança (CIPA, EPI, NR) | 5 | 1 | 2 | 2 | Com questão | DT4-034, DT6-034, DT7-020 |
+| t126 | Bancários e telefonistas (arts. 224 a 231) | 4 | 1 | 2 | 1 | Com questão | DT4-035, DT5-050, DT9-018 |
+| t126 | Professores (arts. 317 a 324) | 4 | 1 | 1 | 2 | Com questão | DT4-038, DT6-035, DT8-031 |
 | t126 | Minas, motoristas e outras categorias | 5 | 0 | 3 | 2 | Com questão | DT4-036, DT4-037, DT5-050 |
 | t127 | Estabilidade da gestante (art. 10, II, b, do ADCT) | 5 | 1 | 3 | 1 | Com questão | DT4-039, DT4-040, DT5-032 |
-| t127 | Licença-maternidade (120 dias, Empresa Cidadã, adoção) | 4 | 1 | 1 | 2 | Com questão | DT5-032, DT6-036, DT7-021 |
-| t127 | Proteção ao trabalho da mulher (amamentação, consultas, atividade insalubre) | 4 | 1 | 2 | 1 | Com questão | DT3-038, DT3-039, DT4-040 |
-| t128 | Convenção x acordo coletivo (art. 611) | 11 | 2 | 4 | 5 | Com questão | DT2-012, DT2-013, DT2-014 |
-| t128 | Prevalência do negociado (arts. 611-A e 611-B) | 8 | 1 | 3 | 4 | Com questão | DT2-012, DT2-013, DT2-014 |
-| t128 | Vigência, ultratividade e prevalência do acordo (arts. 614 e 620) | 3 | 1 | 0 | 2 | Com questão | DT2-014, DT2-015, DT10-027 |
-| t129 | Conceito e requisitos da greve (Lei 7.783) | 8 | 2 | 4 | 2 | Com questão | DT2-049, DT4-041, DT4-042 |
-| t129 | Serviços essenciais e abuso do direito de greve | 3 | 1 | 1 | 1 | Com questão | DT2-049, DT4-042, DT4-043 |
-| t129 | Efeitos sobre o contrato e lockout | 3 | 1 | 1 | 1 | Com questão | DT4-043, DT8-033, DT9-019 |
+| t127 | Licença-maternidade (120 dias, Empresa Cidadã, adoção) | 6 | 2 | 2 | 2 | Com questão | DT5-032, DT6-036, DT7-021 |
+| t127 | Proteção ao trabalho da mulher (amamentação, consultas, atividade insalubre) | 6 | 1 | 3 | 2 | Com questão | DT3-038, DT3-039, DT4-040 |
+| t128 | Convenção x acordo coletivo (art. 611) | 12 | 2 | 5 | 5 | Com questão | DT2-012, DT2-013, DT2-014 |
+| t128 | Prevalência do negociado (arts. 611-A e 611-B) | 9 | 1 | 4 | 4 | Com questão | DT2-012, DT2-013, DT2-014 |
+| t128 | Vigência, ultratividade e prevalência do acordo (arts. 614 e 620) | 4 | 1 | 1 | 2 | Com questão | DT2-014, DT2-015, DT10-027 |
+| t129 | Conceito e requisitos da greve (Lei 7.783) | 10 | 2 | 4 | 4 | Com questão | DT2-049, DT4-041, DT4-042 |
+| t129 | Serviços essenciais e abuso do direito de greve | 5 | 1 | 1 | 3 | Com questão | DT2-049, DT4-042, DT4-043 |
+| t129 | Efeitos sobre o contrato e lockout | 4 | 1 | 1 | 2 | Com questão | DT4-043, DT8-033, DT9-019 |
 | t130 | Teletrabalho: conceito e forma (arts. 75-A a 75-F) | 5 | 1 | 3 | 1 | Com questão | DT2-001, DT2-002, DT2-003 |
-| t130 | Outras mudanças da Reforma Trabalhista (Lei 13.467/2017) | 4 | 1 | 2 | 1 | Com questão | DT2-003, DT3-040, DT5-052 |
-| t131 | Dano extrapatrimonial: bens tutelados e titulares (arts. 223-A a 223-E) | 10 | 2 | 5 | 3 | Com questão | DT3-041, DT4-044, DT4-045 |
+| t130 | Outras mudanças da Reforma Trabalhista (Lei 13.467/2017) | 5 | 1 | 2 | 2 | Com questão | DT2-003, DT3-040, DT5-052 |
+| t131 | Dano extrapatrimonial: bens tutelados e titulares (arts. 223-A a 223-E) | 11 | 3 | 5 | 3 | Com questão | DT3-041, DT4-044, DT4-045 |
 | t131 | Fixação da indenização (art. 223-G) | 5 | 1 | 2 | 2 | Com questão | DT4-046, DT5-036, DT6-040 |
-| t131 | Assédio moral e dano existencial | 3 | 1 | 1 | 1 | Com questão | DT5-036, DT7-022, DT10-028 |
+| t131 | Assédio moral e dano existencial | 4 | 2 | 1 | 1 | Com questão | DT5-036, DT7-022, DT10-028 |
 | t132 | Súmulas do TST de Direito do Trabalho | 8 | 2 | 5 | 1 | Com questão | DT3-042, DT3-043, DT4-047 |
-| t132 | Orientações Jurisprudenciais do TST | 3 | 1 | 1 | 1 | Com questão | DT7-023, DT8-035, DT10-029 |
+| t132 | Orientações Jurisprudenciais do TST | 4 | 1 | 1 | 2 | Com questão | DT7-023, DT8-035, DT10-029 |
 | t133 | Súmulas vinculantes do STF em Direito do Trabalho | 8 | 2 | 4 | 2 | Com questão | DT4-049, DT4-050, DT4-051 |
 | t134 | Instruções normativas e atos do TST (Direito do Trabalho) | 9 | 2 | 2 | 5 | Com questão | DT4-055, DT4-056, DT4-065 |
-| t135 | Conceito de acidente do trabalho e equiparações (Lei 8.213, arts. 19 a 21) | 7 | 1 | 4 | 2 | Com questão | DT4-057, DT4-058, DT4-059 |
-| t135 | CAT, benefícios e garantia no emprego | 3 | 1 | 0 | 2 | Com questão | DT6-045, DT8-037, DT10-030 |
+| t135 | Conceito de acidente do trabalho e equiparações (Lei 8.213, arts. 19 a 21) | 8 | 1 | 5 | 2 | Com questão | DT4-057, DT4-058, DT4-059 |
+| t135 | CAT, benefícios e garantia no emprego | 4 | 1 | 1 | 2 | Com questão | DT6-045, DT8-037, DT10-030 |
 | t136 | Responsabilidade subjetiva e objetiva do empregador | 5 | 1 | 2 | 2 | Com questão | DT4-061, DT4-062, DT5-057 |
-| t136 | Dano material, lucros cessantes e pensionamento | 3 | 0 | 2 | 1 | Com questão | DT6-046, DT8-038, DT10-031 |
+| t136 | Dano material, lucros cessantes e pensionamento | 4 | 1 | 2 | 1 | Com questão | DT6-046, DT8-038, DT10-031 |
 
 ### Noções de Direito Processual do Trabalho
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t137 | Organização da Justiça do Trabalho (órgãos) | 3 | 1 | 2 | 0 | Com questão | DPT-001, DPT5-003, DPT6-001 |
+| t137 | Organização da Justiça do Trabalho (órgãos) | 4 | 1 | 2 | 1 | Com questão | DPT-001, DPT5-003, DPT6-001 |
 | t137 | Competência material (art. 114 da CF) | 9 | 1 | 7 | 1 | Com questão | DPT-002, DPT2-001, DPT2-002 |
-| t137 | Competência territorial (art. 651 da CLT) | 3 | 1 | 1 | 1 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
+| t137 | Competência territorial (art. 651 da CLT) | 4 | 1 | 1 | 2 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
 | t138 | Varas do Trabalho (jurisdição e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
-| t138 | TRTs (composição, competência) | 3 | 0 | 1 | 2 | Com questão | DPT-005, DPT7-002, DPT8-002 |
-| t138 | TST (composição, órgãos e competência) | 6 | 1 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
+| t138 | TRTs (composição, competência) | 4 | 1 | 1 | 2 | Com questão | DPT-005, DPT7-002, DPT8-002 |
+| t138 | TST (composição, órgãos e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
 | t139 | Secretarias das Varas e diretor de secretaria (arts. 710 a 712) | 4 | 2 | 1 | 1 | Com questão | DPT3-002, DPT3-003, DPT5-007 |
-| t139 | Distribuidores (arts. 713 a 715) | 3 | 0 | 2 | 1 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
-| t139 | Oficiais de justiça e avaliadores (art. 721) | 3 | 0 | 1 | 2 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
+| t139 | Distribuidores (arts. 713 a 715) | 4 | 1 | 2 | 1 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
+| t139 | Oficiais de justiça e avaliadores (art. 721) | 4 | 1 | 1 | 2 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
 | t140 | Nomeação, perito único e assistentes técnicos | 6 | 1 | 4 | 1 | Com questão | DPT3-005, DPT3-006, DPT4-003 |
 | t140 | Honorários periciais (art. 790-B) e prova pericial | 7 | 2 | 3 | 2 | Com questão | DPT3-005, DPT3-006, DPT4-002 |
 | t141 | Organização do MPT (LC 75/1993) | 9 | 3 | 4 | 2 | Com questão | DPT-010, DPT2-053, CF2-020 |
 | t141 | Atribuições do MPT (art. 83 da LC 75; ação civil pública; inquérito civil) | 5 | 0 | 4 | 1 | Com questão | DPT2-053, DPT5-010, DPT6-008 |
-| t142 | Princípios do processo do trabalho (oralidade, conciliação, celeridade, irrecorribilidade) | 3 | 1 | 1 | 1 | Com questão | DPT5-011, DPT6-011, DPT10-002 |
+| t142 | Princípios do processo do trabalho (oralidade, conciliação, celeridade, irrecorribilidade) | 4 | 1 | 1 | 2 | Com questão | DPT5-011, DPT6-011, DPT10-002 |
 | t142 | Aplicação subsidiária do CPC (art. 769 da CLT e art. 15 do CPC; IN 39) | 4 | 1 | 1 | 2 | Com questão | DPT-008, DPT-009, DPT5-011 |
 | t143 | Prescrição (bienal, quinquenal) e decadência no processo | 8 | 1 | 5 | 2 | Com questão | DPT3-007, DPT3-008, DPT3-009 |
 | t143 | Prescrição intercorrente (art. 11-A) | 5 | 1 | 3 | 1 | Com questão | DPT3-008, DPT4-004, DPT5-013 |
 | t144 | Atos processuais: publicidade, horário, forma | 4 | 2 | 2 | 0 | Com questão | DPT2-004, DPT4-005, DPT5-014 |
-| t144 | Termos processuais | 3 | 0 | 2 | 1 | Com questão | DPT4-005, DPT6-013, DPT6-015 |
+| t144 | Termos processuais | 4 | 1 | 2 | 1 | Com questão | DPT4-005, DPT6-013, DPT6-015 |
 | t144 | Prazos: contagem em dias úteis, suspensão e prorrogação (arts. 774 a 775-A) | 8 | 3 | 3 | 2 | Com questão | DPT-011, DPT2-004, DPT2-005 |
 | t145 | Distribuição | 4 | 1 | 3 | 0 | Com questão | DPT3-010, DPT4-006, DPT5-017 |
 | t145 | Valor da causa e alçada (Lei 5.584) | 6 | 1 | 2 | 3 | Com questão | DPT2-054, DPT4-006, DPT4-007 |
-| t146 | Custas no processo de conhecimento (art. 789) | 8 | 2 | 4 | 2 | Com questão | DPT2-010, DPT2-011, DPT2-012 |
+| t146 | Custas no processo de conhecimento (art. 789) | 9 | 3 | 4 | 2 | Com questão | DPT2-010, DPT2-011, DPT2-012 |
 | t146 | Isenções (art. 790-A) e Fazenda Pública | 4 | 0 | 2 | 2 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
-| t146 | Justiça gratuita (art. 790, §§ 3º e 4º) e emolumentos | 4 | 0 | 2 | 2 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
+| t146 | Justiça gratuita (art. 790, §§ 3º e 4º) e emolumentos | 5 | 1 | 2 | 2 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
 | t147 | Capacidade postulatória e jus postulandi (art. 791; Súmula 425) | 9 | 2 | 5 | 2 | Com questão | DPT2-009, DPT4-009, DPT5-019 |
 | t147 | Partes, representação e procuração (mandato tácito, preposto) | 7 | 1 | 6 | 0 | Com questão | DPT2-008, DPT2-009, DPT4-009 |
 | t148 | Assistência judiciária gratuita (Lei 5.584; sindicato) | 5 | 1 | 2 | 2 | Com questão | DPT2-013, DPT2-015, DPT5-021 |
 | t148 | Honorários de sucumbência (art. 791-A) | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t148 | Honorários contratados e periciais | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 7 | 2 | 3 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
-| t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 10 | 3 | 5 | 2 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
-| t150 | Conciliação obrigatória (arts. 846 e 850) | 3 | 1 | 1 | 1 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
-| t150 | Instrução e julgamento (arts. 847 a 852) | 5 | 1 | 2 | 2 | Com questão | DPT5-023, DPT6-026, DPT6-027 |
+| t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 11 | 3 | 5 | 3 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
+| t150 | Conciliação obrigatória (arts. 846 e 850) | 4 | 1 | 1 | 2 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
+| t150 | Instrução e julgamento (arts. 847 a 852) | 6 | 1 | 2 | 3 | Com questão | DPT5-023, DPT6-026, DPT6-027 |
 | t151 | Notificação das partes (art. 841) | 5 | 1 | 4 | 0 | Com questão | DPT2-022, DPT2-023, DPT4-016 |
-| t151 | Arquivamento e ausência do reclamante (art. 844) | 3 | 1 | 1 | 1 | Com questão | DPT3-011, DPT5-027, DPT10-004 |
-| t151 | Revelia e confissão ficta | 5 | 1 | 3 | 1 | Com questão | DPT2-019, DPT2-020, DPT5-025 |
-| t152 | Ônus da prova (art. 818) | 3 | 1 | 1 | 1 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
-| t152 | Prova testemunhal (art. 821 e ss.) | 6 | 1 | 4 | 1 | Com questão | DPT2-025, DPT2-026, DPT4-017 |
-| t152 | Prova documental, pericial e depoimento pessoal | 3 | 0 | 1 | 2 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
-| t153 | Reclamação escrita e verbal (art. 840) | 5 | 2 | 2 | 1 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
-| t153 | Requisitos da petição inicial e notificação | 3 | 1 | 1 | 1 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
-| t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 3 | 1 | 1 | 1 | Com questão | DT5-009, DPT6-035, DPT10-006 |
+| t151 | Arquivamento e ausência do reclamante (art. 844) | 4 | 1 | 1 | 2 | Com questão | DPT3-011, DPT5-027, DPT10-004 |
+| t151 | Revelia e confissão ficta | 6 | 1 | 3 | 2 | Com questão | DPT2-019, DPT2-020, DPT5-025 |
+| t152 | Ônus da prova (art. 818) | 4 | 2 | 1 | 1 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
+| t152 | Prova testemunhal (art. 821 e ss.) | 7 | 2 | 4 | 1 | Com questão | DPT2-025, DPT2-026, DPT4-017 |
+| t152 | Prova documental, pericial e depoimento pessoal | 4 | 1 | 1 | 2 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
+| t153 | Reclamação escrita e verbal (art. 840) | 6 | 2 | 2 | 2 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
+| t153 | Requisitos da petição inicial e notificação | 4 | 1 | 1 | 2 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
+| t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 4 | 1 | 1 | 2 | Com questão | DT5-009, DPT6-035, DPT10-006 |
 | t154 | Procedimento sumaríssimo (arts. 852-A a 852-I) | 11 | 2 | 4 | 5 | Com questão | DPT2-027, DPT2-028, DPT2-029 |
-| t154 | Procedimento ordinário e sumário (Lei 5.584) | 4 | 1 | 0 | 3 | Com questão | DPT2-027, DPT2-030, DPT5-032 |
+| t154 | Procedimento ordinário e sumário (Lei 5.584) | 5 | 1 | 1 | 3 | Com questão | DPT2-027, DPT2-030, DPT5-032 |
 | t155 | IDPJ no processo do trabalho (art. 855-A; CPC arts. 133 a 137) | 9 | 2 | 3 | 4 | Com questão | DPT2-051, DPT4-020, DPT4-021 |
 | t156 | Sentença: requisitos e publicação (arts. 831 a 832) | 9 | 2 | 5 | 2 | Com questão | DPT2-050, DPT4-023, DPT4-024 |
-| t156 | Coisa julgada e termo de conciliação (art. 831, parágrafo único) | 3 | 1 | 2 | 0 | Com questão | DPT2-050, DPT5-035, DPT9-011 |
-| t156 | Embargos de declaração (art. 897-A) | 3 | 1 | 1 | 1 | Com questão | DPT7-011, DPT8-011, DPT10-007 |
+| t156 | Coisa julgada e termo de conciliação (art. 831, parágrafo único) | 4 | 1 | 2 | 1 | Com questão | DPT2-050, DPT5-035, DPT9-011 |
+| t156 | Embargos de declaração (art. 897-A) | 4 | 1 | 1 | 2 | Com questão | DPT7-011, DPT8-011, DPT10-007 |
 | t157 | Homologação de acordo extrajudicial (arts. 855-B a 855-E) | 8 | 2 | 3 | 3 | Com questão | DPT2-047, DPT2-048, DPT2-049 |
 | t158 | Liquidação por cálculos, arbitramento e artigos (art. 879) | 10 | 2 | 6 | 2 | Com questão | DPT3-012, DPT3-013, DPT4-027 |
 | t158 | Impugnação aos cálculos e atualização | 4 | 0 | 3 | 1 | Com questão | DPT3-013, DPT4-027, DPT5-037 |
-| t159 | Execução provisória | 3 | 1 | 2 | 0 | Com questão | DPT2-042, DPT4-029, DPT5-038 |
+| t159 | Execução provisória | 4 | 1 | 2 | 1 | Com questão | DPT2-042, DPT4-029, DPT5-038 |
 | t159 | Execução definitiva e títulos executivos (art. 876) | 8 | 1 | 4 | 3 | Com questão | DPT2-045, DPT2-046, DPT4-029 |
-| t160 | Execução por prestações sucessivas (arts. 890 a 892) | 3 | 1 | 1 | 1 | Com questão | DPT7-014, DPT8-013, DPT10-008 |
-| t160 | Execução contra a Fazenda Pública (precatório, RPV) | 3 | 1 | 2 | 0 | Com questão | DPT4-032, DPT5-039, DPT9-014 |
+| t160 | Execução por prestações sucessivas (arts. 890 a 892) | 4 | 2 | 1 | 1 | Com questão | DPT7-014, DPT8-013, DPT10-008 |
+| t160 | Execução contra a Fazenda Pública (precatório, RPV) | 4 | 1 | 2 | 1 | Com questão | DPT4-032, DPT5-039, DPT9-014 |
 | t160 | Execução contra a massa falida e empresa em recuperação | 5 | 0 | 3 | 2 | Com questão | DPT3-014, DPT3-015, DPT4-031 |
 | t161 | Citação na execução (art. 880) | 6 | 2 | 2 | 2 | Com questão | DPT3-016, DPT3-017, DPT5-041 |
-| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 3 | 0 | 2 | 1 | Com questão | DPT4-033, DPT6-050, DPT7-015 |
+| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 4 | 1 | 2 | 1 | Com questão | DPT4-033, DPT6-050, DPT7-015 |
 | t162 | Garantia do juízo (depósito, nomeação, penhora) | 6 | 2 | 3 | 1 | Com questão | DPT2-043, DPT4-035, DPT4-036 |
 | t162 | Seguro-garantia judicial e fiança bancária | 4 | 1 | 2 | 1 | Com questão | DPT2-043, DPT4-035, DPT8-015 |
-| t163 | Mandado de penhora e avaliação | 3 | 0 | 2 | 1 | Com questão | DPT4-037, DPT4-038, DPT10-009 |
-| t163 | Penhora: bens penhoráveis e impenhoráveis; ordem | 7 | 2 | 2 | 3 | Com questão | DPT3-018, DPT4-037, DPT4-039 |
-| t164 | Embargos à execução (art. 884) | 8 | 1 | 5 | 2 | Com questão | DPT2-044, DPT3-019, DPT4-040 |
-| t164 | Impugnação à sentença de liquidação | 3 | 1 | 1 | 1 | Com questão | DPT4-040, DPT5-044, DPT10-010 |
-| t164 | Embargos de terceiro (CPC, arts. 674 a 681) | 3 | 2 | 0 | 1 | Com questão | DPT7-016, DPT8-016, DPT9-017 |
+| t163 | Mandado de penhora e avaliação | 4 | 1 | 2 | 1 | Com questão | DPT4-037, DPT4-038, DPT10-009 |
+| t163 | Penhora: bens penhoráveis e impenhoráveis; ordem | 8 | 3 | 2 | 3 | Com questão | DPT3-018, DPT4-037, DPT4-039 |
+| t164 | Embargos à execução (art. 884) | 10 | 1 | 6 | 3 | Com questão | DPT2-044, DPT3-019, DPT4-040 |
+| t164 | Impugnação à sentença de liquidação | 4 | 1 | 1 | 2 | Com questão | DPT4-040, DPT5-044, DPT10-010 |
+| t164 | Embargos de terceiro (CPC, arts. 674 a 681) | 4 | 2 | 1 | 1 | Com questão | DPT7-016, DPT8-016, DPT9-017 |
 | t165 | Praça e leilão (art. 888) | 8 | 2 | 5 | 1 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
-| t165 | Arrematação, lance e adjudicação; remição | 8 | 2 | 5 | 1 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
-| t165 | Custas na execução (art. 789-A) | 3 | 0 | 3 | 0 | Com questão | DPT3-021, DPT4-042, DPT6-055 |
-| t166 | Recurso ordinário e regras gerais (efeito devolutivo, prazo de 8 dias) | 10 | 2 | 4 | 4 | Com questão | DPT-012, DPT2-034, DPT2-037 |
+| t165 | Arrematação, lance e adjudicação; remição | 9 | 2 | 5 | 2 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
+| t165 | Custas na execução (art. 789-A) | 4 | 0 | 3 | 1 | Com questão | DPT3-021, DPT4-042, DPT6-055 |
+| t166 | Recurso ordinário e regras gerais (efeito devolutivo, prazo de 8 dias) | 11 | 3 | 4 | 4 | Com questão | DPT-012, DPT2-034, DPT2-037 |
 | t166 | Recurso de revista (art. 896; transcendência) | 6 | 0 | 3 | 3 | Com questão | DPT-012, DPT2-031, DPT2-035 |
 | t166 | Agravo de petição e agravo de instrumento (art. 897) | 6 | 0 | 4 | 2 | Com questão | DPT-012, DPT2-033, DPT2-036 |
-| t166 | Embargos no TST e recurso extraordinário | 3 | 1 | 1 | 1 | Com questão | DPT2-033, DPT2-034, DPT10-011 |
+| t166 | Embargos no TST e recurso extraordinário | 4 | 2 | 1 | 1 | Com questão | DPT2-033, DPT2-034, DPT10-011 |
 | t166 | Depósito recursal e preparo | 6 | 1 | 2 | 3 | Com questão | DPT2-037, DPT2-038, DPT2-039 |
 | t167 | PJe e processo eletrônico (Lei 11.419/2006) | 9 | 2 | 4 | 3 | Com questão | DPT2-052, DPT4-044, DPT4-045 |
 | t167 | Prazos e atos no meio eletrônico | 5 | 1 | 2 | 2 | Com questão | DPT2-052, DPT4-044, DPT4-045 |
-| t168 | Reforma Trabalhista no processo: custas, gratuidade e honorários | 3 | 0 | 2 | 1 | Com questão | DPT3-022, DPT4-048, DPT8-017 |
-| t168 | Reforma no processo: prazos, prescrição intercorrente, IDPJ, acordo extrajudicial | 3 | 1 | 1 | 1 | Com questão | DPT4-048, DPT6-066, DPT7-018 |
-| t168 | Reforma no processo: litigância de má-fé, ausência, preposto, transcendência | 3 | 1 | 1 | 1 | Com questão | DPT6-065, DPT8-017, DPT9-020 |
+| t168 | Reforma Trabalhista no processo: custas, gratuidade e honorários | 4 | 1 | 2 | 1 | Com questão | DPT3-022, DPT4-048, DPT8-017 |
+| t168 | Reforma no processo: prazos, prescrição intercorrente, IDPJ, acordo extrajudicial | 4 | 1 | 1 | 2 | Com questão | DPT4-048, DPT6-066, DPT7-018 |
+| t168 | Reforma no processo: litigância de má-fé, ausência, preposto, transcendência | 4 | 1 | 1 | 2 | Com questão | DPT6-065, DPT8-017, DPT9-020 |
 | t169 | Súmulas do TST de processo | 9 | 1 | 2 | 6 | Com questão | DPT4-050, DPT4-051, DPT4-052 |
-| t169 | OJs do TST de processo | 3 | 1 | 1 | 1 | Com questão | DPT7-019, DPT8-018, DPT10-012 |
+| t169 | OJs do TST de processo | 4 | 2 | 1 | 1 | Com questão | DPT7-019, DPT8-018, DPT10-012 |
 | t170 | IN 39/2016, IN 41/2018 e outras instruções do TST | 9 | 2 | 3 | 4 | Com questão | DPT4-054, DPT4-055, DPT4-056 |
 | t171 | Súmulas vinculantes do STF em processo do trabalho | 7 | 2 | 4 | 1 | Com questão | DPT3-023, DPT3-024, DPT3-025 |
 | t172 | Lei 6.858/1980: valores devidos a dependentes ou sucessores | 8 | 2 | 4 | 2 | Com questão | DPT3-026, DPT3-027, DPT4-059 |
