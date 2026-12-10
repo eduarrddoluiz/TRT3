@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2300 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2310 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 312 | 97 | 137 | 78 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 322 | 98 | 144 | 80 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2300** | **652** | **1030** | **618** | **522 de 522** |
+| **Total** | **172** | **172** | **2310** | **653** | **1037** | **620** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -79,17 +79,17 @@ Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t039 | Constituição e direitos fundamentais | Conceito de Constituição | 10 | 4 | 4 | 2 | 2 de 2 | Completo |
-| t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
+| t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 12 | 3 | 7 | 2 | 2 de 2 | Completo |
 | t041 | Constituição e direitos fundamentais | Princípios fundamentais | 16 | 7 | 5 | 4 | 4 de 4 | Completo |
 | t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 24 | 7 | 10 | 7 | 6 de 6 | Completo |
 | t043 | Constituição e direitos fundamentais | Direitos sociais | 17 | 5 | 10 | 2 | 4 de 4 | Completo |
 | t044 | Constituição e direitos fundamentais | Nacionalidade | 15 | 5 | 7 | 3 | 4 de 4 | Completo |
 | t045 | Constituição e direitos fundamentais | Direitos políticos | 18 | 7 | 7 | 4 | 4 de 4 | Completo |
 | t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 13 | 4 | 5 | 4 | 5 de 5 | Completo |
-| t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 17 | 6 | 6 | 5 | 5 de 5 | Completo |
+| t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 15 | 4 | 7 | 4 | 5 de 5 | Completo |
+| t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 22 | 7 | 8 | 7 | 5 de 5 | Completo |
 | t049 | Organização do Estado e Administração Pública | Servidores públicos | 22 | 5 | 12 | 5 | 4 de 4 | Completo |
-| t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
+| t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
 | t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 17 | 6 | 7 | 4 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t053 | Poderes e Justiça do Trabalho | Processo legislativo | 16 | 5 | 7 | 4 | 5 de 5 | Completo |
@@ -367,8 +367,8 @@ Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---:|---:|---:|---:|---|---|
 | t039 | Conceitos e sentidos de Constituição | 6 | 1 | 3 | 2 | Com questão | CF3-001, CF5-001, CF6-001 |
 | t039 | Classificações das Constituições | 7 | 3 | 2 | 2 | Com questão | CF-001, CF-002, CF3-001 |
-| t040 | Eficácia plena, contida e limitada | 4 | 1 | 2 | 1 | Com questão | CF-003, CF-004, CF6-003 |
-| t040 | Interpretação constitucional (métodos e princípios) | 4 | 1 | 2 | 1 | Com questão | CF3-003, CF6-004, CF8-002 |
+| t040 | Eficácia plena, contida e limitada | 6 | 1 | 4 | 1 | Com questão | CF-003, CF-004, CF6-003 |
+| t040 | Interpretação constitucional (métodos e princípios) | 5 | 1 | 3 | 1 | Com questão | CF3-003, CF6-004, CF8-002 |
 | t041 | Fundamentos (art. 1º) | 8 | 4 | 2 | 2 | Com questão | CF-005, CF-006, CF3-005 |
 | t041 | Separação dos Poderes (art. 2º) | 5 | 1 | 2 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
 | t041 | Objetivos fundamentais (art. 3º) | 5 | 1 | 2 | 2 | Com questão | CF-006, CF7-003, CF10-002 |
@@ -393,22 +393,22 @@ Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edit
 | t045 | Perda e suspensão dos direitos políticos; partidos | 5 | 1 | 2 | 2 | Com questão | CF2-006, CF8-008, CF9-015 |
 | t046 | Federação, entes autônomos e capital | 7 | 1 | 4 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
 | t046 | Vedações aos entes (art. 19) e criação de Estados/Municípios | 6 | 1 | 3 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
-| t047 | Bens e competências da União | 8 | 2 | 3 | 3 | Com questão | CF2-024, CF3-021, CF5-011 |
+| t047 | Bens e competências da União | 9 | 2 | 4 | 3 | Com questão | CF2-024, CF3-021, CF5-011 |
 | t047 | Estados federados | 6 | 1 | 2 | 3 | Com questão | CF2-024, CF6-013, CF6-014 |
 | t047 | Municípios | 5 | 2 | 1 | 2 | Com questão | CF3-020, CF6-014, CF8-010 |
-| t047 | Distrito Federal e Territórios | 4 | 1 | 1 | 2 | Com questão | CF2-024, CF6-014, CF10-008 |
-| t047 | Intervenção federal e estadual | 4 | 1 | 2 | 1 | Com questão | CF7-006, CF8-010, CF10-009 |
-| t048 | Princípios do art. 37, caput | 4 | 1 | 2 | 1 | Com questão | CF5-013, CF5-014, CF6-015 |
-| t048 | Acesso a cargos, concurso e validade | 4 | 2 | 1 | 1 | Com questão | CF3-022, CF5-014, CF7-007 |
-| t048 | Cargos em comissão, funções de confiança e contratação temporária | 4 | 2 | 1 | 1 | Com questão | CF3-022, CF5-014, CF7-007 |
-| t048 | Teto, remuneração e acumulação | 4 | 1 | 1 | 2 | Com questão | CF3-023, CF8-011, CF10-010 |
-| t048 | Responsabilidade civil do Estado (art. 37, § 6º) e improbidade (art. 37, § 4º) | 4 | 1 | 2 | 1 | Com questão | CF3-025, CF8-012, CF10-011 |
+| t047 | Distrito Federal e Territórios | 5 | 1 | 2 | 2 | Com questão | CF2-024, CF6-014, CF10-008 |
+| t047 | Intervenção federal e estadual | 5 | 1 | 3 | 1 | Com questão | CF7-006, CF8-010, CF10-009 |
+| t048 | Princípios do art. 37, caput | 5 | 2 | 2 | 1 | Com questão | CF5-013, CF5-014, CF6-015 |
+| t048 | Acesso a cargos, concurso e validade | 5 | 2 | 2 | 1 | Com questão | CF3-022, CF5-014, CF7-007 |
+| t048 | Cargos em comissão, funções de confiança e contratação temporária | 5 | 2 | 2 | 1 | Com questão | CF3-022, CF5-014, CF7-007 |
+| t048 | Teto, remuneração e acumulação | 5 | 1 | 1 | 3 | Com questão | CF3-023, CF8-011, CF10-010 |
+| t048 | Responsabilidade civil do Estado (art. 37, § 6º) e improbidade (art. 37, § 4º) | 5 | 1 | 2 | 2 | Com questão | CF3-025, CF8-012, CF10-011 |
 | t049 | Estabilidade e estágio probatório (art. 41) | 8 | 2 | 4 | 2 | Com questão | CF2-017, CF5-016, CF5-017 |
 | t049 | Aposentadoria do servidor (art. 40) | 5 | 1 | 1 | 3 | Com questão | CF7-008, CF8-013, CF10-012 |
 | t049 | Disponibilidade, reintegração, recondução e aproveitamento | 5 | 1 | 3 | 1 | Com questão | CF2-017, CF5-016, CF5-017 |
 | t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 5 | 1 | 2 | 2 | Com questão | CF8-014, CF9-004, CF12-022 |
 | t050 | Separação dos Poderes e funções típicas/atípicas | 7 | 2 | 4 | 1 | Com questão | CF3-038, CF4-001, CF5-018 |
-| t050 | Cláusulas pétreas e organização geral | 4 | 1 | 1 | 2 | Com questão | CF4-001, CF5-018, CF7-009 |
+| t050 | Cláusulas pétreas e organização geral | 5 | 1 | 2 | 2 | Com questão | CF4-001, CF5-018, CF7-009 |
 | t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 4 | 1 | 2 | 1 | Com questão | CF4-003, CF6-019, CF10-013 |
 | t051 | Atribuições do Congresso (arts. 48 e 49) | 5 | 1 | 3 | 1 | Com questão | CF3-040, CF5-019, CF9-016 |
 | t051 | Imunidades e vedações dos parlamentares | 4 | 2 | 1 | 1 | Com questão | CF7-010, CF8-016, CF10-014 |
