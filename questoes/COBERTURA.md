@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2283 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 28) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2289 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 512 | 139 | 225 | 148 | 104 de 104 |
+| Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2283** | **647** | **1019** | **617** | **522 de 522** |
+| **Total** | **172** | **172** | **2289** | **650** | **1021** | **618** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -152,7 +152,7 @@ Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t097 | Fundamentos e sujeitos | Princípios e fontes | 11 | 3 | 6 | 2 | 2 de 2 | Completo |
-| t098 | Fundamentos e sujeitos | Art. 7º da CF | 22 | 6 | 9 | 7 | 6 de 6 | Completo |
+| t098 | Fundamentos e sujeitos | Art. 7º da CF | 25 | 8 | 10 | 7 | 6 de 6 | Completo |
 | t099 | Fundamentos e sujeitos | Relação de trabalho x relação de emprego | 10 | 5 | 3 | 2 | 2 de 2 | Completo |
 | t100 | Fundamentos e sujeitos | Trabalho intermitente | 9 | 3 | 4 | 2 | 2 de 2 | Completo |
 | t101 | Fundamentos e sujeitos | Empregado e empregador | 9 | 4 | 3 | 2 | 2 de 2 | Completo |
@@ -186,11 +186,11 @@ Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edit
 | t129 | Proteção e temas especiais | Greve | 13 | 3 | 5 | 5 | 3 de 3 | Completo |
 | t130 | Proteção e temas especiais | Teletrabalho e Reforma Trabalhista | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
 | t131 | Proteção e temas especiais | Dano moral | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
-| t132 | Proteção e temas especiais | Súmulas e OJs do TST | 11 | 2 | 6 | 3 | 2 de 2 | Completo |
+| t132 | Proteção e temas especiais | Súmulas e OJs do TST | 12 | 3 | 6 | 3 | 2 de 2 | Completo |
 | t133 | Proteção e temas especiais | Súmulas vinculantes | 9 | 2 | 5 | 2 | 1 de 1 | Completo |
 | t134 | Proteção e temas especiais | Atos normativos do TST | 9 | 2 | 2 | 5 | 1 de 1 | Completo |
 | t135 | Proteção e temas especiais | Acidentes do trabalho | 13 | 4 | 7 | 2 | 2 de 2 | Completo |
-| t136 | Proteção e temas especiais | Responsabilidade civil trabalhista | 11 | 3 | 5 | 3 | 2 de 2 | Completo |
+| t136 | Proteção e temas especiais | Responsabilidade civil trabalhista | 13 | 3 | 6 | 4 | 2 de 2 | Completo |
 
 ### Noções de Direito Processual do Trabalho
 
@@ -601,10 +601,10 @@ Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---:|---:|---:|---:|---|---|
 | t097 | Princípios do Direito do Trabalho | 7 | 1 | 5 | 1 | Com questão | DT-001, DT-002, DT-003 |
 | t097 | Fontes do Direito do Trabalho e hierarquia | 5 | 1 | 2 | 2 | Com questão | DT4-001, DT6-002, DT7-001 |
-| t098 | Proteção contra despedida, seguro-desemprego e FGTS (art. 7º, I a III) | 4 | 1 | 1 | 2 | Com questão | DT7-002, DT9-001, DT10-001 |
+| t098 | Proteção contra despedida, seguro-desemprego e FGTS (art. 7º, I a III) | 5 | 2 | 1 | 2 | Com questão | DT7-002, DT9-001, DT10-001 |
 | t098 | Salário (mínimo, piso, irredutibilidade, 13º) (art. 7º, IV a X) | 5 | 1 | 2 | 2 | Com questão | DT7-003, DT8-002, DT8-003 |
-| t098 | Jornada, turnos, DSR, férias e horas extras (art. 7º, XIII a XVII) | 4 | 1 | 1 | 2 | Com questão | DT-004, DT3-003, DT10-002 |
-| t098 | Licenças, proteção da mulher e aviso-prévio (art. 7º, XVIII a XXI) | 4 | 1 | 1 | 2 | Com questão | DT-006, DT8-004, DT10-003 |
+| t098 | Jornada, turnos, DSR, férias e horas extras (art. 7º, XIII a XVII) | 5 | 2 | 1 | 2 | Com questão | DT-004, DT3-003, DT10-002 |
+| t098 | Licenças, proteção da mulher e aviso-prévio (art. 7º, XVIII a XXI) | 5 | 1 | 2 | 2 | Com questão | DT-006, DT8-004, DT10-003 |
 | t098 | Saúde, segurança, adicionais e acidente (art. 7º, XXII a XXVIII) | 6 | 1 | 2 | 3 | Com questão | DT3-001, DT7-002, DT8-002 |
 | t098 | Prescrição, igualdade e proibições (art. 7º, XXIX a XXXIV); domésticos | 7 | 1 | 3 | 3 | Com questão | DT-005, DT3-002, DT5-003 |
 | t099 | Requisitos da relação de emprego (pessoalidade, onerosidade, não eventualidade, subordinação) | 5 | 1 | 3 | 1 | Com questão | DT4-002, DT8-005, DT9-002 |
@@ -696,13 +696,13 @@ Gerado em 10/12/2026 (lote 27) por `ferramentas/cobertura.py`, a partir de `edit
 | t131 | Fixação da indenização (art. 223-G) | 5 | 1 | 2 | 2 | Com questão | DT4-046, DT5-036, DT6-040 |
 | t131 | Assédio moral e dano existencial | 5 | 2 | 2 | 1 | Com questão | DT5-036, DT7-022, DT10-028 |
 | t132 | Súmulas do TST de Direito do Trabalho | 8 | 2 | 5 | 1 | Com questão | DT3-042, DT3-043, DT4-047 |
-| t132 | Orientações Jurisprudenciais do TST | 4 | 1 | 1 | 2 | Com questão | DT7-023, DT8-035, DT10-029 |
+| t132 | Orientações Jurisprudenciais do TST | 5 | 2 | 1 | 2 | Com questão | DT7-023, DT8-035, DT10-029 |
 | t133 | Súmulas vinculantes do STF em Direito do Trabalho | 8 | 2 | 4 | 2 | Com questão | DT4-049, DT4-050, DT4-051 |
 | t134 | Instruções normativas e atos do TST (Direito do Trabalho) | 9 | 2 | 2 | 5 | Com questão | DT4-055, DT4-056, DT4-065 |
 | t135 | Conceito de acidente do trabalho e equiparações (Lei 8.213, arts. 19 a 21) | 10 | 2 | 6 | 2 | Com questão | DT4-057, DT4-058, DT4-059 |
 | t135 | CAT, benefícios e garantia no emprego | 6 | 1 | 3 | 2 | Com questão | DT6-045, DT8-037, DT10-030 |
-| t136 | Responsabilidade subjetiva e objetiva do empregador | 6 | 1 | 3 | 2 | Com questão | DT4-061, DT4-062, DT4-064 |
-| t136 | Dano material, lucros cessantes e pensionamento | 4 | 1 | 2 | 1 | Com questão | DT6-046, DT8-038, DT10-031 |
+| t136 | Responsabilidade subjetiva e objetiva do empregador | 7 | 1 | 4 | 2 | Com questão | DT4-061, DT4-062, DT4-064 |
+| t136 | Dano material, lucros cessantes e pensionamento | 6 | 1 | 3 | 2 | Com questão | DT6-046, DT8-038, DT10-031 |
 
 ### Noções de Direito Processual do Trabalho
 
