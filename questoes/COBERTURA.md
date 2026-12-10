@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2208 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 18) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2216 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -11,11 +11,11 @@ Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edit
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 299 | 89 | 119 | 91 | 86 de 86 |
-| Legislação | 13 | 13 | 229 | 67 | 110 | 52 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 301 | 90 | 120 | 91 | 86 de 86 |
+| Legislação | 13 | 13 | 235 | 67 | 114 | 54 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2208** | **631** | **980** | **597** | **522 de 522** |
+| **Total** | **172** | **172** | **2216** | **632** | **985** | **599** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -126,7 +126,7 @@ Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edit
 | t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 10 | 3 | 3 | 4 | 4 de 4 | Completo |
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 30 | 7 | 14 | 9 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 13 | 4 | 4 | 5 | 4 de 4 | Completo |
-| t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 21 | 6 | 8 | 7 | 7 de 7 | Completo |
+| t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 23 | 7 | 9 | 7 | 7 de 7 | Completo |
 | t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 18 | 5 | 8 | 5 | 5 de 5 | Completo |
 
 ### Legislação
@@ -141,7 +141,7 @@ Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edit
 | t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 17 | 4 | 9 | 4 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 11 | 3 | 6 | 2 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
-| t092 | Regime jurídico | Lei 9.784/1999 | 20 | 7 | 7 | 6 | 7 de 7 | Completo |
+| t092 | Regime jurídico | Lei 9.784/1999 | 26 | 7 | 11 | 8 | 7 de 7 | Completo |
 | t093 | Regime jurídico | Lei 8.429/1992 | 17 | 5 | 7 | 5 | 5 de 5 | Completo |
 | t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 20 | 7 | 8 | 5 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 16 | 7 | 6 | 3 | 5 de 5 | Completo |
@@ -522,10 +522,10 @@ Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edit
 | t081 | Excludentes e atenuantes (culpa da vítima, força maior) | 4 | 1 | 1 | 2 | Com questão | ADM4-003, ADM8-027, ADM10-023 |
 | t081 | Omissão estatal e responsabilidade subjetiva | 4 | 1 | 1 | 2 | Com questão | ADM4-003, ADM6-029, ADM10-024 |
 | t081 | Ação regressiva e prescrição | 4 | 2 | 1 | 1 | Com questão | ADM2-026, ADM5-019, ADM9-021 |
-| t082 | Princípios e critérios do processo (art. 2º) | 4 | 1 | 1 | 2 | Com questão | ADM5-021, ADM8-028, ADM10-025 |
-| t082 | Direitos e deveres do administrado | 4 | 1 | 1 | 2 | Com questão | ADM6-032, ADM8-029, ADM10-026 |
+| t082 | Princípios e critérios do processo (art. 2º) | 5 | 1 | 2 | 2 | Com questão | ADM5-021, ADM8-028, ADM10-025 |
+| t082 | Direitos e deveres do administrado | 5 | 2 | 1 | 2 | Com questão | ADM6-032, ADM8-029, ADM10-026 |
 | t082 | Início, legitimados, competência, impedimento e suspeição | 6 | 2 | 2 | 2 | Com questão | ADM2-012, ADM2-013, ADM9-022 |
-| t082 | Forma, tempo, lugar, comunicação e prazos | 7 | 1 | 2 | 4 | Com questão | ADM2-014, ADM5-021, ADM6-032 |
+| t082 | Forma, tempo, lugar, comunicação e prazos | 8 | 2 | 2 | 4 | Com questão | ADM2-014, ADM5-021, ADM6-032 |
 | t082 | Instrução, decisão e motivação | 9 | 2 | 2 | 5 | Com questão | ADM2-015, ADM6-030, ADM6-032 |
 | t082 | Anulação, revogação, convalidação e decadência | 5 | 1 | 2 | 2 | Com questão | ADM2-012, ADM2-015, ADM10-027 |
 | t082 | Recurso administrativo e revisão | 5 | 3 | 1 | 1 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
@@ -567,12 +567,12 @@ Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edit
 | t091 | Defesa, relatório e julgamento | 10 | 2 | 6 | 2 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
 | t091 | Revisão do processo | 5 | 1 | 2 | 2 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
 | t092 | Princípios e critérios do processo (art. 2º) | 5 | 2 | 2 | 1 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
-| t092 | Direitos e deveres do administrado | 4 | 1 | 1 | 2 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
-| t092 | Início, legitimados, competência, impedimento e suspeição | 4 | 1 | 1 | 2 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
+| t092 | Direitos e deveres do administrado | 5 | 1 | 2 | 2 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
+| t092 | Início, legitimados, competência, impedimento e suspeição | 6 | 1 | 2 | 3 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
 | t092 | Forma, tempo, lugar, comunicação e prazos | 6 | 1 | 2 | 3 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
-| t092 | Instrução, decisão e motivação | 9 | 1 | 4 | 4 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
-| t092 | Anulação, revogação, convalidação e decadência | 4 | 1 | 1 | 2 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
-| t092 | Recurso administrativo e revisão | 4 | 1 | 2 | 1 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
+| t092 | Instrução, decisão e motivação | 12 | 1 | 5 | 6 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
+| t092 | Anulação, revogação, convalidação e decadência | 5 | 1 | 2 | 2 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
+| t092 | Recurso administrativo e revisão | 7 | 1 | 3 | 3 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
 | t093 | Atos que importam enriquecimento ilícito (art. 9º) | 4 | 2 | 1 | 1 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
 | t093 | Atos que causam lesão ao erário (art. 10) | 5 | 1 | 2 | 2 | Com questão | LEG5-025, LEG8-013, LEG10-010 |
 | t093 | Atos contra os princípios (art. 11) | 4 | 1 | 2 | 1 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
