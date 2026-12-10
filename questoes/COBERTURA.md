@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2194 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2198 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 299 | 95 | 127 | 77 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 293 | 88 | 116 | 89 | 86 de 86 |
 | Legislação | 13 | 13 | 225 | 67 | 107 | 51 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 402 | 102 | 182 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2194** | **629** | **972** | **593** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
+| **Total** | **172** | **172** | **2198** | **630** | **974** | **594** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -88,7 +88,7 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 13 | 4 | 5 | 4 | 5 de 5 | Completo |
 | t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 17 | 6 | 6 | 5 | 5 de 5 | Completo |
-| t049 | Organização do Estado e Administração Pública | Servidores públicos | 20 | 5 | 11 | 4 | 4 de 4 | Completo |
+| t049 | Organização do Estado e Administração Pública | Servidores públicos | 22 | 5 | 12 | 5 | 4 de 4 | Completo |
 | t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 17 | 6 | 7 | 4 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
@@ -196,7 +196,7 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t137 | Estrutura e competência | Justiça do Trabalho | 15 | 3 | 8 | 4 | 3 de 3 | Completo |
+| t137 | Estrutura e competência | Justiça do Trabalho | 17 | 4 | 9 | 4 | 3 de 3 | Completo |
 | t138 | Estrutura e competência | Varas, TRTs e TST | 13 | 5 | 6 | 2 | 3 de 3 | Completo |
 | t139 | Estrutura e competência | Serviços auxiliares | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
@@ -404,9 +404,9 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t048 | Teto, remuneração e acumulação | 4 | 1 | 1 | 2 | Com questão | CF3-023, CF8-011, CF10-010 |
 | t048 | Responsabilidade civil do Estado (art. 37, § 6º) e improbidade (art. 37, § 4º) | 4 | 1 | 2 | 1 | Com questão | CF3-025, CF8-012, CF10-011 |
 | t049 | Estabilidade e estágio probatório (art. 41) | 8 | 2 | 4 | 2 | Com questão | CF2-017, CF5-016, CF5-017 |
-| t049 | Aposentadoria do servidor (art. 40) | 4 | 1 | 1 | 2 | Com questão | CF7-008, CF8-013, CF10-012 |
+| t049 | Aposentadoria do servidor (art. 40) | 5 | 1 | 1 | 3 | Com questão | CF7-008, CF8-013, CF10-012 |
 | t049 | Disponibilidade, reintegração, recondução e aproveitamento | 5 | 1 | 3 | 1 | Com questão | CF2-017, CF5-016, CF5-017 |
-| t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 3 | 1 | 1 | 1 | Com questão | CF8-014, CF9-004, CF12-022 |
+| t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 5 | 1 | 2 | 2 | Com questão | CF8-014, CF9-004, CF12-022 |
 | t050 | Separação dos Poderes e funções típicas/atípicas | 7 | 2 | 4 | 1 | Com questão | CF3-038, CF4-001, CF5-018 |
 | t050 | Cláusulas pétreas e organização geral | 4 | 1 | 1 | 2 | Com questão | CF4-001, CF5-018, CF7-009 |
 | t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 4 | 1 | 2 | 1 | Com questão | CF4-003, CF6-019, CF10-013 |
@@ -708,7 +708,7 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t137 | Organização da Justiça do Trabalho (órgãos) | 3 | 1 | 1 | 1 | Com questão | DPT-001, DPT6-001, DPT11-001 |
+| t137 | Organização da Justiça do Trabalho (órgãos) | 5 | 2 | 2 | 1 | Com questão | DPT-001, DPT6-001, DPT11-001 |
 | t137 | Competência material (art. 114 da CF) | 9 | 1 | 7 | 1 | Com questão | DPT-002, DPT2-001, DPT2-002 |
 | t137 | Competência territorial (art. 651 da CLT) | 4 | 1 | 1 | 2 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
 | t138 | Varas do Trabalho (jurisdição e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
