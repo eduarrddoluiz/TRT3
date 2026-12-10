@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 28) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2289 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 29) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2300 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 10/12/2026 (lote 28) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 312 | 97 | 137 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2289** | **650** | **1021** | **618** | **522 de 522** |
+| **Total** | **172** | **172** | **2300** | **652** | **1030** | **618** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -80,11 +80,11 @@ Gerado em 10/12/2026 (lote 28) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t039 | Constituição e direitos fundamentais | Conceito de Constituição | 10 | 4 | 4 | 2 | 2 de 2 | Completo |
 | t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
-| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 13 | 6 | 3 | 4 | 4 de 4 | Completo |
-| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 21 | 7 | 7 | 7 | 6 de 6 | Completo |
-| t043 | Constituição e direitos fundamentais | Direitos sociais | 15 | 5 | 8 | 2 | 4 de 4 | Completo |
-| t044 | Constituição e direitos fundamentais | Nacionalidade | 14 | 5 | 6 | 3 | 4 de 4 | Completo |
-| t045 | Constituição e direitos fundamentais | Direitos políticos | 16 | 6 | 6 | 4 | 4 de 4 | Completo |
+| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 16 | 7 | 5 | 4 | 4 de 4 | Completo |
+| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 24 | 7 | 10 | 7 | 6 de 6 | Completo |
+| t043 | Constituição e direitos fundamentais | Direitos sociais | 17 | 5 | 10 | 2 | 4 de 4 | Completo |
+| t044 | Constituição e direitos fundamentais | Nacionalidade | 15 | 5 | 7 | 3 | 4 de 4 | Completo |
+| t045 | Constituição e direitos fundamentais | Direitos políticos | 18 | 7 | 7 | 4 | 4 de 4 | Completo |
 | t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 13 | 4 | 5 | 4 | 5 de 5 | Completo |
 | t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 17 | 6 | 6 | 5 | 5 de 5 | Completo |
@@ -369,28 +369,28 @@ Gerado em 10/12/2026 (lote 28) por `ferramentas/cobertura.py`, a partir de `edit
 | t039 | Classificações das Constituições | 7 | 3 | 2 | 2 | Com questão | CF-001, CF-002, CF3-001 |
 | t040 | Eficácia plena, contida e limitada | 4 | 1 | 2 | 1 | Com questão | CF-003, CF-004, CF6-003 |
 | t040 | Interpretação constitucional (métodos e princípios) | 4 | 1 | 2 | 1 | Com questão | CF3-003, CF6-004, CF8-002 |
-| t041 | Fundamentos (art. 1º) | 7 | 4 | 1 | 2 | Com questão | CF-005, CF-006, CF3-005 |
-| t041 | Separação dos Poderes (art. 2º) | 4 | 1 | 1 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
-| t041 | Objetivos fundamentais (art. 3º) | 4 | 1 | 1 | 2 | Com questão | CF-006, CF7-003, CF10-002 |
-| t041 | Princípios das relações internacionais (art. 4º) | 4 | 2 | 1 | 1 | Com questão | CF3-007, CF5-003, CF6-005 |
-| t042 | Igualdade, legalidade e liberdades (art. 5º) | 4 | 1 | 1 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
+| t041 | Fundamentos (art. 1º) | 8 | 4 | 2 | 2 | Com questão | CF-005, CF-006, CF3-005 |
+| t041 | Separação dos Poderes (art. 2º) | 5 | 1 | 2 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
+| t041 | Objetivos fundamentais (art. 3º) | 5 | 1 | 2 | 2 | Com questão | CF-006, CF7-003, CF10-002 |
+| t041 | Princípios das relações internacionais (art. 4º) | 5 | 3 | 1 | 1 | Com questão | CF3-007, CF5-003, CF6-005 |
+| t042 | Igualdade, legalidade e liberdades (art. 5º) | 5 | 1 | 2 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
 | t042 | Inviolabilidades (domicílio, sigilo, intimidade) | 5 | 1 | 1 | 3 | Com questão | CF-007, CF3-008, CF3-011 |
-| t042 | Propriedade e desapropriação | 4 | 1 | 2 | 1 | Com questão | CF3-009, CF8-004, CF10-003 |
-| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 7 | 1 | 3 | 3 | Com questão | CF-007, CF-009, CF3-010 |
+| t042 | Propriedade e desapropriação | 5 | 1 | 3 | 1 | Com questão | CF3-009, CF8-004, CF10-003 |
+| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 8 | 1 | 4 | 3 | Com questão | CF-007, CF-009, CF3-010 |
 | t042 | Remédios constitucionais (HC, MS, MI, HD, ação popular) | 6 | 4 | 1 | 1 | Com questão | CF-008, CF2-028, CF3-012 |
-| t042 | Direito adquirido, ato jurídico perfeito, coisa julgada; tratados | 4 | 1 | 1 | 2 | Com questão | CF3-011, CF8-005, CF10-004 |
-| t043 | Direitos sociais (art. 6º) | 4 | 2 | 1 | 1 | Com questão | CF-010, CF3-042, CF5-006 |
+| t042 | Direito adquirido, ato jurídico perfeito, coisa julgada; tratados | 5 | 1 | 2 | 2 | Com questão | CF3-011, CF8-005, CF10-004 |
+| t043 | Direitos sociais (art. 6º) | 5 | 2 | 2 | 1 | Com questão | CF-010, CF3-042, CF5-006 |
 | t043 | Direitos dos trabalhadores (art. 7º) | 8 | 1 | 6 | 1 | Com questão | CF2-027, CF3-013, CF3-014 |
-| t043 | Liberdade sindical e greve (arts. 8º e 9º) | 4 | 1 | 2 | 1 | Com questão | CF-011, CF3-014, CF7-004 |
+| t043 | Liberdade sindical e greve (arts. 8º e 9º) | 5 | 1 | 3 | 1 | Com questão | CF-011, CF3-014, CF7-004 |
 | t043 | Participação e representação (arts. 10 e 11) | 5 | 1 | 3 | 1 | Com questão | CF3-043, CF6-008, CF6-009 |
-| t044 | Brasileiros natos | 8 | 3 | 4 | 1 | Com questão | CF-012, CF-013, CF3-015 |
+| t044 | Brasileiros natos | 9 | 3 | 5 | 1 | Com questão | CF-012, CF-013, CF3-015 |
 | t044 | Naturalização | 8 | 2 | 3 | 3 | Com questão | CF2-022, CF2-023, CF3-016 |
 | t044 | Cargos privativos e distinções | 5 | 1 | 3 | 1 | Com questão | CF-013, CF5-007, CF6-010 |
-| t044 | Perda da nacionalidade | 4 | 2 | 1 | 1 | Com questão | CF2-023, CF8-007, CF10-005 |
+| t044 | Perda da nacionalidade | 5 | 2 | 2 | 1 | Com questão | CF2-023, CF8-007, CF10-005 |
 | t045 | Sufrágio, voto e alistamento | 5 | 3 | 1 | 1 | Com questão | CF2-001, CF5-008, CF8-008 |
 | t045 | Condições de elegibilidade e idades mínimas | 5 | 1 | 2 | 2 | Com questão | CF2-002, CF2-004, CF10-006 |
-| t045 | Inelegibilidades | 4 | 1 | 2 | 1 | Com questão | CF2-004, CF5-008, CF10-007 |
-| t045 | Perda e suspensão dos direitos políticos; partidos | 4 | 1 | 1 | 2 | Com questão | CF2-006, CF8-008, CF9-015 |
+| t045 | Inelegibilidades | 5 | 2 | 2 | 1 | Com questão | CF2-004, CF5-008, CF10-007 |
+| t045 | Perda e suspensão dos direitos políticos; partidos | 5 | 1 | 2 | 2 | Com questão | CF2-006, CF8-008, CF9-015 |
 | t046 | Federação, entes autônomos e capital | 7 | 1 | 4 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
 | t046 | Vedações aos entes (art. 19) e criação de Estados/Municípios | 6 | 1 | 3 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
 | t047 | Bens e competências da União | 8 | 2 | 3 | 3 | Com questão | CF2-024, CF3-021, CF5-011 |
