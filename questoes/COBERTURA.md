@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 21) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2236 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 22) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2244 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 21) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 467 | 127 | 204 | 136 | 104 de 104 |
+| Noções de Direito do Trabalho | 40 | 40 | 475 | 129 | 208 | 138 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2236** | **634** | **997** | **605** | **522 de 522** |
+| **Total** | **172** | **172** | **2244** | **636** | **1001** | **607** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -175,7 +175,7 @@ Gerado em 10/12/2026 (lote 21) por `ferramentas/cobertura.py`, a partir de `edit
 | t118 | Duração e remuneração | Férias | 15 | 3 | 7 | 5 | 4 de 4 | Completo |
 | t119 | Duração e remuneração | Abono | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
 | t120 | Duração e remuneração | Salário x remuneração | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t121 | Duração e remuneração | Modalidades e pagamento do salário | 17 | 5 | 6 | 6 | 4 de 4 | Completo |
+| t121 | Duração e remuneração | Modalidades e pagamento do salário | 25 | 7 | 10 | 8 | 4 de 4 | Completo |
 | t122 | Duração e remuneração | 13º salário e equiparação | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t123 | Duração e remuneração | FGTS | 12 | 3 | 5 | 4 | 3 de 3 | Completo |
 | t124 | Duração e remuneração | Prescrição e decadência | 12 | 4 | 4 | 4 | 3 de 3 | Completo |
@@ -663,10 +663,10 @@ Gerado em 10/12/2026 (lote 21) por `ferramentas/cobertura.py`, a partir de `edit
 | t119 | Abono pecuniário (art. 143) | 9 | 2 | 5 | 2 | Com questão | DT3-028, DT4-024, DT4-025 |
 | t120 | Salário x remuneração (art. 457) e gorjetas | 9 | 2 | 5 | 2 | Com questão | DT2-047, DT4-027, DT4-028 |
 | t120 | Parcelas não salariais (diárias, ajuda de custo, prêmios, abonos) | 5 | 1 | 3 | 1 | Com questão | DT2-047, DT4-028, DT5-018 |
-| t121 | Salário in natura (utilidade) e limites | 4 | 1 | 1 | 2 | Com questão | DT3-030, DT8-025, DT10-022 |
-| t121 | Modalidades: por tempo, por produção, por tarefa; comissões | 4 | 1 | 1 | 2 | Com questão | DT7-017, DT8-026, DT10-023 |
-| t121 | Forma, prazo e meios de pagamento (arts. 459 a 465) | 4 | 2 | 1 | 1 | Com questão | DT3-029, DT6-029, DT9-014 |
-| t121 | Proteção do salário (descontos, intangibilidade) | 4 | 1 | 2 | 1 | Com questão | DT3-031, DT5-028, DT10-024 |
+| t121 | Salário in natura (utilidade) e limites | 7 | 2 | 2 | 3 | Com questão | DT3-030, DT8-025, DT10-022 |
+| t121 | Modalidades: por tempo, por produção, por tarefa; comissões | 6 | 1 | 2 | 3 | Com questão | DT7-017, DT8-026, DT10-023 |
+| t121 | Forma, prazo e meios de pagamento (arts. 459 a 465) | 7 | 3 | 3 | 1 | Com questão | DT3-029, DT6-029, DT9-014 |
+| t121 | Proteção do salário (descontos, intangibilidade) | 6 | 1 | 3 | 2 | Com questão | DT3-031, DT5-028, DT10-024 |
 | t122 | 13º salário (Leis 4.090 e 4.749) | 9 | 3 | 5 | 1 | Com questão | DT2-046, DT3-033, DT3-034 |
 | t122 | Equiparação salarial (art. 461) | 5 | 1 | 2 | 2 | Com questão | DT2-046, DT4-030, DT5-049 |
 | t123 | Depósitos e alíquota (8%) | 7 | 1 | 3 | 3 | Com questão | DT3-035, DT3-036, DT4-031 |
