@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2259 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2267 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 490 | 133 | 216 | 141 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2259** | **640** | **1009** | **610** | **522 de 522** |
+| Noções de Direito do Trabalho | 40 | 40 | 496 | 135 | 218 | 143 | 104 de 104 |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
+| **Total** | **172** | **172** | **2267** | **643** | **1012** | **612** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -180,9 +180,9 @@ Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edit
 | t123 | Duração e remuneração | FGTS | 12 | 3 | 5 | 4 | 3 de 3 | Completo |
 | t124 | Duração e remuneração | Prescrição e decadência | 12 | 4 | 4 | 4 | 3 de 3 | Completo |
 | t125 | Proteção e temas especiais | Insalubridade e periculosidade | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
-| t126 | Proteção e temas especiais | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | 11 | 3 | 4 | 4 | 3 de 3 | Completo |
+| t126 | Proteção e temas especiais | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | 15 | 4 | 6 | 5 | 3 de 3 | Completo |
 | t127 | Proteção e temas especiais | Gestante e licença-maternidade | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
-| t128 | Proteção e temas especiais | Convenções e acordos coletivos | 13 | 3 | 5 | 5 | 3 de 3 | Completo |
+| t128 | Proteção e temas especiais | Convenções e acordos coletivos | 15 | 4 | 5 | 6 | 3 de 3 | Completo |
 | t129 | Proteção e temas especiais | Greve | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
 | t130 | Proteção e temas especiais | Teletrabalho e Reforma Trabalhista | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
 | t131 | Proteção e temas especiais | Dano moral | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
@@ -196,7 +196,7 @@ Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t137 | Estrutura e competência | Justiça do Trabalho | 17 | 4 | 9 | 4 | 3 de 3 | Completo |
+| t137 | Estrutura e competência | Justiça do Trabalho | 19 | 5 | 10 | 4 | 3 de 3 | Completo |
 | t138 | Estrutura e competência | Varas, TRTs e TST | 13 | 5 | 6 | 2 | 3 de 3 | Completo |
 | t139 | Estrutura e competência | Serviços auxiliares | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
@@ -678,15 +678,15 @@ Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edit
 | t125 | Insalubridade (art. 189 e ss.) | 8 | 2 | 4 | 2 | Com questão | DT2-018, DT2-019, DT2-020 |
 | t125 | Periculosidade (art. 193) | 7 | 1 | 4 | 2 | Com questão | DT2-018, DT2-019, DT2-020 |
 | t125 | Normas gerais de segurança (CIPA, EPI, NR) | 5 | 1 | 2 | 2 | Com questão | DT4-034, DT6-034, DT7-020 |
-| t126 | Bancários e telefonistas (arts. 224 a 231) | 4 | 1 | 2 | 1 | Com questão | DT4-035, DT5-050, DT9-018 |
-| t126 | Professores (arts. 317 a 324) | 4 | 1 | 1 | 2 | Com questão | DT4-038, DT6-035, DT8-031 |
+| t126 | Bancários e telefonistas (arts. 224 a 231) | 6 | 2 | 3 | 1 | Com questão | DT4-035, DT5-050, DT9-018 |
+| t126 | Professores (arts. 317 a 324) | 6 | 1 | 2 | 3 | Com questão | DT4-038, DT6-035, DT8-031 |
 | t126 | Minas, motoristas e outras categorias | 6 | 1 | 3 | 2 | Com questão | DT4-036, DT4-037, DT5-050 |
 | t127 | Estabilidade da gestante (art. 10, II, b, do ADCT) | 5 | 1 | 3 | 1 | Com questão | DT4-039, DT4-040, DT5-032 |
 | t127 | Licença-maternidade (120 dias, Empresa Cidadã, adoção) | 6 | 2 | 2 | 2 | Com questão | DT5-032, DT6-036, DT7-021 |
 | t127 | Proteção ao trabalho da mulher (amamentação, consultas, atividade insalubre) | 6 | 1 | 3 | 2 | Com questão | DT3-038, DT3-039, DT4-040 |
-| t128 | Convenção x acordo coletivo (art. 611) | 12 | 2 | 5 | 5 | Com questão | DT2-012, DT2-013, DT2-014 |
-| t128 | Prevalência do negociado (arts. 611-A e 611-B) | 9 | 1 | 4 | 4 | Com questão | DT2-012, DT2-013, DT2-014 |
-| t128 | Vigência, ultratividade e prevalência do acordo (arts. 614 e 620) | 4 | 1 | 1 | 2 | Com questão | DT2-014, DT2-015, DT10-027 |
+| t128 | Convenção x acordo coletivo (art. 611) | 14 | 3 | 5 | 6 | Com questão | DT2-012, DT2-013, DT2-014 |
+| t128 | Prevalência do negociado (arts. 611-A e 611-B) | 10 | 1 | 4 | 5 | Com questão | DT2-012, DT2-013, DT2-014 |
+| t128 | Vigência, ultratividade e prevalência do acordo (arts. 614 e 620) | 6 | 2 | 1 | 3 | Com questão | DT2-014, DT2-015, DT10-027 |
 | t129 | Conceito e requisitos da greve (Lei 7.783) | 10 | 2 | 4 | 4 | Com questão | DT2-049, DT4-041, DT4-042 |
 | t129 | Serviços essenciais e abuso do direito de greve | 5 | 1 | 1 | 3 | Com questão | DT2-049, DT4-042, DT4-043 |
 | t129 | Efeitos sobre o contrato e lockout | 4 | 1 | 2 | 1 | Com questão | DT4-041, DT4-043, DT8-033 |
@@ -710,7 +710,7 @@ Gerado em 10/12/2026 (lote 24) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---:|---:|---:|---:|---|---|
 | t137 | Organização da Justiça do Trabalho (órgãos) | 5 | 2 | 2 | 1 | Com questão | DPT-001, DPT6-001, DPT11-001 |
 | t137 | Competência material (art. 114 da CF) | 9 | 1 | 7 | 1 | Com questão | DPT-002, DPT2-001, DPT2-002 |
-| t137 | Competência territorial (art. 651 da CLT) | 4 | 1 | 1 | 2 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
+| t137 | Competência territorial (art. 651 da CLT) | 6 | 2 | 2 | 2 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
 | t138 | Varas do Trabalho (jurisdição e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
 | t138 | TRTs (composição, competência) | 5 | 1 | 2 | 2 | Com questão | DPT-005, DPT5-005, DPT7-002 |
 | t138 | TST (composição, órgãos e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
