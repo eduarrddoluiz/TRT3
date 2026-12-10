@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2310 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2320 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 322 | 98 | 144 | 80 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 332 | 100 | 151 | 81 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2310** | **653** | **1037** | **620** | **522 de 522** |
+| **Total** | **172** | **172** | **2320** | **655** | **1044** | **621** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -90,13 +90,13 @@ Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edit
 | t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 22 | 7 | 8 | 7 | 5 de 5 | Completo |
 | t049 | Organização do Estado e Administração Pública | Servidores públicos | 22 | 5 | 12 | 5 | 4 de 4 | Completo |
 | t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
-| t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 17 | 6 | 7 | 4 | 4 de 4 | Completo |
+| t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 20 | 7 | 9 | 4 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t053 | Poderes e Justiça do Trabalho | Processo legislativo | 16 | 5 | 7 | 4 | 5 de 5 | Completo |
-| t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 13 | 5 | 4 | 4 | 4 de 4 | Completo |
+| t053 | Poderes e Justiça do Trabalho | Processo legislativo | 19 | 5 | 10 | 4 | 5 de 5 | Completo |
+| t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 16 | 5 | 6 | 5 | 4 de 4 | Completo |
 | t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 15 | 4 | 6 | 5 | 4 de 4 | Completo |
 | t056 | Poderes e Justiça do Trabalho | STF | 15 | 5 | 5 | 5 | 4 de 4 | Completo |
-| t057 | Poderes e Justiça do Trabalho | CNJ | 12 | 3 | 5 | 4 | 2 de 2 | Completo |
+| t057 | Poderes e Justiça do Trabalho | CNJ | 13 | 4 | 5 | 4 | 2 de 2 | Completo |
 | t058 | Poderes e Justiça do Trabalho | STJ | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
 | t059 | Poderes e Justiça do Trabalho | Tribunais e Juízes do Trabalho | 12 | 4 | 6 | 2 | 4 de 4 | Completo |
 | t060 | Poderes e Justiça do Trabalho | CSJT | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
@@ -409,21 +409,21 @@ Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edit
 | t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 5 | 1 | 2 | 2 | Com questão | CF8-014, CF9-004, CF12-022 |
 | t050 | Separação dos Poderes e funções típicas/atípicas | 7 | 2 | 4 | 1 | Com questão | CF3-038, CF4-001, CF5-018 |
 | t050 | Cláusulas pétreas e organização geral | 5 | 1 | 2 | 2 | Com questão | CF4-001, CF5-018, CF7-009 |
-| t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 4 | 1 | 2 | 1 | Com questão | CF4-003, CF6-019, CF10-013 |
+| t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 5 | 2 | 2 | 1 | Com questão | CF4-003, CF6-019, CF10-013 |
 | t051 | Atribuições do Congresso (arts. 48 e 49) | 5 | 1 | 3 | 1 | Com questão | CF3-040, CF5-019, CF9-016 |
-| t051 | Imunidades e vedações dos parlamentares | 4 | 2 | 1 | 1 | Com questão | CF7-010, CF8-016, CF10-014 |
-| t051 | Comissões parlamentares e CPIs | 4 | 2 | 1 | 1 | Com questão | CF3-039, CF6-020, CF9-006 |
+| t051 | Imunidades e vedações dos parlamentares | 5 | 2 | 2 | 1 | Com questão | CF7-010, CF8-016, CF10-014 |
+| t051 | Comissões parlamentares e CPIs | 5 | 2 | 2 | 1 | Com questão | CF3-039, CF6-020, CF9-006 |
 | t052 | Câmara dos Deputados (composição e competências privativas) | 6 | 2 | 3 | 1 | Com questão | CF3-027, CF3-041, CF5-020 |
 | t052 | Senado Federal (composição e competências privativas) | 8 | 2 | 4 | 2 | Com questão | CF3-026, CF3-027, CF3-028 |
-| t053 | Emendas constitucionais | 4 | 1 | 2 | 1 | Com questão | CF2-025, CF5-021, CF6-022 |
+| t053 | Emendas constitucionais | 5 | 1 | 3 | 1 | Com questão | CF2-025, CF5-021, CF6-022 |
 | t053 | Leis complementares e ordinárias (iniciativa, quórum) | 5 | 2 | 1 | 2 | Com questão | CF6-022, CF6-023, CF9-008 |
-| t053 | Sanção, veto e promulgação | 4 | 1 | 1 | 2 | Com questão | CF5-021, CF8-018, CF10-015 |
+| t053 | Sanção, veto e promulgação | 5 | 1 | 2 | 2 | Com questão | CF5-021, CF8-018, CF10-015 |
 | t053 | Medidas provisórias | 5 | 1 | 3 | 1 | Com questão | CF2-026, CF3-029, CF5-022 |
-| t053 | Leis delegadas, decretos legislativos e resoluções | 4 | 1 | 2 | 1 | Com questão | CF7-012, CF8-019, CF10-016 |
-| t054 | Eleição, posse e mandato | 4 | 1 | 1 | 2 | Com questão | CF3-031, CF5-024, CF6-024 |
-| t054 | Atribuições do Presidente (art. 84) | 4 | 1 | 1 | 2 | Com questão | CF5-023, CF8-020, CF10-017 |
-| t054 | Crimes de responsabilidade e responsabilidade do Presidente | 4 | 2 | 1 | 1 | Com questão | CF3-032, CF6-024, CF10-018 |
-| t054 | Ministros de Estado e Conselhos | 5 | 1 | 2 | 2 | Com questão | CF5-023, CF8-020, CF8-021 |
+| t053 | Leis delegadas, decretos legislativos e resoluções | 5 | 1 | 3 | 1 | Com questão | CF7-012, CF8-019, CF10-016 |
+| t054 | Eleição, posse e mandato | 5 | 1 | 2 | 2 | Com questão | CF3-031, CF5-024, CF6-024 |
+| t054 | Atribuições do Presidente (art. 84) | 5 | 1 | 2 | 2 | Com questão | CF5-023, CF8-020, CF10-017 |
+| t054 | Crimes de responsabilidade e responsabilidade do Presidente | 5 | 2 | 1 | 2 | Com questão | CF3-032, CF6-024, CF10-018 |
+| t054 | Ministros de Estado e Conselhos | 6 | 1 | 3 | 2 | Com questão | CF5-023, CF8-020, CF8-021 |
 | t055 | Garantias e vedações da magistratura | 4 | 1 | 2 | 1 | Com questão | CF2-012, CF2-013, CF9-009 |
 | t055 | Estatuto da Magistratura e ingresso na carreira (art. 93) | 5 | 1 | 2 | 2 | Com questão | CF2-012, CF5-025, CF6-026 |
 | t055 | Quinto constitucional e autonomia do Judiciário | 4 | 1 | 2 | 1 | Com questão | CF7-013, CF8-022, CF10-019 |
@@ -432,7 +432,7 @@ Gerado em 10/12/2026 (lote 30) por `ferramentas/cobertura.py`, a partir de `edit
 | t056 | Competência originária do STF | 4 | 1 | 1 | 2 | Com questão | CF3-033, CF8-024, CF10-021 |
 | t056 | Recurso extraordinário e repercussão geral | 5 | 1 | 1 | 3 | Com questão | CF6-028, CF6-029, CF8-023 |
 | t056 | Súmula vinculante | 4 | 1 | 2 | 1 | Com questão | CF3-034, CF5-027, CF10-022 |
-| t057 | Composição do CNJ | 4 | 1 | 2 | 1 | Com questão | CF2-011, CF4-007, CF7-014 |
+| t057 | Composição do CNJ | 5 | 2 | 2 | 1 | Com questão | CF2-011, CF4-007, CF7-014 |
 | t057 | Competências do CNJ | 6 | 1 | 2 | 3 | Com questão | CF4-008, CF5-028, CF6-030 |
 | t058 | Composição do STJ | 4 | 1 | 2 | 1 | Com questão | CF4-009, CF8-026, CF10-023 |
 | t058 | Competências do STJ (recurso especial) | 5 | 1 | 2 | 2 | Com questão | CF3-035, CF4-010, CF5-029 |
