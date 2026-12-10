@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2267 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 26) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2276 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 496 | 135 | 218 | 143 | 104 de 104 |
+| Noções de Direito do Trabalho | 40 | 40 | 505 | 138 | 221 | 146 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2267** | **643** | **1012** | **612** | **522 de 522** |
+| **Total** | **172** | **172** | **2276** | **646** | **1015** | **615** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -163,7 +163,7 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t106 | Contrato e extinção | Alterações e jus variandi | 14 | 5 | 6 | 3 | 3 de 3 | Completo |
 | t107 | Contrato e extinção | Suspensão e interrupção | 15 | 3 | 8 | 4 | 3 de 3 | Completo |
 | t108 | Contrato e extinção | Justas causas | 12 | 4 | 6 | 2 | 2 de 2 | Completo |
-| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 17 | 5 | 7 | 5 | 4 de 4 | Completo |
+| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 19 | 6 | 7 | 6 | 4 de 4 | Completo |
 | t110 | Contrato e extinção | Culpa recíproca | 7 | 2 | 2 | 3 | 1 de 1 | Completo |
 | t111 | Contrato e extinção | Aviso-prévio | 12 | 3 | 4 | 5 | 3 de 3 | Completo |
 | t112 | Contrato e extinção | Estabilidades e garantias provisórias | 15 | 3 | 6 | 6 | 4 de 4 | Completo |
@@ -177,19 +177,19 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t120 | Duração e remuneração | Salário x remuneração | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t121 | Duração e remuneração | Modalidades e pagamento do salário | 25 | 7 | 10 | 8 | 4 de 4 | Completo |
 | t122 | Duração e remuneração | 13º salário e equiparação | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
-| t123 | Duração e remuneração | FGTS | 12 | 3 | 5 | 4 | 3 de 3 | Completo |
+| t123 | Duração e remuneração | FGTS | 14 | 3 | 6 | 5 | 3 de 3 | Completo |
 | t124 | Duração e remuneração | Prescrição e decadência | 12 | 4 | 4 | 4 | 3 de 3 | Completo |
 | t125 | Proteção e temas especiais | Insalubridade e periculosidade | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
 | t126 | Proteção e temas especiais | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | 15 | 4 | 6 | 5 | 3 de 3 | Completo |
 | t127 | Proteção e temas especiais | Gestante e licença-maternidade | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
 | t128 | Proteção e temas especiais | Convenções e acordos coletivos | 15 | 4 | 5 | 6 | 3 de 3 | Completo |
-| t129 | Proteção e temas especiais | Greve | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
+| t129 | Proteção e temas especiais | Greve | 13 | 3 | 5 | 5 | 3 de 3 | Completo |
 | t130 | Proteção e temas especiais | Teletrabalho e Reforma Trabalhista | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
 | t131 | Proteção e temas especiais | Dano moral | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
 | t132 | Proteção e temas especiais | Súmulas e OJs do TST | 11 | 2 | 6 | 3 | 2 de 2 | Completo |
 | t133 | Proteção e temas especiais | Súmulas vinculantes | 9 | 2 | 5 | 2 | 1 de 1 | Completo |
 | t134 | Proteção e temas especiais | Atos normativos do TST | 9 | 2 | 2 | 5 | 1 de 1 | Completo |
-| t135 | Proteção e temas especiais | Acidentes do trabalho | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
+| t135 | Proteção e temas especiais | Acidentes do trabalho | 12 | 4 | 6 | 2 | 2 de 2 | Completo |
 | t136 | Proteção e temas especiais | Responsabilidade civil trabalhista | 11 | 3 | 5 | 3 | 2 de 2 | Completo |
 
 ### Noções de Direito Processual do Trabalho
@@ -632,7 +632,7 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t108 | Justas causas do empregado (art. 482) | 12 | 4 | 6 | 2 | Com questão | DT2-030, DT2-031, DT3-014 |
 | t108 | Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem) | 5 | 1 | 2 | 2 | Com questão | DT7-012, DT8-013, DT10-009 |
 | t109 | Despedida (rescisão) indireta (art. 483) | 6 | 2 | 3 | 1 | Com questão | DT2-033, DT4-013, DT5-012 |
-| t109 | Dispensa arbitrária ou sem justa causa; multa do FGTS | 4 | 1 | 1 | 2 | Com questão | DT4-015, DT8-014, DT10-010 |
+| t109 | Dispensa arbitrária ou sem justa causa; multa do FGTS | 6 | 2 | 1 | 3 | Com questão | DT4-015, DT8-014, DT10-010 |
 | t109 | Despedida coletiva (art. 477-A) | 5 | 1 | 2 | 2 | Com questão | DT4-014, DT8-015, DT10-011 |
 | t109 | Extinção por acordo (art. 484-A) e pedido de demissão | 5 | 1 | 2 | 2 | Com questão | DT4-014, DT8-015, DT8-016 |
 | t110 | Culpa recíproca e indenização (art. 484; Súmula 14) | 7 | 2 | 2 | 3 | Com questão | DT2-032, DT4-016, DT4-017 |
@@ -669,9 +669,9 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t121 | Proteção do salário (descontos, intangibilidade) | 6 | 1 | 3 | 2 | Com questão | DT3-031, DT5-028, DT10-024 |
 | t122 | 13º salário (Leis 4.090 e 4.749) | 9 | 3 | 5 | 1 | Com questão | DT2-046, DT3-033, DT3-034 |
 | t122 | Equiparação salarial (art. 461) | 5 | 1 | 2 | 2 | Com questão | DT2-046, DT4-030, DT5-049 |
-| t123 | Depósitos e alíquota (8%) | 7 | 1 | 3 | 3 | Com questão | DT3-035, DT3-036, DT4-031 |
-| t123 | Hipóteses de saque | 4 | 1 | 2 | 1 | Com questão | DT3-037, DT5-014, DT9-016 |
-| t123 | Multa rescisória e prescrição do FGTS | 4 | 1 | 1 | 2 | Com questão | DT3-036, DT8-028, DT10-025 |
+| t123 | Depósitos e alíquota (8%) | 8 | 1 | 3 | 4 | Com questão | DT3-035, DT3-036, DT4-031 |
+| t123 | Hipóteses de saque | 5 | 1 | 3 | 1 | Com questão | DT3-037, DT5-014, DT9-016 |
+| t123 | Multa rescisória e prescrição do FGTS | 5 | 1 | 1 | 3 | Com questão | DT3-036, DT8-028, DT10-025 |
 | t124 | Prescrição bienal e quinquenal (art. 7º, XXIX; art. 11 da CLT) | 8 | 3 | 3 | 2 | Com questão | DT2-042, DT4-032, DT5-029 |
 | t124 | Prescrição total x parcial; menores; interrupção | 4 | 1 | 1 | 2 | Com questão | DT2-043, DT4-033, DT6-033 |
 | t124 | Decadência | 4 | 1 | 2 | 1 | Com questão | DT4-033, DT8-029, DT10-026 |
@@ -687,9 +687,9 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t128 | Convenção x acordo coletivo (art. 611) | 14 | 3 | 5 | 6 | Com questão | DT2-012, DT2-013, DT2-014 |
 | t128 | Prevalência do negociado (arts. 611-A e 611-B) | 10 | 1 | 4 | 5 | Com questão | DT2-012, DT2-013, DT2-014 |
 | t128 | Vigência, ultratividade e prevalência do acordo (arts. 614 e 620) | 6 | 2 | 1 | 3 | Com questão | DT2-014, DT2-015, DT10-027 |
-| t129 | Conceito e requisitos da greve (Lei 7.783) | 10 | 2 | 4 | 4 | Com questão | DT2-049, DT4-041, DT4-042 |
-| t129 | Serviços essenciais e abuso do direito de greve | 5 | 1 | 1 | 3 | Com questão | DT2-049, DT4-042, DT4-043 |
-| t129 | Efeitos sobre o contrato e lockout | 4 | 1 | 2 | 1 | Com questão | DT4-041, DT4-043, DT8-033 |
+| t129 | Conceito e requisitos da greve (Lei 7.783) | 13 | 3 | 5 | 5 | Com questão | DT2-049, DT4-041, DT4-042 |
+| t129 | Serviços essenciais e abuso do direito de greve | 6 | 1 | 1 | 4 | Com questão | DT2-049, DT4-042, DT4-043 |
+| t129 | Efeitos sobre o contrato e lockout | 6 | 2 | 3 | 1 | Com questão | DT4-041, DT4-043, DT8-033 |
 | t130 | Teletrabalho: conceito e forma (arts. 75-A a 75-F) | 5 | 1 | 3 | 1 | Com questão | DT2-001, DT2-002, DT2-003 |
 | t130 | Outras mudanças da Reforma Trabalhista (Lei 13.467/2017) | 5 | 1 | 2 | 2 | Com questão | DT2-003, DT3-040, DT5-052 |
 | t131 | Dano extrapatrimonial: bens tutelados e titulares (arts. 223-A a 223-E) | 12 | 3 | 6 | 3 | Com questão | DT3-041, DT4-044, DT4-045 |
@@ -699,8 +699,8 @@ Gerado em 10/12/2026 (lote 25) por `ferramentas/cobertura.py`, a partir de `edit
 | t132 | Orientações Jurisprudenciais do TST | 4 | 1 | 1 | 2 | Com questão | DT7-023, DT8-035, DT10-029 |
 | t133 | Súmulas vinculantes do STF em Direito do Trabalho | 8 | 2 | 4 | 2 | Com questão | DT4-049, DT4-050, DT4-051 |
 | t134 | Instruções normativas e atos do TST (Direito do Trabalho) | 9 | 2 | 2 | 5 | Com questão | DT4-055, DT4-056, DT4-065 |
-| t135 | Conceito de acidente do trabalho e equiparações (Lei 8.213, arts. 19 a 21) | 8 | 1 | 5 | 2 | Com questão | DT4-057, DT4-058, DT4-059 |
-| t135 | CAT, benefícios e garantia no emprego | 4 | 1 | 1 | 2 | Com questão | DT6-045, DT8-037, DT10-030 |
+| t135 | Conceito de acidente do trabalho e equiparações (Lei 8.213, arts. 19 a 21) | 10 | 2 | 6 | 2 | Com questão | DT4-057, DT4-058, DT4-059 |
+| t135 | CAT, benefícios e garantia no emprego | 5 | 1 | 2 | 2 | Com questão | DT6-045, DT8-037, DT10-030 |
 | t136 | Responsabilidade subjetiva e objetiva do empregador | 6 | 1 | 3 | 2 | Com questão | DT4-061, DT4-062, DT4-064 |
 | t136 | Dano material, lucros cessantes e pensionamento | 4 | 1 | 2 | 1 | Com questão | DT6-046, DT8-038, DT10-031 |
 
