@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2188 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2194 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -11,11 +11,11 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 299 | 95 | 127 | 77 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 291 | 88 | 115 | 88 | 86 de 86 |
-| Legislação | 13 | 13 | 221 | 66 | 105 | 50 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 293 | 88 | 116 | 89 | 86 de 86 |
+| Legislação | 13 | 13 | 225 | 67 | 107 | 51 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 402 | 102 | 182 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2188** | **628** | **969** | **591** | **522 de 522** |
+| **Total** | **172** | **172** | **2194** | **629** | **972** | **593** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -121,7 +121,7 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 7 | 3 | 2 | 2 | 1 de 1 | Completo |
 | t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 16 | 6 | 5 | 5 | 6 de 6 | Completo |
 | t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 8 | 3 | 2 | 3 | 3 de 3 | Completo |
-| t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 17 | 6 | 6 | 5 | 5 de 5 | Completo |
+| t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 19 | 6 | 7 | 6 | 5 de 5 | Completo |
 | t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 11 | 4 | 3 | 4 | 3 de 3 | Completo |
 | t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 9 | 3 | 3 | 3 | 4 de 4 | Completo |
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 30 | 7 | 14 | 9 | 7 de 7 | Completo |
@@ -140,11 +140,11 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 13 | 4 | 6 | 3 | 3 de 3 | Completo |
 | t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 16 | 4 | 8 | 4 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 11 | 3 | 6 | 2 | 1 de 1 | Completo |
-| t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 17 | 4 | 10 | 3 | 4 de 4 | Completo |
+| t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
 | t092 | Regime jurídico | Lei 9.784/1999 | 20 | 7 | 7 | 6 | 7 de 7 | Completo |
 | t093 | Regime jurídico | Lei 8.429/1992 | 17 | 5 | 7 | 5 | 5 de 5 | Completo |
 | t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 20 | 7 | 8 | 5 | 7 de 7 | Completo |
-| t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 14 | 6 | 5 | 3 | 5 de 5 | Completo |
+| t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 16 | 7 | 6 | 3 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 15 | 3 | 8 | 4 | 4 de 4 | Completo |
 
 ### Noções de Direito do Trabalho
@@ -500,9 +500,9 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 4 | 1 | 1 | 2 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
 | t076 | Gratificações e adicionais | 4 | 2 | 1 | 1 | Com questão | ADM7-020, ADM8-016, ADM9-015 |
 | t077 | Férias | 4 | 2 | 1 | 1 | Com questão | ADM7-021, ADM8-017, ADM10-012 |
-| t077 | Licenças | 5 | 1 | 2 | 2 | Com questão | ADM7-022, ADM8-018, ADM10-013 |
-| t077 | Afastamentos e concessões | 5 | 1 | 1 | 3 | Com questão | ADM7-023, ADM8-017, ADM8-019 |
-| t077 | Tempo de serviço | 3 | 1 | 1 | 1 | Com questão | ADM7-022, ADM9-016, ADM10-014 |
+| t077 | Licenças | 6 | 1 | 2 | 3 | Com questão | ADM7-022, ADM8-018, ADM10-013 |
+| t077 | Afastamentos e concessões | 6 | 1 | 2 | 3 | Com questão | ADM7-023, ADM8-017, ADM8-019 |
+| t077 | Tempo de serviço | 5 | 1 | 2 | 2 | Com questão | ADM7-022, ADM9-016, ADM10-014 |
 | t077 | Direito de petição | 4 | 1 | 2 | 1 | Com questão | ADM9-017, ADM9-018, ADM10-015 |
 | t078 | Deveres | 4 | 1 | 1 | 2 | Com questão | ADM7-024, ADM8-020, ADM10-016 |
 | t078 | Proibições | 5 | 2 | 2 | 1 | Com questão | ADM7-025, ADM7-026, ADM8-021 |
@@ -562,10 +562,10 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | t089 | Sindicância e afastamento preventivo | 4 | 1 | 2 | 1 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
 | t089 | PAD: comissão, fases e julgamento | 4 | 1 | 2 | 1 | Com questão | LEG3-017, LEG3-018, LEG12-009 |
 | t090 | Benefícios do plano de seguridade do servidor | 9 | 3 | 4 | 2 | Com questão | LEG3-020, LEG3-021, LEG4-003 |
-| t091 | Sindicância e afastamento preventivo | 6 | 1 | 4 | 1 | Com questão | LEG2-012, LEG5-020, LEG5-022 |
-| t091 | Comissão de inquérito e fases do PAD | 10 | 2 | 6 | 2 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
-| t091 | Defesa, relatório e julgamento | 9 | 2 | 5 | 2 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
-| t091 | Revisão do processo | 3 | 1 | 1 | 1 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
+| t091 | Sindicância e afastamento preventivo | 7 | 1 | 5 | 1 | Com questão | LEG2-012, LEG5-020, LEG5-022 |
+| t091 | Comissão de inquérito e fases do PAD | 12 | 2 | 7 | 3 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
+| t091 | Defesa, relatório e julgamento | 10 | 2 | 6 | 2 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
+| t091 | Revisão do processo | 5 | 1 | 2 | 2 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
 | t092 | Princípios e critérios do processo (art. 2º) | 5 | 2 | 2 | 1 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
 | t092 | Direitos e deveres do administrado | 4 | 1 | 1 | 2 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
 | t092 | Início, legitimados, competência, impedimento e suspeição | 4 | 1 | 1 | 2 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
@@ -586,10 +586,10 @@ Gerado em 10/12/2026 (lote 15) por `ferramentas/cobertura.py`, a partir de `edit
 | t094 | Crianças e adolescentes; poder público | 4 | 1 | 1 | 2 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
 | t094 | ANPD, sanções e incidentes de segurança | 4 | 2 | 1 | 1 | Com questão | LEG4-006, LEG8-015, LEG10-013 |
 | t095 | Conceito de pessoa com deficiência e avaliação | 4 | 1 | 1 | 2 | Com questão | LEG2-019, LEG4-007, LEG7-011 |
-| t095 | Igualdade, não discriminação e capacidade civil | 9 | 3 | 3 | 3 | Com questão | LEG2-020, LEG4-009, LEG5-029 |
+| t095 | Igualdade, não discriminação e capacidade civil | 11 | 4 | 4 | 3 | Com questão | LEG2-020, LEG4-009, LEG5-029 |
 | t095 | Acessibilidade, barreiras e tecnologia assistiva | 7 | 2 | 3 | 2 | Com questão | LEG2-020, LEG4-007, LEG4-008 |
 | t095 | Direito ao trabalho e outros direitos fundamentais | 5 | 2 | 1 | 2 | Com questão | LEG5-029, LEG5-030, LEG6-025 |
-| t095 | Crimes e infrações | 3 | 1 | 1 | 1 | Com questão | LEG12-022, LEG14-001, LEG14-002 |
+| t095 | Crimes e infrações | 5 | 2 | 2 | 1 | Com questão | LEG12-022, LEG14-001, LEG14-002 |
 | t096 | Regimento Interno: composição e órgãos do TRT3 | 4 | 1 | 1 | 2 | Com questão | LEG4-013, LEG8-017, LEG10-014 |
 | t096 | Regimento Interno: competências e funcionamento | 5 | 1 | 2 | 2 | Com questão | LEG4-011, LEG4-013, LEG8-017 |
 | t096 | Código de Ética: princípios e deveres | 11 | 2 | 7 | 2 | Com questão | LEG4-010, LEG4-011, LEG4-012 |
