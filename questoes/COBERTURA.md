@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2198 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 17) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2208 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -11,11 +11,11 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 293 | 88 | 116 | 89 | 86 de 86 |
-| Legislação | 13 | 13 | 225 | 67 | 107 | 51 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 299 | 89 | 119 | 91 | 86 de 86 |
+| Legislação | 13 | 13 | 229 | 67 | 110 | 52 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2198** | **630** | **974** | **594** | **522 de 522** |
+| **Total** | **172** | **172** | **2208** | **631** | **980** | **597** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -119,11 +119,11 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 9 | 2 | 5 | 2 | 3 de 3 | Completo |
 | t073 | Poderes, atos e agentes | Discricionariedade e vinculação | 11 | 3 | 5 | 3 | 3 de 3 | Completo |
 | t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 7 | 3 | 2 | 2 | 1 de 1 | Completo |
-| t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 16 | 6 | 5 | 5 | 6 de 6 | Completo |
+| t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 18 | 6 | 6 | 6 | 6 de 6 | Completo |
 | t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 8 | 3 | 2 | 3 | 3 de 3 | Completo |
-| t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 19 | 6 | 7 | 6 | 5 de 5 | Completo |
-| t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 11 | 4 | 3 | 4 | 3 de 3 | Completo |
-| t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 9 | 3 | 3 | 3 | 4 de 4 | Completo |
+| t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 21 | 6 | 9 | 6 | 5 de 5 | Completo |
+| t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 12 | 5 | 3 | 4 | 3 de 3 | Completo |
+| t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 10 | 3 | 3 | 4 | 4 de 4 | Completo |
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 30 | 7 | 14 | 9 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 13 | 4 | 4 | 5 | 4 de 4 | Completo |
 | t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 21 | 6 | 8 | 7 | 7 de 7 | Completo |
@@ -134,11 +134,11 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t084 | Regime jurídico | Lei 8.112/1990, Bloco 1: disposições preliminares | 12 | 7 | 3 | 2 | 1 de 1 | Completo |
-| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 28 | 7 | 16 | 5 | 6 de 6 | Completo |
+| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 29 | 7 | 17 | 5 | 6 de 6 | Completo |
 | t086 | Regime jurídico | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 15 | 3 | 9 | 3 | 3 de 3 | Completo |
-| t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 23 | 6 | 12 | 5 | 5 de 5 | Completo |
-| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 13 | 4 | 6 | 3 | 3 de 3 | Completo |
-| t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 16 | 4 | 8 | 4 | 4 de 4 | Completo |
+| t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 24 | 6 | 12 | 6 | 5 de 5 | Completo |
+| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 14 | 4 | 7 | 3 | 3 de 3 | Completo |
+| t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 17 | 4 | 9 | 4 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 11 | 3 | 6 | 2 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
 | t092 | Regime jurídico | Lei 9.784/1999 | 20 | 7 | 7 | 6 | 7 de 7 | Completo |
@@ -494,23 +494,23 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t075 | Estágio probatório e estabilidade | 4 | 1 | 1 | 2 | Com questão | ADM7-016, ADM8-014, ADM10-008 |
 | t075 | Readaptação, reversão, aproveitamento, reintegração e recondução | 4 | 2 | 1 | 1 | Com questão | ADM7-016, ADM7-017, ADM10-009 |
 | t075 | Vacância | 5 | 1 | 2 | 2 | Com questão | ADM7-016, ADM7-017, ADM8-014 |
-| t075 | Remoção e redistribuição | 4 | 1 | 2 | 1 | Com questão | ADM9-011, ADM9-012, ADM10-010 |
-| t075 | Substituição | 4 | 1 | 2 | 1 | Com questão | ADM9-013, ADM9-014, ADM10-011 |
+| t075 | Remoção e redistribuição | 5 | 1 | 3 | 1 | Com questão | ADM9-011, ADM9-012, ADM10-010 |
+| t075 | Substituição | 5 | 1 | 2 | 2 | Com questão | ADM9-013, ADM9-014, ADM10-011 |
 | t076 | Vencimento e remuneração | 5 | 2 | 2 | 1 | Com questão | ADM7-018, ADM7-019, ADM7-020 |
 | t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 4 | 1 | 1 | 2 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
 | t076 | Gratificações e adicionais | 4 | 2 | 1 | 1 | Com questão | ADM7-020, ADM8-016, ADM9-015 |
-| t077 | Férias | 4 | 2 | 1 | 1 | Com questão | ADM7-021, ADM8-017, ADM10-012 |
+| t077 | Férias | 5 | 2 | 2 | 1 | Com questão | ADM7-021, ADM8-017, ADM10-012 |
 | t077 | Licenças | 6 | 1 | 2 | 3 | Com questão | ADM7-022, ADM8-018, ADM10-013 |
 | t077 | Afastamentos e concessões | 6 | 1 | 2 | 3 | Com questão | ADM7-023, ADM8-017, ADM8-019 |
-| t077 | Tempo de serviço | 5 | 1 | 2 | 2 | Com questão | ADM7-022, ADM9-016, ADM10-014 |
-| t077 | Direito de petição | 4 | 1 | 2 | 1 | Com questão | ADM9-017, ADM9-018, ADM10-015 |
-| t078 | Deveres | 4 | 1 | 1 | 2 | Com questão | ADM7-024, ADM8-020, ADM10-016 |
+| t077 | Tempo de serviço | 6 | 1 | 3 | 2 | Com questão | ADM7-022, ADM9-016, ADM10-014 |
+| t077 | Direito de petição | 5 | 1 | 3 | 1 | Com questão | ADM9-017, ADM9-018, ADM10-015 |
+| t078 | Deveres | 5 | 2 | 1 | 2 | Com questão | ADM7-024, ADM8-020, ADM10-016 |
 | t078 | Proibições | 5 | 2 | 2 | 1 | Com questão | ADM7-025, ADM7-026, ADM8-021 |
 | t078 | Acumulação | 4 | 1 | 1 | 2 | Com questão | ADM7-026, ADM8-021, ADM10-018 |
 | t079 | Responsabilidades civil, penal e administrativa | 4 | 1 | 1 | 2 | Com questão | ADM7-027, ADM8-022, ADM8-023 |
 | t079 | Penalidades e prescrição | 6 | 2 | 3 | 1 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
-| t079 | Sindicância e afastamento preventivo | 4 | 1 | 2 | 1 | Com questão | ADM7-029, ADM8-023, ADM10-019 |
-| t079 | PAD: comissão, fases e julgamento | 6 | 2 | 3 | 1 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
+| t079 | Sindicância e afastamento preventivo | 5 | 1 | 2 | 2 | Com questão | ADM7-029, ADM8-023, ADM10-019 |
+| t079 | PAD: comissão, fases e julgamento | 7 | 2 | 3 | 2 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
 | t080 | Princípios, objetivos e agentes da contratação | 4 | 1 | 2 | 1 | Com questão | ADM7-030, ADM8-024, ADM10-020 |
 | t080 | Fases do processo licitatório | 6 | 1 | 4 | 1 | Com questão | ADM2-002, ADM2-003, ADM2-010 |
 | t080 | Modalidades (pregão, concorrência, concurso, leilão, diálogo competitivo) | 8 | 3 | 4 | 1 | Com questão | ADM2-001, ADM2-003, ADM5-017 |
@@ -545,7 +545,7 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t085 | Readaptação, reversão, aproveitamento, reintegração e recondução | 8 | 1 | 5 | 2 | Com questão | LEG-007, LEG2-015, LEG3-005 |
 | t085 | Vacância | 6 | 1 | 3 | 2 | Com questão | LEG-004, LEG-007, LEG3-005 |
 | t085 | Remoção e redistribuição | 6 | 2 | 3 | 1 | Com questão | LEG3-006, LEG5-005, LEG5-006 |
-| t085 | Substituição | 4 | 1 | 2 | 1 | Com questão | LEG7-003, LEG8-002, LEG10-002 |
+| t085 | Substituição | 5 | 1 | 3 | 1 | Com questão | LEG7-003, LEG8-002, LEG10-002 |
 | t086 | Vencimento e remuneração | 9 | 2 | 4 | 3 | Com questão | LEG-008, LEG-009, LEG-011 |
 | t086 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 6 | 2 | 3 | 1 | Com questão | LEG-009, LEG-010, LEG3-010 |
 | t086 | Gratificações e adicionais | 8 | 2 | 5 | 1 | Com questão | LEG-009, LEG-011, LEG3-007 |
@@ -553,14 +553,14 @@ Gerado em 10/12/2026 (lote 16) por `ferramentas/cobertura.py`, a partir de `edit
 | t087 | Licenças | 7 | 1 | 3 | 3 | Com questão | LEG2-004, LEG3-011, LEG3-012 |
 | t087 | Afastamentos e concessões | 5 | 1 | 3 | 1 | Com questão | LEG2-001, LEG2-003, LEG5-010 |
 | t087 | Tempo de serviço | 6 | 2 | 3 | 1 | Com questão | LEG3-013, LEG7-005, LEG8-005 |
-| t087 | Direito de petição | 4 | 1 | 2 | 1 | Com questão | LEG2-005, LEG8-006, LEG10-003 |
+| t087 | Direito de petição | 5 | 1 | 2 | 2 | Com questão | LEG2-005, LEG8-006, LEG10-003 |
 | t088 | Deveres | 4 | 2 | 1 | 1 | Com questão | LEG2-006, LEG3-015, LEG5-012 |
 | t088 | Proibições | 9 | 2 | 5 | 2 | Com questão | LEG2-007, LEG3-014, LEG5-011 |
-| t088 | Acumulação | 4 | 1 | 2 | 1 | Com questão | LEG2-007, LEG5-014, LEG6-010 |
+| t088 | Acumulação | 5 | 1 | 3 | 1 | Com questão | LEG2-007, LEG5-014, LEG6-010 |
 | t089 | Responsabilidades civil, penal e administrativa | 13 | 3 | 6 | 4 | Com questão | LEG2-008, LEG2-009, LEG3-016 |
-| t089 | Penalidades e prescrição | 7 | 1 | 4 | 2 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
-| t089 | Sindicância e afastamento preventivo | 4 | 1 | 2 | 1 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
-| t089 | PAD: comissão, fases e julgamento | 4 | 1 | 2 | 1 | Com questão | LEG3-017, LEG3-018, LEG12-009 |
+| t089 | Penalidades e prescrição | 8 | 1 | 5 | 2 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
+| t089 | Sindicância e afastamento preventivo | 5 | 1 | 3 | 1 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
+| t089 | PAD: comissão, fases e julgamento | 5 | 1 | 3 | 1 | Com questão | LEG3-017, LEG3-018, LEG12-009 |
 | t090 | Benefícios do plano de seguridade do servidor | 9 | 3 | 4 | 2 | Com questão | LEG3-020, LEG3-021, LEG4-003 |
 | t091 | Sindicância e afastamento preventivo | 7 | 1 | 5 | 1 | Com questão | LEG2-012, LEG5-020, LEG5-022 |
 | t091 | Comissão de inquérito e fases do PAD | 12 | 2 | 7 | 3 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
