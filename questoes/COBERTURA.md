@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 18) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2216 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2221 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -12,10 +12,10 @@ Gerado em 10/12/2026 (lote 18) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 301 | 90 | 120 | 91 | 86 de 86 |
-| Legislação | 13 | 13 | 235 | 67 | 114 | 54 | 55 de 55 |
+| Legislação | 13 | 13 | 240 | 67 | 117 | 56 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2216** | **632** | **985** | **599** | **522 de 522** |
+| **Total** | **172** | **172** | **2221** | **632** | **988** | **601** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -143,7 +143,7 @@ Gerado em 10/12/2026 (lote 18) por `ferramentas/cobertura.py`, a partir de `edit
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
 | t092 | Regime jurídico | Lei 9.784/1999 | 26 | 7 | 11 | 8 | 7 de 7 | Completo |
 | t093 | Regime jurídico | Lei 8.429/1992 | 17 | 5 | 7 | 5 | 5 de 5 | Completo |
-| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 20 | 7 | 8 | 5 | 7 de 7 | Completo |
+| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 25 | 7 | 11 | 7 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 16 | 7 | 6 | 3 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 15 | 3 | 8 | 4 | 4 de 4 | Completo |
 
@@ -578,13 +578,13 @@ Gerado em 10/12/2026 (lote 18) por `ferramentas/cobertura.py`, a partir de `edit
 | t093 | Atos contra os princípios (art. 11) | 4 | 1 | 2 | 1 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
 | t093 | Sanções (art. 12) e dolo | 13 | 3 | 6 | 4 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
 | t093 | Processo, prescrição, acordo e sujeitos | 4 | 1 | 2 | 1 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
-| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 19 | 7 | 7 | 5 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
+| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 22 | 7 | 9 | 6 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
 | t094 | Princípios (art. 6º) | 5 | 1 | 3 | 1 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
-| t094 | Bases legais do tratamento (arts. 7º e 11) | 4 | 1 | 2 | 1 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
+| t094 | Bases legais do tratamento (arts. 7º e 11) | 8 | 1 | 4 | 3 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
 | t094 | Direitos do titular (art. 18) | 6 | 1 | 4 | 1 | Com questão | LEG2-018, LEG4-005, LEG5-027 |
-| t094 | Agentes de tratamento e encarregado | 9 | 5 | 2 | 2 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
-| t094 | Crianças e adolescentes; poder público | 4 | 1 | 1 | 2 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
-| t094 | ANPD, sanções e incidentes de segurança | 4 | 2 | 1 | 1 | Com questão | LEG4-006, LEG8-015, LEG10-013 |
+| t094 | Agentes de tratamento e encarregado | 11 | 5 | 3 | 3 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
+| t094 | Crianças e adolescentes; poder público | 6 | 1 | 2 | 3 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
+| t094 | ANPD, sanções e incidentes de segurança | 5 | 2 | 2 | 1 | Com questão | LEG4-006, LEG8-015, LEG10-013 |
 | t095 | Conceito de pessoa com deficiência e avaliação | 4 | 1 | 1 | 2 | Com questão | LEG2-019, LEG4-007, LEG7-011 |
 | t095 | Igualdade, não discriminação e capacidade civil | 11 | 4 | 4 | 3 | Com questão | LEG2-020, LEG4-009, LEG5-029 |
 | t095 | Acessibilidade, barreiras e tecnologia assistiva | 7 | 2 | 3 | 2 | Com questão | LEG2-020, LEG4-007, LEG4-008 |
