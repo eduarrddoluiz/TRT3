@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 20) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2227 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 21) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2236 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 20) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
+| Noções de Direito do Trabalho | 40 | 40 | 467 | 127 | 204 | 136 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2227** | **632** | **992** | **603** | **522 de 522** |
+| **Total** | **172** | **172** | **2236** | **634** | **997** | **605** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -159,13 +159,13 @@ Gerado em 10/12/2026 (lote 20) por `ferramentas/cobertura.py`, a partir de `edit
 | t102 | Fundamentos e sujeitos | Poderes do empregador | 13 | 5 | 4 | 4 | 3 de 3 | Completo |
 | t103 | Fundamentos e sujeitos | Grupo econômico e sucessão | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t104 | Fundamentos e sujeitos | Responsabilidade solidária e subsidiária | 12 | 2 | 7 | 3 | 2 de 2 | Completo |
-| t105 | Contrato e extinção | Contrato individual de trabalho | 14 | 4 | 7 | 3 | 3 de 3 | Completo |
-| t106 | Contrato e extinção | Alterações e jus variandi | 11 | 4 | 5 | 2 | 3 de 3 | Completo |
-| t107 | Contrato e extinção | Suspensão e interrupção | 14 | 3 | 7 | 4 | 3 de 3 | Completo |
-| t108 | Contrato e extinção | Justas causas | 11 | 4 | 5 | 2 | 2 de 2 | Completo |
-| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 16 | 5 | 6 | 5 | 4 de 4 | Completo |
+| t105 | Contrato e extinção | Contrato individual de trabalho | 15 | 4 | 8 | 3 | 3 de 3 | Completo |
+| t106 | Contrato e extinção | Alterações e jus variandi | 14 | 5 | 6 | 3 | 3 de 3 | Completo |
+| t107 | Contrato e extinção | Suspensão e interrupção | 15 | 3 | 8 | 4 | 3 de 3 | Completo |
+| t108 | Contrato e extinção | Justas causas | 12 | 4 | 6 | 2 | 2 de 2 | Completo |
+| t109 | Contrato e extinção | Despedida indireta, arbitrária e coletiva | 17 | 5 | 7 | 5 | 4 de 4 | Completo |
 | t110 | Contrato e extinção | Culpa recíproca | 7 | 2 | 2 | 3 | 1 de 1 | Completo |
-| t111 | Contrato e extinção | Aviso-prévio | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
+| t111 | Contrato e extinção | Aviso-prévio | 12 | 3 | 4 | 5 | 3 de 3 | Completo |
 | t112 | Contrato e extinção | Estabilidades e garantias provisórias | 15 | 3 | 6 | 6 | 4 de 4 | Completo |
 | t113 | Duração e remuneração | Jornada e horas in itinere | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
 | t114 | Duração e remuneração | Intervalos | 8 | 2 | 3 | 3 | 2 de 2 | Completo |
@@ -620,24 +620,24 @@ Gerado em 10/12/2026 (lote 20) por `ferramentas/cobertura.py`, a partir de `edit
 | t103 | Sucessão de empregadores (arts. 10, 448 e 448-A) | 6 | 1 | 3 | 2 | Com questão | DT2-037, DT3-007, DT6-008 |
 | t104 | Responsabilidade solidária | 4 | 1 | 1 | 2 | Com questão | DT7-008, DT8-009, DT10-006 |
 | t104 | Responsabilidade subsidiária (terceirização, Súmula 331) | 8 | 2 | 5 | 1 | Com questão | DT2-048, DT3-008, DT5-005 |
-| t105 | Conceito e características do contrato de trabalho | 4 | 2 | 1 | 1 | Com questão | DT7-009, DT9-006, DT10-007 |
+| t105 | Conceito e características do contrato de trabalho | 5 | 2 | 2 | 1 | Com questão | DT7-009, DT9-006, DT10-007 |
 | t105 | Classificação: prazo determinado e indeterminado; experiência | 7 | 1 | 3 | 3 | Com questão | DT2-039, DT3-009, DT3-010 |
 | t105 | Forma do contrato e anotação na CTPS | 6 | 3 | 2 | 1 | Com questão | DT7-009, DT7-010, DT9-006 |
-| t106 | Requisitos da alteração lícita (art. 468) | 5 | 2 | 2 | 1 | Com questão | DT2-041, DT4-010, DT5-024 |
-| t106 | Jus variandi e reversão ao cargo efetivo | 4 | 1 | 2 | 1 | Com questão | DT2-041, DT5-024, DT6-013 |
-| t106 | Transferência do empregado (art. 469) | 4 | 1 | 2 | 1 | Com questão | DT2-040, DT4-011, DT8-011 |
+| t106 | Requisitos da alteração lícita (art. 468) | 6 | 2 | 3 | 1 | Com questão | DT2-041, DT4-010, DT5-024 |
+| t106 | Jus variandi e reversão ao cargo efetivo | 5 | 1 | 3 | 1 | Com questão | DT2-041, DT5-024, DT6-013 |
+| t106 | Transferência do empregado (art. 469) | 6 | 2 | 2 | 2 | Com questão | DT2-040, DT4-011, DT8-011 |
 | t107 | Interrupção (hipóteses e efeitos) | 6 | 2 | 2 | 2 | Com questão | DT2-044, DT3-013, DT6-015 |
 | t107 | Suspensão (hipóteses e efeitos) | 7 | 1 | 5 | 1 | Com questão | DT3-012, DT3-013, DT5-044 |
-| t107 | Distinção e casos especiais (militar, acidente) | 4 | 1 | 1 | 2 | Com questão | DT2-045, DT8-012, DT10-008 |
-| t108 | Justas causas do empregado (art. 482) | 11 | 4 | 5 | 2 | Com questão | DT2-030, DT2-031, DT3-014 |
-| t108 | Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem) | 4 | 1 | 1 | 2 | Com questão | DT7-012, DT8-013, DT10-009 |
+| t107 | Distinção e casos especiais (militar, acidente) | 5 | 1 | 2 | 2 | Com questão | DT2-045, DT8-012, DT10-008 |
+| t108 | Justas causas do empregado (art. 482) | 12 | 4 | 6 | 2 | Com questão | DT2-030, DT2-031, DT3-014 |
+| t108 | Requisitos da justa causa (imediatidade, proporcionalidade, non bis in idem) | 5 | 1 | 2 | 2 | Com questão | DT7-012, DT8-013, DT10-009 |
 | t109 | Despedida (rescisão) indireta (art. 483) | 6 | 2 | 3 | 1 | Com questão | DT2-033, DT4-013, DT5-012 |
 | t109 | Dispensa arbitrária ou sem justa causa; multa do FGTS | 4 | 1 | 1 | 2 | Com questão | DT4-015, DT8-014, DT10-010 |
-| t109 | Despedida coletiva (art. 477-A) | 4 | 1 | 1 | 2 | Com questão | DT4-014, DT8-015, DT10-011 |
+| t109 | Despedida coletiva (art. 477-A) | 5 | 1 | 2 | 2 | Com questão | DT4-014, DT8-015, DT10-011 |
 | t109 | Extinção por acordo (art. 484-A) e pedido de demissão | 5 | 1 | 2 | 2 | Com questão | DT4-014, DT8-015, DT8-016 |
 | t110 | Culpa recíproca e indenização (art. 484; Súmula 14) | 7 | 2 | 2 | 3 | Com questão | DT2-032, DT4-016, DT4-017 |
-| t111 | Prazo e proporcionalidade (Lei 12.506/2011) | 4 | 1 | 1 | 2 | Com questão | DT2-035, DT4-019, DT5-013 |
-| t111 | Redução de jornada e dispensa do cumprimento (art. 488) | 4 | 1 | 1 | 2 | Com questão | DT2-036, DT4-019, DT10-012 |
+| t111 | Prazo e proporcionalidade (Lei 12.506/2011) | 5 | 1 | 1 | 3 | Com questão | DT2-035, DT4-019, DT5-013 |
+| t111 | Redução de jornada e dispensa do cumprimento (art. 488) | 5 | 2 | 1 | 2 | Com questão | DT2-036, DT4-019, DT10-012 |
 | t111 | Aviso-prévio indenizado, reconsideração e justa causa no curso | 7 | 2 | 3 | 2 | Com questão | DT2-034, DT2-036, DT4-019 |
 | t112 | Dirigente sindical e membro da CIPA | 5 | 1 | 2 | 2 | Com questão | DT3-015, DT5-017, DT6-020 |
 | t112 | Gestante | 5 | 1 | 2 | 2 | Com questão | DT2-021, DT2-022, DT2-023 |
