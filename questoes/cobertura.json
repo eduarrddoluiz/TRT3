@@ -1,7 +1,7 @@
 {
-"rotulo": "10/12/2026 (lote 14, etapa 1)",
+"rotulo": "10/12/2026 (lote 14, etapa 2)",
 "total": 2188,
-"sem_subitem": 122,
+"sem_subitem": 121,
 "resumo": {
 "Língua Portuguesa": {
 "top": 14,
@@ -4687,8 +4687,8 @@
 "a": "Constituição e direitos fundamentais",
 "s": "Conceito de Constituição",
 "sub": "Classificações das Constituições",
-"n": 8,
-"f": 4,
+"n": 7,
+"f": 3,
 "md": 2,
 "d": 2,
 "sit": "Com questão",
@@ -6702,12 +6702,12 @@
 "a": "Legislação",
 "s": "Lei 9.784/1999 (processo administrativo federal)",
 "sub": "Instrução, decisão e motivação",
-"n": 10,
+"n": 9,
 "f": 2,
-"md": 3,
+"md": 2,
 "d": 5,
 "sit": "Com questão",
-"ex": "ADM2-014, ADM2-015, ADM6-030"
+"ex": "ADM2-015, ADM6-030, ADM6-032"
 },
 {
 "t": "t082",
@@ -7079,12 +7079,12 @@
 "a": "Regime jurídico",
 "s": "Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD",
 "sub": "PAD: comissão, fases e julgamento",
-"n": 5,
+"n": 4,
 "f": 1,
-"md": 3,
+"md": 2,
 "d": 1,
 "sit": "Com questão",
-"ex": "LEG3-017, LEG3-018, LEG8-008"
+"ex": "LEG3-017, LEG3-018, LEG12-009"
 },
 {
 "t": "t090",
@@ -7508,12 +7508,12 @@
 "a": "Normas institucionais",
 "s": "Regimento Interno e Código de Ética do TRT3",
 "sub": "Código de Ética: vedações e Comissão de Ética",
-"n": 4,
+"n": 5,
 "f": 1,
-"md": 2,
+"md": 3,
 "d": 1,
 "sit": "Com questão",
-"ex": "LEG4-013, LEG6-027, LEG9-008"
+"ex": "LEG4-011, LEG4-013, LEG6-027"
 },
 {
 "t": "t097",
@@ -8054,12 +8054,12 @@
 "a": "Contrato e extinção",
 "s": "Estabilidades e garantias provisórias",
 "sub": "Gestante",
-"n": 4,
+"n": 5,
 "f": 1,
-"md": 1,
+"md": 2,
 "d": 2,
 "sit": "Com questão",
-"ex": "DT2-022, DT2-023, DT10-013"
+"ex": "DT2-021, DT2-022, DT2-023"
 },
 {
 "t": "t112",
@@ -8197,10 +8197,10 @@
 "a": "Duração e remuneração",
 "s": "Trabalho noturno, extraordinário e compensação",
 "sub": "Horas extraordinárias (art. 59)",
-"n": 8,
+"n": 9,
 "f": 3,
 "md": 2,
-"d": 3,
+"d": 4,
 "sit": "Com questão",
 "ex": "DT2-024, DT2-027, DT2-028"
 },

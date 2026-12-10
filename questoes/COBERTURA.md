@@ -1,8 +1,8 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2188 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 14, etapa 2) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2188 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
-**Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 122 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
+**Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
 ## Resumo por matéria
 
@@ -366,7 +366,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
 | t039 | Conceitos e sentidos de Constituição | 6 | 1 | 3 | 2 | Com questão | CF3-001, CF5-001, CF6-001 |
-| t039 | Classificações das Constituições | 8 | 4 | 2 | 2 | Com questão | CF-001, CF-002, CF3-001 |
+| t039 | Classificações das Constituições | 7 | 3 | 2 | 2 | Com questão | CF-001, CF-002, CF3-001 |
 | t040 | Eficácia plena, contida e limitada | 4 | 1 | 2 | 1 | Com questão | CF-003, CF-004, CF6-003 |
 | t040 | Interpretação constitucional (métodos e princípios) | 4 | 1 | 2 | 1 | Com questão | CF3-003, CF6-004, CF8-002 |
 | t041 | Fundamentos (art. 1º) | 7 | 4 | 1 | 2 | Com questão | CF-005, CF-006, CF3-005 |
@@ -526,7 +526,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | t082 | Direitos e deveres do administrado | 4 | 1 | 1 | 2 | Com questão | ADM6-032, ADM8-029, ADM10-026 |
 | t082 | Início, legitimados, competência, impedimento e suspeição | 6 | 2 | 2 | 2 | Com questão | ADM2-012, ADM2-013, ADM9-022 |
 | t082 | Forma, tempo, lugar, comunicação e prazos | 7 | 1 | 2 | 4 | Com questão | ADM2-014, ADM5-021, ADM6-032 |
-| t082 | Instrução, decisão e motivação | 10 | 2 | 3 | 5 | Com questão | ADM2-014, ADM2-015, ADM6-030 |
+| t082 | Instrução, decisão e motivação | 9 | 2 | 2 | 5 | Com questão | ADM2-015, ADM6-030, ADM6-032 |
 | t082 | Anulação, revogação, convalidação e decadência | 5 | 1 | 2 | 2 | Com questão | ADM2-012, ADM2-015, ADM10-027 |
 | t082 | Recurso administrativo e revisão | 5 | 3 | 1 | 1 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
 | t083 | Atos que importam enriquecimento ilícito (art. 9º) | 5 | 2 | 1 | 2 | Com questão | ADM6-035, ADM8-030, ADM10-028 |
@@ -560,7 +560,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | t089 | Responsabilidades civil, penal e administrativa | 13 | 3 | 6 | 4 | Com questão | LEG2-008, LEG2-009, LEG3-016 |
 | t089 | Penalidades e prescrição | 7 | 1 | 4 | 2 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
 | t089 | Sindicância e afastamento preventivo | 4 | 1 | 2 | 1 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
-| t089 | PAD: comissão, fases e julgamento | 5 | 1 | 3 | 1 | Com questão | LEG3-017, LEG3-018, LEG8-008 |
+| t089 | PAD: comissão, fases e julgamento | 4 | 1 | 2 | 1 | Com questão | LEG3-017, LEG3-018, LEG12-009 |
 | t090 | Benefícios do plano de seguridade do servidor | 9 | 3 | 4 | 2 | Com questão | LEG3-020, LEG3-021, LEG4-003 |
 | t091 | Sindicância e afastamento preventivo | 6 | 1 | 4 | 1 | Com questão | LEG2-012, LEG5-020, LEG5-022 |
 | t091 | Comissão de inquérito e fases do PAD | 10 | 2 | 6 | 2 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
@@ -593,7 +593,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | t096 | Regimento Interno: composição e órgãos do TRT3 | 4 | 1 | 1 | 2 | Com questão | LEG4-013, LEG8-017, LEG10-014 |
 | t096 | Regimento Interno: competências e funcionamento | 5 | 1 | 2 | 2 | Com questão | LEG4-011, LEG4-013, LEG8-017 |
 | t096 | Código de Ética: princípios e deveres | 11 | 2 | 7 | 2 | Com questão | LEG4-010, LEG4-011, LEG4-012 |
-| t096 | Código de Ética: vedações e Comissão de Ética | 4 | 1 | 2 | 1 | Com questão | LEG4-013, LEG6-027, LEG9-008 |
+| t096 | Código de Ética: vedações e Comissão de Ética | 5 | 1 | 3 | 1 | Com questão | LEG4-011, LEG4-013, LEG6-027 |
 
 ### Noções de Direito do Trabalho
 
@@ -640,7 +640,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | t111 | Redução de jornada e dispensa do cumprimento (art. 488) | 4 | 1 | 1 | 2 | Com questão | DT2-036, DT4-019, DT10-012 |
 | t111 | Aviso-prévio indenizado, reconsideração e justa causa no curso | 7 | 2 | 3 | 2 | Com questão | DT2-034, DT2-036, DT4-019 |
 | t112 | Dirigente sindical e membro da CIPA | 5 | 1 | 2 | 2 | Com questão | DT3-015, DT5-017, DT6-020 |
-| t112 | Gestante | 4 | 1 | 1 | 2 | Com questão | DT2-022, DT2-023, DT10-013 |
+| t112 | Gestante | 5 | 1 | 2 | 2 | Com questão | DT2-021, DT2-022, DT2-023 |
 | t112 | Acidentado (art. 118 da Lei 8.213) | 4 | 1 | 1 | 2 | Com questão | DT3-015, DT3-017, DT10-014 |
 | t112 | Outras garantias e estabilidade decenal | 5 | 1 | 1 | 3 | Com questão | DT2-023, DT6-020, DT10-014 |
 | t113 | Jornada normal e controle de ponto (art. 58, art. 74) | 8 | 2 | 3 | 3 | Com questão | DT2-029, DT3-018, DT3-045 |
@@ -651,7 +651,7 @@ Gerado em 10/12/2026 (lote 14, etapa 1) por `ferramentas/cobertura.py`, a partir
 | t115 | Descanso semanal remunerado (Lei 605/1949; art. 67) | 9 | 2 | 5 | 2 | Com questão | DT3-020, DT3-021, DT3-022 |
 | t115 | Feriados e trabalho em domingo | 6 | 1 | 3 | 2 | Com questão | DT3-020, DT3-021, DT4-022 |
 | t116 | Trabalho noturno (art. 73) | 4 | 1 | 1 | 2 | Com questão | DT3-023, DT6-024, DT10-018 |
-| t116 | Horas extraordinárias (art. 59) | 8 | 3 | 2 | 3 | Com questão | DT2-024, DT2-027, DT2-028 |
+| t116 | Horas extraordinárias (art. 59) | 9 | 3 | 2 | 4 | Com questão | DT2-024, DT2-027, DT2-028 |
 | t116 | Compensação e banco de horas | 4 | 1 | 1 | 2 | Com questão | DT2-027, DT5-021, DT6-024 |
 | t117 | Conceito e garantia do salário mínimo (art. 76) | 8 | 3 | 4 | 1 | Com questão | DT3-025, DT3-026, DT3-027 |
 | t117 | Irredutibilidade e salário mínimo proporcional | 4 | 1 | 1 | 2 | Com questão | DT7-013, DT8-020, DT10-019 |
