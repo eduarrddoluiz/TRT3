@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 22) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2244 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 23) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2251 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -13,9 +13,9 @@ Gerado em 10/12/2026 (lote 22) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
-| Noções de Direito do Trabalho | 40 | 40 | 475 | 129 | 208 | 138 | 104 de 104 |
+| Noções de Direito do Trabalho | 40 | 40 | 482 | 131 | 211 | 140 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2244** | **636** | **1001** | **607** | **522 de 522** |
+| **Total** | **172** | **172** | **2251** | **638** | **1004** | **609** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -167,10 +167,10 @@ Gerado em 10/12/2026 (lote 22) por `ferramentas/cobertura.py`, a partir de `edit
 | t110 | Contrato e extinção | Culpa recíproca | 7 | 2 | 2 | 3 | 1 de 1 | Completo |
 | t111 | Contrato e extinção | Aviso-prévio | 12 | 3 | 4 | 5 | 3 de 3 | Completo |
 | t112 | Contrato e extinção | Estabilidades e garantias provisórias | 15 | 3 | 6 | 6 | 4 de 4 | Completo |
-| t113 | Duração e remuneração | Jornada e horas in itinere | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
-| t114 | Duração e remuneração | Intervalos | 8 | 2 | 3 | 3 | 2 de 2 | Completo |
+| t113 | Duração e remuneração | Jornada e horas in itinere | 16 | 5 | 7 | 4 | 3 de 3 | Completo |
+| t114 | Duração e remuneração | Intervalos | 10 | 2 | 4 | 4 | 2 de 2 | Completo |
 | t115 | Duração e remuneração | DSR | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t116 | Duração e remuneração | Trabalho noturno, extraordinário e compensação | 11 | 4 | 3 | 4 | 3 de 3 | Completo |
+| t116 | Duração e remuneração | Trabalho noturno, extraordinário e compensação | 14 | 5 | 4 | 5 | 3 de 3 | Completo |
 | t117 | Duração e remuneração | Salário mínimo | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t118 | Duração e remuneração | Férias | 15 | 3 | 7 | 5 | 4 de 4 | Completo |
 | t119 | Duração e remuneração | Abono | 10 | 2 | 5 | 3 | 2 de 2 | Completo |
@@ -643,16 +643,16 @@ Gerado em 10/12/2026 (lote 22) por `ferramentas/cobertura.py`, a partir de `edit
 | t112 | Gestante | 5 | 1 | 2 | 2 | Com questão | DT2-021, DT2-022, DT2-023 |
 | t112 | Acidentado (art. 118 da Lei 8.213) | 4 | 1 | 1 | 2 | Com questão | DT3-015, DT3-017, DT10-014 |
 | t112 | Outras garantias e estabilidade decenal | 5 | 1 | 1 | 3 | Com questão | DT2-023, DT6-020, DT10-014 |
-| t113 | Jornada normal e controle de ponto (art. 58, art. 74) | 8 | 2 | 3 | 3 | Com questão | DT2-029, DT3-018, DT3-045 |
-| t113 | Horas in itinere (art. 58, § 2º, após a Reforma) | 4 | 1 | 1 | 2 | Com questão | DT2-029, DT8-017, DT10-016 |
-| t113 | Empregados sem controle de jornada (art. 62) | 4 | 1 | 2 | 1 | Com questão | DT3-019, DT3-045, DT10-017 |
-| t114 | Intervalo intrajornada (art. 71) | 6 | 1 | 2 | 3 | Com questão | DT2-025, DT2-026, DT4-020 |
-| t114 | Intervalo interjornada (art. 66) e outros intervalos | 4 | 1 | 1 | 2 | Com questão | DT4-021, DT6-022, DT8-018 |
+| t113 | Jornada normal e controle de ponto (art. 58, art. 74) | 9 | 3 | 3 | 3 | Com questão | DT2-029, DT3-018, DT3-045 |
+| t113 | Horas in itinere (art. 58, § 2º, após a Reforma) | 5 | 2 | 1 | 2 | Com questão | DT2-029, DT8-017, DT10-016 |
+| t113 | Empregados sem controle de jornada (art. 62) | 5 | 1 | 3 | 1 | Com questão | DT3-019, DT3-045, DT10-017 |
+| t114 | Intervalo intrajornada (art. 71) | 7 | 1 | 2 | 4 | Com questão | DT2-025, DT2-026, DT4-020 |
+| t114 | Intervalo interjornada (art. 66) e outros intervalos | 6 | 1 | 2 | 3 | Com questão | DT4-021, DT6-022, DT8-018 |
 | t115 | Descanso semanal remunerado (Lei 605/1949; art. 67) | 9 | 2 | 5 | 2 | Com questão | DT3-020, DT3-021, DT3-022 |
 | t115 | Feriados e trabalho em domingo | 6 | 1 | 3 | 2 | Com questão | DT3-020, DT3-021, DT4-022 |
-| t116 | Trabalho noturno (art. 73) | 4 | 1 | 1 | 2 | Com questão | DT3-023, DT6-024, DT10-018 |
-| t116 | Horas extraordinárias (art. 59) | 9 | 3 | 2 | 4 | Com questão | DT2-024, DT2-027, DT2-028 |
-| t116 | Compensação e banco de horas | 4 | 1 | 1 | 2 | Com questão | DT2-027, DT5-021, DT6-024 |
+| t116 | Trabalho noturno (art. 73) | 5 | 2 | 1 | 2 | Com questão | DT3-023, DT6-024, DT10-018 |
+| t116 | Horas extraordinárias (art. 59) | 10 | 3 | 2 | 5 | Com questão | DT2-024, DT2-027, DT2-028 |
+| t116 | Compensação e banco de horas | 6 | 1 | 2 | 3 | Com questão | DT2-027, DT5-021, DT6-024 |
 | t117 | Conceito e garantia do salário mínimo (art. 76) | 8 | 3 | 4 | 1 | Com questão | DT3-025, DT3-026, DT3-027 |
 | t117 | Irredutibilidade e salário mínimo proporcional | 4 | 1 | 1 | 2 | Com questão | DT7-013, DT8-020, DT10-019 |
 | t118 | Período aquisitivo e duração (art. 130) | 8 | 1 | 3 | 4 | Com questão | DT2-006, DT2-010, DT5-027 |
