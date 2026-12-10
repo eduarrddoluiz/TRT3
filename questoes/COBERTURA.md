@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2221 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 10/12/2026 (lote 20) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2227 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -11,11 +11,11 @@ Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edit
 | Língua Portuguesa | 14 | 14 | 239 | 64 | 124 | 51 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 278 | 88 | 117 | 73 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 301 | 95 | 128 | 78 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 301 | 90 | 120 | 91 | 86 de 86 |
-| Legislação | 13 | 13 | 240 | 67 | 117 | 56 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
+| Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 458 | 125 | 199 | 134 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 404 | 103 | 183 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2221** | **632** | **988** | **601** | **522 de 522** |
+| **Total** | **172** | **172** | **2227** | **632** | **992** | **603** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -127,7 +127,7 @@ Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edit
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 30 | 7 | 14 | 9 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 13 | 4 | 4 | 5 | 4 de 4 | Completo |
 | t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 23 | 7 | 9 | 7 | 7 de 7 | Completo |
-| t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 18 | 5 | 8 | 5 | 5 de 5 | Completo |
+| t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 21 | 5 | 10 | 6 | 5 de 5 | Completo |
 
 ### Legislação
 
@@ -142,7 +142,7 @@ Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edit
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 11 | 3 | 6 | 2 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
 | t092 | Regime jurídico | Lei 9.784/1999 | 26 | 7 | 11 | 8 | 7 de 7 | Completo |
-| t093 | Regime jurídico | Lei 8.429/1992 | 17 | 5 | 7 | 5 | 5 de 5 | Completo |
+| t093 | Regime jurídico | Lei 8.429/1992 | 20 | 5 | 9 | 6 | 5 de 5 | Completo |
 | t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 25 | 7 | 11 | 7 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 16 | 7 | 6 | 3 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 15 | 3 | 8 | 4 | 4 de 4 | Completo |
@@ -529,11 +529,11 @@ Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edit
 | t082 | Instrução, decisão e motivação | 9 | 2 | 2 | 5 | Com questão | ADM2-015, ADM6-030, ADM6-032 |
 | t082 | Anulação, revogação, convalidação e decadência | 5 | 1 | 2 | 2 | Com questão | ADM2-012, ADM2-015, ADM10-027 |
 | t082 | Recurso administrativo e revisão | 5 | 3 | 1 | 1 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
-| t083 | Atos que importam enriquecimento ilícito (art. 9º) | 5 | 2 | 1 | 2 | Com questão | ADM6-035, ADM8-030, ADM10-028 |
-| t083 | Atos que causam lesão ao erário (art. 10) | 4 | 1 | 1 | 2 | Com questão | ADM6-035, ADM8-031, ADM10-029 |
-| t083 | Atos contra os princípios (art. 11) | 4 | 1 | 1 | 2 | Com questão | ADM2-017, ADM6-034, ADM10-030 |
-| t083 | Sanções (art. 12) e dolo | 12 | 2 | 5 | 5 | Com questão | ADM2-016, ADM2-017, ADM2-018 |
-| t083 | Processo, prescrição, acordo e sujeitos | 4 | 2 | 1 | 1 | Com questão | ADM8-032, ADM9-023, ADM10-029 |
+| t083 | Atos que importam enriquecimento ilícito (art. 9º) | 6 | 2 | 1 | 3 | Com questão | ADM6-035, ADM8-030, ADM10-028 |
+| t083 | Atos que causam lesão ao erário (art. 10) | 5 | 1 | 2 | 2 | Com questão | ADM6-035, ADM8-031, ADM10-029 |
+| t083 | Atos contra os princípios (art. 11) | 5 | 1 | 1 | 3 | Com questão | ADM2-017, ADM6-034, ADM10-030 |
+| t083 | Sanções (art. 12) e dolo | 14 | 2 | 6 | 6 | Com questão | ADM2-016, ADM2-017, ADM2-018 |
+| t083 | Processo, prescrição, acordo e sujeitos | 5 | 2 | 2 | 1 | Com questão | ADM8-032, ADM9-023, ADM10-029 |
 
 ### Legislação
 
@@ -573,11 +573,11 @@ Gerado em 10/12/2026 (lote 19) por `ferramentas/cobertura.py`, a partir de `edit
 | t092 | Instrução, decisão e motivação | 12 | 1 | 5 | 6 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
 | t092 | Anulação, revogação, convalidação e decadência | 5 | 1 | 2 | 2 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
 | t092 | Recurso administrativo e revisão | 7 | 1 | 3 | 3 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
-| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 4 | 2 | 1 | 1 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
+| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 5 | 2 | 2 | 1 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
 | t093 | Atos que causam lesão ao erário (art. 10) | 5 | 1 | 2 | 2 | Com questão | LEG5-025, LEG8-013, LEG10-010 |
-| t093 | Atos contra os princípios (art. 11) | 4 | 1 | 2 | 1 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
-| t093 | Sanções (art. 12) e dolo | 13 | 3 | 6 | 4 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
-| t093 | Processo, prescrição, acordo e sujeitos | 4 | 1 | 2 | 1 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
+| t093 | Atos contra os princípios (art. 11) | 5 | 1 | 3 | 1 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
+| t093 | Sanções (art. 12) e dolo | 14 | 3 | 6 | 5 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
+| t093 | Processo, prescrição, acordo e sujeitos | 6 | 1 | 3 | 2 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
 | t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 22 | 7 | 9 | 6 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
 | t094 | Princípios (art. 6º) | 5 | 1 | 3 | 1 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
 | t094 | Bases legais do tratamento (arts. 7º e 11) | 8 | 1 | 4 | 3 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
