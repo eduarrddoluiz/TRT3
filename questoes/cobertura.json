@@ -1,7 +1,7 @@
 {
-"rotulo": "09/12/2026 (lote 13)",
-"total": 2185,
-"sem_subitem": 123,
+"rotulo": "10/12/2026 (lote 14, etapa 1)",
+"total": 2188,
+"sem_subitem": 122,
 "resumo": {
 "Língua Portuguesa": {
 "top": 14,
@@ -25,10 +25,10 @@
 },
 "Noções de Direito Constitucional": {
 "top": 22,
-"q": 298,
+"q": 299,
 "f": 95,
 "md": 127,
-"d": 76,
+"d": 77,
 "comp": 22,
 "nsub": 78,
 "csub": 78
@@ -45,10 +45,10 @@
 },
 "Legislação": {
 "top": 13,
-"q": 219,
+"q": 221,
 "f": 66,
-"md": 104,
-"d": 49,
+"md": 105,
+"d": 50,
 "comp": 13,
 "nsub": 55,
 "csub": 55
@@ -1053,10 +1053,10 @@
 "m": "Noções de Direito Constitucional",
 "a": "Poderes e Justiça do Trabalho",
 "s": "Judiciário (disposições gerais)",
-"n": 14,
+"n": 15,
 "f": 4,
 "md": 6,
-"d": 4,
+"d": 5,
 "nsub": 4,
 "csub": 4,
 "faltam_niv": "—",
@@ -1773,10 +1773,10 @@
 "m": "Legislação",
 "a": "Normas institucionais",
 "s": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
-"n": 12,
+"n": 14,
 "f": 6,
-"md": 4,
-"d": 2,
+"md": 5,
+"d": 3,
 "nsub": 5,
 "csub": 5,
 "faltam_niv": "—",
@@ -3296,9 +3296,9 @@
 "a": "Interpretação e textualidade",
 "s": "Nexos e operadores sequenciais",
 "sub": "Conectivos de causa, consequência e conclusão",
-"n": 11,
+"n": 10,
 "f": 1,
-"md": 8,
+"md": 7,
 "d": 2,
 "sit": "Com questão",
 "ex": "LP-004, LP-005, LP3-015"
@@ -4479,12 +4479,12 @@
 "a": "Outros (prioridade Média)",
 "s": "Outlook 2016",
 "sub": "Pastas, regras e organização",
-"n": 4,
+"n": 5,
 "f": 1,
-"md": 1,
+"md": 2,
 "d": 2,
 "sit": "Com questão",
-"ex": "INF4-017, INF4-018, INF8-024"
+"ex": "INF4-017, INF4-018, INF6-042"
 },
 {
 "t": "t035",
@@ -4518,9 +4518,9 @@
 "a": "Outros (prioridade Média)",
 "s": "Chrome 103+",
 "sub": "Histórico, downloads, favoritos",
-"n": 6,
+"n": 7,
 "f": 2,
-"md": 2,
+"md": 3,
 "d": 2,
 "sit": "Com questão",
 "ex": "INF2-006, INF4-020, INF5-023"
@@ -4765,10 +4765,10 @@
 "a": "Constituição e direitos fundamentais",
 "s": "Princípios fundamentais",
 "sub": "Princípios das relações internacionais (art. 4º)",
-"n": 5,
+"n": 4,
 "f": 2,
 "md": 1,
-"d": 2,
+"d": 1,
 "sit": "Com questão",
 "ex": "CF3-007, CF5-003, CF6-005"
 },
@@ -4817,12 +4817,12 @@
 "a": "Constituição e direitos fundamentais",
 "s": "Direitos individuais e coletivos",
 "sub": "Garantias penais e processuais (prisão, júri, devido processo)",
-"n": 11,
+"n": 7,
 "f": 1,
-"md": 5,
-"d": 5,
+"md": 3,
+"d": 3,
 "sit": "Com questão",
-"ex": "CF-007, CF-009, CF3-008"
+"ex": "CF-007, CF-009, CF3-010"
 },
 {
 "t": "t042",
@@ -5207,12 +5207,12 @@
 "a": "Organização do Estado e Administração Pública",
 "s": "Servidores públicos",
 "sub": "Servidor em mandato eletivo (art. 38) e direitos (art. 39)",
-"n": 4,
+"n": 3,
 "f": 1,
-"md": 2,
+"md": 1,
 "d": 1,
 "sit": "Com questão",
-"ex": "CF5-015, CF8-014, CF9-004"
+"ex": "CF8-014, CF9-004, CF12-022"
 },
 {
 "t": "t050",
@@ -5446,7 +5446,7 @@
 "md": 2,
 "d": 1,
 "sit": "Com questão",
-"ex": "CF2-012, CF2-013, CF5-025"
+"ex": "CF2-012, CF2-013, CF9-009"
 },
 {
 "t": "t055",
@@ -6026,12 +6026,12 @@
 "a": "Poderes, atos e agentes",
 "s": "Ato administrativo: requisitos",
 "sub": "Competência",
-"n": 5,
+"n": 6,
 "f": 1,
-"md": 2,
+"md": 3,
 "d": 2,
 "sit": "Com questão",
-"ex": "ADM2-019, ADM6-015, ADM8-008"
+"ex": "ADM2-019, ADM5-013, ADM6-015"
 },
 {
 "t": "t070",
@@ -6182,10 +6182,10 @@
 "a": "Poderes, atos e agentes",
 "s": "Discricionariedade e vinculação",
 "sub": "Ato vinculado",
-"n": 5,
+"n": 6,
 "f": 2,
 "md": 2,
-"d": 1,
+"d": 2,
 "sit": "Com questão",
 "ex": "ADM3-024, ADM3-025, ADM7-010"
 },
@@ -7131,9 +7131,9 @@
 "a": "Regime jurídico",
 "s": "Processo administrativo disciplinar (PAD)",
 "sub": "Defesa, relatório e julgamento",
-"n": 8,
+"n": 9,
 "f": 2,
-"md": 4,
+"md": 5,
 "d": 2,
 "sit": "Com questão",
 "ex": "LEG2-012, LEG2-013, LEG5-020"
@@ -7417,10 +7417,10 @@
 "a": "Normas institucionais",
 "s": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
 "sub": "Igualdade, não discriminação e capacidade civil",
-"n": 7,
+"n": 9,
 "f": 3,
-"md": 2,
-"d": 2,
+"md": 3,
+"d": 3,
 "sit": "Com questão",
 "ex": "LEG2-020, LEG4-009, LEG5-029"
 },
@@ -7443,10 +7443,10 @@
 "a": "Normas institucionais",
 "s": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
 "sub": "Direito ao trabalho e outros direitos fundamentais",
-"n": 4,
+"n": 5,
 "f": 2,
 "md": 1,
-"d": 1,
+"d": 2,
 "sit": "Com questão",
 "ex": "LEG5-029, LEG5-030, LEG6-025"
 },
@@ -7456,12 +7456,12 @@
 "a": "Normas institucionais",
 "s": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
 "sub": "Crimes e infrações",
-"n": 4,
+"n": 3,
 "f": 1,
 "md": 1,
-"d": 2,
+"d": 1,
 "sit": "Com questão",
-"ex": "LEG5-030, LEG7-011, LEG8-016"
+"ex": "LEG12-022, LEG14-001, LEG14-002"
 },
 {
 "t": "t096",
@@ -8847,12 +8847,12 @@
 "a": "Proteção e temas especiais",
 "s": "Responsabilidade civil trabalhista",
 "sub": "Responsabilidade subjetiva e objetiva do empregador",
-"n": 5,
+"n": 6,
 "f": 1,
-"md": 2,
+"md": 3,
 "d": 2,
 "sit": "Com questão",
-"ex": "DT4-061, DT4-062, DT5-057"
+"ex": "DT4-061, DT4-062, DT4-064"
 },
 {
 "t": "t136",
@@ -9627,12 +9627,12 @@
 "a": "Liquidação, execução e recursos",
 "s": "Citação e depósito",
 "sub": "Depósito da condenação e nomeação de bens (arts. 880 a 883)",
-"n": 4,
+"n": 5,
 "f": 1,
-"md": 2,
+"md": 3,
 "d": 1,
 "sit": "Com questão",
-"ex": "DPT4-033, DPT6-050, DPT7-015"
+"ex": "DPT4-033, DPT4-034, DPT6-050"
 },
 {
 "t": "t162",

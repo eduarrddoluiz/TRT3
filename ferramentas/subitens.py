@@ -144,7 +144,7 @@ T('t041', ('Fundamentos (art. 1º)', r'fundament|soberania|cidadania|dignidade|v
 T('t042', ('Igualdade, legalidade e liberdades (art. 5º)', r'igualdade|legalidade|liberdade|manifestacao do pensamento|crenca|locomocao|associa|reuniao'),
           ('Inviolabilidades (domicílio, sigilo, intimidade)', r'domicilio|sigilo|intimidade|correspondencia|comunicac|casa'),
           ('Propriedade e desapropriação', r'propriedade|desapropria|requisi'),
-          ('Garantias penais e processuais (prisão, júri, devido processo)', r'prisao|flagrante|juri|devido processo|contraditorio|ampla defesa|crime|pena|retroag|extradi'),
+          ('Garantias penais e processuais (prisão, júri, devido processo)', r'prisao|flagrante|juri|devido processo|contraditorio|ampla defesa|crime|\bpenas?\b|retroag|extradi'),
           ('Remédios constitucionais (HC, MS, MI, HD, ação popular)', r'habeas|mandado de seguranca|mandado de injuncao|acao popular|remedio'),
           ('Direito adquirido, ato jurídico perfeito, coisa julgada; tratados', r'direito adquirido|ato juridico perfeito|coisa julgada|tratad|emenda constitucional .*equivalent'))
 T('t043', ('Direitos sociais (art. 6º)', r'art\. 6|direitos sociais|educacao|saude|moradia|transporte|lazer'),
@@ -332,7 +332,7 @@ T('t095', ('Conceito de pessoa com deficiência e avaliação', r'conceito|consi
           ('Igualdade, não discriminação e capacidade civil', r'discrimina|igualdade|capacidade|curatela|tomada de decisao apoiada'),
           ('Acessibilidade, barreiras e tecnologia assistiva', r'acessibil|barreira|tecnologia assistiva|desenho universal|adaptacao razoavel'),
           ('Direito ao trabalho e outros direitos fundamentais', r'trabalho|emprego|habilitacao|reabilitacao|educacao|saude|moradia'),
-          ('Crimes e infrações', r'crime|reclusao|infrac|pena'))
+          ('Crimes e infrações', r'crime|reclusao|infrac|\bpenas?\b'))
 T('t096', ('Regimento Interno: composição e órgãos do TRT3', r'regimento|pleno|orgao especial|turma|presidente|corregedor|desembargador|composi'),
           ('Regimento Interno: competências e funcionamento', r'regimento|compete|competencia|sessao|eleic'),
           ('Código de Ética: princípios e deveres', r'codigo de etica|principio|dever|conduta'),
