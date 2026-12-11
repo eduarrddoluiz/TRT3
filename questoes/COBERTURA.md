@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2320 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 11/12/2026 (lote 32) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2330 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -14,8 +14,8 @@ Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edit
 | Noções de Direito Administrativo | 23 | 23 | 304 | 90 | 122 | 92 | 86 de 86 |
 | Legislação | 13 | 13 | 243 | 67 | 119 | 57 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 406 | 104 | 184 | 118 | 84 de 84 |
-| **Total** | **172** | **172** | **2320** | **655** | **1044** | **621** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 416 | 109 | 187 | 120 | 84 de 84 |
+| **Total** | **172** | **172** | **2330** | **660** | **1047** | **623** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -198,27 +198,27 @@ Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t137 | Estrutura e competência | Justiça do Trabalho | 19 | 5 | 10 | 4 | 3 de 3 | Completo |
 | t138 | Estrutura e competência | Varas, TRTs e TST | 13 | 5 | 6 | 2 | 3 de 3 | Completo |
-| t139 | Estrutura e competência | Serviços auxiliares | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
+| t139 | Estrutura e competência | Serviços auxiliares | 12 | 6 | 4 | 2 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t141 | Estrutura e competência | Ministério Público do Trabalho | 11 | 4 | 5 | 2 | 2 de 2 | Completo |
-| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 10 | 3 | 3 | 4 | 2 de 2 | Completo |
+| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 11 | 3 | 4 | 4 | 2 de 2 | Completo |
 | t143 | Atos, partes e conhecimento | Prescrição e prescrição intercorrente | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
-| t144 | Atos, partes e conhecimento | Atos, termos e prazos | 12 | 4 | 5 | 3 | 3 de 3 | Completo |
+| t144 | Atos, partes e conhecimento | Atos, termos e prazos | 13 | 4 | 5 | 4 | 3 de 3 | Completo |
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 10 | 2 | 4 | 4 | 2 de 2 | Completo |
 | t146 | Atos, partes e conhecimento | Custas | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
 | t147 | Atos, partes e conhecimento | Partes, procuradores e jus postulandi | 12 | 2 | 7 | 3 | 2 de 2 | Completo |
 | t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 9 | 2 | 4 | 3 | 3 de 3 | Completo |
 | t149 | Atos, partes e conhecimento | Conflitos de competência | 8 | 2 | 4 | 2 | 1 de 1 | Completo |
-| t150 | Atos, partes e conhecimento | Audiências | 12 | 3 | 6 | 3 | 3 de 3 | Completo |
-| t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 14 | 3 | 7 | 4 | 3 de 3 | Completo |
-| t152 | Atos, partes e conhecimento | Provas | 12 | 4 | 5 | 3 | 3 de 3 | Completo |
-| t153 | Atos, partes e conhecimento | Dissídios individuais | 14 | 3 | 6 | 5 | 3 de 3 | Completo |
+| t150 | Atos, partes e conhecimento | Audiências | 13 | 4 | 6 | 3 | 3 de 3 | Completo |
+| t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 15 | 3 | 8 | 4 | 3 de 3 | Completo |
+| t152 | Atos, partes e conhecimento | Provas | 13 | 4 | 6 | 3 | 3 de 3 | Completo |
+| t153 | Atos, partes e conhecimento | Dissídios individuais | 15 | 4 | 6 | 5 | 3 de 3 | Completo |
 | t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 12 | 2 | 5 | 5 | 2 de 2 | Completo |
 | t155 | Atos, partes e conhecimento | Desconsideração da personalidade jurídica | 9 | 2 | 3 | 4 | 1 de 1 | Completo |
-| t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 13 | 2 | 7 | 4 | 3 de 3 | Completo |
+| t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 14 | 3 | 7 | 4 | 3 de 3 | Completo |
 | t157 | Atos, partes e conhecimento | Homologação de acordo extrajudicial | 8 | 2 | 3 | 3 | 1 de 1 | Completo |
 | t158 | Liquidação, execução e recursos | Liquidação | 11 | 3 | 6 | 2 | 2 de 2 | Completo |
-| t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 10 | 2 | 4 | 4 | 2 de 2 | Completo |
+| t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 11 | 2 | 4 | 5 | 2 de 2 | Completo |
 | t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
 | t161 | Liquidação, execução e recursos | Citação e depósito | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t162 | Liquidação, execução e recursos | Garantias da execução | 7 | 2 | 3 | 2 | 2 de 2 | Completo |
@@ -715,18 +715,18 @@ Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edit
 | t138 | TRTs (composição, competência) | 5 | 1 | 2 | 2 | Com questão | DPT-005, DPT5-005, DPT7-002 |
 | t138 | TST (composição, órgãos e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
 | t139 | Secretarias das Varas e diretor de secretaria (arts. 710 a 712) | 4 | 2 | 1 | 1 | Com questão | DPT3-002, DPT3-003, DPT5-007 |
-| t139 | Distribuidores (arts. 713 a 715) | 4 | 1 | 2 | 1 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
-| t139 | Oficiais de justiça e avaliadores (art. 721) | 4 | 1 | 1 | 2 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
+| t139 | Distribuidores (arts. 713 a 715) | 6 | 3 | 2 | 1 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
+| t139 | Oficiais de justiça e avaliadores (art. 721) | 5 | 2 | 1 | 2 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
 | t140 | Nomeação, perito único e assistentes técnicos | 6 | 1 | 4 | 1 | Com questão | DPT3-005, DPT3-006, DPT4-003 |
 | t140 | Honorários periciais (art. 790-B) e prova pericial | 7 | 2 | 3 | 2 | Com questão | DPT3-005, DPT3-006, DPT4-002 |
 | t141 | Organização do MPT (LC 75/1993) | 10 | 4 | 4 | 2 | Com questão | DPT-010, DPT2-053, CF2-020 |
 | t141 | Atribuições do MPT (art. 83 da LC 75; ação civil pública; inquérito civil) | 6 | 1 | 4 | 1 | Com questão | DPT2-053, DPT5-010, DPT6-008 |
-| t142 | Princípios do processo do trabalho (oralidade, conciliação, celeridade, irrecorribilidade) | 4 | 1 | 1 | 2 | Com questão | DPT5-011, DPT6-011, DPT10-002 |
+| t142 | Princípios do processo do trabalho (oralidade, conciliação, celeridade, irrecorribilidade) | 5 | 1 | 2 | 2 | Com questão | DPT5-011, DPT6-011, DPT10-002 |
 | t142 | Aplicação subsidiária do CPC (art. 769 da CLT e art. 15 do CPC; IN 39) | 4 | 1 | 1 | 2 | Com questão | DPT-008, DPT-009, DPT5-011 |
 | t143 | Prescrição (bienal, quinquenal) e decadência no processo | 8 | 1 | 5 | 2 | Com questão | DPT3-007, DPT3-008, DPT3-009 |
 | t143 | Prescrição intercorrente (art. 11-A) | 5 | 1 | 3 | 1 | Com questão | DPT3-008, DPT4-004, DPT5-013 |
 | t144 | Atos processuais: publicidade, horário, forma | 5 | 2 | 2 | 1 | Com questão | DPT2-004, DPT4-005, DPT5-014 |
-| t144 | Termos processuais | 4 | 1 | 2 | 1 | Com questão | DPT4-005, DPT6-013, DPT6-015 |
+| t144 | Termos processuais | 5 | 1 | 2 | 2 | Com questão | DPT4-005, DPT6-013, DPT6-015 |
 | t144 | Prazos: contagem em dias úteis, suspensão e prorrogação (arts. 774 a 775-A) | 9 | 3 | 3 | 3 | Com questão | DPT-011, DPT2-004, DPT2-005 |
 | t145 | Distribuição | 5 | 1 | 3 | 1 | Com questão | DPT3-010, DPT4-006, DPT5-017 |
 | t145 | Valor da causa e alçada (Lei 5.584) | 6 | 1 | 2 | 3 | Com questão | DPT2-054, DPT4-006, DPT4-007 |
@@ -739,28 +739,28 @@ Gerado em 10/12/2026 (lote 31) por `ferramentas/cobertura.py`, a partir de `edit
 | t148 | Honorários de sucumbência (art. 791-A) | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t148 | Honorários contratados e periciais | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 7 | 2 | 3 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
-| t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 11 | 3 | 5 | 3 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
-| t150 | Conciliação obrigatória (arts. 846 e 850) | 4 | 1 | 1 | 2 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
-| t150 | Instrução e julgamento (arts. 847 a 852) | 6 | 1 | 2 | 3 | Com questão | DPT5-023, DPT6-026, DPT6-027 |
+| t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 12 | 4 | 5 | 3 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
+| t150 | Conciliação obrigatória (arts. 846 e 850) | 5 | 2 | 1 | 2 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
+| t150 | Instrução e julgamento (arts. 847 a 852) | 7 | 2 | 2 | 3 | Com questão | DPT5-023, DPT6-026, DPT6-027 |
 | t151 | Notificação das partes (art. 841) | 6 | 1 | 4 | 1 | Com questão | DPT2-022, DPT2-023, DPT4-016 |
-| t151 | Arquivamento e ausência do reclamante (art. 844) | 4 | 1 | 1 | 2 | Com questão | DPT3-011, DPT5-027, DPT10-004 |
+| t151 | Arquivamento e ausência do reclamante (art. 844) | 5 | 1 | 2 | 2 | Com questão | DPT3-011, DPT5-027, DPT10-004 |
 | t151 | Revelia e confissão ficta | 6 | 1 | 3 | 2 | Com questão | DPT2-019, DPT2-020, DPT5-025 |
-| t152 | Ônus da prova (art. 818) | 4 | 2 | 1 | 1 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
+| t152 | Ônus da prova (art. 818) | 5 | 2 | 2 | 1 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
 | t152 | Prova testemunhal (art. 821 e ss.) | 7 | 2 | 4 | 1 | Com questão | DPT2-025, DPT2-026, DPT4-017 |
 | t152 | Prova documental, pericial e depoimento pessoal | 4 | 1 | 1 | 2 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
 | t153 | Reclamação escrita e verbal (art. 840) | 6 | 2 | 2 | 2 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
-| t153 | Requisitos da petição inicial e notificação | 4 | 1 | 1 | 2 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
+| t153 | Requisitos da petição inicial e notificação | 5 | 2 | 1 | 2 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
 | t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 4 | 1 | 1 | 2 | Com questão | DT5-009, DPT6-035, DPT10-006 |
 | t154 | Procedimento sumaríssimo (arts. 852-A a 852-I) | 11 | 2 | 4 | 5 | Com questão | DPT2-027, DPT2-028, DPT2-029 |
 | t154 | Procedimento ordinário e sumário (Lei 5.584) | 5 | 1 | 1 | 3 | Com questão | DPT2-027, DPT2-030, DPT5-032 |
 | t155 | IDPJ no processo do trabalho (art. 855-A; CPC arts. 133 a 137) | 9 | 2 | 3 | 4 | Com questão | DPT2-051, DPT4-020, DPT4-021 |
 | t156 | Sentença: requisitos e publicação (arts. 831 a 832) | 9 | 2 | 5 | 2 | Com questão | DPT2-050, DPT4-023, DPT4-024 |
 | t156 | Coisa julgada e termo de conciliação (art. 831, parágrafo único) | 4 | 1 | 2 | 1 | Com questão | DPT2-050, DPT5-035, DPT9-011 |
-| t156 | Embargos de declaração (art. 897-A) | 4 | 1 | 1 | 2 | Com questão | DPT7-011, DPT8-011, DPT10-007 |
+| t156 | Embargos de declaração (art. 897-A) | 5 | 2 | 1 | 2 | Com questão | DPT7-011, DPT8-011, DPT10-007 |
 | t157 | Homologação de acordo extrajudicial (arts. 855-B a 855-E) | 8 | 2 | 3 | 3 | Com questão | DPT2-047, DPT2-048, DPT2-049 |
 | t158 | Liquidação por cálculos, arbitramento e artigos (art. 879) | 11 | 3 | 6 | 2 | Com questão | DPT3-012, DPT3-013, DPT4-027 |
 | t158 | Impugnação aos cálculos e atualização | 5 | 1 | 3 | 1 | Com questão | DPT3-013, DPT4-027, DPT5-037 |
-| t159 | Execução provisória | 4 | 1 | 2 | 1 | Com questão | DPT2-042, DPT4-029, DPT5-038 |
+| t159 | Execução provisória | 5 | 1 | 2 | 2 | Com questão | DPT2-042, DPT4-029, DPT5-038 |
 | t159 | Execução definitiva e títulos executivos (art. 876) | 8 | 1 | 4 | 3 | Com questão | DPT2-045, DPT2-046, DPT4-029 |
 | t160 | Execução por prestações sucessivas (arts. 890 a 892) | 4 | 2 | 1 | 1 | Com questão | DPT7-014, DPT8-013, DPT10-008 |
 | t160 | Execução contra a Fazenda Pública (precatório, RPV) | 4 | 1 | 2 | 1 | Com questão | DPT4-032, DPT5-039, DPT9-014 |
