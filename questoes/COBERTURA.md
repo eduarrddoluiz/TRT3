@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2605 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 14/12/2026 (lote 44) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2630 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -11,11 +11,11 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | Língua Portuguesa | 14 | 14 | 335 | 101 | 153 | 81 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 337 | 108 | 139 | 90 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 349 | 107 | 155 | 87 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 329 | 98 | 132 | 99 | 86 de 86 |
-| Legislação | 13 | 13 | 321 | 95 | 140 | 86 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 341 | 103 | 136 | 102 | 86 de 86 |
+| Legislação | 13 | 13 | 334 | 98 | 145 | 91 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 416 | 109 | 187 | 120 | 84 de 84 |
-| **Total** | **172** | **172** | **2605** | **760** | **1133** | **712** | **522 de 522** |
+| **Total** | **172** | **172** | **2630** | **768** | **1142** | **720** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -105,25 +105,25 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t061 | Princípios e organização | Princípios básicos | 18 | 7 | 6 | 5 | 4 de 4 | Completo |
-| t062 | Princípios e organização | Administração direta e indireta | 10 | 4 | 3 | 3 | 3 de 3 | Completo |
-| t063 | Princípios e organização | Centralização e descentralização | 10 | 3 | 4 | 3 | 3 de 3 | Completo |
-| t064 | Princípios e organização | Autarquias, fundações, empresas públicas e sociedades de economia mista | 15 | 4 | 8 | 3 | 4 de 4 | Completo |
-| t065 | Poderes, atos e agentes | Poderes hierárquico e disciplinar | 11 | 3 | 5 | 3 | 2 de 2 | Completo |
-| t066 | Poderes, atos e agentes | Poderes regulamentar e de polícia | 12 | 3 | 5 | 4 | 2 de 2 | Completo |
+| t061 | Princípios e organização | Princípios básicos | 20 | 8 | 7 | 5 | 4 de 4 | Completo |
+| t062 | Princípios e organização | Administração direta e indireta | 11 | 4 | 4 | 3 | 3 de 3 | Completo |
+| t063 | Princípios e organização | Centralização e descentralização | 11 | 4 | 4 | 3 | 3 de 3 | Completo |
+| t064 | Princípios e organização | Autarquias, fundações, empresas públicas e sociedades de economia mista | 16 | 4 | 8 | 4 | 4 de 4 | Completo |
+| t065 | Poderes, atos e agentes | Poderes hierárquico e disciplinar | 12 | 3 | 6 | 3 | 2 de 2 | Completo |
+| t066 | Poderes, atos e agentes | Poderes regulamentar e de polícia | 13 | 3 | 5 | 5 | 2 de 2 | Completo |
 | t067 | Poderes, atos e agentes | Uso e abuso do poder | 9 | 2 | 5 | 2 | 3 de 3 | Completo |
-| t068 | Poderes, atos e agentes | Cargo, emprego e função | 11 | 3 | 4 | 4 | 3 de 3 | Completo |
+| t068 | Poderes, atos e agentes | Cargo, emprego e função | 12 | 3 | 5 | 4 | 3 de 3 | Completo |
 | t069 | Poderes, atos e agentes | Ato administrativo: conceito | 8 | 3 | 3 | 2 | 2 de 2 | Completo |
-| t070 | Poderes, atos e agentes | Ato administrativo: requisitos | 11 | 2 | 5 | 4 | 5 de 5 | Completo |
-| t071 | Poderes, atos e agentes | Ato administrativo: atributos | 18 | 7 | 6 | 5 | 4 de 4 | Completo |
-| t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 10 | 2 | 5 | 3 | 3 de 3 | Completo |
+| t070 | Poderes, atos e agentes | Ato administrativo: requisitos | 12 | 3 | 5 | 4 | 5 de 5 | Completo |
+| t071 | Poderes, atos e agentes | Ato administrativo: atributos | 19 | 8 | 6 | 5 | 4 de 4 | Completo |
+| t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 11 | 2 | 5 | 4 | 3 de 3 | Completo |
 | t073 | Poderes, atos e agentes | Discricionariedade e vinculação | 11 | 3 | 5 | 3 | 3 de 3 | Completo |
 | t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 8 | 3 | 3 | 2 | 1 de 1 | Completo |
 | t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 20 | 6 | 7 | 7 | 6 de 6 | Completo |
 | t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 10 | 4 | 3 | 3 | 3 de 3 | Completo |
 | t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 21 | 6 | 9 | 6 | 5 de 5 | Completo |
 | t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 13 | 5 | 3 | 5 | 3 de 3 | Completo |
-| t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 11 | 4 | 3 | 4 | 4 de 4 | Completo |
+| t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 12 | 5 | 3 | 4 | 4 de 4 | Completo |
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 32 | 7 | 15 | 10 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 16 | 5 | 6 | 5 | 4 de 4 | Completo |
 | t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 23 | 7 | 9 | 7 | 7 de 7 | Completo |
@@ -134,15 +134,15 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t084 | Regime jurídico | Lei 8.112/1990, Bloco 1: disposições preliminares | 13 | 8 | 3 | 2 | 1 de 1 | Completo |
-| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 38 | 11 | 18 | 9 | 6 de 6 | Completo |
-| t086 | Regime jurídico | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 17 | 3 | 9 | 5 | 3 de 3 | Completo |
+| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 39 | 11 | 19 | 9 | 6 de 6 | Completo |
+| t086 | Regime jurídico | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 18 | 3 | 9 | 6 | 3 de 3 | Completo |
 | t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 37 | 10 | 17 | 10 | 5 de 5 | Completo |
-| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 19 | 5 | 9 | 5 | 3 de 3 | Completo |
+| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 24 | 7 | 11 | 6 | 3 de 3 | Completo |
 | t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 24 | 7 | 11 | 6 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 11 | 3 | 6 | 2 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 19 | 4 | 11 | 4 | 4 de 4 | Completo |
-| t092 | Regime jurídico | Lei 9.784/1999 | 39 | 13 | 15 | 11 | 7 de 7 | Completo |
-| t093 | Regime jurídico | Lei 8.429/1992 | 28 | 7 | 11 | 10 | 5 de 5 | Completo |
+| t092 | Regime jurídico | Lei 9.784/1999 | 44 | 13 | 17 | 14 | 7 de 7 | Completo |
+| t093 | Regime jurídico | Lei 8.429/1992 | 29 | 8 | 11 | 10 | 5 de 5 | Completo |
 | t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 33 | 10 | 12 | 11 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 28 | 11 | 10 | 7 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 15 | 3 | 8 | 4 | 4 de 4 | Completo |
@@ -449,43 +449,43 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
 | t061 | Princípios expressos (LIMPE) | 9 | 3 | 4 | 2 | Com questão | ADM-001, ADM-002, ADM3-001 |
-| t061 | Supremacia e indisponibilidade do interesse público | 5 | 2 | 1 | 2 | Com questão | ADM5-002, ADM6-002, ADM10-001 |
-| t061 | Autotutela, segurança jurídica e motivação | 5 | 1 | 2 | 2 | Com questão | ADM-003, ADM5-002, ADM7-001 |
+| t061 | Supremacia e indisponibilidade do interesse público | 6 | 3 | 1 | 2 | Com questão | ADM5-002, ADM6-002, ADM10-001 |
+| t061 | Autotutela, segurança jurídica e motivação | 6 | 1 | 3 | 2 | Com questão | ADM-003, ADM5-002, ADM7-001 |
 | t061 | Razoabilidade, proporcionalidade, continuidade e especialidade | 6 | 2 | 2 | 2 | Com questão | ADM-003, ADM5-001, ADM7-001 |
-| t062 | Administração direta (órgãos, desconcentração) | 10 | 4 | 3 | 3 | Com questão | ADM-004, ADM3-003, ADM3-004 |
-| t062 | Administração indireta (entidades) | 8 | 4 | 1 | 3 | Com questão | ADM-004, ADM3-004, ADM5-003 |
-| t062 | Controle/tutela e vinculação ministerial | 5 | 2 | 1 | 2 | Com questão | ADM3-004, ADM8-002, ADM10-002 |
-| t063 | Centralização x descentralização | 9 | 2 | 4 | 3 | Com questão | ADM-006, ADM3-006, ADM5-004 |
-| t063 | Descentralização por outorga e por delegação | 5 | 1 | 2 | 2 | Com questão | ADM-006, ADM3-006, ADM7-002 |
+| t062 | Administração direta (órgãos, desconcentração) | 11 | 4 | 4 | 3 | Com questão | ADM-004, ADM3-003, ADM3-004 |
+| t062 | Administração indireta (entidades) | 9 | 4 | 2 | 3 | Com questão | ADM-004, ADM3-004, ADM5-003 |
+| t062 | Controle/tutela e vinculação ministerial | 6 | 2 | 2 | 2 | Com questão | ADM3-004, ADM8-002, ADM10-002 |
+| t063 | Centralização x descentralização | 10 | 3 | 4 | 3 | Com questão | ADM-006, ADM3-006, ADM5-004 |
+| t063 | Descentralização por outorga e por delegação | 6 | 2 | 2 | 2 | Com questão | ADM-006, ADM3-006, ADM7-002 |
 | t063 | Desconcentração | 8 | 3 | 2 | 3 | Com questão | ADM-005, ADM5-004, ADM6-005 |
 | t064 | Autarquias | 6 | 1 | 4 | 1 | Com questão | ADM-007, ADM-008, ADM5-005 |
 | t064 | Fundações públicas | 5 | 1 | 3 | 1 | Com questão | ADM-008, ADM5-005, ADM6-007 |
-| t064 | Empresas públicas | 5 | 1 | 3 | 1 | Com questão | ADM-008, ADM3-005, ADM5-005 |
-| t064 | Sociedades de economia mista | 6 | 1 | 4 | 1 | Com questão | ADM-008, ADM-009, ADM2-025 |
+| t064 | Empresas públicas | 6 | 1 | 3 | 2 | Com questão | ADM-008, ADM3-005, ADM5-005 |
+| t064 | Sociedades de economia mista | 7 | 1 | 4 | 2 | Com questão | ADM-008, ADM-009, ADM2-025 |
 | t065 | Poder hierárquico (delegação, avocação, revisão) | 7 | 2 | 4 | 1 | Com questão | ADM-010, ADM3-007, ADM3-008 |
-| t065 | Poder disciplinar | 5 | 1 | 2 | 2 | Com questão | ADM-011, ADM6-008, ADM8-004 |
-| t066 | Poder regulamentar (decretos, regulamentos) | 5 | 1 | 2 | 2 | Com questão | ADM-013, ADM3-009, ADM5-008 |
+| t065 | Poder disciplinar | 6 | 1 | 3 | 2 | Com questão | ADM-011, ADM6-008, ADM8-004 |
+| t066 | Poder regulamentar (decretos, regulamentos) | 6 | 1 | 2 | 3 | Com questão | ADM-013, ADM3-009, ADM5-008 |
 | t066 | Poder de polícia (conceito, atributos, ciclo) | 7 | 2 | 3 | 2 | Com questão | ADM-012, ADM2-021, ADM3-010 |
 | t067 | Excesso de poder | 6 | 2 | 3 | 1 | Com questão | ADM3-011, ADM5-010, ADM6-011 |
 | t067 | Desvio de poder (finalidade) | 8 | 2 | 4 | 2 | Com questão | ADM2-022, ADM3-011, ADM5-010 |
 | t067 | Omissão e uso regular do poder | 8 | 2 | 5 | 1 | Com questão | ADM2-022, ADM3-011, ADM3-012 |
-| t068 | Cargo público | 6 | 1 | 3 | 2 | Com questão | ADM2-028, ADM5-011, ADM6-012 |
+| t068 | Cargo público | 7 | 1 | 4 | 2 | Com questão | ADM2-028, ADM5-011, ADM6-012 |
 | t068 | Emprego público | 5 | 1 | 1 | 3 | Com questão | ADM6-013, ADM7-007, ADM10-003 |
-| t068 | Função pública (de confiança, temporária) | 5 | 2 | 1 | 2 | Com questão | ADM2-028, ADM3-014, ADM5-011 |
+| t068 | Função pública (de confiança, temporária) | 6 | 2 | 2 | 2 | Com questão | ADM2-028, ADM3-014, ADM5-011 |
 | t069 | Conceito de ato administrativo e ato x fato | 6 | 3 | 2 | 1 | Com questão | ADM3-015, ADM3-016, ADM4-001 |
 | t069 | Classificações dos atos | 6 | 2 | 3 | 1 | Com questão | ADM3-015, ADM3-016, ADM5-012 |
 | t070 | Competência | 6 | 1 | 3 | 2 | Com questão | ADM2-019, ADM5-013, ADM6-015 |
 | t070 | Finalidade | 5 | 1 | 3 | 1 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
 | t070 | Forma | 5 | 1 | 2 | 2 | Com questão | ADM2-019, ADM6-015, ADM7-008 |
 | t070 | Motivo e motivação | 9 | 2 | 4 | 3 | Com questão | ADM2-019, ADM3-017, ADM3-018 |
-| t070 | Objeto | 5 | 1 | 3 | 1 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
+| t070 | Objeto | 6 | 2 | 3 | 1 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
 | t071 | Presunção de legitimidade e veracidade | 5 | 3 | 1 | 1 | Com questão | ADM3-019, ADM6-018, ADM10-004 |
 | t071 | Imperatividade | 6 | 2 | 2 | 2 | Com questão | ADM6-017, ADM8-009, ADM10-005 |
-| t071 | Autoexecutoriedade | 5 | 2 | 1 | 2 | Com questão | ADM3-020, ADM5-014, ADM10-005 |
+| t071 | Autoexecutoriedade | 6 | 3 | 1 | 2 | Com questão | ADM3-020, ADM5-014, ADM10-005 |
 | t071 | Tipicidade | 5 | 2 | 2 | 1 | Com questão | ADM3-021, ADM8-010, ADM10-007 |
 | t072 | Anulação (ilegalidade; prazo de 5 anos) | 6 | 1 | 4 | 1 | Com questão | ADM2-020, ADM3-022, ADM5-015 |
 | t072 | Revogação (conveniência e oportunidade) | 6 | 1 | 4 | 1 | Com questão | ADM2-020, ADM3-022, ADM5-015 |
-| t072 | Convalidação | 5 | 1 | 2 | 2 | Com questão | ADM3-023, ADM5-015, ADM6-020 |
+| t072 | Convalidação | 6 | 1 | 2 | 3 | Com questão | ADM3-023, ADM5-015, ADM6-020 |
 | t073 | Ato vinculado | 6 | 2 | 2 | 2 | Com questão | ADM3-024, ADM3-025, ADM7-010 |
 | t073 | Ato discricionário e mérito administrativo | 10 | 3 | 4 | 3 | Com questão | ADM3-025, ADM3-026, ADM5-016 |
 | t073 | Controle judicial da discricionariedade | 5 | 1 | 2 | 2 | Com questão | ADM3-026, ADM5-016, ADM7-011 |
@@ -509,8 +509,8 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | t078 | Acumulação | 5 | 1 | 1 | 3 | Com questão | ADM7-026, ADM8-021, ADM10-018 |
 | t079 | Responsabilidades civil, penal e administrativa | 5 | 2 | 1 | 2 | Com questão | ADM7-027, ADM8-022, ADM8-023 |
 | t079 | Penalidades e prescrição | 6 | 2 | 3 | 1 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
-| t079 | Sindicância e afastamento preventivo | 5 | 1 | 2 | 2 | Com questão | ADM7-029, ADM8-023, ADM10-019 |
-| t079 | PAD: comissão, fases e julgamento | 7 | 2 | 3 | 2 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
+| t079 | Sindicância e afastamento preventivo | 6 | 2 | 2 | 2 | Com questão | ADM7-029, ADM8-023, ADM10-019 |
+| t079 | PAD: comissão, fases e julgamento | 8 | 3 | 3 | 2 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
 | t080 | Princípios, objetivos e agentes da contratação | 6 | 1 | 3 | 2 | Com questão | ADM7-030, ADM8-024, ADM10-020 |
 | t080 | Fases do processo licitatório | 7 | 1 | 4 | 2 | Com questão | ADM2-002, ADM2-003, ADM2-010 |
 | t080 | Modalidades (pregão, concorrência, concurso, leilão, diálogo competitivo) | 8 | 3 | 4 | 1 | Com questão | ADM2-001, ADM2-003, ADM5-017 |
@@ -540,23 +540,23 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
 | t084 | Âmbito, conceito de servidor e de cargo (arts. 1º a 4º) | 8 | 6 | 1 | 1 | Com questão | LEG3-001, LEG3-002, LEG5-001 |
-| t085 | Provimento: requisitos, nomeação, concurso, posse e exercício | 17 | 3 | 9 | 5 | Com questão | LEG-004, LEG-005, LEG-006 |
+| t085 | Provimento: requisitos, nomeação, concurso, posse e exercício | 18 | 3 | 10 | 5 | Com questão | LEG-004, LEG-005, LEG-006 |
 | t085 | Estágio probatório e estabilidade | 8 | 2 | 3 | 3 | Com questão | LEG5-004, LEG6-004, LEG10-001 |
 | t085 | Readaptação, reversão, aproveitamento, reintegração e recondução | 10 | 2 | 6 | 2 | Com questão | LEG-007, LEG2-015, LEG3-005 |
-| t085 | Vacância | 8 | 2 | 4 | 2 | Com questão | LEG-004, LEG-007, LEG3-005 |
+| t085 | Vacância | 9 | 2 | 5 | 2 | Com questão | LEG-004, LEG-007, LEG3-005 |
 | t085 | Remoção e redistribuição | 8 | 3 | 3 | 2 | Com questão | LEG3-006, LEG5-005, LEG5-006 |
 | t085 | Substituição | 7 | 2 | 3 | 2 | Com questão | LEG7-003, LEG8-002, LEG10-002 |
-| t086 | Vencimento e remuneração | 9 | 2 | 4 | 3 | Com questão | LEG-008, LEG-009, LEG-011 |
+| t086 | Vencimento e remuneração | 10 | 2 | 4 | 4 | Com questão | LEG-008, LEG-009, LEG-011 |
 | t086 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 8 | 2 | 3 | 3 | Com questão | LEG-009, LEG-010, LEG3-010 |
-| t086 | Gratificações e adicionais | 8 | 2 | 5 | 1 | Com questão | LEG-009, LEG-011, LEG3-007 |
+| t086 | Gratificações e adicionais | 9 | 2 | 5 | 2 | Com questão | LEG-009, LEG-011, LEG3-007 |
 | t087 | Férias | 9 | 3 | 4 | 2 | Com questão | LEG2-002, LEG2-003, LEG6-007 |
 | t087 | Licenças | 8 | 1 | 3 | 4 | Com questão | LEG2-004, LEG3-011, LEG3-012 |
 | t087 | Afastamentos e concessões | 9 | 2 | 4 | 3 | Com questão | LEG2-001, LEG2-003, LEG5-010 |
 | t087 | Tempo de serviço | 10 | 3 | 5 | 2 | Com questão | LEG3-013, LEG7-005, LEG8-005 |
 | t087 | Direito de petição | 9 | 2 | 4 | 3 | Com questão | LEG2-005, LEG8-006, LEG10-003 |
-| t088 | Deveres | 7 | 2 | 3 | 2 | Com questão | LEG2-006, LEG3-015, LEG5-012 |
-| t088 | Proibições | 9 | 2 | 5 | 2 | Com questão | LEG2-007, LEG3-014, LEG5-011 |
-| t088 | Acumulação | 7 | 2 | 3 | 2 | Com questão | LEG2-007, LEG5-014, LEG6-010 |
+| t088 | Deveres | 9 | 3 | 4 | 2 | Com questão | LEG2-006, LEG3-015, LEG5-012 |
+| t088 | Proibições | 11 | 3 | 6 | 2 | Com questão | LEG2-007, LEG3-014, LEG5-011 |
+| t088 | Acumulação | 8 | 2 | 3 | 3 | Com questão | LEG2-007, LEG5-014, LEG6-010 |
 | t089 | Responsabilidades civil, penal e administrativa | 15 | 3 | 7 | 5 | Com questão | LEG2-008, LEG2-009, LEG3-016 |
 | t089 | Penalidades e prescrição | 11 | 3 | 5 | 3 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
 | t089 | Sindicância e afastamento preventivo | 7 | 2 | 3 | 2 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
@@ -566,17 +566,17 @@ Gerado em 14/12/2026 (lote 43) por `ferramentas/cobertura.py`, a partir de `edit
 | t091 | Comissão de inquérito e fases do PAD | 12 | 2 | 7 | 3 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
 | t091 | Defesa, relatório e julgamento | 10 | 2 | 6 | 2 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
 | t091 | Revisão do processo | 5 | 1 | 2 | 2 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
-| t092 | Princípios e critérios do processo (art. 2º) | 8 | 3 | 2 | 3 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
+| t092 | Princípios e critérios do processo (art. 2º) | 9 | 3 | 3 | 3 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
 | t092 | Direitos e deveres do administrado | 9 | 3 | 3 | 3 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
-| t092 | Início, legitimados, competência, impedimento e suspeição | 8 | 2 | 3 | 3 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
-| t092 | Forma, tempo, lugar, comunicação e prazos | 9 | 2 | 3 | 4 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
-| t092 | Instrução, decisão e motivação | 13 | 1 | 5 | 7 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
+| t092 | Início, legitimados, competência, impedimento e suspeição | 11 | 2 | 4 | 5 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
+| t092 | Forma, tempo, lugar, comunicação e prazos | 10 | 2 | 3 | 5 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
+| t092 | Instrução, decisão e motivação | 16 | 1 | 6 | 9 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
 | t092 | Anulação, revogação, convalidação e decadência | 8 | 3 | 3 | 2 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
 | t092 | Recurso administrativo e revisão | 8 | 1 | 3 | 4 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
-| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 8 | 2 | 3 | 3 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
+| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 9 | 3 | 3 | 3 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
 | t093 | Atos que causam lesão ao erário (art. 10) | 8 | 2 | 3 | 3 | Com questão | LEG5-025, LEG8-013, LEG10-010 |
 | t093 | Atos contra os princípios (art. 11) | 8 | 2 | 3 | 3 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
-| t093 | Sanções (art. 12) e dolo | 20 | 4 | 8 | 8 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
+| t093 | Sanções (art. 12) e dolo | 21 | 5 | 8 | 8 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
 | t093 | Processo, prescrição, acordo e sujeitos | 8 | 1 | 3 | 4 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
 | t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 26 | 9 | 9 | 8 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
 | t094 | Princípios (art. 6º) | 8 | 2 | 4 | 2 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
