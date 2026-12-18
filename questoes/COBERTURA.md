@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2955 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 18/12/2026 (lote 58) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (2980 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -8,14 +8,14 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Língua Portuguesa | 14 | 14 | 404 | 129 | 174 | 101 | 41 de 41 |
-| Noções de Informática | 24 | 24 | 402 | 135 | 158 | 109 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 405 | 124 | 173 | 108 | 78 de 78 |
+| Língua Portuguesa | 14 | 14 | 411 | 132 | 176 | 103 | 41 de 41 |
+| Noções de Informática | 24 | 24 | 410 | 138 | 161 | 111 | 74 de 74 |
+| Noções de Direito Constitucional | 22 | 22 | 415 | 127 | 176 | 112 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 405 | 124 | 158 | 123 | 86 de 86 |
 | Legislação | 13 | 13 | 405 | 123 | 168 | 114 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 416 | 109 | 187 | 120 | 84 de 84 |
-| **Total** | **172** | **172** | **2955** | **886** | **1245** | **824** | **522 de 522** |
+| **Total** | **172** | **172** | **2980** | **895** | **1253** | **832** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -30,18 +30,18 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t001 | Interpretação e textualidade | Informações literais | 35 | 13 | 12 | 10 | 3 de 3 | Completo |
-| t002 | Interpretação e textualidade | Inferências | 35 | 8 | 18 | 9 | 3 de 3 | Completo |
-| t003 | Interpretação e textualidade | Expressões referenciais | 25 | 9 | 11 | 5 | 3 de 3 | Completo |
-| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 34 | 13 | 16 | 5 | 4 de 4 | Completo |
+| t001 | Interpretação e textualidade | Informações literais | 36 | 13 | 13 | 10 | 3 de 3 | Completo |
+| t002 | Interpretação e textualidade | Inferências | 36 | 8 | 19 | 9 | 3 de 3 | Completo |
+| t003 | Interpretação e textualidade | Expressões referenciais | 26 | 10 | 11 | 5 | 3 de 3 | Completo |
+| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 35 | 14 | 16 | 5 | 4 de 4 | Completo |
 | t005 | Interpretação e textualidade | Coerência e coesão | 22 | 7 | 8 | 7 | 2 de 2 | Completo |
-| t006 | Interpretação e textualidade | Significação contextual | 26 | 7 | 13 | 6 | 2 de 2 | Completo |
+| t006 | Interpretação e textualidade | Significação contextual | 27 | 8 | 13 | 6 | 2 de 2 | Completo |
 | t007 | Norma-padrão | Crase | 26 | 7 | 14 | 5 | 3 de 3 | Completo |
 | t008 | Norma-padrão | Tempos e modos verbais | 38 | 10 | 16 | 12 | 4 de 4 | Completo |
 | t009 | Norma-padrão | Pronomes (emprego e colocação) | 33 | 11 | 11 | 11 | 4 de 4 | Completo |
 | t010 | Norma-padrão | Regência | 23 | 3 | 13 | 7 | 3 de 3 | Completo |
-| t011 | Norma-padrão | Concordância | 27 | 10 | 10 | 7 | 3 de 3 | Completo |
-| t012 | Norma-padrão | Pontuação | 34 | 14 | 12 | 8 | 3 de 3 | Completo |
+| t011 | Norma-padrão | Concordância | 28 | 10 | 10 | 8 | 3 de 3 | Completo |
+| t012 | Norma-padrão | Pontuação | 35 | 14 | 12 | 9 | 3 de 3 | Completo |
 | t013 | Linguística | Variação linguística | 22 | 10 | 8 | 4 | 2 de 2 | Completo |
 | t014 | Linguística | Norma linguística | 24 | 7 | 12 | 5 | 2 de 2 | Completo |
 
@@ -50,16 +50,16 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t015 | Sistemas e arquivos | LibreOffice: arquivos/pastas e configurações | 12 | 5 | 5 | 2 | 2 de 2 | Completo |
-| t016 | Sistemas e arquivos | Windows 10: arquivos e pastas | 17 | 7 | 7 | 3 | 4 de 4 | Completo |
+| t016 | Sistemas e arquivos | Windows 10: arquivos e pastas | 18 | 7 | 8 | 3 | 4 de 4 | Completo |
 | t017 | Sistemas e arquivos | Windows 10: configurações e permissões | 17 | 5 | 7 | 5 | 3 de 3 | Completo |
-| t018 | Word 2016 | Estrutura e modelos | 15 | 7 | 4 | 4 | 3 de 3 | Completo |
+| t018 | Word 2016 | Estrutura e modelos | 16 | 8 | 4 | 4 | 3 de 3 | Completo |
 | t019 | Word 2016 | Edição e formatação | 29 | 11 | 8 | 10 | 5 de 5 | Completo |
-| t020 | Word 2016 | Marcadores, tabelas e colunas | 18 | 6 | 7 | 5 | 3 de 3 | Completo |
-| t021 | Word 2016 | Configuração de página e impressão | 19 | 7 | 9 | 3 | 3 de 3 | Completo |
-| t022 | Word 2016 | Quebras, numeração, legendas e índices | 20 | 6 | 7 | 7 | 3 de 3 | Completo |
-| t023 | Word 2016 | Objetos, campos e caixas de texto | 19 | 4 | 11 | 4 | 3 de 3 | Completo |
-| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 19 | 9 | 5 | 5 | 3 de 3 | Completo |
-| t025 | Word 2016 | Mala direta e proteção | 14 | 3 | 7 | 4 | 2 de 2 | Completo |
+| t020 | Word 2016 | Marcadores, tabelas e colunas | 19 | 6 | 7 | 6 | 3 de 3 | Completo |
+| t021 | Word 2016 | Configuração de página e impressão | 20 | 7 | 10 | 3 | 3 de 3 | Completo |
+| t022 | Word 2016 | Quebras, numeração, legendas e índices | 21 | 6 | 7 | 8 | 3 de 3 | Completo |
+| t023 | Word 2016 | Objetos, campos e caixas de texto | 20 | 5 | 11 | 4 | 3 de 3 | Completo |
+| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 20 | 10 | 5 | 5 | 3 de 3 | Completo |
+| t025 | Word 2016 | Mala direta e proteção | 15 | 3 | 8 | 4 | 2 de 2 | Completo |
 | t026 | Excel 2016 | Estrutura de planilhas | 13 | 3 | 7 | 3 | 3 de 3 | Completo |
 | t027 | Excel 2016 | Tabelas e gráficos | 12 | 3 | 5 | 4 | 2 de 2 | Completo |
 | t028 | Excel 2016 | Fórmulas, funções e macros | 21 | 6 | 10 | 5 | 4 de 4 | Completo |
@@ -78,14 +78,14 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t039 | Constituição e direitos fundamentais | Conceito de Constituição | 10 | 4 | 4 | 2 | 2 de 2 | Completo |
-| t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 13 | 3 | 7 | 3 | 2 de 2 | Completo |
-| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 21 | 9 | 7 | 5 | 4 de 4 | Completo |
-| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 30 | 9 | 12 | 9 | 6 de 6 | Completo |
+| t039 | Constituição e direitos fundamentais | Conceito de Constituição | 12 | 4 | 6 | 2 | 2 de 2 | Completo |
+| t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 15 | 3 | 7 | 5 | 2 de 2 | Completo |
+| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 22 | 10 | 7 | 5 | 4 de 4 | Completo |
+| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 32 | 10 | 12 | 10 | 6 de 6 | Completo |
 | t043 | Constituição e direitos fundamentais | Direitos sociais | 21 | 6 | 11 | 4 | 4 de 4 | Completo |
-| t044 | Constituição e direitos fundamentais | Nacionalidade | 18 | 5 | 8 | 5 | 4 de 4 | Completo |
-| t045 | Constituição e direitos fundamentais | Direitos políticos | 22 | 8 | 9 | 5 | 4 de 4 | Completo |
-| t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
+| t044 | Constituição e direitos fundamentais | Nacionalidade | 19 | 5 | 8 | 6 | 4 de 4 | Completo |
+| t045 | Constituição e direitos fundamentais | Direitos políticos | 23 | 9 | 9 | 5 | 4 de 4 | Completo |
+| t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 10 | 2 | 6 | 2 | 2 de 2 | Completo |
 | t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 17 | 5 | 7 | 5 | 5 de 5 | Completo |
 | t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 29 | 9 | 12 | 8 | 5 de 5 | Completo |
 | t049 | Organização do Estado e Administração Pública | Servidores públicos | 25 | 6 | 12 | 7 | 4 de 4 | Completo |
@@ -242,20 +242,20 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---:|---:|---:|---:|---|---|
 | t001 | Localização de informação explícita | 12 | 8 | 2 | 2 | Com questão | LP-001, LP2-001, LP3-001 |
 | t001 | Paráfrase e reescrita fiel ao sentido | 13 | 3 | 5 | 5 | Com questão | LP7-001, LP8-001, LP10-001 |
-| t001 | Ideia central e tema do texto | 13 | 2 | 5 | 6 | Com questão | LP7-002, LP8-001, LP8-002 |
-| t002 | Inferência autorizada pelo texto | 35 | 8 | 18 | 9 | Com questão | LP-002, LP2-003, LP3-002 |
+| t001 | Ideia central e tema do texto | 14 | 2 | 6 | 6 | Com questão | LP7-002, LP8-001, LP8-002 |
+| t002 | Inferência autorizada pelo texto | 36 | 8 | 19 | 9 | Com questão | LP-002, LP2-003, LP3-002 |
 | t002 | Pressupostos e subentendidos | 13 | 2 | 7 | 4 | Com questão | LP-002, LP8-003, LP10-002 |
 | t002 | Inferência indevida (extrapolação) | 12 | 4 | 4 | 4 | Com questão | LP7-003, LP8-004, LP10-003 |
-| t003 | Retomada por pronome (anáfora) | 17 | 5 | 8 | 4 | Com questão | LP-003, LP2-002, LP2-010 |
-| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 12 | 4 | 5 | 3 | Com questão | LP-003, LP2-002, LP4-003 |
+| t003 | Retomada por pronome (anáfora) | 18 | 6 | 8 | 4 | Com questão | LP-003, LP2-002, LP2-010 |
+| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 13 | 5 | 5 | 3 | Com questão | LP-003, LP2-002, LP4-003 |
 | t003 | Catáfora e elipse | 13 | 5 | 4 | 4 | Com questão | LP7-004, LP8-005, LP10-004 |
-| t004 | Conectivos de causa, consequência e conclusão | 14 | 2 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
-| t004 | Conectivos de oposição e concessão | 14 | 4 | 8 | 2 | Com questão | LP-004, LP2-009, LP2-018 |
+| t004 | Conectivos de causa, consequência e conclusão | 15 | 3 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
+| t004 | Conectivos de oposição e concessão | 15 | 5 | 8 | 2 | Com questão | LP-004, LP2-009, LP2-018 |
 | t004 | Conectivos de condição, finalidade, tempo e adição | 12 | 4 | 6 | 2 | Com questão | LP2-004, LP3-014, LP4-004 |
 | t004 | Operadores sequenciais e organização do texto | 12 | 5 | 4 | 3 | Com questão | LP6-008, LP10-005, LP11-009 |
 | t005 | Coesão referencial e sequencial | 12 | 4 | 4 | 4 | Com questão | LP-014, LP4-005, LP5-008 |
 | t005 | Coerência (lógica e não contradição) | 13 | 3 | 5 | 5 | Com questão | LP3-004, LP3-016, LP4-005 |
-| t006 | Sentido de palavra ou expressão no contexto | 18 | 6 | 9 | 3 | Com questão | LP-016, LP3-005, LP5-010 |
+| t006 | Sentido de palavra ou expressão no contexto | 19 | 7 | 9 | 3 | Com questão | LP-016, LP3-005, LP5-010 |
 | t006 | Linguagem figurada e conotação | 12 | 4 | 4 | 4 | Com questão | LP2-008, LP3-005, LP5-011 |
 | t007 | Crase obrigatória | 26 | 7 | 14 | 5 | Com questão | LP-006, LP-007, LP2-012 |
 | t007 | Crase proibida | 26 | 7 | 14 | 5 | Com questão | LP-006, LP-007, LP2-012 |
@@ -271,11 +271,11 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 | t010 | Regência verbal | 23 | 3 | 13 | 7 | Com questão | LP-013, LP2-015, LP3-024 |
 | t010 | Regência nominal | 13 | 2 | 5 | 6 | Com questão | LP7-008, LP8-012, LP10-009 |
 | t010 | Pronome relativo regido por preposição | 16 | 1 | 12 | 3 | Com questão | LP-013, LP2-015, LP3-024 |
-| t011 | Concordância verbal | 27 | 10 | 10 | 7 | Com questão | LP-008, LP-009, LP2-005 |
+| t011 | Concordância verbal | 28 | 10 | 10 | 8 | Com questão | LP-008, LP-009, LP2-005 |
 | t011 | Concordância nominal | 12 | 5 | 3 | 4 | Com questão | LP-009, LP3-027, LP5-022 |
-| t011 | Casos especiais (haver, fazer, se, coletivos) | 13 | 5 | 5 | 3 | Com questão | LP-008, LP2-005, LP6-022 |
-| t012 | Vírgula | 21 | 8 | 6 | 7 | Com questão | LP-010, LP-011, LP5-023 |
-| t012 | Ponto, ponto e vírgula, dois-pontos | 13 | 6 | 5 | 2 | Com questão | LP3-007, LP7-009, LP10-010 |
+| t011 | Casos especiais (haver, fazer, se, coletivos) | 14 | 5 | 5 | 4 | Com questão | LP-008, LP2-005, LP6-022 |
+| t012 | Vírgula | 22 | 8 | 6 | 8 | Com questão | LP-010, LP-011, LP5-023 |
+| t012 | Ponto, ponto e vírgula, dois-pontos | 14 | 6 | 5 | 3 | Com questão | LP3-007, LP7-009, LP10-010 |
 | t012 | Travessão, parênteses, aspas | 13 | 6 | 4 | 3 | Com questão | LP7-009, LP8-014, LP10-011 |
 | t013 | Variação regional, social e situacional | 21 | 10 | 8 | 3 | Com questão | LP2-011, LP2-016, LP3-006 |
 | t013 | Preconceito linguístico e adequação | 13 | 7 | 3 | 3 | Com questão | LP2-016, LP3-006, LP5-026 |
@@ -288,15 +288,15 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 |---|---|---:|---:|---:|---:|---|---|
 | t015 | LibreOffice: arquivos e pastas (abrir, salvar, formatos) | 10 | 4 | 4 | 2 | Com questão | INF-001, INF-002, INF3-001 |
 | t015 | LibreOffice: configurações (Ferramentas > Opções) | 7 | 2 | 3 | 2 | Com questão | INF-002, INF3-002, INF7-001 |
-| t016 | Explorador de Arquivos: copiar, mover, renomear | 9 | 3 | 4 | 2 | Com questão | INF-003, INF-004, INF-005 |
-| t016 | Lixeira e exclusão | 7 | 3 | 3 | 1 | Com questão | INF-004, INF-006, INF5-002 |
+| t016 | Explorador de Arquivos: copiar, mover, renomear | 10 | 3 | 5 | 2 | Com questão | INF-003, INF-004, INF-005 |
+| t016 | Lixeira e exclusão | 8 | 3 | 4 | 1 | Com questão | INF-004, INF-006, INF5-002 |
 | t016 | Atalhos de teclado do Windows | 7 | 2 | 3 | 2 | Com questão | INF-003, INF-005, INF-006 |
 | t016 | Extensões, caminhos e propriedades de arquivos | 7 | 2 | 2 | 3 | Com questão | INF7-002, INF8-002, INF10-001 |
 | t017 | Configurações e Painel de Controle | 8 | 3 | 2 | 3 | Com questão | INF-008, INF6-005, INF6-006 |
 | t017 | Contas de usuário e permissões | 8 | 2 | 5 | 1 | Com questão | INF-007, INF-008, INF-009 |
 | t017 | Segurança do Windows (Defender, firewall, BitLocker) | 7 | 2 | 2 | 3 | Com questão | INF7-003, INF8-003, INF10-002 |
-| t018 | Criar, abrir e salvar documentos; formatos | 7 | 4 | 1 | 2 | Com questão | INF3-003, INF6-007, INF7-004 |
-| t018 | Modelos de documento | 6 | 2 | 2 | 2 | Com questão | INF3-003, INF3-004, INF6-007 |
+| t018 | Criar, abrir e salvar documentos; formatos | 8 | 5 | 1 | 2 | Com questão | INF3-003, INF6-007, INF7-004 |
+| t018 | Modelos de documento | 7 | 3 | 2 | 2 | Com questão | INF3-003, INF3-004, INF6-007 |
 | t018 | Estrutura da janela (faixa de opções, guias) | 7 | 3 | 2 | 2 | Com questão | INF4-001, INF5-004, INF6-008 |
 | t019 | Formatação de fonte | 7 | 2 | 2 | 3 | Com questão | INF6-009, INF6-010, INF10-003 |
 | t019 | Formatação de parágrafo (recuo, espaçamento, alinhamento) | 7 | 2 | 1 | 4 | Com questão | INF3-006, INF7-006, INF10-004 |
@@ -305,21 +305,21 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 | t019 | Colunas | 6 | 2 | 2 | 2 | Com questão | INF7-006, INF8-006, INF10-007 |
 | t020 | Marcadores e numeração de listas | 7 | 2 | 3 | 2 | Com questão | INF7-007, INF8-007, INF10-008 |
 | t020 | Tabelas | 8 | 4 | 3 | 1 | Com questão | INF3-008, INF3-009, INF4-002 |
-| t020 | Texto em colunas | 7 | 1 | 3 | 3 | Com questão | INF4-002, INF6-011, INF10-009 |
+| t020 | Texto em colunas | 8 | 1 | 3 | 4 | Com questão | INF4-002, INF6-011, INF10-009 |
 | t021 | Configuração de página (margens, orientação, tamanho) | 7 | 4 | 1 | 2 | Com questão | INF3-010, INF3-011, INF5-007 |
 | t021 | Impressão | 7 | 2 | 4 | 1 | Com questão | INF6-014, INF8-008, INF10-010 |
-| t021 | Ortografia e gramática; revisão | 7 | 3 | 3 | 1 | Com questão | INF7-008, INF8-009, INF10-011 |
-| t022 | Quebras de página e de seção | 6 | 2 | 2 | 2 | Com questão | INF3-012, INF5-008, INF9-002 |
+| t021 | Ortografia e gramática; revisão | 8 | 3 | 4 | 1 | Com questão | INF7-008, INF8-009, INF10-011 |
+| t022 | Quebras de página e de seção | 7 | 2 | 2 | 3 | Com questão | INF3-012, INF5-008, INF9-002 |
 | t022 | Numeração de páginas | 7 | 3 | 2 | 2 | Com questão | INF6-016, INF8-010, INF10-012 |
 | t022 | Legendas e índices (sumário) | 7 | 1 | 3 | 3 | Com questão | INF3-013, INF3-014, INF6-015 |
-| t023 | Inserir objetos e imagens | 16 | 4 | 9 | 3 | Com questão | INF3-016, INF4-004, INF6-017 |
+| t023 | Inserir objetos e imagens | 17 | 5 | 9 | 3 | Com questão | INF3-016, INF4-004, INF6-017 |
 | t023 | Campos predefinidos | 7 | 1 | 4 | 2 | Com questão | INF3-015, INF4-004, INF5-009 |
-| t023 | Caixas de texto e caracteres especiais | 6 | 2 | 3 | 1 | Com questão | INF7-009, INF8-011, INF9-003 |
+| t023 | Caixas de texto e caracteres especiais | 7 | 3 | 3 | 1 | Com questão | INF7-009, INF8-011, INF9-003 |
 | t024 | Desenhos, formas e cliparts | 7 | 2 | 3 | 2 | Com questão | INF3-017, INF4-005, INF8-012 |
-| t024 | Régua, janelas e modos de exibição | 7 | 3 | 2 | 2 | Com questão | INF3-017, INF7-011, INF10-013 |
+| t024 | Régua, janelas e modos de exibição | 8 | 4 | 2 | 2 | Com questão | INF3-017, INF7-011, INF10-013 |
 | t024 | Atalhos e menus do Word | 7 | 2 | 3 | 2 | Com questão | INF4-005, INF5-010, INF6-019 |
 | t025 | Mala direta | 7 | 2 | 3 | 2 | Com questão | INF3-019, INF6-021, INF6-022 |
-| t025 | Proteção de documentos (senha, restringir edição) | 7 | 1 | 4 | 2 | Com questão | INF3-020, INF4-006, INF5-011 |
+| t025 | Proteção de documentos (senha, restringir edição) | 8 | 1 | 5 | 2 | Com questão | INF3-020, INF4-006, INF5-011 |
 | t026 | Células, linhas, colunas e referências | 11 | 2 | 6 | 3 | Com questão | INF3-021, INF4-007, INF5-012 |
 | t026 | Pastas de trabalho e planilhas | 7 | 2 | 4 | 1 | Com questão | INF3-021, INF3-022, INF4-007 |
 | t026 | Formatação de células e tipos de dados | 7 | 1 | 4 | 2 | Com questão | INF7-014, INF8-014, INF10-014 |
@@ -365,34 +365,34 @@ Gerado em 17/12/2026 (lote 57) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t039 | Conceitos e sentidos de Constituição | 6 | 1 | 3 | 2 | Com questão | CF3-001, CF5-001, CF6-001 |
-| t039 | Classificações das Constituições | 7 | 3 | 2 | 2 | Com questão | CF-001, CF-002, CF3-001 |
-| t040 | Eficácia plena, contida e limitada | 6 | 1 | 4 | 1 | Com questão | CF-003, CF-004, CF6-003 |
-| t040 | Interpretação constitucional (métodos e princípios) | 6 | 1 | 3 | 2 | Com questão | CF3-003, CF6-004, CF8-002 |
+| t039 | Conceitos e sentidos de Constituição | 8 | 1 | 5 | 2 | Com questão | CF3-001, CF5-001, CF6-001 |
+| t039 | Classificações das Constituições | 9 | 3 | 4 | 2 | Com questão | CF-001, CF-002, CF3-001 |
+| t040 | Eficácia plena, contida e limitada | 7 | 1 | 4 | 2 | Com questão | CF-003, CF-004, CF6-003 |
+| t040 | Interpretação constitucional (métodos e princípios) | 7 | 1 | 3 | 3 | Com questão | CF3-003, CF6-004, CF8-002 |
 | t041 | Fundamentos (art. 1º) | 11 | 5 | 4 | 2 | Com questão | CF-005, CF-006, CF3-005 |
-| t041 | Separação dos Poderes (art. 2º) | 6 | 2 | 2 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
+| t041 | Separação dos Poderes (art. 2º) | 7 | 3 | 2 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
 | t041 | Objetivos fundamentais (art. 3º) | 7 | 2 | 3 | 2 | Com questão | CF-006, CF7-003, CF10-002 |
 | t041 | Princípios das relações internacionais (art. 4º) | 7 | 3 | 2 | 2 | Com questão | CF3-007, CF5-003, CF6-005 |
-| t042 | Igualdade, legalidade e liberdades (art. 5º) | 6 | 2 | 2 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
-| t042 | Inviolabilidades (domicílio, sigilo, intimidade) | 7 | 1 | 2 | 4 | Com questão | CF-007, CF3-008, CF3-011 |
+| t042 | Igualdade, legalidade e liberdades (art. 5º) | 7 | 3 | 2 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
+| t042 | Inviolabilidades (domicílio, sigilo, intimidade) | 8 | 1 | 2 | 5 | Com questão | CF-007, CF3-008, CF3-011 |
 | t042 | Propriedade e desapropriação | 8 | 3 | 4 | 1 | Com questão | CF3-009, CF8-004, CF10-003 |
-| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 8 | 1 | 4 | 3 | Com questão | CF-007, CF-009, CF3-010 |
+| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 9 | 1 | 4 | 4 | Com questão | CF-007, CF-009, CF3-010 |
 | t042 | Remédios constitucionais (HC, MS, MI, HD, ação popular) | 7 | 4 | 1 | 2 | Com questão | CF-008, CF2-028, CF3-012 |
-| t042 | Direito adquirido, ato jurídico perfeito, coisa julgada; tratados | 6 | 1 | 3 | 2 | Com questão | CF3-011, CF8-005, CF10-004 |
+| t042 | Direito adquirido, ato jurídico perfeito, coisa julgada; tratados | 7 | 1 | 3 | 3 | Com questão | CF3-011, CF8-005, CF10-004 |
 | t043 | Direitos sociais (art. 6º) | 6 | 2 | 2 | 2 | Com questão | CF-010, CF3-042, CF5-006 |
 | t043 | Direitos dos trabalhadores (art. 7º) | 9 | 2 | 6 | 1 | Com questão | CF2-027, CF3-013, CF3-014 |
 | t043 | Liberdade sindical e greve (arts. 8º e 9º) | 7 | 1 | 4 | 2 | Com questão | CF-011, CF3-014, CF7-004 |
 | t043 | Participação e representação (arts. 10 e 11) | 7 | 2 | 3 | 2 | Com questão | CF3-043, CF6-008, CF6-009 |
-| t044 | Brasileiros natos | 11 | 3 | 6 | 2 | Com questão | CF-012, CF-013, CF3-015 |
+| t044 | Brasileiros natos | 12 | 3 | 6 | 3 | Com questão | CF-012, CF-013, CF3-015 |
 | t044 | Naturalização | 10 | 2 | 3 | 5 | Com questão | CF2-022, CF2-023, CF3-016 |
 | t044 | Cargos privativos e distinções | 7 | 1 | 4 | 2 | Com questão | CF-013, CF5-007, CF6-010 |
-| t044 | Perda da nacionalidade | 6 | 2 | 2 | 2 | Com questão | CF2-023, CF8-007, CF10-005 |
+| t044 | Perda da nacionalidade | 7 | 2 | 2 | 3 | Com questão | CF2-023, CF8-007, CF10-005 |
 | t045 | Sufrágio, voto e alistamento | 7 | 4 | 1 | 2 | Com questão | CF2-001, CF5-008, CF8-008 |
-| t045 | Condições de elegibilidade e idades mínimas | 6 | 1 | 3 | 2 | Com questão | CF2-002, CF2-004, CF10-006 |
+| t045 | Condições de elegibilidade e idades mínimas | 7 | 2 | 3 | 2 | Com questão | CF2-002, CF2-004, CF10-006 |
 | t045 | Inelegibilidades | 6 | 2 | 3 | 1 | Com questão | CF2-004, CF5-008, CF10-007 |
-| t045 | Perda e suspensão dos direitos políticos; partidos | 6 | 1 | 3 | 2 | Com questão | CF2-006, CF8-008, CF9-015 |
+| t045 | Perda e suspensão dos direitos políticos; partidos | 7 | 2 | 3 | 2 | Com questão | CF2-006, CF8-008, CF9-015 |
 | t046 | Federação, entes autônomos e capital | 7 | 1 | 4 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
-| t046 | Vedações aos entes (art. 19) e criação de Estados/Municípios | 6 | 1 | 3 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
+| t046 | Vedações aos entes (art. 19) e criação de Estados/Municípios | 7 | 1 | 4 | 2 | Com questão | CF3-017, CF3-018, CF3-019 |
 | t047 | Bens e competências da União | 10 | 2 | 4 | 4 | Com questão | CF2-024, CF3-021, CF5-011 |
 | t047 | Estados federados | 7 | 2 | 2 | 3 | Com questão | CF2-024, CF6-013, CF6-014 |
 | t047 | Municípios | 6 | 3 | 1 | 2 | Com questão | CF3-020, CF6-014, CF8-010 |
