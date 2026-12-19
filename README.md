@@ -60,6 +60,11 @@ As questões originais ficam em `questoes/bancos/*.json` (listadas em `questoes/
 
 As questões foram escritas especificamente para este estudo e podem conter erros. Use ⚑ para marcar uma suspeita e confira sempre o texto da lei.
 
+#### Questões no padrão FCC
+A partir do lote 58 (18/12/2026), todas as questões novas seguem o padrão das provas da FCC para Técnico Judiciário, Área Administrativa (TRTs, 2022 a 2025): Português em blocos de questões sobre um texto-base original (campo `x`), no máximo 10% de Certo ou Errado por lote, cerca de 15% no modelo de afirmativas I, II e III, as demais com 5 alternativas, e caso curto no enunciado em cerca de metade das questões de Direito. As questões anteriores ao lote 58 ficam como estão, sem adaptação. Meta: 5.000 questões no padrão FCC (deve ser atingida quando o banco chegar a cerca de 7.000), com 100 por dia, equilibradas entre as 7 matérias do Edital 01/2022 do TRT3.
+
+**Questões no padrão FCC: 100** (lotes 58 a 61), de 3.055 no banco.
+
 #### Lotes 1 a 61
 - **Lote 1** (`lp`, `info`, `cf`, `adm`, `leg`, `dt`, `dpt`): 88 questões escritas a partir do Anexo II do Edital 01/2022.
 - **Lote 2** (`lote2.json`): 205 questões originais, escritas depois de ler provas de Técnico Judiciário – Área Administrativa de TRTs (2020 em diante) e de abrir os editais recentes. Cada prova foi tratada como um mapa de temas: as questões **não copiam** enunciados nem alternativas de prova; o campo `src` registra o tema recorrente e as provas em que ele apareceu (por exemplo, "FCC 2022: TRT5, TRT9…"). Quando o tema veio de uma lista de temas sem a questão exata, o `src` diz isso.
