@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (3205 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 20/12/2026 (lote 68) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (3230 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -9,13 +9,13 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 456 | 148 | 193 | 115 | 41 de 41 |
-| Noções de Informática | 24 | 24 | 448 | 151 | 173 | 124 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 448 | 140 | 186 | 122 | 78 de 78 |
+| Noções de Informática | 24 | 24 | 457 | 155 | 176 | 126 | 74 de 74 |
+| Noções de Direito Constitucional | 22 | 22 | 456 | 143 | 188 | 125 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 448 | 139 | 170 | 139 | 86 de 86 |
 | Legislação | 13 | 13 | 447 | 138 | 181 | 128 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 440 | 118 | 195 | 127 | 84 de 84 |
-| **Total** | **172** | **172** | **3205** | **976** | **1325** | **904** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 448 | 120 | 198 | 130 | 84 de 84 |
+| **Total** | **172** | **172** | **3230** | **985** | **1333** | **912** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -49,7 +49,7 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t015 | Sistemas e arquivos | LibreOffice: arquivos/pastas e configurações | 12 | 5 | 5 | 2 | 2 de 2 | Completo |
+| t015 | Sistemas e arquivos | LibreOffice: arquivos/pastas e configurações | 13 | 6 | 5 | 2 | 2 de 2 | Completo |
 | t016 | Sistemas e arquivos | Windows 10: arquivos e pastas | 21 | 9 | 9 | 3 | 4 de 4 | Completo |
 | t017 | Sistemas e arquivos | Windows 10: configurações e permissões | 19 | 5 | 9 | 5 | 3 de 3 | Completo |
 | t018 | Word 2016 | Estrutura e modelos | 17 | 9 | 4 | 4 | 3 de 3 | Completo |
@@ -57,19 +57,19 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t020 | Word 2016 | Marcadores, tabelas e colunas | 20 | 7 | 7 | 6 | 3 de 3 | Completo |
 | t021 | Word 2016 | Configuração de página e impressão | 21 | 7 | 10 | 4 | 3 de 3 | Completo |
 | t022 | Word 2016 | Quebras, numeração, legendas e índices | 23 | 7 | 7 | 9 | 3 de 3 | Completo |
-| t023 | Word 2016 | Objetos, campos e caixas de texto | 20 | 5 | 11 | 4 | 3 de 3 | Completo |
-| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 21 | 11 | 5 | 5 | 3 de 3 | Completo |
+| t023 | Word 2016 | Objetos, campos e caixas de texto | 22 | 5 | 12 | 5 | 3 de 3 | Completo |
+| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 22 | 11 | 6 | 5 | 3 de 3 | Completo |
 | t025 | Word 2016 | Mala direta e proteção | 16 | 3 | 9 | 4 | 2 de 2 | Completo |
-| t026 | Excel 2016 | Estrutura de planilhas | 16 | 3 | 8 | 5 | 3 de 3 | Completo |
+| t026 | Excel 2016 | Estrutura de planilhas | 17 | 4 | 8 | 5 | 3 de 3 | Completo |
 | t027 | Excel 2016 | Tabelas e gráficos | 14 | 4 | 5 | 5 | 2 de 2 | Completo |
 | t028 | Excel 2016 | Fórmulas, funções e macros | 25 | 8 | 10 | 7 | 4 de 4 | Completo |
-| t029 | Excel 2016 | Impressão e objetos | 20 | 5 | 8 | 7 | 3 de 3 | Completo |
+| t029 | Excel 2016 | Impressão e objetos | 21 | 5 | 8 | 8 | 3 de 3 | Completo |
 | t030 | Excel 2016 | Numeração e dados externos | 13 | 4 | 6 | 3 | 2 de 2 | Completo |
-| t031 | Excel 2016 | Classificação, atalhos e menus | 15 | 5 | 6 | 4 | 2 de 2 | Completo |
+| t031 | Excel 2016 | Classificação, atalhos e menus | 16 | 5 | 7 | 4 | 2 de 2 | Completo |
 | t032 | Outros (prioridade Média) | PowerPoint 2016: estrutura, modelos, edição e formatação | 12 | 4 | 4 | 4 | 2 de 2 | Completo |
-| t033 | Outros (prioridade Média) | PowerPoint 2016: objetos, animações e transições | 14 | 5 | 5 | 4 | 3 de 3 | Completo |
+| t033 | Outros (prioridade Média) | PowerPoint 2016: objetos, animações e transições | 15 | 6 | 5 | 4 | 3 de 3 | Completo |
 | t034 | Outros (prioridade Média) | PowerPoint 2016: apresentação, impressão e atalhos | 16 | 6 | 7 | 3 | 3 de 3 | Completo |
-| t035 | Outros (prioridade Média) | Outlook 2016 | 17 | 6 | 6 | 5 | 3 de 3 | Completo |
+| t035 | Outros (prioridade Média) | Outlook 2016 | 18 | 7 | 6 | 5 | 3 de 3 | Completo |
 | t036 | Outros (prioridade Média) | Chrome 103+ | 16 | 6 | 6 | 4 | 4 de 4 | Completo |
 | t037 | Outros (prioridade Média) | Segurança: vírus, trojans, malware e worms | 17 | 5 | 7 | 5 | 4 de 4 | Completo |
 | t038 | Outros (prioridade Média) | Segurança: spyware, phishing, pharming, ransomware e spam | 32 | 11 | 10 | 11 | 5 de 5 | Completo |
@@ -93,9 +93,9 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 27 | 11 | 10 | 6 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 10 | 3 | 5 | 2 | 2 de 2 | Completo |
 | t053 | Poderes e Justiça do Trabalho | Processo legislativo | 29 | 6 | 14 | 9 | 5 de 5 | Completo |
-| t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 19 | 5 | 7 | 7 | 4 de 4 | Completo |
-| t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 21 | 7 | 8 | 6 | 4 de 4 | Completo |
-| t056 | Poderes e Justiça do Trabalho | STF | 22 | 7 | 6 | 9 | 4 de 4 | Completo |
+| t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 21 | 5 | 8 | 8 | 4 de 4 | Completo |
+| t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 24 | 8 | 9 | 7 | 4 de 4 | Completo |
+| t056 | Poderes e Justiça do Trabalho | STF | 25 | 9 | 6 | 10 | 4 de 4 | Completo |
 | t057 | Poderes e Justiça do Trabalho | CNJ | 14 | 4 | 6 | 4 | 2 de 2 | Completo |
 | t058 | Poderes e Justiça do Trabalho | STJ | 19 | 6 | 8 | 5 | 3 de 3 | Completo |
 | t059 | Poderes e Justiça do Trabalho | Tribunais e Juízes do Trabalho | 18 | 7 | 7 | 4 | 4 de 4 | Completo |
@@ -205,18 +205,18 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t143 | Atos, partes e conhecimento | Prescrição e prescrição intercorrente | 9 | 2 | 5 | 2 | 2 de 2 | Completo |
 | t144 | Atos, partes e conhecimento | Atos, termos e prazos | 13 | 4 | 5 | 4 | 3 de 3 | Completo |
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 10 | 2 | 4 | 4 | 2 de 2 | Completo |
-| t146 | Atos, partes e conhecimento | Custas | 10 | 4 | 4 | 2 | 3 de 3 | Completo |
+| t146 | Atos, partes e conhecimento | Custas | 13 | 5 | 5 | 3 | 3 de 3 | Completo |
 | t147 | Atos, partes e conhecimento | Partes, procuradores e jus postulandi | 13 | 3 | 7 | 3 | 2 de 2 | Completo |
-| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 9 | 2 | 4 | 3 | 3 de 3 | Completo |
+| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 10 | 2 | 4 | 4 | 3 de 3 | Completo |
 | t149 | Atos, partes e conhecimento | Conflitos de competência | 8 | 2 | 4 | 2 | 1 de 1 | Completo |
 | t150 | Atos, partes e conhecimento | Audiências | 15 | 5 | 6 | 4 | 3 de 3 | Completo |
 | t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 19 | 3 | 10 | 6 | 3 de 3 | Completo |
 | t152 | Atos, partes e conhecimento | Provas | 17 | 6 | 7 | 4 | 3 de 3 | Completo |
 | t153 | Atos, partes e conhecimento | Dissídios individuais | 18 | 6 | 7 | 5 | 3 de 3 | Completo |
-| t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 12 | 2 | 5 | 5 | 2 de 2 | Completo |
+| t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 15 | 3 | 6 | 6 | 2 de 2 | Completo |
 | t155 | Atos, partes e conhecimento | Desconsideração da personalidade jurídica | 9 | 2 | 3 | 4 | 1 de 1 | Completo |
 | t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 16 | 3 | 8 | 5 | 3 de 3 | Completo |
-| t157 | Atos, partes e conhecimento | Homologação de acordo extrajudicial | 8 | 2 | 3 | 3 | 1 de 1 | Completo |
+| t157 | Atos, partes e conhecimento | Homologação de acordo extrajudicial | 9 | 2 | 4 | 3 | 1 de 1 | Completo |
 | t158 | Liquidação, execução e recursos | Liquidação | 12 | 3 | 7 | 2 | 2 de 2 | Completo |
 | t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 13 | 2 | 6 | 5 | 2 de 2 | Completo |
 | t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 14 | 4 | 6 | 4 | 3 de 3 | Completo |
@@ -286,8 +286,8 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t015 | LibreOffice: arquivos e pastas (abrir, salvar, formatos) | 10 | 4 | 4 | 2 | Com questão | INF-001, INF-002, INF3-001 |
-| t015 | LibreOffice: configurações (Ferramentas > Opções) | 7 | 2 | 3 | 2 | Com questão | INF-002, INF3-002, INF7-001 |
+| t015 | LibreOffice: arquivos e pastas (abrir, salvar, formatos) | 11 | 5 | 4 | 2 | Com questão | INF-001, INF-002, INF3-001 |
+| t015 | LibreOffice: configurações (Ferramentas > Opções) | 8 | 3 | 3 | 2 | Com questão | INF-002, INF3-002, INF7-001 |
 | t016 | Explorador de Arquivos: copiar, mover, renomear | 12 | 4 | 6 | 2 | Com questão | INF-003, INF-004, INF-005 |
 | t016 | Lixeira e exclusão | 8 | 3 | 4 | 1 | Com questão | INF-004, INF-006, INF5-002 |
 | t016 | Atalhos de teclado do Windows | 9 | 3 | 4 | 2 | Com questão | INF-003, INF-005, INF-006 |
@@ -312,16 +312,16 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t022 | Quebras de página e de seção | 8 | 3 | 2 | 3 | Com questão | INF3-012, INF5-008, INF9-002 |
 | t022 | Numeração de páginas | 8 | 3 | 2 | 3 | Com questão | INF6-016, INF8-010, INF10-012 |
 | t022 | Legendas e índices (sumário) | 8 | 1 | 3 | 4 | Com questão | INF3-013, INF3-014, INF6-015 |
-| t023 | Inserir objetos e imagens | 17 | 5 | 9 | 3 | Com questão | INF3-016, INF4-004, INF6-017 |
-| t023 | Campos predefinidos | 7 | 1 | 4 | 2 | Com questão | INF3-015, INF4-004, INF5-009 |
-| t023 | Caixas de texto e caracteres especiais | 7 | 3 | 3 | 1 | Com questão | INF7-009, INF8-011, INF9-003 |
-| t024 | Desenhos, formas e cliparts | 7 | 2 | 3 | 2 | Com questão | INF3-017, INF4-005, INF8-012 |
+| t023 | Inserir objetos e imagens | 19 | 5 | 10 | 4 | Com questão | INF3-016, INF4-004, INF6-017 |
+| t023 | Campos predefinidos | 8 | 1 | 4 | 3 | Com questão | INF3-015, INF4-004, INF5-009 |
+| t023 | Caixas de texto e caracteres especiais | 8 | 3 | 4 | 1 | Com questão | INF7-009, INF8-011, INF9-003 |
+| t024 | Desenhos, formas e cliparts | 8 | 2 | 4 | 2 | Com questão | INF3-017, INF4-005, INF8-012 |
 | t024 | Régua, janelas e modos de exibição | 8 | 4 | 2 | 2 | Com questão | INF3-017, INF7-011, INF10-013 |
 | t024 | Atalhos e menus do Word | 8 | 3 | 3 | 2 | Com questão | INF4-005, INF5-010, INF6-019 |
 | t025 | Mala direta | 7 | 2 | 3 | 2 | Com questão | INF3-019, INF6-021, INF6-022 |
 | t025 | Proteção de documentos (senha, restringir edição) | 9 | 1 | 6 | 2 | Com questão | INF3-020, INF4-006, INF5-011 |
 | t026 | Células, linhas, colunas e referências | 14 | 2 | 7 | 5 | Com questão | INF3-021, INF4-007, INF5-012 |
-| t026 | Pastas de trabalho e planilhas | 7 | 2 | 4 | 1 | Com questão | INF3-021, INF3-022, INF4-007 |
+| t026 | Pastas de trabalho e planilhas | 8 | 3 | 4 | 1 | Com questão | INF3-021, INF3-022, INF4-007 |
 | t026 | Formatação de células e tipos de dados | 9 | 1 | 5 | 3 | Com questão | INF7-014, INF8-014, INF10-014 |
 | t027 | Gráficos | 8 | 3 | 3 | 2 | Com questão | INF3-023, INF4-008, INF5-013 |
 | t027 | Tabelas e tabela dinâmica | 8 | 1 | 2 | 5 | Com questão | INF3-024, INF6-025, INF7-015 |
@@ -329,22 +329,22 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t028 | Funções (SOMA, MÉDIA, SE, PROCV, CONT.SE...) | 12 | 2 | 4 | 6 | Com questão | INF2-001, INF2-002, INF3-026 |
 | t028 | Macros | 8 | 4 | 3 | 1 | Com questão | INF6-028, INF8-016, INF10-015 |
 | t028 | Erros de fórmula (#DIV/0!, #REF!...) | 8 | 3 | 2 | 3 | Com questão | INF3-027, INF8-017, INF10-016 |
-| t029 | Impressão de planilhas (área, títulos) | 8 | 2 | 3 | 3 | Com questão | INF3-028, INF3-029, INF4-009 |
+| t029 | Impressão de planilhas (área, títulos) | 9 | 2 | 3 | 4 | Com questão | INF3-028, INF3-029, INF4-009 |
 | t029 | Inserção de objetos e campos | 8 | 2 | 3 | 3 | Com questão | INF6-029, INF7-016, INF10-017 |
-| t029 | Controle de quebras de página | 7 | 1 | 2 | 4 | Com questão | INF7-016, INF8-018, INF10-018 |
+| t029 | Controle de quebras de página | 8 | 1 | 2 | 5 | Com questão | INF7-016, INF8-018, INF10-018 |
 | t030 | Numeração de páginas na planilha | 8 | 2 | 4 | 2 | Com questão | INF3-030, INF4-010, INF5-017 |
 | t030 | Obtenção de dados externos | 7 | 2 | 3 | 2 | Com questão | INF3-031, INF6-031, INF8-019 |
 | t031 | Classificação e filtro de dados | 9 | 3 | 3 | 3 | Com questão | INF3-032, INF4-011, INF7-017 |
-| t031 | Atalhos e menus do Excel | 7 | 1 | 4 | 2 | Com questão | INF3-033, INF4-011, INF5-018 |
+| t031 | Atalhos e menus do Excel | 8 | 1 | 5 | 2 | Com questão | INF3-033, INF4-011, INF5-018 |
 | t032 | Criação e estrutura de apresentações; modelos | 12 | 4 | 4 | 4 | Com questão | INF3-034, INF4-012, INF4-013 |
 | t032 | Edição e formatação de slides | 7 | 1 | 3 | 3 | Com questão | INF3-034, INF4-012, INF5-019 |
 | t033 | Animações | 8 | 1 | 4 | 3 | Com questão | INF3-035, INF4-014, INF5-020 |
-| t033 | Transições | 7 | 3 | 2 | 2 | Com questão | INF3-035, INF4-015, INF5-020 |
+| t033 | Transições | 8 | 4 | 2 | 2 | Com questão | INF3-035, INF4-015, INF5-020 |
 | t033 | Objetos, multimídia, desenho e clipart | 8 | 2 | 3 | 3 | Com questão | INF3-035, INF4-014, INF5-020 |
 | t034 | Apresentar (modo de apresentação, F5) | 12 | 5 | 5 | 2 | Com questão | INF3-036, INF3-037, INF4-016 |
 | t034 | Impressão de apresentações (folhetos, anotações) | 8 | 1 | 4 | 3 | Com questão | INF4-016, INF6-040, INF7-020 |
 | t034 | Atalhos e menus do PowerPoint | 8 | 5 | 2 | 1 | Com questão | INF3-036, INF5-021, INF6-039 |
-| t035 | Envio de e-mail (Para, Cc, Cco, anexos) | 7 | 3 | 3 | 1 | Com questão | INF2-005, INF4-017, INF5-022 |
+| t035 | Envio de e-mail (Para, Cc, Cco, anexos) | 8 | 4 | 3 | 1 | Com questão | INF2-005, INF4-017, INF5-022 |
 | t035 | Pastas, regras e organização | 8 | 2 | 3 | 3 | Com questão | INF4-017, INF4-018, INF6-042 |
 | t035 | Calendário, reuniões, contatos e tarefas | 7 | 3 | 2 | 2 | Com questão | INF6-041, INF8-024, INF10-019 |
 | t036 | Abas, janelas e navegação anônima | 8 | 3 | 2 | 3 | Com questão | INF2-006, INF4-019, INF6-043 |
@@ -422,16 +422,16 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t053 | Leis delegadas, decretos legislativos e resoluções | 6 | 1 | 3 | 2 | Com questão | CF7-012, CF8-019, CF10-016 |
 | t054 | Eleição, posse e mandato | 6 | 1 | 3 | 2 | Com questão | CF3-031, CF5-024, CF6-024 |
 | t054 | Atribuições do Presidente (art. 84) | 6 | 1 | 2 | 3 | Com questão | CF5-023, CF8-020, CF10-017 |
-| t054 | Crimes de responsabilidade e responsabilidade do Presidente | 6 | 2 | 1 | 3 | Com questão | CF3-032, CF6-024, CF10-018 |
+| t054 | Crimes de responsabilidade e responsabilidade do Presidente | 8 | 2 | 2 | 4 | Com questão | CF3-032, CF6-024, CF10-018 |
 | t054 | Ministros de Estado e Conselhos | 7 | 1 | 3 | 3 | Com questão | CF5-023, CF8-020, CF8-021 |
-| t055 | Garantias e vedações da magistratura | 6 | 2 | 3 | 1 | Com questão | CF2-012, CF2-013, CF9-009 |
+| t055 | Garantias e vedações da magistratura | 8 | 3 | 3 | 2 | Com questão | CF2-012, CF2-013, CF9-009 |
 | t055 | Estatuto da Magistratura e ingresso na carreira (art. 93) | 6 | 1 | 3 | 2 | Com questão | CF2-012, CF5-025, CF6-026 |
-| t055 | Quinto constitucional e autonomia do Judiciário | 6 | 2 | 2 | 2 | Com questão | CF7-013, CF8-022, CF10-019 |
+| t055 | Quinto constitucional e autonomia do Judiciário | 7 | 2 | 3 | 2 | Com questão | CF7-013, CF8-022, CF10-019 |
 | t055 | Órgãos do Judiciário (art. 92) e precatórios | 6 | 2 | 1 | 3 | Com questão | CF2-012, CF4-004, CF5-025 |
-| t056 | Composição do STF | 6 | 3 | 1 | 2 | Com questão | CF4-006, CF9-014, CF10-020 |
+| t056 | Composição do STF | 7 | 4 | 1 | 2 | Com questão | CF4-006, CF9-014, CF10-020 |
 | t056 | Competência originária do STF | 6 | 1 | 2 | 3 | Com questão | CF3-033, CF8-024, CF10-021 |
 | t056 | Recurso extraordinário e repercussão geral | 6 | 1 | 1 | 4 | Com questão | CF6-028, CF6-029, CF8-023 |
-| t056 | Súmula vinculante | 6 | 2 | 2 | 2 | Com questão | CF3-034, CF5-027, CF10-022 |
+| t056 | Súmula vinculante | 8 | 3 | 2 | 3 | Com questão | CF3-034, CF5-027, CF10-022 |
 | t057 | Composição do CNJ | 6 | 2 | 3 | 1 | Com questão | CF2-011, CF4-007, CF7-014 |
 | t057 | Competências do CNJ | 6 | 1 | 2 | 3 | Com questão | CF4-008, CF5-028, CF6-030 |
 | t058 | Composição do STJ | 6 | 2 | 2 | 2 | Com questão | CF4-009, CF8-026, CF10-023 |
@@ -730,14 +730,14 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t144 | Prazos: contagem em dias úteis, suspensão e prorrogação (arts. 774 a 775-A) | 9 | 3 | 3 | 3 | Com questão | DPT-011, DPT2-004, DPT2-005 |
 | t145 | Distribuição | 5 | 1 | 3 | 1 | Com questão | DPT3-010, DPT4-006, DPT5-017 |
 | t145 | Valor da causa e alçada (Lei 5.584) | 6 | 1 | 2 | 3 | Com questão | DPT2-054, DPT4-006, DPT4-007 |
-| t146 | Custas no processo de conhecimento (art. 789) | 10 | 4 | 4 | 2 | Com questão | DPT2-010, DPT2-011, DPT2-012 |
-| t146 | Isenções (art. 790-A) e Fazenda Pública | 5 | 1 | 2 | 2 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
-| t146 | Justiça gratuita (art. 790, §§ 3º e 4º) e emolumentos | 6 | 2 | 2 | 2 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
+| t146 | Custas no processo de conhecimento (art. 789) | 12 | 4 | 5 | 3 | Com questão | DPT2-010, DPT2-011, DPT2-012 |
+| t146 | Isenções (art. 790-A) e Fazenda Pública | 6 | 1 | 2 | 3 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
+| t146 | Justiça gratuita (art. 790, §§ 3º e 4º) e emolumentos | 8 | 3 | 2 | 3 | Com questão | DPT2-012, DPT4-008, DPT6-018 |
 | t147 | Capacidade postulatória e jus postulandi (art. 791; Súmula 425) | 9 | 2 | 5 | 2 | Com questão | DPT2-009, DPT4-009, DPT5-019 |
 | t147 | Partes, representação e procuração (mandato tácito, preposto) | 9 | 2 | 6 | 1 | Com questão | DPT2-008, DPT2-009, DPT4-009 |
 | t148 | Assistência judiciária gratuita (Lei 5.584; sindicato) | 5 | 1 | 2 | 2 | Com questão | DPT2-013, DPT2-015, DPT5-021 |
-| t148 | Honorários de sucumbência (art. 791-A) | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
-| t148 | Honorários contratados e periciais | 5 | 1 | 2 | 2 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t148 | Honorários de sucumbência (art. 791-A) | 6 | 1 | 2 | 3 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t148 | Honorários contratados e periciais | 6 | 1 | 2 | 3 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 7 | 2 | 3 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
 | t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 14 | 5 | 5 | 4 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
 | t150 | Conciliação obrigatória (arts. 846 e 850) | 7 | 3 | 1 | 3 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
@@ -751,13 +751,13 @@ Gerado em 20/12/2026 (lote 67) por `ferramentas/cobertura.py`, a partir de `edit
 | t153 | Reclamação escrita e verbal (art. 840) | 8 | 3 | 3 | 2 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
 | t153 | Requisitos da petição inicial e notificação | 6 | 2 | 2 | 2 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
 | t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 5 | 2 | 1 | 2 | Com questão | DT5-009, DPT6-035, DPT10-006 |
-| t154 | Procedimento sumaríssimo (arts. 852-A a 852-I) | 11 | 2 | 4 | 5 | Com questão | DPT2-027, DPT2-028, DPT2-029 |
+| t154 | Procedimento sumaríssimo (arts. 852-A a 852-I) | 14 | 3 | 5 | 6 | Com questão | DPT2-027, DPT2-028, DPT2-029 |
 | t154 | Procedimento ordinário e sumário (Lei 5.584) | 5 | 1 | 1 | 3 | Com questão | DPT2-027, DPT2-030, DPT5-032 |
 | t155 | IDPJ no processo do trabalho (art. 855-A; CPC arts. 133 a 137) | 9 | 2 | 3 | 4 | Com questão | DPT2-051, DPT4-020, DPT4-021 |
 | t156 | Sentença: requisitos e publicação (arts. 831 a 832) | 11 | 2 | 6 | 3 | Com questão | DPT2-050, DPT4-023, DPT4-024 |
 | t156 | Coisa julgada e termo de conciliação (art. 831, parágrafo único) | 5 | 1 | 3 | 1 | Com questão | DPT2-050, DPT5-035, DPT9-011 |
 | t156 | Embargos de declaração (art. 897-A) | 6 | 2 | 1 | 3 | Com questão | DPT7-011, DPT8-011, DPT10-007 |
-| t157 | Homologação de acordo extrajudicial (arts. 855-B a 855-E) | 8 | 2 | 3 | 3 | Com questão | DPT2-047, DPT2-048, DPT2-049 |
+| t157 | Homologação de acordo extrajudicial (arts. 855-B a 855-E) | 9 | 2 | 4 | 3 | Com questão | DPT2-047, DPT2-048, DPT2-049 |
 | t158 | Liquidação por cálculos, arbitramento e artigos (art. 879) | 12 | 3 | 7 | 2 | Com questão | DPT3-012, DPT3-013, DPT4-027 |
 | t158 | Impugnação aos cálculos e atualização | 6 | 1 | 4 | 1 | Com questão | DPT3-013, DPT4-027, DPT5-037 |
 | t159 | Execução provisória | 5 | 1 | 2 | 2 | Com questão | DPT2-042, DPT4-029, DPT5-038 |
