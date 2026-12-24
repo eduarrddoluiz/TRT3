@@ -971,7 +971,7 @@ function vRes(){
   if(nc)h+=`<div class="row" style="margin:10px 0;flex-wrap:wrap;gap:8px"><button class="btn s" onclick="resAnki('${esc(m)}')">Baixar ${nc} cartões para o Anki</button><button class="btn s" onclick="resAnki('')">Todos os cartões</button></div>`;
   h+=resTops(m).map((x,i)=>{const r=S.res&&S.res[x.id];
     return `<div class="card" ${r?`onclick="S.resOpen='${x.id}';S.resV='r';render();scrollTo(0,0)" style="cursor:pointer"`:'style="opacity:.62"'}><div class="row sp"><div class="tag">${esc(x.a)}</div>${r?`<span class="badge b-ok">${(r.cards||[]).length} cartões</span>`:'<span class="badge b-neu">em breve</span>'}</div><div class="ttl">${i+1}. ${esc(x.s)}</div>${r&&r.criado?`<div class="sub">Publicado em ${esc(fdi(r.criado))}</div>`:''}</div>`}).join('');
-  h+=`<div class="sub" style="margin-top:10px">O material sai na ordem do edital, nas duas matérias de cada dia da sua rotina. Confira sempre o texto da lei: o resumo cita os artigos usados.</div>`;
+  h+=`<div class="sub" style="margin-top:10px">Anki, no seu método: baixe os cartões do tópico que você estudou no dia (botão dentro do tópico) e deixe 10 a 20 cartões novos por dia nas opções do baralho; o Anki solta o resto aos poucos.</div><div class="sub" style="margin-top:6px">O material sai na ordem do edital, nas duas matérias de cada dia da sua rotina. Confira sempre o texto da lei: o resumo cita os artigos usados.</div>`;
   return h}
 function vResTop(r){const v=S.resV||'r';
   let h=`<div class="row sp"><div class="tag">${esc(MABR[r.m]||r.m)} · ${esc(r.a)}</div><button class="btn s" onclick="S.resOpen=null;render()">Voltar</button></div><h1 style="font-size:22px;margin-top:4px">${esc(r.s)}</h1>
@@ -989,6 +989,6 @@ function resAnki(m,t){const tops=(S.resEd||[]).filter(x=>(!m||x.m===m)&&(!t||x.i
   for(const x of tops){const r=S.res&&S.res[x.id];if(!r||(!m&&r.t!==x.id))continue;const tag='TRT3::'+(MABR[x.m]||x.m).replace(/\s+/g,'_')+'::'+x.id;for(const c of r.cards||[])L.push(cl(c[0])+'\t'+cl(c[1])+'\t'+tag)}
   const b=new Blob([L.join('\n')+'\n'],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);
   a.download='TRT3-'+(t||(m?(MABR[m]||'materia').replace(/\s+/g,'_'):'todos'))+'.txt';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
-  toast((L.length-3)+' cartões prontos. No Anki: Arquivo → Importar.')}
+  toast((L.length-3)+' cartões prontos. No Anki: Arquivo → Importar. Deixe 10 a 20 novos por dia nas opções do baralho.')}
 </script>
 </body></html>
