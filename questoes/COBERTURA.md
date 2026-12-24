@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (3580 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 24/12/2026 (lote 83) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (3605 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -8,14 +8,14 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Língua Portuguesa | 14 | 14 | 515 | 169 | 213 | 133 | 41 de 41 |
-| Noções de Informática | 24 | 24 | 506 | 173 | 190 | 143 | 74 de 74 |
+| Língua Portuguesa | 14 | 14 | 524 | 172 | 216 | 136 | 41 de 41 |
+| Noções de Informática | 24 | 24 | 514 | 176 | 193 | 145 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 514 | 164 | 205 | 145 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 507 | 162 | 190 | 155 | 86 de 86 |
+| Noções de Direito Administrativo | 23 | 23 | 515 | 165 | 192 | 158 | 86 de 86 |
 | Legislação | 13 | 13 | 506 | 159 | 200 | 147 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 514 | 142 | 220 | 152 | 84 de 84 |
-| **Total** | **172** | **172** | **3580** | **1111** | **1445** | **1024** | **522 de 522** |
+| **Total** | **172** | **172** | **3605** | **1120** | **1453** | **1032** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -30,18 +30,18 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t001 | Interpretação e textualidade | Informações literais | 51 | 25 | 14 | 12 | 3 de 3 | Completo |
-| t002 | Interpretação e textualidade | Inferências | 48 | 8 | 30 | 10 | 3 de 3 | Completo |
-| t003 | Interpretação e textualidade | Expressões referenciais | 34 | 14 | 15 | 5 | 3 de 3 | Completo |
-| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 44 | 17 | 19 | 8 | 4 de 4 | Completo |
-| t005 | Interpretação e textualidade | Coerência e coesão | 25 | 7 | 11 | 7 | 2 de 2 | Completo |
+| t001 | Interpretação e textualidade | Informações literais | 52 | 25 | 15 | 12 | 3 de 3 | Completo |
+| t002 | Interpretação e textualidade | Inferências | 49 | 8 | 30 | 11 | 3 de 3 | Completo |
+| t003 | Interpretação e textualidade | Expressões referenciais | 35 | 15 | 15 | 5 | 3 de 3 | Completo |
+| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 45 | 18 | 19 | 8 | 4 de 4 | Completo |
+| t005 | Interpretação e textualidade | Coerência e coesão | 26 | 7 | 12 | 7 | 2 de 2 | Completo |
 | t006 | Interpretação e textualidade | Significação contextual | 36 | 15 | 15 | 6 | 2 de 2 | Completo |
 | t007 | Norma-padrão | Crase | 35 | 9 | 19 | 7 | 3 de 3 | Completo |
-| t008 | Norma-padrão | Tempos e modos verbais | 44 | 13 | 16 | 15 | 4 de 4 | Completo |
-| t009 | Norma-padrão | Pronomes (emprego e colocação) | 40 | 13 | 14 | 13 | 4 de 4 | Completo |
-| t010 | Norma-padrão | Regência | 28 | 3 | 13 | 12 | 3 de 3 | Completo |
+| t008 | Norma-padrão | Tempos e modos verbais | 45 | 13 | 17 | 15 | 4 de 4 | Completo |
+| t009 | Norma-padrão | Pronomes (emprego e colocação) | 41 | 13 | 14 | 14 | 4 de 4 | Completo |
+| t010 | Norma-padrão | Regência | 29 | 3 | 13 | 13 | 3 de 3 | Completo |
 | t011 | Norma-padrão | Concordância | 37 | 12 | 10 | 15 | 3 de 3 | Completo |
-| t012 | Norma-padrão | Pontuação | 44 | 15 | 17 | 12 | 3 de 3 | Completo |
+| t012 | Norma-padrão | Pontuação | 45 | 16 | 17 | 12 | 3 de 3 | Completo |
 | t013 | Linguística | Variação linguística | 23 | 10 | 8 | 5 | 2 de 2 | Completo |
 | t014 | Linguística | Norma linguística | 26 | 8 | 12 | 6 | 2 de 2 | Completo |
 
@@ -53,12 +53,12 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | t016 | Sistemas e arquivos | Windows 10: arquivos e pastas | 24 | 10 | 9 | 5 | 4 de 4 | Completo |
 | t017 | Sistemas e arquivos | Windows 10: configurações e permissões | 20 | 5 | 10 | 5 | 3 de 3 | Completo |
 | t018 | Word 2016 | Estrutura e modelos | 19 | 10 | 4 | 5 | 3 de 3 | Completo |
-| t019 | Word 2016 | Edição e formatação | 35 | 12 | 11 | 12 | 5 de 5 | Completo |
-| t020 | Word 2016 | Marcadores, tabelas e colunas | 21 | 8 | 7 | 6 | 3 de 3 | Completo |
-| t021 | Word 2016 | Configuração de página e impressão | 22 | 7 | 10 | 5 | 3 de 3 | Completo |
-| t022 | Word 2016 | Quebras, numeração, legendas e índices | 24 | 7 | 7 | 10 | 3 de 3 | Completo |
-| t023 | Word 2016 | Objetos, campos e caixas de texto | 23 | 6 | 12 | 5 | 3 de 3 | Completo |
-| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 24 | 12 | 7 | 5 | 3 de 3 | Completo |
+| t019 | Word 2016 | Edição e formatação | 38 | 13 | 13 | 12 | 5 de 5 | Completo |
+| t020 | Word 2016 | Marcadores, tabelas e colunas | 22 | 9 | 7 | 6 | 3 de 3 | Completo |
+| t021 | Word 2016 | Configuração de página e impressão | 23 | 8 | 10 | 5 | 3 de 3 | Completo |
+| t022 | Word 2016 | Quebras, numeração, legendas e índices | 25 | 7 | 7 | 11 | 3 de 3 | Completo |
+| t023 | Word 2016 | Objetos, campos e caixas de texto | 24 | 6 | 13 | 5 | 3 de 3 | Completo |
+| t024 | Word 2016 | Desenhos, régua, atalhos e menus | 25 | 12 | 7 | 6 | 3 de 3 | Completo |
 | t025 | Word 2016 | Mala direta e proteção | 18 | 4 | 10 | 4 | 2 de 2 | Completo |
 | t026 | Excel 2016 | Estrutura de planilhas | 18 | 5 | 8 | 5 | 3 de 3 | Completo |
 | t027 | Excel 2016 | Tabelas e gráficos | 16 | 4 | 6 | 6 | 2 de 2 | Completo |
@@ -114,20 +114,20 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | t067 | Poderes, atos e agentes | Uso e abuso do poder | 12 | 4 | 5 | 3 | 3 de 3 | Completo |
 | t068 | Poderes, atos e agentes | Cargo, emprego e função | 18 | 5 | 5 | 8 | 3 de 3 | Completo |
 | t069 | Poderes, atos e agentes | Ato administrativo: conceito | 12 | 3 | 5 | 4 | 2 de 2 | Completo |
-| t070 | Poderes, atos e agentes | Ato administrativo: requisitos | 21 | 5 | 9 | 7 | 5 de 5 | Completo |
-| t071 | Poderes, atos e agentes | Ato administrativo: atributos | 26 | 9 | 9 | 8 | 4 de 4 | Completo |
-| t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 16 | 4 | 6 | 6 | 3 de 3 | Completo |
+| t070 | Poderes, atos e agentes | Ato administrativo: requisitos | 23 | 6 | 10 | 7 | 5 de 5 | Completo |
+| t071 | Poderes, atos e agentes | Ato administrativo: atributos | 27 | 9 | 10 | 8 | 4 de 4 | Completo |
+| t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 17 | 4 | 6 | 7 | 3 de 3 | Completo |
 | t073 | Poderes, atos e agentes | Discricionariedade e vinculação | 17 | 5 | 8 | 4 | 3 de 3 | Completo |
-| t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 10 | 4 | 3 | 3 | 1 de 1 | Completo |
+| t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 11 | 5 | 3 | 3 | 1 de 1 | Completo |
 | t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 32 | 10 | 12 | 10 | 6 de 6 | Completo |
-| t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 20 | 9 | 7 | 4 | 3 de 3 | Completo |
+| t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 21 | 9 | 7 | 5 | 3 de 3 | Completo |
 | t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 31 | 9 | 12 | 10 | 5 de 5 | Completo |
-| t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 19 | 9 | 5 | 5 | 3 de 3 | Completo |
+| t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 20 | 10 | 5 | 5 | 3 de 3 | Completo |
 | t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 18 | 9 | 4 | 5 | 4 de 4 | Completo |
 | t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 45 | 13 | 17 | 15 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 25 | 7 | 10 | 8 | 4 de 4 | Completo |
 | t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 37 | 12 | 15 | 10 | 7 de 7 | Completo |
-| t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 30 | 5 | 13 | 12 | 5 de 5 | Completo |
+| t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 31 | 5 | 13 | 13 | 5 de 5 | Completo |
 
 ### Legislação
 
@@ -241,41 +241,41 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
 | t001 | Localização de informação explícita | 15 | 11 | 2 | 2 | Com questão | LP-001, LP2-001, LP3-001 |
-| t001 | Paráfrase e reescrita fiel ao sentido | 15 | 3 | 5 | 7 | Com questão | LP7-001, LP8-001, LP10-001 |
+| t001 | Paráfrase e reescrita fiel ao sentido | 16 | 3 | 6 | 7 | Com questão | LP7-001, LP8-001, LP10-001 |
 | t001 | Ideia central e tema do texto | 24 | 11 | 7 | 6 | Com questão | LP7-002, LP8-001, LP8-002 |
-| t002 | Inferência autorizada pelo texto | 48 | 8 | 30 | 10 | Com questão | LP-002, LP2-003, LP3-002 |
+| t002 | Inferência autorizada pelo texto | 49 | 8 | 30 | 11 | Com questão | LP-002, LP2-003, LP3-002 |
 | t002 | Pressupostos e subentendidos | 15 | 2 | 8 | 5 | Com questão | LP-002, LP8-003, LP10-002 |
-| t002 | Inferência indevida (extrapolação) | 15 | 4 | 7 | 4 | Com questão | LP7-003, LP8-004, LP10-003 |
-| t003 | Retomada por pronome (anáfora) | 25 | 10 | 11 | 4 | Com questão | LP-003, LP2-002, LP2-010 |
-| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 19 | 9 | 7 | 3 | Com questão | LP-003, LP2-002, LP4-003 |
+| t002 | Inferência indevida (extrapolação) | 16 | 4 | 7 | 5 | Com questão | LP7-003, LP8-004, LP10-003 |
+| t003 | Retomada por pronome (anáfora) | 26 | 11 | 11 | 4 | Com questão | LP-003, LP2-002, LP2-010 |
+| t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 20 | 10 | 7 | 3 | Com questão | LP-003, LP2-002, LP4-003 |
 | t003 | Catáfora e elipse | 15 | 5 | 6 | 4 | Com questão | LP7-004, LP8-005, LP10-004 |
-| t004 | Conectivos de causa, consequência e conclusão | 16 | 4 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
+| t004 | Conectivos de causa, consequência e conclusão | 17 | 5 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
 | t004 | Conectivos de oposição e concessão | 19 | 6 | 9 | 4 | Com questão | LP-004, LP2-009, LP2-018 |
 | t004 | Conectivos de condição, finalidade, tempo e adição | 15 | 4 | 8 | 3 | Com questão | LP2-004, LP3-014, LP4-004 |
 | t004 | Operadores sequenciais e organização do texto | 14 | 7 | 4 | 3 | Com questão | LP6-008, LP10-005, LP11-009 |
 | t005 | Coesão referencial e sequencial | 14 | 4 | 6 | 4 | Com questão | LP-014, LP4-005, LP5-008 |
-| t005 | Coerência (lógica e não contradição) | 14 | 3 | 6 | 5 | Com questão | LP3-004, LP3-016, LP4-005 |
+| t005 | Coerência (lógica e não contradição) | 15 | 3 | 7 | 5 | Com questão | LP3-004, LP3-016, LP4-005 |
 | t006 | Sentido de palavra ou expressão no contexto | 26 | 14 | 9 | 3 | Com questão | LP-016, LP3-005, LP5-010 |
 | t006 | Linguagem figurada e conotação | 15 | 5 | 6 | 4 | Com questão | LP2-008, LP3-005, LP5-011 |
 | t007 | Crase obrigatória | 35 | 9 | 19 | 7 | Com questão | LP-006, LP-007, LP2-012 |
 | t007 | Crase proibida | 35 | 9 | 19 | 7 | Com questão | LP-006, LP-007, LP2-012 |
 | t007 | Crase facultativa | 14 | 3 | 6 | 5 | Com questão | LP-007, LP8-009, LP10-006 |
-| t008 | Modo indicativo (tempos) | 18 | 5 | 6 | 7 | Com questão | LP3-012, LP5-014, LP5-015 |
-| t008 | Modo subjuntivo | 14 | 7 | 3 | 4 | Com questão | LP5-016, LP6-016, LP6-017 |
-| t008 | Futuro do pretérito e correlação verbal | 14 | 3 | 4 | 7 | Com questão | LP3-020, LP6-017, LP10-007 |
+| t008 | Modo indicativo (tempos) | 19 | 5 | 7 | 7 | Com questão | LP3-012, LP5-014, LP5-015 |
+| t008 | Modo subjuntivo | 15 | 7 | 4 | 4 | Com questão | LP5-016, LP6-016, LP6-017 |
+| t008 | Futuro do pretérito e correlação verbal | 15 | 3 | 5 | 7 | Com questão | LP3-020, LP6-017, LP10-007 |
 | t008 | Imperativo, formas nominais e locuções | 15 | 6 | 5 | 4 | Com questão | LP7-007, LP8-010, LP10-008 |
-| t009 | Colocação pronominal (próclise, ênclise, mesóclise) | 14 | 3 | 7 | 4 | Com questão | LP-012, LP3-022, LP5-017 |
+| t009 | Colocação pronominal (próclise, ênclise, mesóclise) | 15 | 3 | 7 | 5 | Com questão | LP-012, LP3-022, LP5-017 |
 | t009 | Pronomes relativos | 15 | 4 | 5 | 6 | Com questão | LP-012, LP2-014, LP5-017 |
 | t009 | Pronomes pessoais, oblíquos e de tratamento | 14 | 4 | 8 | 2 | Com questão | LP2-013, LP3-022, LP3-023 |
 | t009 | Pronomes demonstrativos e indefinidos | 15 | 5 | 5 | 5 | Com questão | LP-012, LP5-017, LP6-018 |
-| t010 | Regência verbal | 28 | 3 | 13 | 12 | Com questão | LP-013, LP2-015, LP3-024 |
+| t010 | Regência verbal | 29 | 3 | 13 | 13 | Com questão | LP-013, LP2-015, LP3-024 |
 | t010 | Regência nominal | 14 | 2 | 5 | 7 | Com questão | LP7-008, LP8-012, LP10-009 |
-| t010 | Pronome relativo regido por preposição | 18 | 1 | 12 | 5 | Com questão | LP-013, LP2-015, LP3-024 |
+| t010 | Pronome relativo regido por preposição | 19 | 1 | 12 | 6 | Com questão | LP-013, LP2-015, LP3-024 |
 | t011 | Concordância verbal | 36 | 11 | 10 | 15 | Com questão | LP-008, LP-009, LP2-005 |
 | t011 | Concordância nominal | 14 | 6 | 3 | 5 | Com questão | LP-009, LP3-027, LP5-022 |
 | t011 | Casos especiais (haver, fazer, se, coletivos) | 17 | 6 | 5 | 6 | Com questão | LP-008, LP2-005, LP6-022 |
 | t012 | Vírgula | 28 | 9 | 9 | 10 | Com questão | LP-010, LP-011, LP5-023 |
-| t012 | Ponto, ponto e vírgula, dois-pontos | 18 | 6 | 7 | 5 | Com questão | LP3-007, LP7-009, LP10-010 |
+| t012 | Ponto, ponto e vírgula, dois-pontos | 19 | 7 | 7 | 5 | Com questão | LP3-007, LP7-009, LP10-010 |
 | t012 | Travessão, parênteses, aspas | 14 | 6 | 5 | 3 | Com questão | LP7-009, LP8-014, LP10-011 |
 | t013 | Variação regional, social e situacional | 22 | 10 | 8 | 4 | Com questão | LP2-011, LP2-016, LP3-006 |
 | t013 | Preconceito linguístico e adequação | 14 | 7 | 3 | 4 | Com questão | LP2-016, LP3-006, LP5-026 |
@@ -299,24 +299,24 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | t018 | Modelos de documento | 9 | 4 | 2 | 3 | Com questão | INF3-003, INF3-004, INF6-007 |
 | t018 | Estrutura da janela (faixa de opções, guias) | 8 | 4 | 2 | 2 | Com questão | INF4-001, INF5-004, INF6-008 |
 | t019 | Formatação de fonte | 8 | 3 | 2 | 3 | Com questão | INF6-009, INF6-010, INF10-003 |
-| t019 | Formatação de parágrafo (recuo, espaçamento, alinhamento) | 9 | 2 | 2 | 5 | Com questão | INF3-006, INF7-006, INF10-004 |
-| t019 | Estilos e Pincel de Formatação | 8 | 2 | 3 | 3 | Com questão | INF3-005, INF5-005, INF10-005 |
-| t019 | Cabeçalho e rodapé | 8 | 3 | 2 | 3 | Com questão | INF7-005, INF8-005, INF10-006 |
+| t019 | Formatação de parágrafo (recuo, espaçamento, alinhamento) | 10 | 3 | 2 | 5 | Com questão | INF3-006, INF7-006, INF10-004 |
+| t019 | Estilos e Pincel de Formatação | 9 | 2 | 4 | 3 | Com questão | INF3-005, INF5-005, INF10-005 |
+| t019 | Cabeçalho e rodapé | 9 | 3 | 3 | 3 | Com questão | INF7-005, INF8-005, INF10-006 |
 | t019 | Colunas | 8 | 2 | 3 | 3 | Com questão | INF7-006, INF8-006, INF10-007 |
-| t020 | Marcadores e numeração de listas | 8 | 3 | 3 | 2 | Com questão | INF7-007, INF8-007, INF10-008 |
+| t020 | Marcadores e numeração de listas | 9 | 4 | 3 | 2 | Com questão | INF7-007, INF8-007, INF10-008 |
 | t020 | Tabelas | 9 | 5 | 3 | 1 | Com questão | INF3-008, INF3-009, INF4-002 |
 | t020 | Texto em colunas | 9 | 2 | 3 | 4 | Com questão | INF4-002, INF6-011, INF10-009 |
-| t021 | Configuração de página (margens, orientação, tamanho) | 8 | 4 | 1 | 3 | Com questão | INF3-010, INF3-011, INF5-007 |
-| t021 | Impressão | 9 | 2 | 4 | 3 | Com questão | INF6-014, INF8-008, INF10-010 |
+| t021 | Configuração de página (margens, orientação, tamanho) | 9 | 5 | 1 | 3 | Com questão | INF3-010, INF3-011, INF5-007 |
+| t021 | Impressão | 10 | 3 | 4 | 3 | Com questão | INF6-014, INF8-008, INF10-010 |
 | t021 | Ortografia e gramática; revisão | 8 | 3 | 4 | 1 | Com questão | INF7-008, INF8-009, INF10-011 |
 | t022 | Quebras de página e de seção | 9 | 3 | 2 | 4 | Com questão | INF3-012, INF5-008, INF9-002 |
-| t022 | Numeração de páginas | 8 | 3 | 2 | 3 | Com questão | INF6-016, INF8-010, INF10-012 |
-| t022 | Legendas e índices (sumário) | 8 | 1 | 3 | 4 | Com questão | INF3-013, INF3-014, INF6-015 |
-| t023 | Inserir objetos e imagens | 20 | 6 | 10 | 4 | Com questão | INF3-016, INF4-004, INF6-017 |
-| t023 | Campos predefinidos | 8 | 1 | 4 | 3 | Com questão | INF3-015, INF4-004, INF5-009 |
+| t022 | Numeração de páginas | 9 | 3 | 2 | 4 | Com questão | INF6-016, INF8-010, INF10-012 |
+| t022 | Legendas e índices (sumário) | 9 | 1 | 3 | 5 | Com questão | INF3-013, INF3-014, INF6-015 |
+| t023 | Inserir objetos e imagens | 21 | 6 | 11 | 4 | Com questão | INF3-016, INF4-004, INF6-017 |
+| t023 | Campos predefinidos | 9 | 1 | 5 | 3 | Com questão | INF3-015, INF4-004, INF5-009 |
 | t023 | Caixas de texto e caracteres especiais | 8 | 3 | 4 | 1 | Com questão | INF7-009, INF8-011, INF9-003 |
 | t024 | Desenhos, formas e cliparts | 9 | 2 | 5 | 2 | Com questão | INF3-017, INF4-005, INF8-012 |
-| t024 | Régua, janelas e modos de exibição | 8 | 4 | 2 | 2 | Com questão | INF3-017, INF7-011, INF10-013 |
+| t024 | Régua, janelas e modos de exibição | 9 | 4 | 2 | 3 | Com questão | INF3-017, INF7-011, INF10-013 |
 | t024 | Atalhos e menus do Word | 10 | 4 | 4 | 2 | Com questão | INF4-005, INF5-010, INF6-019 |
 | t025 | Mala direta | 8 | 3 | 3 | 2 | Com questão | INF3-019, INF6-021, INF6-022 |
 | t025 | Proteção de documentos (senha, restringir edição) | 10 | 1 | 7 | 2 | Com questão | INF3-020, INF4-006, INF5-011 |
@@ -475,36 +475,36 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | t069 | Conceito de ato administrativo e ato x fato | 9 | 3 | 3 | 3 | Com questão | ADM3-015, ADM3-016, ADM4-001 |
 | t069 | Classificações dos atos | 9 | 2 | 4 | 3 | Com questão | ADM3-015, ADM3-016, ADM5-012 |
 | t070 | Competência | 8 | 1 | 4 | 3 | Com questão | ADM2-019, ADM5-013, ADM6-015 |
-| t070 | Finalidade | 7 | 1 | 5 | 1 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
-| t070 | Forma | 7 | 3 | 2 | 2 | Com questão | ADM2-019, ADM6-015, ADM7-008 |
+| t070 | Finalidade | 8 | 2 | 5 | 1 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
+| t070 | Forma | 8 | 3 | 3 | 2 | Com questão | ADM2-019, ADM6-015, ADM7-008 |
 | t070 | Motivo e motivação | 10 | 2 | 4 | 4 | Com questão | ADM2-019, ADM3-017, ADM3-018 |
 | t070 | Objeto | 8 | 2 | 4 | 2 | Com questão | ADM2-019, ADM6-015, ADM6-016 |
 | t071 | Presunção de legitimidade e veracidade | 7 | 4 | 1 | 2 | Com questão | ADM3-019, ADM6-018, ADM10-004 |
 | t071 | Imperatividade | 8 | 2 | 3 | 3 | Com questão | ADM6-017, ADM8-009, ADM10-005 |
 | t071 | Autoexecutoriedade | 7 | 3 | 2 | 2 | Com questão | ADM3-020, ADM5-014, ADM10-005 |
-| t071 | Tipicidade | 7 | 2 | 3 | 2 | Com questão | ADM3-021, ADM8-010, ADM10-007 |
+| t071 | Tipicidade | 8 | 2 | 4 | 2 | Com questão | ADM3-021, ADM8-010, ADM10-007 |
 | t072 | Anulação (ilegalidade; prazo de 5 anos) | 8 | 3 | 4 | 1 | Com questão | ADM2-020, ADM3-022, ADM5-015 |
 | t072 | Revogação (conveniência e oportunidade) | 9 | 2 | 5 | 2 | Com questão | ADM2-020, ADM3-022, ADM5-015 |
-| t072 | Convalidação | 7 | 1 | 2 | 4 | Com questão | ADM3-023, ADM5-015, ADM6-020 |
+| t072 | Convalidação | 8 | 1 | 2 | 5 | Com questão | ADM3-023, ADM5-015, ADM6-020 |
 | t073 | Ato vinculado | 8 | 3 | 3 | 2 | Com questão | ADM3-024, ADM3-025, ADM7-010 |
 | t073 | Ato discricionário e mérito administrativo | 13 | 4 | 5 | 4 | Com questão | ADM3-025, ADM3-026, ADM5-016 |
 | t073 | Controle judicial da discricionariedade | 8 | 1 | 4 | 3 | Com questão | ADM3-026, ADM5-016, ADM7-011 |
-| t074 | Âmbito, conceito de servidor e de cargo (arts. 1º a 4º) | 7 | 3 | 2 | 2 | Com questão | ADM7-012, ADM7-014, ADM9-010 |
+| t074 | Âmbito, conceito de servidor e de cargo (arts. 1º a 4º) | 8 | 4 | 2 | 2 | Com questão | ADM7-012, ADM7-014, ADM9-010 |
 | t075 | Provimento: requisitos, nomeação, concurso, posse e exercício | 11 | 3 | 4 | 4 | Com questão | ADM7-015, ADM7-016, ADM7-017 |
 | t075 | Estágio probatório e estabilidade | 7 | 1 | 3 | 3 | Com questão | ADM7-016, ADM8-014, ADM10-008 |
 | t075 | Readaptação, reversão, aproveitamento, reintegração e recondução | 9 | 4 | 1 | 4 | Com questão | ADM7-016, ADM7-017, ADM10-009 |
 | t075 | Vacância | 9 | 4 | 2 | 3 | Com questão | ADM7-016, ADM7-017, ADM8-014 |
 | t075 | Remoção e redistribuição | 8 | 3 | 4 | 1 | Com questão | ADM9-011, ADM9-012, ADM10-010 |
 | t075 | Substituição | 8 | 1 | 5 | 2 | Com questão | ADM9-013, ADM9-014, ADM10-011 |
-| t076 | Vencimento e remuneração | 10 | 4 | 5 | 1 | Com questão | ADM7-018, ADM7-019, ADM7-020 |
-| t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 8 | 4 | 2 | 2 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
-| t076 | Gratificações e adicionais | 7 | 3 | 2 | 2 | Com questão | ADM7-020, ADM8-016, ADM9-015 |
+| t076 | Vencimento e remuneração | 11 | 4 | 5 | 2 | Com questão | ADM7-018, ADM7-019, ADM7-020 |
+| t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 9 | 4 | 2 | 3 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
+| t076 | Gratificações e adicionais | 8 | 3 | 2 | 3 | Com questão | ADM7-020, ADM8-016, ADM9-015 |
 | t077 | Férias | 7 | 2 | 3 | 2 | Com questão | ADM7-021, ADM8-017, ADM10-012 |
 | t077 | Licenças | 8 | 2 | 2 | 4 | Com questão | ADM7-022, ADM8-018, ADM10-013 |
 | t077 | Afastamentos e concessões | 10 | 2 | 3 | 5 | Com questão | ADM7-023, ADM8-017, ADM8-019 |
 | t077 | Tempo de serviço | 9 | 1 | 4 | 4 | Com questão | ADM7-022, ADM9-016, ADM10-014 |
 | t077 | Direito de petição | 8 | 2 | 4 | 2 | Com questão | ADM9-017, ADM9-018, ADM10-015 |
-| t078 | Deveres | 7 | 4 | 1 | 2 | Com questão | ADM7-024, ADM8-020, ADM10-016 |
+| t078 | Deveres | 8 | 5 | 1 | 2 | Com questão | ADM7-024, ADM8-020, ADM10-016 |
 | t078 | Proibições | 9 | 4 | 4 | 1 | Com questão | ADM7-025, ADM7-026, ADM8-021 |
 | t078 | Acumulação | 7 | 3 | 1 | 3 | Com questão | ADM7-026, ADM8-021, ADM10-018 |
 | t079 | Responsabilidades civil, penal e administrativa | 8 | 5 | 1 | 2 | Com questão | ADM7-027, ADM8-022, ADM8-023 |
@@ -531,8 +531,8 @@ Gerado em 24/12/2026 (lote 82) por `ferramentas/cobertura.py`, a partir de `edit
 | t082 | Recurso administrativo e revisão | 9 | 3 | 5 | 1 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
 | t083 | Atos que importam enriquecimento ilícito (art. 9º) | 8 | 2 | 2 | 4 | Com questão | ADM6-035, ADM8-030, ADM10-028 |
 | t083 | Atos que causam lesão ao erário (art. 10) | 8 | 1 | 4 | 3 | Com questão | ADM6-035, ADM8-031, ADM10-029 |
-| t083 | Atos contra os princípios (art. 11) | 7 | 1 | 1 | 5 | Com questão | ADM2-017, ADM6-034, ADM10-030 |
-| t083 | Sanções (art. 12) e dolo | 20 | 2 | 9 | 9 | Com questão | ADM2-016, ADM2-017, ADM2-018 |
+| t083 | Atos contra os princípios (art. 11) | 8 | 1 | 1 | 6 | Com questão | ADM2-017, ADM6-034, ADM10-030 |
+| t083 | Sanções (art. 12) e dolo | 21 | 2 | 9 | 10 | Com questão | ADM2-016, ADM2-017, ADM2-018 |
 | t083 | Processo, prescrição, acordo e sujeitos | 10 | 2 | 3 | 5 | Com questão | ADM8-032, ADM9-023, ADM10-029 |
 
 ### Legislação
