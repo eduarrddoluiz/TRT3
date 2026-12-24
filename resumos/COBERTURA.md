@@ -1,0 +1,210 @@
+# Cobertura dos resumos, mapas mentais e flashcards
+
+Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, F = flashcards (número de cartões). "Gêmeo" = tópico da mesma lei em outra matéria, que usa o mesmo material.
+
+## Língua Portuguesa
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t001 | Informações literais | | | | |
+| t002 | Inferências | | | | |
+| t003 | Expressões referenciais | | | | |
+| t004 | Nexos e operadores sequenciais | | | | |
+| t005 | Coerência e coesão | | | | |
+| t006 | Significação contextual | | | | |
+| t007 | Crase | | | | |
+| t008 | Tempos e modos verbais | | | | |
+| t009 | Pronomes (emprego e colocação) | | | | |
+| t010 | Regência | | | | |
+| t011 | Concordância | | | | |
+| t012 | Pontuação | | | | |
+| t013 | Variação linguística | | | | |
+| t014 | Norma linguística | | | | |
+
+## Noções de Informática
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t015 | LibreOffice: arquivos/pastas e configurações | | | | |
+| t016 | Windows 10: arquivos e pastas | | | | |
+| t017 | Windows 10: configurações e permissões | | | | |
+| t018 | Estrutura e modelos | | | | |
+| t019 | Edição e formatação | | | | |
+| t020 | Marcadores, tabelas e colunas | | | | |
+| t021 | Configuração de página e impressão | | | | |
+| t022 | Quebras, numeração, legendas e índices | | | | |
+| t023 | Objetos, campos e caixas de texto | | | | |
+| t024 | Desenhos, régua, atalhos e menus | | | | |
+| t025 | Mala direta e proteção | | | | |
+| t026 | Estrutura de planilhas | | | | |
+| t027 | Tabelas e gráficos | | | | |
+| t028 | Fórmulas, funções e macros | | | | |
+| t029 | Impressão e objetos | | | | |
+| t030 | Numeração e dados externos | | | | |
+| t031 | Classificação, atalhos e menus | | | | |
+| t032 | PowerPoint 2016: estrutura, modelos, edição e formatação | | | | |
+| t033 | PowerPoint 2016: objetos, animações e transições | | | | |
+| t034 | PowerPoint 2016: apresentação, impressão e atalhos | | | | |
+| t035 | Outlook 2016 | | | | |
+| t036 | Chrome 103+ | | | | |
+| t037 | Segurança: vírus, trojans, malware e worms | | | | |
+| t038 | Segurança: spyware, phishing, pharming, ransomware e spam | | | | |
+
+## Noções de Direito Constitucional
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t039 | Conceito de Constituição | | | | |
+| t040 | Aplicabilidade e interpretação | | | | |
+| t041 | Princípios fundamentais | | | | |
+| t042 | Direitos individuais e coletivos | | | | |
+| t043 | Direitos sociais | | | | |
+| t044 | Nacionalidade | | | | |
+| t045 | Direitos políticos | | | | |
+| t046 | Organização político-administrativa | | | | |
+| t047 | União, Estados, Municípios, DF e Territórios | | | | |
+| t048 | Administração Pública (disposições gerais) | | | | |
+| t049 | Servidores públicos | | | | |
+| t050 | Organização dos Poderes | | | | |
+| t051 | Congresso Nacional | | | | |
+| t052 | Câmara e Senado | | | | |
+| t053 | Processo legislativo | | | | |
+| t054 | Presidente e Vice-Presidente | | | | |
+| t055 | Judiciário (disposições gerais) | | | | |
+| t056 | STF | | | | |
+| t057 | CNJ | | | | |
+| t058 | STJ | | | | |
+| t059 | Tribunais e Juízes do Trabalho | | | | |
+| t060 | CSJT | | | | |
+
+## Noções de Direito Administrativo
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t061 | Princípios básicos | | | | |
+| t062 | Administração direta e indireta | | | | |
+| t063 | Centralização e descentralização | | | | |
+| t064 | Autarquias, fundações, empresas públicas e sociedades de economia mista | | | | |
+| t065 | Poderes hierárquico e disciplinar | | | | |
+| t066 | Poderes regulamentar e de polícia | | | | |
+| t067 | Uso e abuso do poder | | | | |
+| t068 | Cargo, emprego e função | | | | |
+| t069 | Ato administrativo: conceito | | | | |
+| t070 | Ato administrativo: requisitos | | | | |
+| t071 | Ato administrativo: atributos | | | | |
+| t072 | Anulação, revogação e convalidação | | | | |
+| t073 | Discricionariedade e vinculação | | | | |
+| t074 | Lei 8.112/1990, Bloco 1: disposições preliminares | gêmeo de t084 | | | |
+| t075 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | gêmeo de t085 | | | |
+| t076 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | | | | |
+| t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | | | | |
+| t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
+| t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
+| t080 | Lei 14.133/2021 (licitações e contratos) | | | | |
+| t081 | Responsabilidade extracontratual do Estado | | | | |
+| t082 | Lei 9.784/1999 (processo administrativo federal) | | | | |
+| t083 | Lei 8.429/1992 (improbidade administrativa) | | | | |
+
+## Legislação
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t084 | Lei 8.112/1990, Bloco 1: disposições preliminares | ✔ | ✔ | 10 | 2026-12-24 |
+| t085 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | ✔ | ✔ | 23 | 2026-12-24 |
+| t086 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | | | | |
+| t087 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | | | | |
+| t088 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
+| t089 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
+| t090 | Lei 8.112/1990, Bloco 7: seguridade social do servidor | | | | |
+| t091 | Processo administrativo disciplinar (PAD) | | | | |
+| t092 | Lei 9.784/1999 | | | | |
+| t093 | Lei 8.429/1992 | | | | |
+| t094 | LGPD (Lei 13.709/2018) | | | | |
+| t095 | Lei Brasileira de Inclusão (Lei 13.146/2015) | | | | |
+| t096 | Regimento Interno e Código de Ética do TRT3 | | | | |
+
+## Noções de Direito do Trabalho
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t097 | Princípios e fontes | | | | |
+| t098 | Art. 7º da CF | | | | |
+| t099 | Relação de trabalho x relação de emprego | | | | |
+| t100 | Trabalho intermitente | | | | |
+| t101 | Empregado e empregador | | | | |
+| t102 | Poderes do empregador | | | | |
+| t103 | Grupo econômico e sucessão | | | | |
+| t104 | Responsabilidade solidária e subsidiária | | | | |
+| t105 | Contrato individual de trabalho | | | | |
+| t106 | Alterações e jus variandi | | | | |
+| t107 | Suspensão e interrupção | | | | |
+| t108 | Justas causas | | | | |
+| t109 | Despedida indireta, arbitrária e coletiva | | | | |
+| t110 | Culpa recíproca | | | | |
+| t111 | Aviso-prévio | | | | |
+| t112 | Estabilidades e garantias provisórias | | | | |
+| t113 | Jornada e horas in itinere | | | | |
+| t114 | Intervalos | | | | |
+| t115 | DSR | | | | |
+| t116 | Trabalho noturno, extraordinário e compensação | | | | |
+| t117 | Salário mínimo | | | | |
+| t118 | Férias | | | | |
+| t119 | Abono | | | | |
+| t120 | Salário x remuneração | | | | |
+| t121 | Modalidades e pagamento do salário | | | | |
+| t122 | 13º salário e equiparação | | | | |
+| t123 | FGTS | | | | |
+| t124 | Prescrição e decadência | | | | |
+| t125 | Insalubridade e periculosidade | | | | |
+| t126 | Condições especiais de trabalho (CLT, Tít. III, Cap. I) | | | | |
+| t127 | Gestante e licença-maternidade | | | | |
+| t128 | Convenções e acordos coletivos | | | | |
+| t129 | Greve | | | | |
+| t130 | Teletrabalho e Reforma Trabalhista | | | | |
+| t131 | Dano moral | | | | |
+| t132 | Súmulas e OJs do TST | | | | |
+| t133 | Súmulas vinculantes | | | | |
+| t134 | Atos normativos do TST | | | | |
+| t135 | Acidentes do trabalho | | | | |
+| t136 | Responsabilidade civil trabalhista | | | | |
+
+## Noções de Direito Processual do Trabalho
+
+| Tópico | Assunto | R | M | F | Publicado |
+|---|---|---|---|---|---|
+| t137 | Justiça do Trabalho | ✔ | ✔ | 16 | 2026-12-24 |
+| t138 | Varas, TRTs e TST | ✔ | ✔ | 13 | 2026-12-24 |
+| t139 | Serviços auxiliares | ✔ | ✔ | 13 | 2026-12-24 |
+| t140 | Peritos | ✔ | ✔ | 13 | 2026-12-24 |
+| t141 | Ministério Público do Trabalho | | | | |
+| t142 | Princípios e aplicação subsidiária do CPC | | | | |
+| t143 | Prescrição e prescrição intercorrente | | | | |
+| t144 | Atos, termos e prazos | | | | |
+| t145 | Distribuição e valor da causa | | | | |
+| t146 | Custas | | | | |
+| t147 | Partes, procuradores e jus postulandi | | | | |
+| t148 | Assistência judiciária e honorários | | | | |
+| t149 | Conflitos de competência | | | | |
+| t150 | Audiências | | | | |
+| t151 | Notificação, arquivamento, revelia e confissão | | | | |
+| t152 | Provas | | | | |
+| t153 | Dissídios individuais | | | | |
+| t154 | Ritos ordinário e sumaríssimo | | | | |
+| t155 | Desconsideração da personalidade jurídica | | | | |
+| t156 | Sentença e coisa julgada | | | | |
+| t157 | Homologação de acordo extrajudicial | | | | |
+| t158 | Liquidação | | | | |
+| t159 | Execução provisória e definitiva | | | | |
+| t160 | Execução contra a Fazenda e massa falida | | | | |
+| t161 | Citação e depósito | | | | |
+| t162 | Garantias da execução | | | | |
+| t163 | Mandado e penhora | | | | |
+| t164 | Embargos e impugnação | | | | |
+| t165 | Praça, leilão e arrematação | | | | |
+| t166 | Recursos | | | | |
+| t167 | PJe | | | | |
+| t168 | Reforma Trabalhista no processo | | | | |
+| t169 | Súmulas e OJs | | | | |
+| t170 | Instruções normativas | | | | |
+| t171 | Súmulas vinculantes | | | | |
+| t172 | Lei 6.858/1980 | | | | |

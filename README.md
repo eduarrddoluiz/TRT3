@@ -24,6 +24,29 @@ A aba tem duas telas, **Horas** e **Questões**, e a aba Hoje mostra um cartão 
 - O backup do app de estudo (Mais → Backup) guarda as metas de horas e de questões.
 - A aba Plano mostra o peso de cada bloco na prova de 2022. A contagem do caderno 101 (Conhecimentos Específicos: 18 de Direito do Trabalho, 11 de Processual e 1 do art. 7º da CF, que o app conta em Trabalho) foi feita em 08/12/2026 por ferramenta que resume o PDF e pode errar por uma questão.
 
+## Resumos, mapas mentais e flashcards (`resumos/`, aba Resumos)
+Desde 24/12/2026, a aba **Resumos** do app de estudo traz, para cada tópico do Anexo II do Edital 01/2022, um **resumo esquematizado** (visão geral, resumo por partes, quadros comparativos, pontos de memorização, pegadinhas de prova e revisão rápida, no modelo do projeto "TRT MG" do Eduardo), um **mapa mental** e **flashcards**. Os cartões podem ser revisados no próprio app ou baixados para o **Anki** (botão na aba, ou os arquivos de `anki/`, um por matéria: no Anki, Arquivo → Importar; o arquivo já diz que o separador é tabulação e traz as etiquetas `TRT3::Matéria::tópico`).
+
+- **Ordem:** o material sai na ordem do edital, nas duas matérias de cada dia da rotina (Seg Trabalho e Português, Ter Processo e Administrativo, Qua Trabalho e Constitucional, Qui Processo e Legislação, Sex Português e Informática, Sáb Administrativo e Constitucional). Aos domingos sai um simulado novo no padrão FCC (60 questões com gabarito comentado) na aba Simulados.
+- **Leis 8.112, 9.784 e 8.429:** aparecem em Legislação e em Direito Administrativo. O material é feito uma vez (no tópico de Legislação) e vale para o tópico gêmeo, sem duplicar cartões.
+- **Fontes:** cada tópico tem um campo "Base" com os artigos usados e onde o texto foi conferido. Confira sempre a lei seca.
+- **Formato do arquivo** (`resumos/tNNN.json`): `t` (tópico), `g` (tópicos gêmeos), `m`, `a`, `s`, `criado`, `base`, `resumo` (texto com `##` para títulos, `-` para listas, `|` para tabelas, `>` para pegadinhas e `**negrito**`), `mapa` (`{n, c: [...]}`) e `cards` (`[[frente, verso], ...]`). Depois de criar ou mudar um arquivo, rode `python3 ferramentas/resumos.py`, que refaz `resumos/index.json`, os arquivos do Anki, [`resumos/COBERTURA.md`](resumos/COBERTURA.md) e o quadro abaixo.
+
+**Cobertura** (tópicos com resumo, mapa e flashcards; o detalhe por tópico está em [`resumos/COBERTURA.md`](resumos/COBERTURA.md)):
+
+<!-- resumos:inicio -->
+| Matéria | Tópicos | Com material | Faltam | Cartões |
+|---|---|---|---|---|
+| Português | 14 | 0 | 14 | 0 |
+| Informática | 24 | 0 | 24 | 0 |
+| Constitucional | 22 | 0 | 22 | 0 |
+| Administrativo | 23 | 2 | 21 | 0 |
+| Legislação | 13 | 2 | 11 | 33 |
+| D. Trabalho | 40 | 0 | 40 | 0 |
+| P. Trabalho | 36 | 4 | 32 | 55 |
+| **Total** | **172** | **8** | **164** | **88** |
+<!-- resumos:fim -->
+
 ## Questões (`questoes/`)
 App de questões com revisão espaçada, no mesmo site e integrado ao app de estudo (mesmos dados do navegador).
 

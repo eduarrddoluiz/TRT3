@@ -1,0 +1,144 @@
+{
+ "t": "t140",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Estrutura e competência",
+ "s": "Peritos",
+ "criado": "2026-12-24",
+ "base": "Lei 5.584/1970, art. 3º (lido em 24/12/2026 no site do Planalto); CLT, art. 790-B (lido em 24/12/2026 no Jurídico AI, com a anotação da ADI 5.766); CPC, art. 465 (lido em 24/12/2026 no Jurídico AI); CLT, arts. 195, § 2º, 769 e 852-H, §§ 4º e 6º, CPC, arts. 466 e 479, Súmulas 341 e 457 e OJ 165 da SDI-1 do TST citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nNo processo do trabalho, a perícia segue a **Lei 5.584/1970** (perito único e assistentes) e a **CLT** (honorários, art. 790-B), com o **CPC** aplicado só no que for omisso e compatível (CLT, art. 769). A FCC gosta de cobrar **quem paga os honorários**, a **proibição de adiantamento** e a **perícia obrigatória** de insalubridade e periculosidade.\n\n## 1. Nomeação, perito único e assistentes\n- **Lei 5.584/1970, art. 3º**: os exames periciais são feitos por **perito único designado pelo juiz**, que **fixa o prazo** para entrega do laudo.\n- **Parágrafo único**: cada parte pode indicar **um assistente técnico**, cujo laudo deve ser apresentado **no mesmo prazo do perito**, sob pena de ser **desentranhado** dos autos.\n- O assistente técnico é **de confiança da parte** e **não está sujeito a impedimento ou suspeição** (CPC, art. 466, § 1º); o perito, sim.\n- Pelo **CPC, art. 465, § 1º**, aplicado de forma subsidiária, as partes têm **15 dias** da intimação da nomeação para: **arguir impedimento ou suspeição** do perito, **indicar assistente** e **apresentar quesitos**. O perito apresenta em **5 dias** proposta de honorários, currículo e contatos (§ 2º).\n\n## 2. Perícia obrigatória: insalubridade e periculosidade\n- **CLT, art. 195, § 2º**: arguida em juízo insalubridade ou periculosidade, o juiz **designa perito habilitado** (médico do trabalho ou engenheiro do trabalho).\n- **OJ 165 da SDI-1 do TST**: o art. 195 **não distingue** médico e engenheiro: basta o profissional ser devidamente qualificado.\n- O juiz **não fica vinculado ao laudo**: pode decidir de outra forma, desde que **motive** (CPC, art. 479).\n\n## 3. Rito sumaríssimo (CLT, art. 852-H)\n- **§ 4º**: a prova técnica só é deferida **quando a prova do fato o exigir ou for legalmente imposta**; o juiz fixa desde logo o **prazo**, o **objeto** da perícia e **nomeia o perito**.\n- **§ 6º**: as partes se manifestam sobre o laudo no **prazo comum de 5 dias**.\n\n## 4. Honorários periciais (CLT, art. 790-B)\n- **Caput**: paga a parte **sucumbente na pretensão objeto da perícia** (quem perdeu naquele ponto, não necessariamente na ação toda).\n- O trecho \"**ainda que beneficiária da justiça gratuita**\" foi declarado **inconstitucional** pelo STF na **ADI 5.766** (2021). Assim, o beneficiário da justiça gratuita sucumbente **não paga** os honorários periciais; quem responde é a **União** (Súmula 457 do TST).\n- **§ 1º**: o valor deve respeitar o **limite máximo fixado pelo CSJT**.\n- **§ 2º**: o juiz **pode deferir o parcelamento**.\n- **§ 3º**: o juiz **não pode exigir adiantamento** de valores para a perícia. (No CPC, art. 465, § 4º, admite-se adiantar até 50%: **não vale no processo do trabalho**.)\n- **Assistente técnico**: os honorários são de responsabilidade da **parte que o indicou**, **ainda que vencedora** no objeto da perícia (Súmula 341 do TST).\n\n## Quadro comparativo\n| Ponto | Perito | Assistente técnico |\n|---|---|---|\n| Quem escolhe | O juiz (perito único) | A parte (um por parte) |\n| Impedimento e suspeição | Sim | Não (é de confiança da parte) |\n| Prazo do laudo | Fixado pelo juiz | O mesmo do perito, sob pena de desentranhamento |\n| Quem paga | Sucumbente no objeto da perícia (ou a União, se beneficiário da gratuidade) | A parte que indicou, mesmo vencedora |\n\n| Regra | Processo do trabalho | CPC |\n|---|---|---|\n| Adiantamento de honorários | Proibido (art. 790-B, § 3º) | Até 50% (art. 465, § 4º) |\n| Parcelamento | Pode ser deferido (§ 2º) | |\n| Teto | Limite do CSJT (§ 1º) | |\n\n## Pontos de memorização\n- **Perito único**, prazo do laudo fixado pelo **juiz** (Lei 5.584, art. 3º).\n- **Um assistente por parte**, laudo no **mesmo prazo**, sob pena de **desentranhamento**.\n- Insalubridade e periculosidade: perícia **obrigatória** (CLT, art. 195, § 2º).\n- Honorários: **sucumbente no objeto da perícia**; **sem adiantamento**; **parcelamento** possível; **teto do CSJT**.\n- Gratuidade: STF (ADI 5.766) afastou a cobrança; paga a **União**.\n\n## Pegadinhas de prova\n> \"O juiz do trabalho pode exigir o depósito prévio de 50% dos honorários periciais\": **errado** (CLT, art. 790-B, § 3º).\n> \"Paga os honorários periciais a parte vencida na ação\": **impreciso**. É a sucumbente **na pretensão objeto da perícia**.\n> \"Cada parte pode indicar até dois assistentes técnicos\": **errado**. Um (Lei 5.584, art. 3º, parágrafo único).\n> \"O assistente técnico pode ser recusado por suspeição\": **errado**. Só o perito.\n> \"O juiz está vinculado às conclusões do laudo\": **errado**. Decide com base no conjunto da prova, motivando (CPC, art. 479).\n\n## Revisão rápida\nNa JT, o juiz nomeia perito único e fixa o prazo; cada parte pode ter um assistente, cujo laudo vem no mesmo prazo. Insalubridade e periculosidade exigem perícia. Paga quem perdeu o ponto periciado; o juiz não pode exigir adiantamento, pode parcelar e respeita o teto do CSJT. O beneficiário da justiça gratuita não paga (ADI 5.766): paga a União. O assistente é pago por quem o indicou.",
+ "mapa": {
+  "n": "Peritos no processo do trabalho",
+  "c": [
+   {
+    "n": "Nomeação (Lei 5.584, art. 3º)",
+    "c": [
+     {
+      "n": "Perito único designado pelo juiz"
+     },
+     {
+      "n": "Juiz fixa o prazo do laudo"
+     },
+     {
+      "n": "Um assistente por parte, mesmo prazo"
+     },
+     {
+      "n": "Laudo fora do prazo: desentranhado"
+     }
+    ]
+   },
+   {
+    "n": "CPC subsidiário",
+    "c": [
+     {
+      "n": "15 dias: impedimento, assistente, quesitos (465)"
+     },
+     {
+      "n": "Assistente sem impedimento ou suspeição (466)"
+     },
+     {
+      "n": "Juiz não fica preso ao laudo (479)"
+     }
+    ]
+   },
+   {
+    "n": "Perícia obrigatória",
+    "c": [
+     {
+      "n": "Insalubridade e periculosidade (CLT 195, § 2º)"
+     },
+     {
+      "n": "Médico ou engenheiro do trabalho (OJ 165)"
+     }
+    ]
+   },
+   {
+    "n": "Sumaríssimo (852-H)",
+    "c": [
+     {
+      "n": "Só se o fato exigir ou a lei impuser"
+     },
+     {
+      "n": "Manifestação sobre o laudo: 5 dias comuns"
+     }
+    ]
+   },
+   {
+    "n": "Honorários (CLT 790-B)",
+    "c": [
+     {
+      "n": "Sucumbente no objeto da perícia"
+     },
+     {
+      "n": "Gratuidade: não paga, União responde (ADI 5.766; Súm. 457)"
+     },
+     {
+      "n": "Teto do CSJT"
+     },
+     {
+      "n": "Parcelamento permitido"
+     },
+     {
+      "n": "Adiantamento proibido"
+     },
+     {
+      "n": "Assistente: paga quem indicou (Súm. 341)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quem faz os exames periciais no processo do trabalho (Lei 5.584/1970, art. 3º)?",
+   "Perito único designado pelo juiz, que fixa o prazo do laudo."
+  ],
+  [
+   "Quantos assistentes técnicos cada parte pode indicar e em que prazo entregam o laudo?",
+   "Um por parte, no mesmo prazo assinado ao perito, sob pena de desentranhamento."
+  ],
+  [
+   "O assistente técnico está sujeito a impedimento ou suspeição?",
+   "Não. É de confiança da parte (CPC, art. 466, § 1º)."
+  ],
+  [
+   "O que a parte pode fazer em 15 dias da intimação da nomeação do perito (CPC, art. 465, § 1º)?",
+   "Arguir impedimento ou suspeição, indicar assistente técnico e apresentar quesitos."
+  ],
+  [
+   "A perícia é obrigatória quando se alega insalubridade ou periculosidade em juízo?",
+   "Sim. O juiz designa perito habilitado (CLT, art. 195, § 2º)."
+  ],
+  [
+   "Para insalubridade, o laudo precisa ser de médico do trabalho?",
+   "Não. Médico ou engenheiro do trabalho, desde que qualificado (OJ 165 da SDI-1 do TST)."
+  ],
+  [
+   "Quem paga os honorários periciais (CLT, art. 790-B)?",
+   "A parte sucumbente na pretensão objeto da perícia."
+  ],
+  [
+   "O beneficiário da justiça gratuita sucumbente paga honorários periciais?",
+   "Não. O STF (ADI 5.766) declarou inconstitucional a cobrança; a União responde (Súmula 457 do TST)."
+  ],
+  [
+   "O juiz do trabalho pode exigir adiantamento dos honorários periciais?",
+   "Não (CLT, art. 790-B, § 3º). O adiantamento de até 50% do CPC não se aplica."
+  ],
+  [
+   "O juiz pode parcelar os honorários periciais? Há teto?",
+   "Pode parcelar (§ 2º) e deve respeitar o limite máximo fixado pelo CSJT (§ 1º)."
+  ],
+  [
+   "Quem paga os honorários do assistente técnico?",
+   "A parte que o indicou, ainda que vencedora no objeto da perícia (Súmula 341 do TST)."
+  ],
+  [
+   "No rito sumaríssimo, quando se defere prova técnica e qual o prazo para falar do laudo?",
+   "Só quando o fato exigir ou a lei impuser; as partes se manifestam em 5 dias comuns (CLT, art. 852-H, §§ 4º e 6º)."
+  ],
+  [
+   "O juiz está vinculado ao laudo pericial?",
+   "Não. Pode decidir de outra forma, indicando os motivos (CPC, art. 479)."
+  ]
+ ]
+}

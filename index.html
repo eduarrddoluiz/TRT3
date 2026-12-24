@@ -62,7 +62,7 @@ td{padding:9px 4px;border-top:1px solid var(--line);text-align:right}td:first-ch
 .cic-bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;min-width:0}
 .cic-bar i{display:block;width:100%;max-width:26px;border-radius:5px 5px 0 0}
 .cic-bar span{position:absolute;bottom:-19px;font-size:11px;color:var(--mut)}
-nav button{font-size:9.5px;padding:6px 0}
+nav button{font-size:9px;padding:6px 0;letter-spacing:-.01em}nav button svg{width:20px;height:20px}
 .sim-bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;background:var(--bg);padding:8px 0 10px;margin-bottom:6px;border-bottom:1px solid var(--line)}
 .sim-timer{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:20px}
 .sim-enun{white-space:pre-wrap;margin-top:8px;font-size:15.5px;line-height:1.5}
@@ -78,6 +78,15 @@ nav button{font-size:9.5px;padding:6px 0}
 .sim-tx summary{cursor:pointer;font-weight:600}.sim-corpo{white-space:pre-wrap;margin-top:8px;line-height:1.55}
 .sim-com{background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:14px;line-height:1.5}
 .btn[disabled]{opacity:.45}
+.res p{margin:6px 0}.res ul{margin:4px 0 8px;padding-left:20px}.res li{margin:3px 0}
+.res-h{font-size:16px;margin:16px 0 6px;color:var(--acc)}.res-h:first-child{margin-top:2px}.res-h4{font-size:14.5px;margin:12px 0 4px}
+.res-alert{background:var(--soft);border-left:4px solid var(--media);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14px}
+.res-tw{overflow-x:auto;margin:8px 0}.res-tw table{border-collapse:collapse;font-size:13.5px;min-width:100%}.res-tw th,.res-tw td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.res-tw th{background:var(--soft)}
+.mm{margin-top:4px}.mm-root{background:var(--acc);color:var(--acc-ink);font:700 16px 'Schibsted Grotesk',sans-serif;text-align:center;padding:12px 14px;border-radius:14px;margin:0 auto 12px;max-width:92%}
+.mm-br{display:grid;gap:10px}@media(min-width:640px){.mm-br{grid-template-columns:1fr 1fr}}
+.mm-b{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:10px 12px}
+.mm-bt{font-weight:700;color:var(--c);margin-bottom:4px}.mm-b ul{margin:0;padding-left:16px}.mm-b li{margin:3px 0;font-size:14px}.mm-b li li{list-style:circle}.mm-s{color:var(--mut)}
+.fc{min-height:170px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;font-size:16px}.fc-f{font-weight:600}.fc-v{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);color:var(--ok);font-weight:500}
 </style>
 <div class="wrap" id="app"><div class="empty">Carregando…</div></div>
 <nav id="nav"></nav><div id="ov"></div><div id="toast"></div>
@@ -253,6 +262,7 @@ async function init(){
   S.db.doc('app/questoes').onSnapshot(sn=>{ S.qcfg=sn.exists?clean(sn.data()):{}; bgRender(); });
   S.db.collection('simulados').onSnapshot(sn=>{ const dbs=sn.docs.map(d=>({...clean(d.data()),id:d.id})); S.simsDb=dbs; S.sims=simMerge(); bgRender(); });
   simLoadFiles();
+  resLoad();
   S.db.collection('sim_tent').onSnapshot(sn=>{ const keep=S.simRun&&S.tents.find(x=>x._id===S.simRun.tid); S.tents=sn.docs.map(d=>({...clean(d.data()),_id:d.id})); if(keep){const db=S.tents.find(x=>x._id===keep._id); if(!db) S.tents.push(keep); else if(keep.fim||!db.fim) S.tents=S.tents.map(x=>x._id===keep._id?keep:x)} bgRender(); });
   S.db.collection('flash').onSnapshot(sn=>{ const f={}; sn.docs.forEach(d=>{ if(d.data().ok) f[d.id]=true; }); S.flash=f; bgRender(); });
 }
@@ -269,8 +279,8 @@ async function addSes(s){ const id='s'+Date.now().toString(36); S.ses.push({...s
 async function delSes(id){ S.ses=S.ses.filter(x=>x._id!==id); recalc(); render(); await S.db.collection('sessoes').doc(id).delete(); }
 
 /* ---------- navegação ---------- */
-const ICON={hrs:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',sim:'<path d="M9 5h10v14H9zM5 9v10h10M12 9h4M12 12h4"/>',cic:'<path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/>',hoje:'<path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/>',reg:'<path d="M12 5v14M5 12h14"/>',pan:'<path d="M5 20V10M12 20V4M19 20v-8"/>',ass:'<path d="M4 6h16M4 12h16M4 18h10"/>',mais:'<circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/>'};
-const TABS=[['hoje','Hoje'],['cic','Plano'],['hrs','Metas'],['reg','Registrar'],['pan','Painel'],['ass','Edital'],['sim','Simulados'],['mais','Mais']];
+const ICON={hrs:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',sim:'<path d="M9 5h10v14H9zM5 9v10h10M12 9h4M12 12h4"/>',res:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7h8M8 11h6"/>',cic:'<path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/>',hoje:'<path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/>',reg:'<path d="M12 5v14M5 12h14"/>',pan:'<path d="M5 20V10M12 20V4M19 20v-8"/>',ass:'<path d="M4 6h16M4 12h16M4 18h10"/>',mais:'<circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/>'};
+const TABS=[['hoje','Hoje'],['cic','Plano'],['hrs','Metas'],['reg','Registrar'],['pan','Painel'],['ass','Edital'],['res','Resumos'],['sim','Simulados'],['mais','Mais']];
 function go(t){if(S.simRun&&t!=='sim')simFlush();S.tab=t;render();scrollTo(0,0)}
 function render(){
   $('#nav').innerHTML=TABS.map(([k,l])=>`<button class="${S.tab===k?'on':''}" onclick="go('${k}')" ${S.tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>${l}</button>`).join('');
@@ -278,7 +288,7 @@ function render(){
   if(S.err){a.innerHTML=`<div class="msg">${esc(S.err)}</div>`;return}
   if(!S.ready){a.innerHTML='<div class="empty">Carregando…</div>';return}
   const keepScroll=0;
-  a.innerHTML=({hoje:vHoje,cic:vCic,hrs:vHrs,sim:vSim,reg:vReg,pan:vPan,ass:vAss,mais:vMais})[S.tab]();
+  a.innerHTML=({hoje:vHoje,cic:vCic,hrs:vHrs,sim:vSim,res:vRes,reg:vReg,pan:vPan,ass:vAss,mais:vMais})[S.tab]();
   if(S.tab==='reg')renderPv();
   if(S.sel!=null) sheet();
   else if(S.rd) redSheet();
@@ -788,7 +798,7 @@ function nf(x,d=2){return x.toFixed(d).replace('.',',')}
 /* ---------- lista ---------- */
 function vSim(){
   if(S.simRun){const t=S.tents.find(x=>x._id===S.simRun.tid),sim=t&&simById(t.sim);if(t&&sim)return t.fim?vSimRes(sim,t):vSimRun(sim,t);S.simRun=null}
-  let h=`<h1>Simulados</h1><div class="sub">Inéditos no estilo FUMARC (referência provisória), proporcionais ao edital do TRT3. O resultado entra nas suas sessões, por assunto.</div>`;
+  let h=`<h1>Simulados</h1><div class="sub">Inéditos, proporcionais ao edital do TRT3: o nº 1 no formato de 2022 (FUMARC) e, a partir do nº 2, um novo a cada domingo no padrão FCC. O resultado entra nas suas sessões, por assunto.</div>`;
   if(!S.sims.length) return h+`<div class="msg">Nenhum simulado disponível ainda. Peça no chat para gerar o simulado nº 1 (60 questões no padrão de 2022: 15 Português, 5 Informática, 5 Legislação, 5 Direito e 30 específicas).</div>`;
   for(const sim of S.sims.slice().sort((a,b)=>a.n-b.n)){
     const ts=simTents(sim.id),fin=ts.filter(t=>t.fim),and=ts.find(t=>!t.fim),last=fin[fin.length-1];
@@ -918,5 +928,67 @@ async function simDiscSave(){const [t,sim]=simCur();const n=parseFloat(String($(
 
 render();init();
 </script>
-<script>if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+<script>if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{})/* ===== RESUMOS, MAPAS MENTAIS E FLASHCARDS (aba Resumos) =====
+   resumos/index.json lista os arquivos; cada arquivo traz um tópico do Anexo II do Edital 01/2022:
+   {t, m, a, s, criado, base, resumo (markdown simples), mapa {n, c:[...]}, cards [[frente, verso], ...]} */
+const RES_ORD=[MAT.PT,MAT.INF,MAT.CON,MAT.ADM,MAT.LEG,MAT.DT,MAT.DPT];
+async function resLoad(){try{
+  const [ri,ed]=await Promise.all([fetch('resumos/index.json',{cache:'no-store'}),fetch('questoes/edital.json',{cache:'no-store'})]);
+  if(ed.ok)S.resEd=await ed.json();
+  if(ri.ok){const ix=await ri.json();const out=await Promise.all((ix.arquivos||[]).map(f=>fetch('resumos/'+f,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)));
+    S.res={};for(const x of out)if(x&&x.t){S.res[x.t]=x;for(const g of x.g||[])if(!S.res[g])S.res[g]=x}}
+  bgRender()}catch(e){}}
+function resMd(src){const L=String(src||'').split('\n');let h='',lst=0,tbl=null;
+  const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+  const closeL=()=>{while(lst>0){h+='</ul>';lst--}};
+  const closeT=()=>{if(tbl){h+='<div class="res-tw"><table>'+tbl.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${inl(c)}</td>`:`<th>${inl(c)}</th>`).join('')+'</tr>').join('')+'</table></div>';tbl=null}};
+  for(const raw of L){const l=raw.replace(/\s+$/,'');
+    if(/^\s*\|/.test(l)){closeL();const cells=l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());if(cells.every(c=>/^:?-{2,}:?$/.test(c)))continue;(tbl=tbl||[]).push(cells);continue}
+    closeT();
+    let m;
+    if(m=l.match(/^(#{2,3})\s+(.*)/)){closeL();h+=m[1].length===2?`<h3 class="res-h">${inl(m[2])}</h3>`:`<h4 class="res-h4">${inl(m[2])}</h4>`;continue}
+    if(m=l.match(/^(\s*)[-•]\s+(.*)/)){const lv=m[1].length>=2?2:1;while(lst<lv){h+='<ul>';lst++}while(lst>lv){h+='</ul>';lst--}h+=`<li>${inl(m[2])}</li>`;continue}
+    if(m=l.match(/^>\s?(.*)/)){closeL();h+=`<div class="res-alert">${inl(m[1])}</div>`;continue}
+    closeL();if(l.trim())h+=`<p>${inl(l)}</p>`}
+  closeL();closeT();return h}
+const RES_COR=['#1565c0','#12905a','#0b7d8c','#5b6bd6','#2e8b57','#1f7ab8','#3b9c6e','#2a5db0'];
+function resMapa(n){if(!n)return '<div class="sub">Sem mapa.</div>';
+  const kid=(x,d)=>`<li><span class="mm-n${d>2?' mm-s':''}">${esc(x.n)}</span>${x.c&&x.c.length?`<ul>${x.c.map(y=>kid(y,d+1)).join('')}</ul>`:''}</li>`;
+  return `<div class="mm"><div class="mm-root">${esc(n.n)}</div><div class="mm-br">${(n.c||[]).map((b,i)=>`<div class="mm-b" style="--c:${RES_COR[i%RES_COR.length]}"><div class="mm-bt">${esc(b.n)}</div>${b.c&&b.c.length?`<ul>${b.c.map(y=>kid(y,2)).join('')}</ul>`:''}</div>`).join('')}</div></div>`}
+function resTops(m){return (S.resEd||[]).filter(x=>x.m===m)}
+function resCov(m){const ts=resTops(m);const f=k=>ts.filter(x=>{const r=S.res&&S.res[x.id];return r&&(k==='r'?r.resumo:k==='m'?r.mapa:(r.cards||[]).length)}).length;return {tot:ts.length,r:f('r'),m:f('m'),f:f('f')}}
+function resDefMat(){const r=ROT[new Date().getDay()];return r?r[0]:MAT.PT}
+function vRes(){
+  if(!S.resEd)return `<h1>Resumos</h1><div class="empty">Carregando…</div>`;
+  if(S.resOpen&&S.res&&S.res[S.resOpen])return vResTop(S.res[S.resOpen]);
+  const m=S.resM||resDefMat(),hj=ROT[new Date().getDay()]||[];
+  let tot=0,feitos=0;for(const x of S.resEd){tot++;if(S.res&&S.res[x.id])feitos++}
+  let h=`<h1>Resumos</h1><div class="sub">Resumo esquematizado, mapa mental e flashcards por tópico do Anexo II do Edital 01/2022 do TRT3. <b>${feitos} de ${tot}</b> tópicos com material.</div>
+   <select style="margin-top:12px" onchange="S.resM=this.value;render()">${RES_ORD.map(x=>`<option value="${esc(x)}" ${x===m?'selected':''}>${esc(MABR[x])}${hj.includes(x)?' (hoje)':''}</option>`).join('')}</select>`;
+  const c=resCov(m);
+  h+=`<div class="tiles t3" style="margin-top:10px"><div class="tile"><div class="l">Resumos</div><div class="n">${c.r}<span class="sub">/${c.tot}</span></div></div><div class="tile"><div class="l">Mapas</div><div class="n">${c.m}<span class="sub">/${c.tot}</span></div></div><div class="tile"><div class="l">Flashcards</div><div class="n">${c.f}<span class="sub">/${c.tot}</span></div></div></div>`;
+  const nc=resTops(m).reduce((s,x)=>s+((S.res&&S.res[x.id]&&S.res[x.id].cards)||[]).length,0);
+  if(nc)h+=`<div class="row" style="margin:10px 0;flex-wrap:wrap;gap:8px"><button class="btn s" onclick="resAnki('${esc(m)}')">Baixar ${nc} cartões para o Anki</button><button class="btn s" onclick="resAnki('')">Todos os cartões</button></div>`;
+  h+=resTops(m).map((x,i)=>{const r=S.res&&S.res[x.id];
+    return `<div class="card" ${r?`onclick="S.resOpen='${x.id}';S.resV='r';render();scrollTo(0,0)" style="cursor:pointer"`:'style="opacity:.62"'}><div class="row sp"><div class="tag">${esc(x.a)}</div>${r?`<span class="badge b-ok">${(r.cards||[]).length} cartões</span>`:'<span class="badge b-neu">em breve</span>'}</div><div class="ttl">${i+1}. ${esc(x.s)}</div>${r&&r.criado?`<div class="sub">Publicado em ${esc(fdi(r.criado))}</div>`:''}</div>`}).join('');
+  h+=`<div class="sub" style="margin-top:10px">O material sai na ordem do edital, nas duas matérias de cada dia da sua rotina. Confira sempre o texto da lei: o resumo cita os artigos usados.</div>`;
+  return h}
+function vResTop(r){const v=S.resV||'r';
+  let h=`<div class="row sp"><div class="tag">${esc(MABR[r.m]||r.m)} · ${esc(r.a)}</div><button class="btn s" onclick="S.resOpen=null;render()">Voltar</button></div><h1 style="font-size:22px;margin-top:4px">${esc(r.s)}</h1>
+   <div class="row" style="gap:6px;margin:12px 0;flex-wrap:wrap">${[['r','Resumo'],['m','Mapa mental'],['f','Flashcards']].map(([k,l])=>`<button class="btn s ${v===k?'p':''}" onclick="S.resV='${k}';S.resC=0;S.resShow=false;render()">${l}</button>`).join('')}</div>`;
+  if(v==='r')h+=`<div class="card res">${resMd(r.resumo)}</div>${r.base?`<div class="sub">Base: ${esc(r.base)}</div>`:''}`;
+  else if(v==='m')h+=resMapa(r.mapa);
+  else{const cs=r.cards||[];const i=Math.min(S.resC||0,cs.length-1);const c=cs[i];
+    if(!c)h+='<div class="empty">Sem cartões.</div>';
+    else h+=`<div class="sub">Cartão ${i+1} de ${cs.length}</div><div class="card fc" onclick="S.resShow=!S.resShow;render()"><div class="fc-f">${esc(c[0])}</div>${S.resShow?`<div class="fc-v">${esc(c[1])}</div>`:'<div class="sub" style="margin-top:12px">Toque para ver a resposta</div>'}</div>
+     <div class="row" style="gap:8px"><button class="btn grow" ${i===0?'disabled':''} onclick="S.resC=${i-1};S.resShow=false;render()">← Anterior</button><button class="btn p grow" ${i===cs.length-1?'disabled':''} onclick="S.resC=${i+1};S.resShow=false;render()">Próximo →</button></div>
+     <button class="btn s" style="margin-top:10px" onclick="resAnki('${esc(r.m)}','${r.t}')">Baixar estes cartões para o Anki</button>`}
+  return h}
+function resAnki(m,t){const tops=(S.resEd||[]).filter(x=>(!m||x.m===m)&&(!t||x.id===t));const L=['#separator:tab','#html:false','#tags column:3'];
+  const cl=s=>String(s).replace(/[\t\r\n]+/g,' ');
+  for(const x of tops){const r=S.res&&S.res[x.id];if(!r||(!m&&r.t!==x.id))continue;const tag='TRT3::'+(MABR[x.m]||x.m).replace(/\s+/g,'_')+'::'+x.id;for(const c of r.cards||[])L.push(cl(c[0])+'\t'+cl(c[1])+'\t'+tag)}
+  const b=new Blob([L.join('\n')+'\n'],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);
+  a.download='TRT3-'+(t||(m?(MABR[m]||'materia').replace(/\s+/g,'_'):'todos'))+'.txt';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+  toast((L.length-3)+' cartões prontos. No Anki: Arquivo → Importar.')}
+</script>
 </body></html>

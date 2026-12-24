@@ -1,0 +1,36 @@
+#separator:tab
+#html:false
+#tags column:3
+A quem se aplica a Lei 8.112/1990 (art. 1º)?	Aos servidores públicos civis da União, das autarquias, inclusive as em regime especial, e das fundações públicas federais.	TRT3::Legislação::t084
+Empregado de empresa pública federal é regido pela Lei 8.112?	Não. Empresas públicas e sociedades de economia mista seguem a CLT.	TRT3::Legislação::t084
+Conceito de servidor na Lei 8.112 (art. 2º)	Pessoa legalmente investida em cargo público.	TRT3::Legislação::t084
+Conceito de cargo público (art. 3º)	Conjunto de atribuições e responsabilidades previstas na estrutura organizacional que devem ser cometidas a um servidor.	TRT3::Legislação::t084
+Características do cargo público (art. 3º, parágrafo único)	Acessível a todos os brasileiros, criado por lei, com denominação própria e vencimento pago pelos cofres públicos, para provimento efetivo ou em comissão.	TRT3::Legislação::t084
+A Lei 8.112 admite estrangeiros em cargos públicos?	Sim, em universidades e instituições federais de pesquisa (professores, técnicos e cientistas), na forma da lei (art. 5º, § 3º).	TRT3::Legislação::t084
+É permitida a prestação de serviço gratuito ao Estado (art. 4º)?	É proibida, salvo os casos previstos em lei.	TRT3::Legislação::t084
+Quem pode exercer função de confiança (CF, art. 37, V)?	Exclusivamente servidores ocupantes de cargo efetivo.	TRT3::Legislação::t084
+Para que servem cargos em comissão e funções de confiança?	Apenas para atribuições de direção, chefia e assessoramento (CF, art. 37, V).	TRT3::Legislação::t084
+Com que ato ocorre a investidura em cargo público (art. 7º)?	Com a posse.	TRT3::Legislação::t084
+Quais são os requisitos básicos para investidura em cargo público (Lei 8.112, art. 5º)?	Nacionalidade brasileira, gozo dos direitos políticos, quitação militar e eleitoral, escolaridade exigida, idade mínima de 18 anos e aptidão física e mental.	TRT3::Legislação::t085
+Qual a reserva de vagas para pessoas com deficiência na Lei 8.112?	Até 20% das vagas, em cargos com atribuições compatíveis com a deficiência (art. 5º, § 2º).	TRT3::Legislação::t085
+Quais são as formas de provimento vigentes (art. 8º)?	Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução.	TRT3::Legislação::t085
+Validade do concurso público na Lei 8.112 (art. 12)	Até 2 anos, prorrogável uma única vez por igual período.	TRT3::Legislação::t085
+Pode ser aberto novo concurso com aprovados em concurso anterior ainda válido?	Não (art. 12, § 2º).	TRT3::Legislação::t085
+Prazo para a posse e consequência se não ocorrer	30 dias da publicação do ato de provimento; sem posse, o ato fica sem efeito (art. 13, §§ 1º e 6º).	TRT3::Legislação::t085
+Prazo para entrar em exercício e consequência se não entrar	15 dias da posse; o servidor é exonerado (art. 15, §§ 1º e 2º).	TRT3::Legislação::t085
+Prazo para retomar as atribuições em outra sede após remoção, redistribuição, requisição ou cessão	No mínimo 10 e no máximo 30 dias da publicação do ato (art. 18).	TRT3::Legislação::t085
+Em que forma de provimento há posse (art. 13, § 4º)?	Só na nomeação.	TRT3::Legislação::t085
+Duração do estágio probatório na Lei 8.112 e fatores avaliados	24 meses; assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade (art. 20).	TRT3::Legislação::t085
+Quando a avaliação do estágio probatório é submetida à homologação?	4 meses antes do fim do estágio, feita por comissão (art. 20, § 1º).	TRT3::Legislação::t085
+Prazo de estabilidade: Lei 8.112 x Constituição	A lei fala em 2 anos (art. 21); a CF, art. 41, exige 3 anos de efetivo exercício e avaliação especial.	TRT3::Legislação::t085
+O que é readaptação?	Investidura em cargo compatível com limitação física ou mental verificada em inspeção médica; sem vaga, o servidor atua como excedente (art. 24).	TRT3::Legislação::t085
+Requisitos da reversão no interesse da Administração (art. 25, II)	Pedido do servidor, aposentadoria voluntária, estável na atividade, aposentadoria nos 5 anos anteriores e cargo vago.	TRT3::Legislação::t085
+Idade a partir da qual o aposentado não pode reverter (art. 27)	70 anos.	TRT3::Legislação::t085
+Reintegração: o que é e qual o efeito financeiro?	Volta do estável ao cargo quando a demissão é invalidada, com ressarcimento de todas as vantagens (art. 28).	TRT3::Legislação::t085
+Hipóteses de recondução (art. 29)	Inabilitação em estágio probatório de outro cargo e reintegração do anterior ocupante.	TRT3::Legislação::t085
+O que acontece com o servidor em disponibilidade que não entra em exercício no aproveitamento?	O aproveitamento fica sem efeito e a disponibilidade é cassada, salvo doença comprovada por junta médica oficial (art. 32).	TRT3::Legislação::t085
+Formas de vacância (art. 33)	Exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.	TRT3::Legislação::t085
+Quando ocorre a exoneração de ofício de cargo efetivo (art. 34)?	Quando o servidor não satisfaz as condições do estágio probatório ou, tendo tomado posse, não entra em exercício no prazo.	TRT3::Legislação::t085
+Diferença entre remoção e redistribuição	Remoção desloca o servidor no mesmo quadro; redistribuição desloca o cargo para outro órgão do mesmo Poder, com prévia apreciação do SIPEC.	TRT3::Legislação::t085
+Hipóteses de remoção a pedido independentemente do interesse da Administração (art. 36, III)	Acompanhar cônjuge ou companheiro servidor deslocado no interesse da Administração; saúde comprovada por junta médica oficial; processo seletivo com mais interessados que vagas.	TRT3::Legislação::t085
+Quando o substituto recebe pela substituição (art. 38, § 2º)?	Nos afastamentos ou impedimentos do titular superiores a 30 dias consecutivos, na proporção dos dias que excederem.	TRT3::Legislação::t085

@@ -1,0 +1,132 @@
+{
+ "t": "t084",
+ "g": [
+  "t074"
+ ],
+ "m": "Legislação",
+ "a": "Regime jurídico",
+ "s": "Lei 8.112/1990, Bloco 1: disposições preliminares",
+ "criado": "2026-12-24",
+ "base": "Lei 8.112/1990, arts. 1º a 4º e 5º, § 3º (texto compilado do Planalto, lido em 24/12/2026); CF, arts. 37, I, II e V, 39 e 41, citados pelo conteúdo conhecido, sem nova leitura hoje. Este material vale também para o tópico gêmeo de Direito Administrativo (Lei 8.112, Bloco 1).",
+ "resumo": "## Visão geral\nO Bloco 1 da Lei 8.112/1990 tem só **quatro artigos**, mas são os conceitos que a prova usa em todo o resto: **a quem a lei se aplica**, o que é **servidor**, o que é **cargo público** e a **proibição de serviço gratuito**. Como o TRT3 é órgão do Poder Judiciário da **União**, seus servidores são regidos por esta lei.\n\n## 1. Âmbito de aplicação (art. 1º)\n- A lei institui o **regime jurídico dos servidores públicos civis da União**, das **autarquias, inclusive as em regime especial**, e das **fundações públicas federais**.\n- Fica de fora: **empregados públicos** de empresas públicas e sociedades de economia mista (regime da **CLT**), **militares** e servidores de **estados e municípios** (cada ente tem seu estatuto).\n- A CF (art. 39) manda cada ente instituir regime jurídico e planos de carreira para os servidores da administração direta, autarquias e fundações.\n\n## 2. Servidor (art. 2º)\n- Servidor é **a pessoa legalmente investida em cargo público**.\n- Sem **investidura** (que ocorre com a **posse**, art. 7º) não há servidor.\n\n## 3. Cargo público (art. 3º)\n- É o **conjunto de atribuições e responsabilidades** previstas na estrutura organizacional, **que devem ser cometidas a um servidor**.\n- **Parágrafo único**: os cargos públicos são **acessíveis a todos os brasileiros**, **criados por lei**, com **denominação própria** e **vencimento pago pelos cofres públicos**, para provimento em caráter **efetivo** ou **em comissão**.\n- Estrangeiros: a CF (art. 37, I) admite acesso **na forma da lei**; a própria Lei 8.112 permite que **universidades e instituições federais de pesquisa** provejam cargos com professores, técnicos e cientistas **estrangeiros** (art. 5º, § 3º).\n\n### Cargo efetivo, cargo em comissão e função de confiança\n- **Cargo efetivo**: provimento por **concurso público** (CF, art. 37, II); dá direito à **estabilidade** após 3 anos de efetivo exercício e aprovação em avaliação especial (CF, art. 41).\n- **Cargo em comissão**: **livre nomeação e exoneração**; pode ser ocupado por quem não é servidor, mas a lei reserva um percentual mínimo a servidores de carreira; serve **apenas** a **direção, chefia e assessoramento** (CF, art. 37, V).\n- **Função de confiança**: exercida **exclusivamente por servidores ocupantes de cargo efetivo**, também só para direção, chefia e assessoramento (CF, art. 37, V).\n\n## 4. Proibição de serviço gratuito (art. 4º)\n- É **proibida a prestação de serviços gratuitos, salvo os casos previstos em lei** (por exemplo, o jurado e o mesário, previstos em leis próprias).\n\n## Quadro comparativo\n| | Cargo efetivo | Cargo em comissão | Função de confiança |\n|---|---|---|---|\n| Ingresso | Concurso público | Livre nomeação | Designação de servidor efetivo |\n| Quem pode ocupar | Aprovado no concurso | Qualquer pessoa (com percentual mínimo para servidores de carreira) | Só servidor efetivo |\n| Finalidade | Atribuições permanentes | Direção, chefia e assessoramento | Direção, chefia e assessoramento |\n| Estabilidade | Sim, após 3 anos e avaliação | Não | Não |\n\n## Pontos de memorização\n- Art. 1º: **União, autarquias (inclusive em regime especial) e fundações públicas federais**.\n- Art. 2º: servidor = pessoa **legalmente investida em cargo público**.\n- Art. 3º: cargo = **conjunto de atribuições e responsabilidades**; criado **por lei**, com **denominação própria** e **vencimento** dos cofres públicos; **efetivo ou em comissão**.\n- Art. 4º: serviço gratuito **proibido, salvo lei**.\n\n## Pegadinhas de prova\n> \"A Lei 8.112 se aplica aos empregados da Caixa Econômica Federal\": **errado**. Empresa pública é regida pela CLT.\n> \"Os cargos públicos podem ser criados por decreto\": **errado**. Só **por lei** (art. 3º, parágrafo único).\n> \"É vedada, sem exceção, a prestação de serviços gratuitos\": **errado**. Salvo os casos **previstos em lei** (art. 4º).\n> \"Função de confiança pode ser exercida por pessoa sem vínculo com a Administração\": **errado**. Só por **servidor efetivo** (CF, art. 37, V).\n> \"As autarquias em regime especial (agências reguladoras) ficam fora da Lei 8.112\": **errado**. O art. 1º as inclui expressamente.\n\n## Revisão rápida\nA Lei 8.112 rege os servidores civis da União, das autarquias (até as de regime especial) e das fundações públicas federais. Servidor é quem foi investido em cargo; cargo é um conjunto de atribuições e responsabilidades criado por lei, com nome e vencimento próprios, efetivo ou em comissão. Serviço gratuito só quando a lei permitir.",
+ "mapa": {
+  "n": "Lei 8.112: disposições preliminares",
+  "c": [
+   {
+    "n": "Aplicação (art. 1º)",
+    "c": [
+     {
+      "n": "Servidores civis da União"
+     },
+     {
+      "n": "Autarquias, inclusive em regime especial"
+     },
+     {
+      "n": "Fundações públicas federais"
+     },
+     {
+      "n": "Fora: empregados públicos (CLT), militares, estados e municípios"
+     }
+    ]
+   },
+   {
+    "n": "Servidor (art. 2º)",
+    "c": [
+     {
+      "n": "Pessoa legalmente investida em cargo"
+     },
+     {
+      "n": "Investidura com a posse (art. 7º)"
+     }
+    ]
+   },
+   {
+    "n": "Cargo (art. 3º)",
+    "c": [
+     {
+      "n": "Conjunto de atribuições e responsabilidades"
+     },
+     {
+      "n": "Criado por lei"
+     },
+     {
+      "n": "Denominação própria"
+     },
+     {
+      "n": "Vencimento pelos cofres públicos"
+     },
+     {
+      "n": "Efetivo ou em comissão"
+     },
+     {
+      "n": "Acessível a brasileiros; estrangeiros na forma da lei"
+     }
+    ]
+   },
+   {
+    "n": "Efetivo x comissão x função",
+    "c": [
+     {
+      "n": "Efetivo: concurso, estabilidade"
+     },
+     {
+      "n": "Comissão: livre nomeação, direção, chefia, assessoramento"
+     },
+     {
+      "n": "Função de confiança: só servidor efetivo"
+     }
+    ]
+   },
+   {
+    "n": "Serviço gratuito (art. 4º)",
+    "c": [
+     {
+      "n": "Proibido, salvo casos previstos em lei"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "A quem se aplica a Lei 8.112/1990 (art. 1º)?",
+   "Aos servidores públicos civis da União, das autarquias, inclusive as em regime especial, e das fundações públicas federais."
+  ],
+  [
+   "Empregado de empresa pública federal é regido pela Lei 8.112?",
+   "Não. Empresas públicas e sociedades de economia mista seguem a CLT."
+  ],
+  [
+   "Conceito de servidor na Lei 8.112 (art. 2º)",
+   "Pessoa legalmente investida em cargo público."
+  ],
+  [
+   "Conceito de cargo público (art. 3º)",
+   "Conjunto de atribuições e responsabilidades previstas na estrutura organizacional que devem ser cometidas a um servidor."
+  ],
+  [
+   "Características do cargo público (art. 3º, parágrafo único)",
+   "Acessível a todos os brasileiros, criado por lei, com denominação própria e vencimento pago pelos cofres públicos, para provimento efetivo ou em comissão."
+  ],
+  [
+   "A Lei 8.112 admite estrangeiros em cargos públicos?",
+   "Sim, em universidades e instituições federais de pesquisa (professores, técnicos e cientistas), na forma da lei (art. 5º, § 3º)."
+  ],
+  [
+   "É permitida a prestação de serviço gratuito ao Estado (art. 4º)?",
+   "É proibida, salvo os casos previstos em lei."
+  ],
+  [
+   "Quem pode exercer função de confiança (CF, art. 37, V)?",
+   "Exclusivamente servidores ocupantes de cargo efetivo."
+  ],
+  [
+   "Para que servem cargos em comissão e funções de confiança?",
+   "Apenas para atribuições de direção, chefia e assessoramento (CF, art. 37, V)."
+  ],
+  [
+   "Com que ato ocorre a investidura em cargo público (art. 7º)?",
+   "Com a posse."
+  ]
+ ]
+}

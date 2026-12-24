@@ -1,0 +1,194 @@
+{
+ "t": "t137",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Estrutura e competência",
+ "s": "Justiça do Trabalho",
+ "criado": "2026-12-24",
+ "base": "CF, arts. 102, I, o, 111, 111-A, 112, 114 e 116; CLT, arts. 644, 651, 668 e 800; Súmulas Vinculantes 22, 23 e 53 e Súmula 736 do STF; ADIs 3.395 e 3.684 do STF. Texto da CF e da CLT conferido em 24/12/2026 no site Jurídico AI, que reproduz o texto compilado do Planalto; súmulas e ADIs citadas pelo enunciado conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nEste tópico cobra três coisas: **quais são os órgãos** da Justiça do Trabalho, **o que ela julga** (competência material, art. 114 da CF) e **onde a ação deve ser proposta** (competência territorial, art. 651 da CLT). A FCC costuma montar um caso curto (\"Ana, contratada em São Paulo, trabalhou em Uberaba...\") e pedir o foro ou o órgão competente.\n\n## 1. Órgãos da Justiça do Trabalho\n- **CF, art. 111**: são órgãos da Justiça do Trabalho o **Tribunal Superior do Trabalho (TST)**, os **Tribunais Regionais do Trabalho (TRTs)** e os **juízes do trabalho**.\n- **CLT, art. 644**: repete a lista com o nome antigo do primeiro grau (\"Juntas de Conciliação e Julgamento ou Juízos de Direito\").\n- Desde a **EC 24/1999**, as Juntas viraram **Varas do Trabalho**, e nelas a jurisdição é exercida por **juiz singular** (CF, art. 116). Os juízes classistas foram extintos.\n- **Onde não há Vara do Trabalho**, a lei pode atribuir a jurisdição trabalhista ao **juiz de direito** (Justiça Estadual), **com recurso para o TRT** (CF, art. 112; CLT, art. 668).\n- Funcionam **junto ao TST** (CF, art. 111-A, § 2º): a **ENAMAT** (formação e aperfeiçoamento de magistrados) e o **CSJT** (supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de 1º e 2º graus, com decisões de **efeito vinculante**).\n\n## 2. Competência material (CF, art. 114, redação da EC 45/2004)\nA Justiça do Trabalho processa e julga:\n- **I**: as ações oriundas da **relação de trabalho**, incluídos os entes de direito público externo e a administração pública direta e indireta.\n- **II**: as ações que envolvam o exercício do **direito de greve**.\n- **III**: as ações sobre **representação sindical** (entre sindicatos, entre sindicatos e trabalhadores e entre sindicatos e empregadores).\n- **IV**: **mandado de segurança, habeas corpus e habeas data**, quando o ato questionado envolver matéria sujeita à sua jurisdição.\n- **V**: os **conflitos de competência** entre órgãos com jurisdição trabalhista, ressalvado o art. 102, I, \"o\" (que é do STF).\n- **VI**: as ações de **indenização por dano moral ou patrimonial** decorrentes da relação de trabalho.\n- **VII**: as ações relativas às **penalidades administrativas impostas aos empregadores** pelos órgãos de fiscalização do trabalho.\n- **VIII**: a **execução, de ofício, das contribuições sociais** (art. 195, I, \"a\", e II) decorrentes das **sentenças que proferir**.\n- **IX**: outras controvérsias decorrentes da relação de trabalho, **na forma da lei**.\n- **§ 1º**: frustrada a negociação coletiva, as partes **poderão eleger árbitros**.\n- **§ 2º**: recusando-se qualquer das partes à negociação ou à arbitragem, é facultado às partes, **de comum acordo**, ajuizar **dissídio coletivo de natureza econômica**.\n- **§ 3º**: em **greve em atividade essencial**, com possibilidade de lesão do interesse público, o **Ministério Público do Trabalho** pode ajuizar dissídio coletivo.\n\n### O que o STF disse sobre o art. 114\n- **ADI 3.395**: a Justiça do Trabalho **não** julga causas entre o Poder Público e **servidores estatutários** (vínculo jurídico-administrativo). Essas vão para a Justiça comum (federal ou estadual).\n- **ADI 3.684**: a Justiça do Trabalho **não tem competência criminal**.\n- **Súmula Vinculante 22**: as ações de indenização por **dano moral e patrimonial decorrentes de acidente de trabalho**, do empregado contra o empregador, são da Justiça do Trabalho.\n- **Súmula Vinculante 23**: a **ação possessória** ajuizada por causa de **greve** dos trabalhadores da iniciativa privada é da Justiça do Trabalho.\n- **Súmula Vinculante 53**: a execução de ofício do inciso VIII alcança só as contribuições ligadas às **condenações das sentenças que proferir** e aos **acordos que homologar** (não as do vínculo apenas reconhecido).\n- **Súmula 736 do STF**: ações por descumprimento de normas de **segurança, higiene e saúde** do trabalhador são da Justiça do Trabalho.\n\n## 3. Competência territorial (CLT, art. 651)\n- **Regra**: a ação é proposta no **local onde o empregado presta serviços** ao empregador (seja ele reclamante ou reclamado), **ainda que contratado em outro local ou no estrangeiro**.\n- **§ 1º, agente ou viajante comercial**: Vara da localidade em que a empresa tenha **agência ou filial a que o empregado esteja subordinado**; na falta, a Vara do **domicílio do empregado** ou a da localidade mais próxima.\n- **§ 2º, serviço no estrangeiro**: a Justiça do Trabalho brasileira alcança dissídios ocorridos em agência ou filial no exterior, desde que o empregado seja **brasileiro** e **não haja convenção internacional** em contrário.\n- **§ 3º, empregador que realiza atividades fora do lugar do contrato** (circo, feiras, obras itinerantes): o empregado escolhe entre o **foro da celebração do contrato** e o **foro da prestação dos serviços**.\n- A incompetência territorial é **relativa**: deve ser arguida por **exceção**, no prazo de **5 dias a contar da notificação**, antes da audiência (CLT, art. 800).\n\n## Quadro comparativo\n| Ponto | Competência material | Competência territorial |\n|---|---|---|\n| Pergunta | Que tipo de causa a JT julga? | Em qual Vara se propõe a ação? |\n| Fonte | CF, art. 114 | CLT, art. 651 |\n| Natureza | Absoluta | Relativa (exceção em 5 dias, art. 800) |\n| Regra-chave | Relação de trabalho e matérias conexas | Local da prestação dos serviços |\n\n| Situação | Quem julga |\n|---|---|\n| Servidor estatutário x União | Justiça comum (ADI 3.395) |\n| Empregado público celetista x município | Justiça do Trabalho (art. 114, I) |\n| Dano moral por acidente de trabalho | Justiça do Trabalho (SV 22) |\n| Interdito proibitório por causa de greve | Justiça do Trabalho (SV 23) |\n| Crime contra a organização do trabalho | Justiça Federal, não a JT (ADI 3.684) |\n| Multa aplicada pela fiscalização do trabalho | Justiça do Trabalho (art. 114, VII) |\n\n## Pontos de memorização\n- Órgãos: **TST, TRTs e juízes do trabalho** (art. 111). Vara = **juiz singular** (art. 116).\n- Sem Vara na comarca: **juiz de direito**, com recurso ao **TRT** (art. 112).\n- Junto ao TST: **ENAMAT** e **CSJT** (decisões do CSJT com efeito vinculante).\n- Art. 114 tem **9 incisos**; dissídio coletivo econômico exige **comum acordo** (§ 2º).\n- Art. 651: **local da prestação**; viajante: **agência/filial**, senão **domicílio**; estrangeiro: **brasileiro + sem convenção em contrário**; atividade itinerante: **celebração ou prestação**, à escolha do empregado.\n\n## Pegadinhas de prova\n> \"Compete à Justiça do Trabalho julgar ações de servidor estatutário contra a União\": **errado** (ADI 3.395).\n> \"A JT julga habeas corpus em qualquer caso\": **errado**. Só quando o ato envolver matéria sujeita à sua jurisdição (art. 114, IV).\n> \"A competência territorial é a do domicílio do reclamante\": **errado** como regra. Domicílio só entra no caso do viajante sem agência ou filial.\n> \"O empregado contratado no exterior não pode demandar no Brasil\": **errado**. Vale o local da prestação, ainda que contratado no estrangeiro.\n> \"A JT executa de ofício as contribuições de todo o período do vínculo reconhecido\": **errado** (SV 53).\n\n## Revisão rápida\nA JT tem três graus de órgãos (Varas, TRTs e TST). Julga relação de trabalho, greve, representação sindical, MS/HC/HD em matéria trabalhista, dano moral e material, multas da fiscalização e executa de ofício contribuições das próprias sentenças. Não julga estatutários nem crimes. Propõe-se a ação onde o empregado trabalha, com as exceções do viajante, do trabalho no exterior e do empregador itinerante.",
+ "mapa": {
+  "n": "Justiça do Trabalho",
+  "c": [
+   {
+    "n": "Órgãos (CF 111)",
+    "c": [
+     {
+      "n": "TST"
+     },
+     {
+      "n": "TRTs"
+     },
+     {
+      "n": "Juízes do trabalho (Varas, juiz singular, art. 116)"
+     },
+     {
+      "n": "Sem Vara: juiz de direito, recurso ao TRT (art. 112)"
+     },
+     {
+      "n": "Junto ao TST: ENAMAT e CSJT"
+     }
+    ]
+   },
+   {
+    "n": "Competência material (CF 114)",
+    "c": [
+     {
+      "n": "I relação de trabalho"
+     },
+     {
+      "n": "II greve"
+     },
+     {
+      "n": "III representação sindical"
+     },
+     {
+      "n": "IV MS, HC e HD"
+     },
+     {
+      "n": "V conflitos de competência"
+     },
+     {
+      "n": "VI dano moral e patrimonial"
+     },
+     {
+      "n": "VII multas da fiscalização"
+     },
+     {
+      "n": "VIII contribuições de ofício"
+     },
+     {
+      "n": "IX outras, na forma da lei"
+     }
+    ]
+   },
+   {
+    "n": "Dissídio coletivo (§§ 1º a 3º)",
+    "c": [
+     {
+      "n": "Arbitragem facultativa"
+     },
+     {
+      "n": "Econômico: comum acordo"
+     },
+     {
+      "n": "Greve em atividade essencial: MPT"
+     }
+    ]
+   },
+   {
+    "n": "Fora da JT (STF)",
+    "c": [
+     {
+      "n": "Estatutários (ADI 3.395)"
+     },
+     {
+      "n": "Matéria criminal (ADI 3.684)"
+     }
+    ]
+   },
+   {
+    "n": "Súmulas do STF",
+    "c": [
+     {
+      "n": "SV 22 acidente de trabalho"
+     },
+     {
+      "n": "SV 23 possessória por greve"
+     },
+     {
+      "n": "SV 53 contribuições só da condenação"
+     },
+     {
+      "n": "Súmula 736 saúde e segurança"
+     }
+    ]
+   },
+   {
+    "n": "Competência territorial (CLT 651)",
+    "c": [
+     {
+      "n": "Regra: local da prestação"
+     },
+     {
+      "n": "Viajante: agência/filial ou domicílio"
+     },
+     {
+      "n": "Exterior: brasileiro, sem convenção contrária"
+     },
+     {
+      "n": "Itinerante: celebração ou prestação"
+     },
+     {
+      "n": "Relativa: exceção em 5 dias (art. 800)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quais são os órgãos da Justiça do Trabalho (CF, art. 111)?",
+   "TST, TRTs e juízes do trabalho."
+  ],
+  [
+   "Quem exerce a jurisdição nas Varas do Trabalho?",
+   "Um juiz singular (CF, art. 116, redação da EC 24/1999)."
+  ],
+  [
+   "Na comarca sem Vara do Trabalho, quem julga as causas trabalhistas e para onde vai o recurso?",
+   "O juiz de direito, com recurso para o TRT (CF, art. 112; CLT, art. 668)."
+  ],
+  [
+   "Quais órgãos funcionam junto ao TST (CF, art. 111-A, § 2º)?",
+   "A ENAMAT e o CSJT; as decisões do CSJT têm efeito vinculante."
+  ],
+  [
+   "A Justiça do Trabalho julga ação de servidor estatutário contra a União?",
+   "Não. O STF (ADI 3.395) excluiu as relações estatutárias; vão para a Justiça comum."
+  ],
+  [
+   "A Justiça do Trabalho tem competência criminal?",
+   "Não (STF, ADI 3.684)."
+  ],
+  [
+   "De quem é a competência para a indenização por dano moral decorrente de acidente de trabalho, do empregado contra o empregador?",
+   "Da Justiça do Trabalho (Súmula Vinculante 22)."
+  ],
+  [
+   "Ação possessória ajuizada por causa de greve de trabalhadores da iniciativa privada: qual Justiça?",
+   "Justiça do Trabalho (Súmula Vinculante 23)."
+  ],
+  [
+   "Que contribuições a JT executa de ofício (CF, art. 114, VIII, e SV 53)?",
+   "Só as decorrentes das condenações das sentenças que proferir e dos acordos que homologar."
+  ],
+  [
+   "Requisito para ajuizar dissídio coletivo de natureza econômica (CF, art. 114, § 2º)",
+   "Comum acordo entre as partes, depois de recusada a negociação ou a arbitragem."
+  ],
+  [
+   "Quem pode ajuizar dissídio coletivo em greve em atividade essencial com risco ao interesse público?",
+   "O Ministério Público do Trabalho (CF, art. 114, § 3º)."
+  ],
+  [
+   "Regra de competência territorial na CLT (art. 651)",
+   "Local da prestação dos serviços, ainda que o empregado tenha sido contratado em outro local ou no estrangeiro."
+  ],
+  [
+   "Competência territorial para o agente ou viajante comercial",
+   "Vara da agência ou filial a que esteja subordinado; na falta, a do domicílio do empregado ou da localidade mais próxima (art. 651, § 1º)."
+  ],
+  [
+   "Quando a JT brasileira julga dissídio ocorrido em filial no exterior?",
+   "Quando o empregado é brasileiro e não há convenção internacional em contrário (art. 651, § 2º)."
+  ],
+  [
+   "Empregador que realiza atividades fora do lugar do contrato: onde o empregado pode reclamar?",
+   "No foro da celebração do contrato ou no da prestação dos serviços (art. 651, § 3º)."
+  ],
+  [
+   "Prazo da exceção de incompetência territorial (CLT, art. 800)",
+   "5 dias a contar da notificação, antes da audiência."
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+#separator:tab
+#html:false
+#tags column:3
+Quais são os órgãos da Justiça do Trabalho (CF, art. 111)?	TST, TRTs e juízes do trabalho.	TRT3::P._Trabalho::t137
+Quem exerce a jurisdição nas Varas do Trabalho?	Um juiz singular (CF, art. 116, redação da EC 24/1999).	TRT3::P._Trabalho::t137
+Na comarca sem Vara do Trabalho, quem julga as causas trabalhistas e para onde vai o recurso?	O juiz de direito, com recurso para o TRT (CF, art. 112; CLT, art. 668).	TRT3::P._Trabalho::t137
+Quais órgãos funcionam junto ao TST (CF, art. 111-A, § 2º)?	A ENAMAT e o CSJT; as decisões do CSJT têm efeito vinculante.	TRT3::P._Trabalho::t137
+A Justiça do Trabalho julga ação de servidor estatutário contra a União?	Não. O STF (ADI 3.395) excluiu as relações estatutárias; vão para a Justiça comum.	TRT3::P._Trabalho::t137
+A Justiça do Trabalho tem competência criminal?	Não (STF, ADI 3.684).	TRT3::P._Trabalho::t137
+De quem é a competência para a indenização por dano moral decorrente de acidente de trabalho, do empregado contra o empregador?	Da Justiça do Trabalho (Súmula Vinculante 22).	TRT3::P._Trabalho::t137
+Ação possessória ajuizada por causa de greve de trabalhadores da iniciativa privada: qual Justiça?	Justiça do Trabalho (Súmula Vinculante 23).	TRT3::P._Trabalho::t137
+Que contribuições a JT executa de ofício (CF, art. 114, VIII, e SV 53)?	Só as decorrentes das condenações das sentenças que proferir e dos acordos que homologar.	TRT3::P._Trabalho::t137
+Requisito para ajuizar dissídio coletivo de natureza econômica (CF, art. 114, § 2º)	Comum acordo entre as partes, depois de recusada a negociação ou a arbitragem.	TRT3::P._Trabalho::t137
+Quem pode ajuizar dissídio coletivo em greve em atividade essencial com risco ao interesse público?	O Ministério Público do Trabalho (CF, art. 114, § 3º).	TRT3::P._Trabalho::t137
+Regra de competência territorial na CLT (art. 651)	Local da prestação dos serviços, ainda que o empregado tenha sido contratado em outro local ou no estrangeiro.	TRT3::P._Trabalho::t137
+Competência territorial para o agente ou viajante comercial	Vara da agência ou filial a que esteja subordinado; na falta, a do domicílio do empregado ou da localidade mais próxima (art. 651, § 1º).	TRT3::P._Trabalho::t137
+Quando a JT brasileira julga dissídio ocorrido em filial no exterior?	Quando o empregado é brasileiro e não há convenção internacional em contrário (art. 651, § 2º).	TRT3::P._Trabalho::t137
+Empregador que realiza atividades fora do lugar do contrato: onde o empregado pode reclamar?	No foro da celebração do contrato ou no da prestação dos serviços (art. 651, § 3º).	TRT3::P._Trabalho::t137
+Prazo da exceção de incompetência territorial (CLT, art. 800)	5 dias a contar da notificação, antes da audiência.	TRT3::P._Trabalho::t137
+Até onde vai a jurisdição de uma Vara do Trabalho e quem pode alterá-la (CLT, art. 650)?	Todo o território da comarca em que tem sede; só lei federal pode estendê-la ou restringi-la.	TRT3::P._Trabalho::t138
+Cite duas competências da Vara do Trabalho além dos dissídios individuais (CLT, art. 652)	Processar e julgar o inquérito para apuração de falta grave e decidir sobre homologação de acordo extrajudicial (também julga os embargos às próprias decisões).	TRT3::P._Trabalho::t138
+Que empreitada é da competência da Vara do Trabalho?	Aquela em que o empreiteiro seja operário ou artífice (CLT, art. 652, a, III).	TRT3::P._Trabalho::t138
+Quais dissídios têm preferência de julgamento na Vara (CLT, art. 652, parágrafo único)?	Os sobre pagamento de salário e os que derivarem da falência do empregador.	TRT3::P._Trabalho::t138
+Onde há vários juízes de direito e o critério local é diverso, qual deles julga a causa trabalhista?	O juiz do cível mais antigo (CLT, art. 669, § 2º).	TRT3::P._Trabalho::t138
+Composição mínima e idade dos juízes dos TRTs (CF, art. 115)	No mínimo 7 juízes, brasileiros com mais de 30 e menos de 70 anos, nomeados pelo Presidente da República.	TRT3::P._Trabalho::t138
+Como se preenchem as vagas dos TRTs que não são do quinto constitucional?	Por promoção de juízes do trabalho, alternadamente por antiguidade e merecimento.	TRT3::P._Trabalho::t138
+Justiça itinerante e câmaras regionais nos TRTs: obrigatórias ou facultativas?	Justiça itinerante: obrigatória (instalarão). Câmaras regionais: facultativas (poderão).	TRT3::P._Trabalho::t138
+Composição do TST (CF, art. 111-A)	27 ministros, brasileiros com mais de 35 e menos de 70 anos, nomeados pelo Presidente após aprovação pela maioria absoluta do Senado.	TRT3::P._Trabalho::t138
+De onde vêm os ministros do TST que não são do quinto?	Juízes dos TRTs oriundos da magistratura da carreira, indicados pelo próprio TST.	TRT3::P._Trabalho::t138
+Quem dispõe sobre a competência do TST?	A lei (CF, art. 111-A, § 1º).	TRT3::P._Trabalho::t138
+Qual ação o TST julga originariamente para preservar sua competência (CF, art. 111-A, § 3º)?	A reclamação.	TRT3::P._Trabalho::t138
+Que emenda elevou para 70 anos a idade máxima de nomeação para o TST e os TRTs?	A EC 122/2022.	TRT3::P._Trabalho::t138
+Quem designa o diretor de secretaria da Vara do Trabalho (CLT, art. 710)?	O juiz da Vara (presidente da antiga Junta).	TRT3::P._Trabalho::t139
+Cite três competências da secretaria da Vara (CLT, art. 711)	Por exemplo: autuação e guarda dos processos, contagem das custas, certidões, vista às partes na secretaria, penhoras e diligências.	TRT3::P._Trabalho::t139
+A quem cabe tomar por termo as reclamações verbais nos dissídios individuais?	Ao secretário (diretor de secretaria) da Vara (CLT, art. 712, e).	TRT3::P._Trabalho::t139
+Quem secretaria as audiências e lavra as atas?	O secretário (diretor de secretaria) da Vara (CLT, art. 712, g).	TRT3::P._Trabalho::t139
+Consequência para o serventuário que, sem motivo, não pratica o ato no prazo (art. 712, parágrafo único)	Desconto nos vencimentos de tantos dias quantos os do excesso.	TRT3::P._Trabalho::t139
+Onde há distribuidor na Justiça do Trabalho (CLT, art. 713)?	Nas localidades com mais de uma Vara do Trabalho.	TRT3::P._Trabalho::t139
+Como o distribuidor distribui os feitos (CLT, art. 714, a)?	Pela ordem rigorosa de entrada e sucessivamente a cada Vara.	TRT3::P._Trabalho::t139
+Quantos fichários o distribuidor mantém e como?	Dois, um pelos nomes dos reclamantes e outro dos reclamados, ambos em ordem alfabética.	TRT3::P._Trabalho::t139
+A quem o distribuidor presta informações sobre os feitos distribuídos?	A qualquer pessoa que solicite, verbalmente ou por certidão (art. 714, d).	TRT3::P._Trabalho::t139
+Os feitos com baixa na distribuição aparecem nas certidões?	Não. Os dados podem ser consultados, mas não são mencionados em certidões (art. 714, e).	TRT3::P._Trabalho::t139
+Quem designa os distribuidores (CLT, art. 715)?	O Presidente do TRT, entre os servidores das Varas e do TRT da mesma localidade; ficam diretamente subordinados a ele.	TRT3::P._Trabalho::t139
+Em quantos dias sem cumprimento injustificado o ato do oficial de justiça é transferido a outro (art. 721, § 2º)?	9 dias.	TRT3::P._Trabalho::t139
+Na falta ou impedimento do oficial de justiça, o que o juiz da Vara pode fazer (art. 721, § 5º)?	Atribuir o ato a qualquer serventuário.	TRT3::P._Trabalho::t139
+Quem faz os exames periciais no processo do trabalho (Lei 5.584/1970, art. 3º)?	Perito único designado pelo juiz, que fixa o prazo do laudo.	TRT3::P._Trabalho::t140
+Quantos assistentes técnicos cada parte pode indicar e em que prazo entregam o laudo?	Um por parte, no mesmo prazo assinado ao perito, sob pena de desentranhamento.	TRT3::P._Trabalho::t140
+O assistente técnico está sujeito a impedimento ou suspeição?	Não. É de confiança da parte (CPC, art. 466, § 1º).	TRT3::P._Trabalho::t140
+O que a parte pode fazer em 15 dias da intimação da nomeação do perito (CPC, art. 465, § 1º)?	Arguir impedimento ou suspeição, indicar assistente técnico e apresentar quesitos.	TRT3::P._Trabalho::t140
+A perícia é obrigatória quando se alega insalubridade ou periculosidade em juízo?	Sim. O juiz designa perito habilitado (CLT, art. 195, § 2º).	TRT3::P._Trabalho::t140
+Para insalubridade, o laudo precisa ser de médico do trabalho?	Não. Médico ou engenheiro do trabalho, desde que qualificado (OJ 165 da SDI-1 do TST).	TRT3::P._Trabalho::t140
+Quem paga os honorários periciais (CLT, art. 790-B)?	A parte sucumbente na pretensão objeto da perícia.	TRT3::P._Trabalho::t140
+O beneficiário da justiça gratuita sucumbente paga honorários periciais?	Não. O STF (ADI 5.766) declarou inconstitucional a cobrança; a União responde (Súmula 457 do TST).	TRT3::P._Trabalho::t140
+O juiz do trabalho pode exigir adiantamento dos honorários periciais?	Não (CLT, art. 790-B, § 3º). O adiantamento de até 50% do CPC não se aplica.	TRT3::P._Trabalho::t140
+O juiz pode parcelar os honorários periciais? Há teto?	Pode parcelar (§ 2º) e deve respeitar o limite máximo fixado pelo CSJT (§ 1º).	TRT3::P._Trabalho::t140
+Quem paga os honorários do assistente técnico?	A parte que o indicou, ainda que vencedora no objeto da perícia (Súmula 341 do TST).	TRT3::P._Trabalho::t140
+No rito sumaríssimo, quando se defere prova técnica e qual o prazo para falar do laudo?	Só quando o fato exigir ou a lei impuser; as partes se manifestam em 5 dias comuns (CLT, art. 852-H, §§ 4º e 6º).	TRT3::P._Trabalho::t140
+O juiz está vinculado ao laudo pericial?	Não. Pode decidir de outra forma, indicando os motivos (CPC, art. 479).	TRT3::P._Trabalho::t140
