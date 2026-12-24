@@ -10,6 +10,7 @@ O que uma paráfrase correta precisa manter?	Quem faz, o quê, quando, a quantid
 Trocar 'pode reduzir' por 'reduz' mantém o sentido?	Não. Transforma possibilidade em certeza.	TRT3::Português::t001
 Qual é o primeiro passo do método para questões de texto?	Ler o enunciado e marcar a palavra de comando antes de reler o texto.	TRT3::Português::t001
 O que é 'mistura' como armadilha da banca?	Juntar dois trechos verdadeiros numa relação (causa, condição) que o texto não estabeleceu.	TRT3::Português::t001
+Que marcas revelam a opinião do autor num texto aparentemente neutro?	Vocabulário avaliativo (verbos e adjetivos que julgam), primeira pessoa, advérbios de opinião, pontuação expressiva (aspas, reticências, exclamação, pergunta retórica) e diminutivos ou aumentativos afetivos.	TRT3::Português::t002
 O que é inferir em questão de interpretação?	Concluir algo que não está escrito, mas que o texto obriga a aceitar.	TRT3::Português::t002
 Diferença entre pressuposto e subentendido	Pressuposto vem marcado por palavra do texto e não pode ser negado sem contradição; subentendido depende do contexto e pode ser negado pelo falante.	TRT3::Português::t002
 O que pressupõe a frase 'Ele voltou a estudar'?	Que ele já estudava antes e parou.	TRT3::Português::t002

@@ -11,6 +11,8 @@ Onde ficam as configurações do LibreOffice e qual o atalho?	Ferramentas > Opç
 Onde se escolhe o formato padrão de salvamento?	Ferramentas > Opções > Carregar/Salvar > Geral.	TRT3::Informática::t015
 O que acontece ao abrir um modelo (.ott)?	O LibreOffice cria um documento novo baseado nele, sem alterar o modelo.	TRT3::Informática::t015
 Exportar e Salvar como são a mesma coisa?	Não. Exportar gera outro arquivo em outro formato e o documento aberto continua no original.	TRT3::Informática::t015
+Que símbolo separa as pastas num caminho do Windows?	A barra invertida \ (a barra normal / é usada no Linux).	TRT3::Informática::t016
+Arquivo apagado de um HD externo USB vai para a Lixeira?	Sim, o HD externo tem Lixeira própria; o pen drive, não.	TRT3::Informática::t016
 Atalho para abrir o Explorador de Arquivos	Windows+E.	TRT3::Informática::t016
 Atalho para renomear um arquivo selecionado	F2.	TRT3::Informática::t016
 Atalho para criar nova pasta no Explorador	Ctrl+Shift+N.	TRT3::Informática::t016
