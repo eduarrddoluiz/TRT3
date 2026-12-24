@@ -1,0 +1,138 @@
+{
+ "t": "t147",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Partes, procuradores e jus postulandi",
+ "criado": "2026-12-24",
+ "base": "CLT, arts. 791, 793, 842 e 843 (texto conferido em 24/12/2026 no Jurídico AI, que reproduz o texto compilado do Planalto); CF, art. 8º, III, CLT, arts. 792 e 844, CPC, art. 76, e Súmulas 383 e 425 do TST citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nPartes no dissídio individual são **reclamante** e **reclamado**. O tema cobra quem pode **estar em juízo sozinho** (*jus postulandi*), como se dá a **representação** (preposto, sindicato, menor), a **reclamação plúrima** e o **mandato tácito**. É um dos assuntos favoritos da FCC por causa da Reforma: o **preposto não precisa ser empregado**.\n\n## 1. Jus postulandi (CLT, art. 791)\n- **Empregados e empregadores** podem **reclamar pessoalmente** e acompanhar a reclamação **até o final** (caput).\n- Nos **dissídios individuais**, podem fazer-se representar por **sindicato, advogado, solicitador ou provisionado** inscrito na OAB (§ 1º).\n- Nos **dissídios coletivos**, a assistência por advogado é **facultativa** (§ 2º).\n- **Limites** (Súmula 425 do TST): o *jus postulandi* vale nas **Varas e nos TRTs**, mas **não** alcança a **ação rescisória**, a **ação cautelar**, o **mandado de segurança** e os **recursos de competência do TST**.\n\n## 2. Mandato tácito e regularização\n- **Mandato apud acta** (art. 791, § 3º): o advogado pode ser constituído **por simples registro em ata de audiência**, a seu **requerimento verbal**, com **anuência da parte**. Dá poderes **para o foro em geral**.\n- **Irregularidade de representação**: o juiz ou relator deve dar **prazo para sanar o vício** (CPC, art. 76, aplicado ao processo do trabalho; Súmula 383 do TST).\n\n## 3. Presença das partes e representantes (art. 843)\n- Na audiência, **reclamante e reclamado devem estar presentes**, independentemente de seus advogados.\n- **Exceção**: nas **reclamatórias plúrimas** e **ações de cumprimento**, os empregados podem ser representados pelo **sindicato**.\n- **Preposto** (§ 1º): o empregador pode ser substituído pelo **gerente ou qualquer preposto que tenha conhecimento do fato**; as declarações do preposto **obrigam** a empresa.\n- O **preposto não precisa ser empregado** da reclamada (§ 3º, Reforma de 2017).\n- **Empregado doente** ou com **motivo poderoso comprovado** (§ 2º): pode ser representado por **outro empregado da mesma profissão** ou pelo **sindicato**, só para **evitar o arquivamento** (não para depor nem fazer acordo).\n- A ausência do **reclamante** leva ao **arquivamento**; a do **reclamado**, à **revelia e confissão** quanto à matéria de fato (art. 844).\n\n## 4. Menor de 18 anos (arts. 792 e 793)\n- O maior de 18 anos tem **capacidade plena** para reclamar.\n- A reclamação do **menor de 18 anos** é feita por seus **representantes legais**; na falta deles, pela **Procuradoria do Trabalho (MPT)**, pelo **sindicato**, pelo **Ministério Público estadual** ou por **curador nomeado em juízo** (art. 793).\n\n## 5. Litisconsórcio e substituição processual\n- **Reclamação plúrima** (art. 842): várias reclamações podem ser **acumuladas num só processo** se houver **identidade de matéria** e os empregados forem **da mesma empresa ou estabelecimento**.\n- **Substituição processual**: o **sindicato** defende em juízo direitos **coletivos e individuais** da categoria (CF, art. 8º, III), atuando em nome próprio.\n\n## Quadro comparativo\n| Ausente na audiência | Consequência |\n|---|---|\n| Reclamante | Arquivamento |\n| Reclamado | Revelia e confissão sobre os fatos |\n| Reclamante doente, representado por colega ou sindicato | Evita o arquivamento |\n\n| Onde | Jus postulandi? |\n|---|---|\n| Vara do Trabalho | Sim |\n| Recurso ordinário ao TRT | Sim |\n| Recurso de revista ao TST | Não |\n| Ação rescisória, cautelar, mandado de segurança | Não |\n\n## Pontos de memorização\n- *Jus postulandi*: **Varas e TRTs**; não em **rescisória, cautelar, MS e recursos ao TST**.\n- Dissídio coletivo: advogado **facultativo**.\n- Mandato em ata: **requerimento verbal + anuência da parte**; poderes **para o foro em geral**.\n- Preposto: **conhece os fatos**, **não precisa ser empregado**, suas declarações **obrigam**.\n- Menor: **representantes legais**, ou **MPT, sindicato, MP estadual, curador**.\n- Plúrima: **identidade de matéria** + **mesma empresa ou estabelecimento**.\n\n## Pegadinhas de prova\n> \"O preposto deve ser empregado da empresa\": **errado** desde 2017 (art. 843, § 3º).\n> \"A parte pode interpor recurso de revista sem advogado\": **errado** (Súmula 425).\n> \"O colega que substitui o empregado doente pode fazer acordo em nome dele\": **errado**. A representação serve para **evitar o arquivamento**.\n> \"No dissídio coletivo a assistência por advogado é obrigatória\": **errado**. É **facultativa** (art. 791, § 2º).\n> \"Reclamação plúrima pode reunir empregados de empresas diferentes\": **errado**. Mesma **empresa ou estabelecimento** (art. 842).\n\n## Revisão rápida\nEmpregado e empregador podem atuar sem advogado nas Varas e nos TRTs, mas não em rescisória, cautelar, mandado de segurança e recursos ao TST. O advogado pode ser constituído em ata. As partes devem comparecer à audiência; o empregador manda preposto que conheça os fatos (não precisa ser empregado); o empregado doente pode mandar colega ou sindicato para evitar o arquivamento. O menor reclama por seus representantes ou, na falta, pelo MPT, sindicato, MP estadual ou curador.",
+ "mapa": {
+  "n": "Partes, procuradores e jus postulandi",
+  "c": [
+   {
+    "n": "Jus postulandi (791)",
+    "c": [
+     {
+      "n": "Empregado e empregador, até o final"
+     },
+     {
+      "n": "Representação: sindicato ou advogado"
+     },
+     {
+      "n": "Coletivo: advogado facultativo"
+     },
+     {
+      "n": "Não: rescisória, cautelar, MS, recursos ao TST (Súm. 425)"
+     }
+    ]
+   },
+   {
+    "n": "Procuração",
+    "c": [
+     {
+      "n": "Mandato em ata: pedido verbal + anuência"
+     },
+     {
+      "n": "Vício de representação: prazo para sanar"
+     }
+    ]
+   },
+   {
+    "n": "Audiência (843)",
+    "c": [
+     {
+      "n": "Partes presentes"
+     },
+     {
+      "n": "Plúrima e cumprimento: sindicato"
+     },
+     {
+      "n": "Preposto com conhecimento dos fatos, não precisa ser empregado"
+     },
+     {
+      "n": "Empregado doente: colega ou sindicato, contra o arquivamento"
+     }
+    ]
+   },
+   {
+    "n": "Ausência (844)",
+    "c": [
+     {
+      "n": "Reclamante: arquivamento"
+     },
+     {
+      "n": "Reclamado: revelia e confissão"
+     }
+    ]
+   },
+   {
+    "n": "Menor de 18 (793)",
+    "c": [
+     {
+      "n": "Representantes legais"
+     },
+     {
+      "n": "Na falta: MPT, sindicato, MP estadual, curador"
+     }
+    ]
+   },
+   {
+    "n": "Litisconsórcio",
+    "c": [
+     {
+      "n": "Plúrima: mesma matéria e mesma empresa (842)"
+     },
+     {
+      "n": "Sindicato substituto processual (CF 8º, III)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que é o jus postulandi (CLT, art. 791)?",
+   "A possibilidade de empregados e empregadores reclamarem pessoalmente e acompanharem a causa até o final, sem advogado."
+  ],
+  [
+   "Onde o jus postulandi não vale (Súmula 425 do TST)?",
+   "Na ação rescisória, na ação cautelar, no mandado de segurança e nos recursos de competência do TST."
+  ],
+  [
+   "Nos dissídios coletivos, a assistência por advogado é obrigatória?",
+   "Não, é facultativa (art. 791, § 2º)."
+  ],
+  [
+   "Como se constitui advogado por mandato em ata (art. 791, § 3º)?",
+   "Por registro em ata de audiência, a requerimento verbal do advogado e com anuência da parte, com poderes para o foro em geral."
+  ],
+  [
+   "Quem pode ser preposto do empregador (art. 843, §§ 1º e 3º)?",
+   "O gerente ou qualquer preposto que tenha conhecimento do fato; não precisa ser empregado, e suas declarações obrigam a empresa."
+  ],
+  [
+   "Quando os empregados podem ser representados pelo sindicato na audiência (art. 843, caput)?",
+   "Nas reclamatórias plúrimas e nas ações de cumprimento."
+  ],
+  [
+   "Empregado doente pode ser substituído na audiência? Para quê?",
+   "Por outro empregado da mesma profissão ou pelo sindicato, para evitar o arquivamento (art. 843, § 2º)."
+  ],
+  [
+   "Quem ajuíza a reclamação do menor de 18 anos (art. 793)?",
+   "Seus representantes legais; na falta, o MPT, o sindicato, o Ministério Público estadual ou curador nomeado em juízo."
+  ],
+  [
+   "Requisitos da reclamação plúrima (art. 842)",
+   "Identidade de matéria e empregados da mesma empresa ou estabelecimento."
+  ],
+  [
+   "Consequência da ausência do reclamante e do reclamado na audiência (art. 844)",
+   "Reclamante: arquivamento. Reclamado: revelia e confissão quanto à matéria de fato."
+  ],
+  [
+   "Em que condição o sindicato atua como substituto processual (CF, art. 8º, III)?",
+   "Na defesa dos direitos e interesses coletivos ou individuais da categoria, em nome próprio."
+  ]
+ ]
+}

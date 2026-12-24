@@ -108,3 +108,47 @@ Intimação feita no sábado: como se conta?	Considera-se feita no primeiro dia 
 Prazos dos entes públicos no processo do trabalho (DL 779/1969)	Quádruplo para a audiência inicial e dobro para recorrer.	TRT3::P._Trabalho::t144
 Litisconsortes com advogados diferentes têm prazo em dobro na JT?	Não. O art. 229 do CPC é inaplicável (OJ 310 da SDI-1 do TST).	TRT3::P._Trabalho::t144
 Quem certifica nos autos o vencimento dos prazos (art. 776)?	Os secretários (diretores de secretaria) ou escrivães.	TRT3::P._Trabalho::t144
+Como se faz a distribuição onde há mais de uma Vara (CLT, art. 783)?	Pela ordem rigorosa de apresentação ao distribuidor.	TRT3::P._Trabalho::t145
+A reclamação verbal é distribuída antes ou depois de reduzida a termo?	Antes (CLT, art. 786).	TRT3::P._Trabalho::t145
+Prazo para reduzir a termo a reclamação verbal distribuída	5 dias, salvo força maior (art. 786, parágrafo único).	TRT3::P._Trabalho::t145
+Pena para quem não reduz a termo a reclamação verbal no prazo (art. 731)	Perde, por 6 meses, o direito de reclamar na Justiça do Trabalho.	TRT3::P._Trabalho::t145
+Requisitos do pedido na reclamação escrita (art. 840, § 1º)	Pedido certo, determinado e com indicação de seu valor.	TRT3::P._Trabalho::t145
+O que acontece com o pedido sem valor (art. 840, § 3º)?	É julgado extinto sem resolução do mérito.	TRT3::P._Trabalho::t145
+Quem fixa o valor da causa quando a inicial não o traz (Lei 5.584, art. 2º)?	O juiz, antes de passar à instrução, para fixar a alçada.	TRT3::P._Trabalho::t145
+Valor e regra recursal das causas de alçada	Até 2 salários mínimos; não cabe recurso, salvo matéria constitucional (Lei 5.584, art. 2º, § 4º).	TRT3::P._Trabalho::t145
+Valor máximo das causas do rito sumaríssimo	40 salários mínimos (CLT, art. 852-A).	TRT3::P._Trabalho::t145
+Ente público pode ser parte no rito sumaríssimo?	Não a administração direta, autárquica e fundacional (art. 852-A, parágrafo único).	TRT3::P._Trabalho::t145
+O juiz do trabalho pode corrigir de ofício o valor da causa?	Sim. A IN 39/2016 manda aplicar o art. 292, § 3º, do CPC.	TRT3::P._Trabalho::t145
+Percentual, mínimo e máximo das custas na Justiça do Trabalho (CLT, art. 789)	2%, mínimo de R$ 10,64 e máximo de 4 vezes o teto dos benefícios do RGPS.	TRT3::P._Trabalho::t146
+Base das custas na improcedência total ou extinção sem mérito	O valor da causa (art. 789, II).	TRT3::P._Trabalho::t146
+Base das custas quando houver acordo ou condenação	O valor do acordo ou da condenação (art. 789, I).	TRT3::P._Trabalho::t146
+Quando o vencido paga as custas?	Depois do trânsito em julgado; se recorrer, paga e comprova dentro do prazo recursal (art. 789, § 1º).	TRT3::P._Trabalho::t146
+Como se dividem as custas no acordo (art. 789, § 3º)?	Em partes iguais, salvo se as partes combinarem outra coisa.	TRT3::P._Trabalho::t146
+Responsabilidade pelas custas nos dissídios coletivos	As partes vencidas respondem solidariamente (art. 789, § 4º).	TRT3::P._Trabalho::t146
+Quem é isento de custas (art. 790-A)?	Beneficiários da justiça gratuita; União, estados, DF, municípios e suas autarquias e fundações que não explorem atividade econômica; e o MPT.	TRT3::P._Trabalho::t146
+Conselhos de fiscalização profissional são isentos de custas?	Não (art. 790-A, parágrafo único).	TRT3::P._Trabalho::t146
+O ente público isento precisa reembolsar despesas da parte vencedora?	Sim (art. 790-A, parágrafo único).	TRT3::P._Trabalho::t146
+Critério salarial para a justiça gratuita (art. 790, § 3º)	Salário igual ou inferior a 40% do limite máximo dos benefícios do RGPS; o benefício pode ser dado de ofício.	TRT3::P._Trabalho::t146
+Responsabilidade do sindicato pelas custas (art. 790, § 1º)	Responde solidariamente quando interveio no processo e o empregado não teve justiça gratuita.	TRT3::P._Trabalho::t146
+O que é o jus postulandi (CLT, art. 791)?	A possibilidade de empregados e empregadores reclamarem pessoalmente e acompanharem a causa até o final, sem advogado.	TRT3::P._Trabalho::t147
+Onde o jus postulandi não vale (Súmula 425 do TST)?	Na ação rescisória, na ação cautelar, no mandado de segurança e nos recursos de competência do TST.	TRT3::P._Trabalho::t147
+Nos dissídios coletivos, a assistência por advogado é obrigatória?	Não, é facultativa (art. 791, § 2º).	TRT3::P._Trabalho::t147
+Como se constitui advogado por mandato em ata (art. 791, § 3º)?	Por registro em ata de audiência, a requerimento verbal do advogado e com anuência da parte, com poderes para o foro em geral.	TRT3::P._Trabalho::t147
+Quem pode ser preposto do empregador (art. 843, §§ 1º e 3º)?	O gerente ou qualquer preposto que tenha conhecimento do fato; não precisa ser empregado, e suas declarações obrigam a empresa.	TRT3::P._Trabalho::t147
+Quando os empregados podem ser representados pelo sindicato na audiência (art. 843, caput)?	Nas reclamatórias plúrimas e nas ações de cumprimento.	TRT3::P._Trabalho::t147
+Empregado doente pode ser substituído na audiência? Para quê?	Por outro empregado da mesma profissão ou pelo sindicato, para evitar o arquivamento (art. 843, § 2º).	TRT3::P._Trabalho::t147
+Quem ajuíza a reclamação do menor de 18 anos (art. 793)?	Seus representantes legais; na falta, o MPT, o sindicato, o Ministério Público estadual ou curador nomeado em juízo.	TRT3::P._Trabalho::t147
+Requisitos da reclamação plúrima (art. 842)	Identidade de matéria e empregados da mesma empresa ou estabelecimento.	TRT3::P._Trabalho::t147
+Consequência da ausência do reclamante e do reclamado na audiência (art. 844)	Reclamante: arquivamento. Reclamado: revelia e confissão quanto à matéria de fato.	TRT3::P._Trabalho::t147
+Em que condição o sindicato atua como substituto processual (CF, art. 8º, III)?	Na defesa dos direitos e interesses coletivos ou individuais da categoria, em nome próprio.	TRT3::P._Trabalho::t147
+Quem pode receber justiça gratuita na CLT (art. 790, §§ 3º e 4º)?	Quem recebe salário igual ou inferior a 40% do teto do RGPS ou quem comprova insuficiência de recursos.	TRT3::P._Trabalho::t148
+O juiz pode conceder a justiça gratuita de ofício?	Sim, em qualquer instância (art. 790, § 3º).	TRT3::P._Trabalho::t148
+A declaração de pobreza basta para a pessoa natural (Súmula 463 do TST)?	Sim, presume a insuficiência, admitida prova em contrário; a pessoa jurídica precisa demonstrar cabalmente.	TRT3::P._Trabalho::t148
+Quem presta a assistência judiciária na Justiça do Trabalho (Lei 5.584, art. 14)?	O sindicato da categoria profissional do trabalhador.	TRT3::P._Trabalho::t148
+Faixa dos honorários de sucumbência na CLT (art. 791-A)	Entre 5% e 15%.	TRT3::P._Trabalho::t148
+Sobre que base incidem os honorários de sucumbência?	Sobre o valor da liquidação, o proveito econômico ou, não sendo possível mensurá-lo, o valor atualizado da causa.	TRT3::P._Trabalho::t148
+Cabem honorários de sucumbência contra a Fazenda Pública e com assistência do sindicato?	Sim (art. 791-A, § 1º).	TRT3::P._Trabalho::t148
+Critérios para fixar os honorários (art. 791-A, § 2º)	Grau de zelo, lugar da prestação do serviço, natureza e importância da causa, trabalho realizado e tempo exigido.	TRT3::P._Trabalho::t148
+Procedência parcial: como ficam os honorários?	Sucumbência recíproca, vedada a compensação (art. 791-A, § 3º).	TRT3::P._Trabalho::t148
+Beneficiário da justiça gratuita vencido: o que acontece com os honorários de sucumbência?	Ficam sob condição suspensiva por 2 anos após o trânsito e se extinguem se o credor não provar que a pobreza acabou; o STF (ADI 5.766) proibiu descontá-los de créditos obtidos em juízo.	TRT3::P._Trabalho::t148
+Há honorários de sucumbência na reconvenção?	Sim (art. 791-A, § 5º).	TRT3::P._Trabalho::t148

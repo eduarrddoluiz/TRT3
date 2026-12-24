@@ -98,7 +98,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t075 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | gêmeo de t085 | | | |
 | t076 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | gêmeo de t086 | | | |
 | t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | gêmeo de t087 | | | |
-| t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
+| t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | gêmeo de t088 | | | |
 | t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
 | t080 | Lei 14.133/2021 (licitações e contratos) | | | | |
 | t081 | Responsabilidade extracontratual do Estado | | | | |
@@ -113,7 +113,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t085 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | ✔ | ✔ | 23 | 2026-12-24 |
 | t086 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | ✔ | ✔ | 18 | 2026-12-24 |
 | t087 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | ✔ | ✔ | 20 | 2026-12-24 |
-| t088 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
+| t088 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | ✔ | ✔ | 15 | 2026-12-24 |
 | t089 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
 | t090 | Lei 8.112/1990, Bloco 7: seguridade social do servidor | | | | |
 | t091 | Processo administrativo disciplinar (PAD) | | | | |
@@ -180,10 +180,10 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t142 | Princípios e aplicação subsidiária do CPC | ✔ | ✔ | 13 | 2026-12-24 |
 | t143 | Prescrição e prescrição intercorrente | ✔ | ✔ | 13 | 2026-12-24 |
 | t144 | Atos, termos e prazos | ✔ | ✔ | 13 | 2026-12-24 |
-| t145 | Distribuição e valor da causa | | | | |
-| t146 | Custas | | | | |
-| t147 | Partes, procuradores e jus postulandi | | | | |
-| t148 | Assistência judiciária e honorários | | | | |
+| t145 | Distribuição e valor da causa | ✔ | ✔ | 11 | 2026-12-24 |
+| t146 | Custas | ✔ | ✔ | 11 | 2026-12-24 |
+| t147 | Partes, procuradores e jus postulandi | ✔ | ✔ | 11 | 2026-12-24 |
+| t148 | Assistência judiciária e honorários | ✔ | ✔ | 11 | 2026-12-24 |
 | t149 | Conflitos de competência | | | | |
 | t150 | Audiências | | | | |
 | t151 | Notificação, arquivamento, revelia e confissão | | | | |

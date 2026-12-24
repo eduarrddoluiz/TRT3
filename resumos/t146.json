@@ -1,0 +1,145 @@
+{
+ "t": "t146",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Custas",
+ "criado": "2026-12-24",
+ "base": "CLT, arts. 789, 790 e 790-A (texto conferido em 24/12/2026 no Jurídico AI, que reproduz o texto compilado do Planalto); CLT, art. 789-A, citado pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nCustas são a taxa pelo serviço judicial. No processo do trabalho elas são **uma só**, calculadas em **2%**, pagas **ao final** pelo **vencido**, e antecipadas só quando a parte quer **recorrer**. A FCC cobra o **percentual**, o **mínimo e o máximo**, a **base de cálculo** em cada situação, **quem é isento** e a divisão no **acordo**.\n\n## 1. Valor e base de cálculo (CLT, art. 789)\n- **2%**, com **mínimo de R$ 10,64** e **máximo de 4 vezes o teto dos benefícios do RGPS**.\n- Base:\n  - **I** acordo ou condenação: sobre o **valor do acordo ou da condenação**;\n  - **II** extinção sem resolução do mérito ou improcedência total: sobre o **valor da causa**;\n  - **III** ação declaratória ou constitutiva: sobre o **valor da causa**;\n  - **IV** valor indeterminado: sobre o valor que o **juiz fixar**.\n- **Condenação ilíquida** (§ 2º): o juiz **arbitra** o valor e fixa as custas.\n\n## 2. Quem paga e quando (art. 789, §§ 1º, 3º e 4º)\n- Paga o **vencido**, **depois do trânsito em julgado**.\n- **Se houver recurso**, as custas são **pagas e comprovadas dentro do prazo recursal**; sem isso, o recurso é **deserto**.\n- **Acordo**: salvo ajuste diferente, as custas são divididas **em partes iguais** entre os litigantes.\n- **Dissídio coletivo**: as partes vencidas respondem **solidariamente**.\n- **Execução**: as custas da fase de execução são de responsabilidade do **executado** e pagas **ao final** (art. 789-A).\n- Se o empregado não tem justiça gratuita, o **sindicato que interveio** no processo responde **solidariamente** pelas custas (art. 790, § 1º). Não pagas, as custas são **executadas** (§ 2º).\n\n## 3. Isenções (art. 790-A)\nSão isentos, além dos **beneficiários da justiça gratuita**:\n- **I** a **União, estados, DF, municípios** e suas **autarquias e fundações públicas** que **não explorem atividade econômica**;\n- **II** o **Ministério Público do Trabalho**.\n- **Não** são isentas as **entidades fiscalizadoras do exercício profissional** (conselhos de profissão).\n- Os entes isentos continuam obrigados a **reembolsar as despesas** que a parte vencedora pagou (parágrafo único).\n- Empresas públicas e sociedades de economia mista **pagam** custas normalmente.\n\n## 4. Justiça gratuita e custas (art. 790, §§ 3º e 4º)\n- O juiz pode conceder o benefício **a requerimento ou de ofício**, em qualquer instância, a quem recebe **salário igual ou inferior a 40% do teto do RGPS**.\n- Também é concedido a quem **comprovar insuficiência de recursos** para pagar as custas.\n\n## Quadro comparativo\n| Situação | Base das custas (2%) |\n|---|---|\n| Condenação | Valor da condenação |\n| Acordo | Valor do acordo (rateio igual, salvo ajuste) |\n| Improcedência ou extinção sem mérito | Valor da causa |\n| Declaratória ou constitutiva | Valor da causa |\n| Valor indeterminado | Valor fixado pelo juiz |\n\n| Quem | Paga custas? |\n|---|---|\n| União, estados, municípios, autarquias e fundações sem atividade econômica | Não |\n| MPT | Não |\n| Conselho de fiscalização profissional | Sim |\n| Empresa pública e sociedade de economia mista | Sim |\n| Beneficiário da justiça gratuita | Não |\n\n## Pontos de memorização\n- **2%**, mínimo **R$ 10,64**, máximo **4 x teto do RGPS**.\n- Paga o **vencido**, **após o trânsito**; no recurso, **dentro do prazo recursal**.\n- Acordo: **metade para cada**, salvo ajuste.\n- Isentos: **entes públicos sem atividade econômica** e **MPT**; conselhos profissionais **pagam**.\n- Gratuidade: salário até **40% do teto do RGPS** ou prova de insuficiência.\n\n## Pegadinhas de prova\n> \"As custas devem ser pagas no ajuizamento da ação\": **errado**. São pagas **ao final**, pelo vencido, ou no prazo do recurso.\n> \"No acordo, as custas cabem sempre ao reclamado\": **errado**. Em **partes iguais**, salvo ajuste (art. 789, § 3º).\n> \"Os conselhos de fiscalização profissional são isentos de custas\": **errado** (art. 790-A, parágrafo único).\n> \"A sociedade de economia mista é isenta de custas\": **errado**. A isenção é só da administração direta, autarquias e fundações sem atividade econômica.\n> \"Na improcedência total, as custas são calculadas sobre zero\": **errado**. Sobre o **valor da causa** (art. 789, II).\n\n## Revisão rápida\nCustas de 2%, entre R$ 10,64 e quatro vezes o teto do RGPS, sobre a condenação ou o acordo, ou sobre o valor da causa na improcedência, extinção ou ação declaratória. Paga o vencido depois do trânsito; quem recorre paga e comprova no prazo do recurso. No acordo, divide-se ao meio. Isentos: beneficiário da justiça gratuita, entes públicos sem atividade econômica e o MPT; conselhos profissionais e estatais pagam.",
+ "mapa": {
+  "n": "Custas (CLT 789 a 790-A)",
+  "c": [
+   {
+    "n": "Valor",
+    "c": [
+     {
+      "n": "2%"
+     },
+     {
+      "n": "Mínimo R$ 10,64"
+     },
+     {
+      "n": "Máximo 4 x teto do RGPS"
+     }
+    ]
+   },
+   {
+    "n": "Base",
+    "c": [
+     {
+      "n": "Condenação ou acordo"
+     },
+     {
+      "n": "Improcedência ou sem mérito: valor da causa"
+     },
+     {
+      "n": "Declaratória: valor da causa"
+     },
+     {
+      "n": "Indeterminado: valor fixado pelo juiz"
+     }
+    ]
+   },
+   {
+    "n": "Pagamento",
+    "c": [
+     {
+      "n": "Vencido, após o trânsito"
+     },
+     {
+      "n": "Recurso: no prazo recursal"
+     },
+     {
+      "n": "Acordo: partes iguais"
+     },
+     {
+      "n": "Coletivo: vencidos solidários"
+     },
+     {
+      "n": "Execução: executado, ao final"
+     }
+    ]
+   },
+   {
+    "n": "Isentos (790-A)",
+    "c": [
+     {
+      "n": "Justiça gratuita"
+     },
+     {
+      "n": "Entes públicos sem atividade econômica"
+     },
+     {
+      "n": "MPT"
+     },
+     {
+      "n": "Não: conselhos profissionais"
+     },
+     {
+      "n": "Reembolsam despesas do vencedor"
+     }
+    ]
+   },
+   {
+    "n": "Gratuidade (790, §§ 3º e 4º)",
+    "c": [
+     {
+      "n": "De ofício ou a pedido"
+     },
+     {
+      "n": "Salário até 40% do teto do RGPS"
+     },
+     {
+      "n": "Ou prova de insuficiência"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Percentual, mínimo e máximo das custas na Justiça do Trabalho (CLT, art. 789)",
+   "2%, mínimo de R$ 10,64 e máximo de 4 vezes o teto dos benefícios do RGPS."
+  ],
+  [
+   "Base das custas na improcedência total ou extinção sem mérito",
+   "O valor da causa (art. 789, II)."
+  ],
+  [
+   "Base das custas quando houver acordo ou condenação",
+   "O valor do acordo ou da condenação (art. 789, I)."
+  ],
+  [
+   "Quando o vencido paga as custas?",
+   "Depois do trânsito em julgado; se recorrer, paga e comprova dentro do prazo recursal (art. 789, § 1º)."
+  ],
+  [
+   "Como se dividem as custas no acordo (art. 789, § 3º)?",
+   "Em partes iguais, salvo se as partes combinarem outra coisa."
+  ],
+  [
+   "Responsabilidade pelas custas nos dissídios coletivos",
+   "As partes vencidas respondem solidariamente (art. 789, § 4º)."
+  ],
+  [
+   "Quem é isento de custas (art. 790-A)?",
+   "Beneficiários da justiça gratuita; União, estados, DF, municípios e suas autarquias e fundações que não explorem atividade econômica; e o MPT."
+  ],
+  [
+   "Conselhos de fiscalização profissional são isentos de custas?",
+   "Não (art. 790-A, parágrafo único)."
+  ],
+  [
+   "O ente público isento precisa reembolsar despesas da parte vencedora?",
+   "Sim (art. 790-A, parágrafo único)."
+  ],
+  [
+   "Critério salarial para a justiça gratuita (art. 790, § 3º)",
+   "Salário igual ou inferior a 40% do limite máximo dos benefícios do RGPS; o benefício pode ser dado de ofício."
+  ],
+  [
+   "Responsabilidade do sindicato pelas custas (art. 790, § 1º)",
+   "Responde solidariamente quando interveio no processo e o empregado não teve justiça gratuita."
+  ]
+ ]
+}

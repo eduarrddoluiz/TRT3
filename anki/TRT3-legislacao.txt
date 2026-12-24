@@ -72,3 +72,18 @@ O servidor com deficiência precisa compensar o horário especial?	Não. O estud
 A quem se dirige o pedido de reconsideração e em quanto tempo é decidido?	À autoridade que expediu o ato ou proferiu a primeira decisão; despachado em 5 dias e decidido em 30 dias (art. 106).	TRT3::Legislação::t087
 Prazo para pedido de reconsideração ou recurso (art. 108)	30 dias da publicação ou da ciência da decisão.	TRT3::Legislação::t087
 Prazos de prescrição do direito de petição (art. 110)	5 anos para demissão, cassação de aposentadoria ou disponibilidade e atos que afetem interesse patrimonial; 120 dias nos demais casos, salvo prazo especial em lei.	TRT3::Legislação::t087
+O servidor deve cumprir ordem superior manifestamente ilegal (art. 116, IV)?	Não. O dever é cumprir as ordens superiores, exceto as manifestamente ilegais.	TRT3::Legislação::t088
+A quem o servidor leva irregularidades de que tem ciência (art. 116, VI)?	À autoridade superior ou, se houver suspeita de envolvimento dela, a outra autoridade competente.	TRT3::Legislação::t088
+Como tramita a representação contra ilegalidade (art. 116, parágrafo único)?	Pela via hierárquica, apreciada pela autoridade superior àquela contra a qual é formulada, com ampla defesa.	TRT3::Legislação::t088
+Até que grau o parente não pode ficar sob chefia imediata do servidor em cargo ou função de confiança?	Até o 2º grau civil, além de cônjuge ou companheiro (art. 117, VIII).	TRT3::Legislação::t088
+Em que qualidade o servidor pode participar de sociedade privada (art. 117, X)?	Como acionista, cotista ou comanditário; não pode gerir nem administrar.	TRT3::Legislação::t088
+Quando o servidor pode atuar como procurador junto a repartições (art. 117, XI)?	Só em benefícios previdenciários ou assistenciais de parentes até o 2º grau e de cônjuge ou companheiro.	TRT3::Legislação::t088
+Quais proibições do art. 117 geram advertência?	Incisos I a VIII e XIX (art. 129).	TRT3::Legislação::t088
+Quais proibições do art. 117 geram demissão?	Incisos IX a XVI (art. 132, XIII).	TRT3::Legislação::t088
+Quais proibições do art. 117 geram suspensão?	Incisos XVII e XVIII (art. 130).	TRT3::Legislação::t088
+Desídia, usura e propina: qual a pena?	Demissão (art. 117, XII, XIV e XV, com art. 132, XIII).	TRT3::Legislação::t088
+Acumulações permitidas pela CF (art. 37, XVI)	Dois de professor; professor com técnico ou científico; dois de profissionais de saúde com profissão regulamentada; sempre com compatibilidade de horários.	TRT3::Legislação::t088
+A acumulação lícita depende de quê (art. 118, § 2º)?	Da comprovação de compatibilidade de horários.	TRT3::Legislação::t088
+É possível acumular vencimento de cargo efetivo com proventos de aposentadoria?	Só se os cargos forem acumuláveis na atividade (art. 118, § 3º).	TRT3::Legislação::t088
+O servidor pode exercer dois cargos em comissão (art. 119)?	Não, salvo a interinidade do art. 9º, parágrafo único.	TRT3::Legislação::t088
+Prazo para optar quando é detectada acumulação ilegal (art. 133)	10 dias; a opção até o último dia do prazo de defesa configura boa-fé.	TRT3::Legislação::t088

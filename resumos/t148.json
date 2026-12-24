@@ -1,0 +1,142 @@
+{
+ "t": "t148",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Assistência judiciária e honorários",
+ "criado": "2026-12-24",
+ "base": "CLT, arts. 790, §§ 3º e 4º, 790-B e 791-A (texto conferido em 24/12/2026 no Jurídico AI, que reproduz o texto compilado do Planalto, com a anotação da ADI 5.766); Lei 5.584/1970, art. 14, Súmula 463 do TST e o alcance da ADI 5.766 citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nTrês institutos que a prova mistura: **justiça gratuita** (isenção de despesas), **assistência judiciária** (advogado gratuito, prestado pelo **sindicato** na Justiça do Trabalho) e **honorários de sucumbência**, que a Reforma de 2017 trouxe para o processo do trabalho (**5% a 15%**, **sucumbência recíproca**).\n\n## 1. Justiça gratuita (CLT, art. 790, §§ 3º e 4º)\n- Pode ser concedida **a requerimento ou de ofício**, em **qualquer instância**, a quem recebe **salário igual ou inferior a 40% do teto do RGPS** (§ 3º).\n- Também a quem **comprovar insuficiência de recursos** para as custas (§ 4º).\n- **Pessoa natural**: a **declaração de hipossuficiência** basta para presumir a insuficiência, admitida prova em contrário (Súmula 463, I, do TST).\n- **Pessoa jurídica**: precisa **demonstrar de forma cabal** a impossibilidade de pagar (Súmula 463, II).\n- O benefício **isenta das custas** (art. 790-A) e alcança traslados e instrumentos.\n\n## 2. Assistência judiciária (Lei 5.584/1970, art. 14)\n- Na Justiça do Trabalho, a assistência judiciária é prestada pelo **sindicato da categoria profissional** do trabalhador.\n- É **diferente** da justiça gratuita: uma é **advogado gratuito**; a outra é **dispensa de despesas**. O trabalhador pode ter a segunda sem a primeira.\n\n## 3. Honorários de sucumbência (CLT, art. 791-A)\n- Devidos **ao advogado**, **ainda que atue em causa própria**.\n- **Entre 5% e 15%** sobre o **valor que resultar da liquidação**, sobre o **proveito econômico** ou, não sendo possível mensurá-lo, sobre o **valor atualizado da causa** (caput).\n- Também cabem **contra a Fazenda Pública** e quando a parte está **assistida ou substituída pelo sindicato** (§ 1º).\n- **Critérios** (§ 2º): **zelo** do profissional, **lugar** da prestação, **natureza e importância da causa**, **trabalho e tempo** exigidos.\n- **Procedência parcial** (§ 3º): **sucumbência recíproca**, **vedada a compensação** entre os honorários.\n- **Reconvenção** (§ 5º): também gera honorários.\n- **Beneficiário da justiça gratuita vencido** (§ 4º): os honorários ficam sob **condição suspensiva de exigibilidade** por **2 anos** depois do trânsito; só se cobram se o credor provar que a pobreza acabou; passado o prazo, **extinguem-se**. O STF (ADI 5.766) **declarou inconstitucional** a parte que permitia descontar os honorários de **créditos obtidos no próprio processo ou em outro**.\n\n## 4. Honorários periciais, para comparar (art. 790-B)\n- Paga o **sucumbente no objeto da perícia**; o **beneficiário da justiça gratuita não paga** (ADI 5.766), e a União responde.\n- **Sem adiantamento**; **parcelamento** possível; **teto do CSJT**.\n\n## Quadro comparativo\n| | Justiça gratuita | Assistência judiciária | Honorários de sucumbência |\n|---|---|---|---|\n| O que é | Isenção de despesas | Advogado gratuito | Verba ao advogado do vencedor |\n| Base | CLT 790, §§ 3º e 4º | Lei 5.584, art. 14 | CLT 791-A |\n| Quem presta ou paga | O Estado deixa de cobrar | Sindicato | A parte vencida |\n| Regra-chave | Até 40% do teto do RGPS ou prova | Sindicato da categoria profissional | 5% a 15%, recíproca, sem compensação |\n\n## Pontos de memorização\n- Gratuidade: **de ofício ou a pedido**, **qualquer instância**, **40% do teto do RGPS**.\n- Declaração de pobreza da **pessoa natural** presume; **pessoa jurídica** prova.\n- Assistência judiciária na JT: **sindicato**.\n- Honorários: **5% a 15%**; **recíprocos**; **sem compensação**; também na **reconvenção** e **contra a Fazenda**.\n- Gratuidade vencida: **suspensão por 2 anos**, depois **extinção**.\n\n## Pegadinhas de prova\n> \"Os honorários de sucumbência variam de 10% a 20%\": **errado**. Isso é o CPC; na CLT é **5% a 15%**.\n> \"Na procedência parcial, os honorários de cada parte se compensam\": **errado**. É **vedada a compensação** (art. 791-A, § 3º).\n> \"A justiça gratuita só pode ser concedida a requerimento da parte\": **errado**. Também **de ofício** (art. 790, § 3º).\n> \"Assistência judiciária e justiça gratuita são a mesma coisa\": **errado**.\n> \"O beneficiário da justiça gratuita vencido paga os honorários com o crédito que ganhou em outro processo\": **errado** depois da ADI 5.766.\n\n## Revisão rápida\nJustiça gratuita isenta de despesas e pode ser dada de ofício a quem ganha até 40% do teto do RGPS ou prova insuficiência (a declaração da pessoa natural basta, salvo prova em contrário). Assistência judiciária é o advogado gratuito, dado pelo sindicato. Honorários de sucumbência vão de 5% a 15%, são recíprocos e não se compensam; para o beneficiário da gratuidade, ficam suspensos por 2 anos e se extinguem se a situação não mudar.",
+ "mapa": {
+  "n": "Assistência judiciária e honorários",
+  "c": [
+   {
+    "n": "Justiça gratuita (790)",
+    "c": [
+     {
+      "n": "De ofício ou a pedido, qualquer instância"
+     },
+     {
+      "n": "Salário até 40% do teto do RGPS"
+     },
+     {
+      "n": "Ou prova de insuficiência"
+     },
+     {
+      "n": "Pessoa natural: declaração presume (Súm. 463)"
+     },
+     {
+      "n": "Pessoa jurídica: prova cabal"
+     }
+    ]
+   },
+   {
+    "n": "Assistência judiciária",
+    "c": [
+     {
+      "n": "Advogado gratuito"
+     },
+     {
+      "n": "Prestada pelo sindicato (Lei 5.584, art. 14)"
+     }
+    ]
+   },
+   {
+    "n": "Honorários de sucumbência (791-A)",
+    "c": [
+     {
+      "n": "5% a 15%"
+     },
+     {
+      "n": "Liquidação, proveito ou valor da causa"
+     },
+     {
+      "n": "Contra a Fazenda e com sindicato"
+     },
+     {
+      "n": "Zelo, lugar, natureza, trabalho e tempo"
+     },
+     {
+      "n": "Recíprocos, sem compensação"
+     },
+     {
+      "n": "Reconvenção também"
+     }
+    ]
+   },
+   {
+    "n": "Gratuidade vencida",
+    "c": [
+     {
+      "n": "Suspensão por 2 anos"
+     },
+     {
+      "n": "Cobra só se a pobreza acabar"
+     },
+     {
+      "n": "Depois, extinção"
+     },
+     {
+      "n": "ADI 5.766: sem desconto de créditos obtidos"
+     }
+    ]
+   },
+   {
+    "n": "Honorários periciais (790-B)",
+    "c": [
+     {
+      "n": "Sucumbente no objeto da perícia"
+     },
+     {
+      "n": "Gratuidade: União paga"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quem pode receber justiça gratuita na CLT (art. 790, §§ 3º e 4º)?",
+   "Quem recebe salário igual ou inferior a 40% do teto do RGPS ou quem comprova insuficiência de recursos."
+  ],
+  [
+   "O juiz pode conceder a justiça gratuita de ofício?",
+   "Sim, em qualquer instância (art. 790, § 3º)."
+  ],
+  [
+   "A declaração de pobreza basta para a pessoa natural (Súmula 463 do TST)?",
+   "Sim, presume a insuficiência, admitida prova em contrário; a pessoa jurídica precisa demonstrar cabalmente."
+  ],
+  [
+   "Quem presta a assistência judiciária na Justiça do Trabalho (Lei 5.584, art. 14)?",
+   "O sindicato da categoria profissional do trabalhador."
+  ],
+  [
+   "Faixa dos honorários de sucumbência na CLT (art. 791-A)",
+   "Entre 5% e 15%."
+  ],
+  [
+   "Sobre que base incidem os honorários de sucumbência?",
+   "Sobre o valor da liquidação, o proveito econômico ou, não sendo possível mensurá-lo, o valor atualizado da causa."
+  ],
+  [
+   "Cabem honorários de sucumbência contra a Fazenda Pública e com assistência do sindicato?",
+   "Sim (art. 791-A, § 1º)."
+  ],
+  [
+   "Critérios para fixar os honorários (art. 791-A, § 2º)",
+   "Grau de zelo, lugar da prestação do serviço, natureza e importância da causa, trabalho realizado e tempo exigido."
+  ],
+  [
+   "Procedência parcial: como ficam os honorários?",
+   "Sucumbência recíproca, vedada a compensação (art. 791-A, § 3º)."
+  ],
+  [
+   "Beneficiário da justiça gratuita vencido: o que acontece com os honorários de sucumbência?",
+   "Ficam sob condição suspensiva por 2 anos após o trânsito e se extinguem se o credor não provar que a pobreza acabou; o STF (ADI 5.766) proibiu descontá-los de créditos obtidos em juízo."
+  ],
+  [
+   "Há honorários de sucumbência na reconvenção?",
+   "Sim (art. 791-A, § 5º)."
+  ]
+ ]
+}

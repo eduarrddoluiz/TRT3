@@ -1,0 +1,130 @@
+{
+ "t": "t145",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Distribuição e valor da causa",
+ "criado": "2026-12-24",
+ "base": "CLT, arts. 786, 840 e 789 (texto conferido em 24/12/2026 no Jurídico AI, que reproduz o texto compilado do Planalto); Lei 5.584/1970, art. 2º (lido em 24/12/2026 no site do Planalto); CLT, arts. 714, 731, 783 a 785, 787, 788 e 852-A a 852-B, CPC, art. 292, e IN 39/2016 do TST (art. 3º, IV e V) citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nAntes de a ação andar, ela é **distribuída** a uma Vara e precisa de um **valor da causa**. O valor decide o **rito** (sumário, sumaríssimo ou ordinário), a **base das custas** e se cabe **recurso**. A Reforma de 2017 passou a exigir **pedido líquido** (com valor) na reclamação escrita.\n\n## 1. Distribuição (CLT, arts. 783 a 788)\n- Onde há **mais de uma Vara**, as reclamações são distribuídas **pela ordem rigorosa de apresentação** ao distribuidor (art. 783; ver também art. 714).\n- As reclamações são registradas em livro próprio e o distribuidor fornece **recibo** ao interessado (arts. 784 e 785).\n- **Reclamação verbal** é **distribuída antes de ser reduzida a termo** (art. 786). Depois, o reclamante tem **5 dias** para comparecer à secretaria e **reduzi-la a termo**, salvo força maior.\n- **Quem não comparece** nesses 5 dias sofre a pena do **art. 731**: perde, por **6 meses**, o direito de reclamar na Justiça do Trabalho.\n- A reclamação escrita é apresentada **em duas vias**, com os documentos (art. 787). Feita a distribuição, ela é remetida à Vara (art. 788).\n\n## 2. A petição inicial (CLT, art. 840)\n- A reclamação pode ser **escrita ou verbal**.\n- **Escrita** (§ 1º): designação do juízo, **qualificação das partes**, **breve exposição dos fatos**, **pedido certo, determinado e com indicação de seu valor**, data e assinatura.\n- **Verbal** (§ 2º): reduzida a termo **em duas vias**, datadas e assinadas pelo escrivão ou secretário, observando no que couber o § 1º.\n- **Pedido sem valor** ou sem os requisitos (§ 3º): é **extinto sem resolução do mérito** (só aquele pedido).\n\n## 3. Valor da causa\n- Se o pedido não tiver valor, o juiz, antes da instrução, **fixa o valor da causa** para determinar a alçada (Lei 5.584/1970, art. 2º).\n- **Rito sumário (alçada)**: causa de **até 2 salários mínimos**; dispensa-se o resumo dos depoimentos, e **não cabe recurso**, **salvo matéria constitucional**, considerado o salário mínimo da data do ajuizamento (art. 2º, §§ 3º e 4º).\n- **Rito sumaríssimo**: causas de **até 40 salários mínimos** (CLT, art. 852-A), com pedido **certo ou determinado** e **valor correspondente** (art. 852-B, I). Não se aplica à administração pública direta, autárquica e fundacional.\n- **Ordinário**: acima de 40 salários mínimos, ou quando é parte a administração pública.\n- Aplicam-se ao processo do trabalho as regras do CPC sobre **valor da causa na ação indenizatória, inclusive por dano moral** (art. 292, V) e a **correção de ofício** do valor pelo juiz (art. 292, § 3º), conforme a IN 39/2016.\n- O valor da causa também é base das **custas** quando o processo é extinto sem mérito ou o pedido é improcedente (CLT, art. 789, II).\n\n## Quadro comparativo\n| Rito | Valor | Particularidade |\n|---|---|---|\n| Sumário (alçada) | Até 2 salários mínimos | Sem recurso, salvo matéria constitucional |\n| Sumaríssimo | Até 40 salários mínimos | Pedido com valor; não vale para a administração direta, autarquias e fundações |\n| Ordinário | Acima de 40 salários mínimos ou ente público | Regra geral |\n\n| Reclamação | Como |\n|---|---|\n| Escrita | Duas vias, pedido certo, determinado e com valor |\n| Verbal | Distribuída antes; reduzida a termo em 5 dias, sob pena de perder por 6 meses o direito de reclamar |\n\n## Pontos de memorização\n- Distribuição: **ordem rigorosa de apresentação**.\n- Verbal: **distribui primeiro**, reduz a termo em **5 dias**; senão, **6 meses** sem poder reclamar (art. 731).\n- Inicial escrita: pedido **certo, determinado e com valor**; sem isso, **extinção sem mérito** do pedido.\n- Alçada: **2 salários mínimos**; sumaríssimo: **40 salários mínimos**.\n\n## Pegadinhas de prova\n> \"Reclamação verbal é reduzida a termo antes da distribuição\": **errado**. Primeiro se **distribui** (art. 786).\n> \"Pedido sem valor na inicial escrita leva à extinção de todo o processo\": **errado**. Extingue-se **o pedido** sem resolução do mérito (art. 840, § 3º).\n> \"No rito sumaríssimo pode figurar município como reclamado\": **errado** (art. 852-A, parágrafo único).\n> \"Na causa de alçada não cabe nenhum recurso\": **errado**. Cabe se houver **matéria constitucional**.\n\n## Revisão rápida\nOnde há várias Varas, a ação é distribuída pela ordem de chegada. A reclamação verbal é distribuída e depois reduzida a termo em 5 dias, sob pena de 6 meses sem poder reclamar. A inicial escrita precisa de pedido certo, determinado e com valor, senão o pedido é extinto. O valor define o rito: até 2 salários mínimos (alçada, sem recurso salvo matéria constitucional), até 40 (sumaríssimo) ou ordinário.",
+ "mapa": {
+  "n": "Distribuição e valor da causa",
+  "c": [
+   {
+    "n": "Distribuição (783 a 788)",
+    "c": [
+     {
+      "n": "Ordem rigorosa de apresentação"
+     },
+     {
+      "n": "Registro e recibo"
+     },
+     {
+      "n": "Escrita em duas vias"
+     }
+    ]
+   },
+   {
+    "n": "Reclamação verbal",
+    "c": [
+     {
+      "n": "Distribuída antes de reduzida a termo (786)"
+     },
+     {
+      "n": "5 dias para reduzir a termo"
+     },
+     {
+      "n": "Faltou: 6 meses sem reclamar (731)"
+     }
+    ]
+   },
+   {
+    "n": "Inicial escrita (840)",
+    "c": [
+     {
+      "n": "Juízo, partes, fatos"
+     },
+     {
+      "n": "Pedido certo, determinado, com valor"
+     },
+     {
+      "n": "Sem valor: pedido extinto sem mérito"
+     }
+    ]
+   },
+   {
+    "n": "Valor da causa",
+    "c": [
+     {
+      "n": "Juiz fixa se indeterminado (Lei 5.584, art. 2º)"
+     },
+     {
+      "n": "Base das custas na improcedência"
+     },
+     {
+      "n": "CPC 292, V e § 3º se aplicam"
+     }
+    ]
+   },
+   {
+    "n": "Ritos",
+    "c": [
+     {
+      "n": "Alçada: até 2 SM, recurso só constitucional"
+     },
+     {
+      "n": "Sumaríssimo: até 40 SM, sem ente público"
+     },
+     {
+      "n": "Ordinário: o resto"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Como se faz a distribuição onde há mais de uma Vara (CLT, art. 783)?",
+   "Pela ordem rigorosa de apresentação ao distribuidor."
+  ],
+  [
+   "A reclamação verbal é distribuída antes ou depois de reduzida a termo?",
+   "Antes (CLT, art. 786)."
+  ],
+  [
+   "Prazo para reduzir a termo a reclamação verbal distribuída",
+   "5 dias, salvo força maior (art. 786, parágrafo único)."
+  ],
+  [
+   "Pena para quem não reduz a termo a reclamação verbal no prazo (art. 731)",
+   "Perde, por 6 meses, o direito de reclamar na Justiça do Trabalho."
+  ],
+  [
+   "Requisitos do pedido na reclamação escrita (art. 840, § 1º)",
+   "Pedido certo, determinado e com indicação de seu valor."
+  ],
+  [
+   "O que acontece com o pedido sem valor (art. 840, § 3º)?",
+   "É julgado extinto sem resolução do mérito."
+  ],
+  [
+   "Quem fixa o valor da causa quando a inicial não o traz (Lei 5.584, art. 2º)?",
+   "O juiz, antes de passar à instrução, para fixar a alçada."
+  ],
+  [
+   "Valor e regra recursal das causas de alçada",
+   "Até 2 salários mínimos; não cabe recurso, salvo matéria constitucional (Lei 5.584, art. 2º, § 4º)."
+  ],
+  [
+   "Valor máximo das causas do rito sumaríssimo",
+   "40 salários mínimos (CLT, art. 852-A)."
+  ],
+  [
+   "Ente público pode ser parte no rito sumaríssimo?",
+   "Não a administração direta, autárquica e fundacional (art. 852-A, parágrafo único)."
+  ],
+  [
+   "O juiz do trabalho pode corrigir de ofício o valor da causa?",
+   "Sim. A IN 39/2016 manda aplicar o art. 292, § 3º, do CPC."
+  ]
+ ]
+}
