@@ -34,3 +34,21 @@ Quando ocorre a exoneração de ofício de cargo efetivo (art. 34)?	Quando o ser
 Diferença entre remoção e redistribuição	Remoção desloca o servidor no mesmo quadro; redistribuição desloca o cargo para outro órgão do mesmo Poder, com prévia apreciação do SIPEC.	TRT3::Legislação::t085
 Hipóteses de remoção a pedido independentemente do interesse da Administração (art. 36, III)	Acompanhar cônjuge ou companheiro servidor deslocado no interesse da Administração; saúde comprovada por junta médica oficial; processo seletivo com mais interessados que vagas.	TRT3::Legislação::t085
 Quando o substituto recebe pela substituição (art. 38, § 2º)?	Nos afastamentos ou impedimentos do titular superiores a 30 dias consecutivos, na proporção dos dias que excederem.	TRT3::Legislação::t085
+Diferença entre vencimento e remuneração (arts. 40 e 41)	Vencimento é a retribuição do cargo com valor fixado em lei; remuneração é o vencimento mais as vantagens pecuniárias permanentes.	TRT3::Legislação::t086
+A remuneração do servidor pode ser inferior ao salário mínimo?	Não (art. 41, § 5º).	TRT3::Legislação::t086
+Quando pode haver desconto na remuneração (art. 45)?	Só por imposição legal ou mandado judicial.	TRT3::Legislação::t086
+Prazo e parcela mínima para reposição ao erário (art. 46)	Pagamento em até 30 dias, podendo ser parcelado a pedido; cada parcela não pode ser inferior a 10% da remuneração.	TRT3::Legislação::t086
+Prazo do servidor demitido ou exonerado para quitar débito com o erário (art. 47)	60 dias; depois, inscrição em dívida ativa.	TRT3::Legislação::t086
+A remuneração pode ser penhorada?	Não, salvo para prestação de alimentos (art. 48).	TRT3::Legislação::t086
+As indenizações se incorporam ao vencimento?	Não, para nenhum efeito (art. 49, § 1º).	TRT3::Legislação::t086
+Quais são as indenizações da Lei 8.112 (art. 51)?	Ajuda de custo, diárias, indenização de transporte e auxílio-moradia.	TRT3::Legislação::t086
+Limite da ajuda de custo e quando ela não é paga	Até 3 remunerações (art. 54); não cabe na remoção a pedido (art. 53, § 3º) nem no afastamento ou retorno por mandato eletivo (art. 55).	TRT3::Legislação::t086
+Prazo para devolver diárias recebidas sem viajar (art. 59)	Restituição integral em 5 dias.	TRT3::Legislação::t086
+Quando a diária é paga pela metade (art. 58, § 1º)?	Quando o deslocamento não exige pernoite ou quando a União custeia a despesa por outro meio.	TRT3::Legislação::t086
+Limite do auxílio-moradia (art. 60-D)	25% do valor do cargo em comissão ocupado.	TRT3::Legislação::t086
+Como se calcula e quando se paga a gratificação natalina?	1/12 da remuneração de dezembro por mês de exercício (fração de 15 dias ou mais conta como mês), paga até o dia 20 de dezembro.	TRT3::Legislação::t086
+Servidor com direito a insalubridade e periculosidade recebe os dois?	Não, deve optar por um deles (art. 68, § 1º).	TRT3::Legislação::t086
+Percentual e limite do serviço extraordinário (arts. 73 e 74)	50% sobre a hora normal; só em situações excepcionais e temporárias, até 2 horas por jornada.	TRT3::Legislação::t086
+Adicional noturno na Lei 8.112 (art. 75)	Das 22h às 5h, acréscimo de 25%, com hora de 52 minutos e 30 segundos.	TRT3::Legislação::t086
+Adicional de férias (art. 76)	1/3 da remuneração das férias, pago independentemente de solicitação.	TRT3::Legislação::t086
+Limite de horas da gratificação por encargo de curso ou concurso (art. 76-A)	120 horas por ano, com acréscimo de até 120 horas em situação excepcional.	TRT3::Legislação::t086

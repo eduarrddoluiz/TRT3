@@ -1,0 +1,170 @@
+{
+ "t": "t142",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Estrutura e competência",
+ "s": "Princípios e aplicação subsidiária do CPC",
+ "criado": "2026-12-24",
+ "base": "Instrução Normativa 39/2016 do TST, arts. 1º a 3º (lida em 24/12/2026 no site Normas Brasil, que transcreve o texto e anota as revogações); CLT, arts. 764, 769, 775, 791, 840, 846, 849, 850, 852-C, 878, 889 e 893, § 1º, CPC, art. 15, CF, art. 5º, LXXVIII, e Súmulas 214 e 425 do TST citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nO processo do trabalho foi pensado para ser **simples, rápido e conciliatório**. Daí seus princípios próprios (conciliação, oralidade, concentração, irrecorribilidade imediata das interlocutórias, *jus postulandi*). Quando a CLT é omissa, usa-se o **CPC**, mas só se houver **compatibilidade** (CLT, art. 769). A **IN 39/2016 do TST** lista o que do CPC se aplica e o que não se aplica.\n\n## 1. Princípios do processo do trabalho\n- **Conciliação** (CLT, art. 764): todo dissídio, individual ou coletivo, é **sempre sujeito à conciliação**; os juízes empregam sempre seus bons ofícios; é lícito fazer acordo **mesmo depois de encerrado o juízo conciliatório**. No rito ordinário, a proposta de conciliação é **obrigatória em dois momentos**: na **abertura da audiência** (art. 846) e **depois das razões finais** (art. 850). No sumaríssimo, o juiz pode propor a conciliação **em qualquer fase da audiência** (art. 852-E).\n- **Oralidade**: reclamação pode ser **verbal** (art. 840), defesa oral em **20 minutos** (art. 847), razões finais orais em **10 minutos** para cada parte (art. 850).\n- **Concentração**: os atos se concentram em audiência, que é **contínua**; se não puder terminar no mesmo dia, o juiz marca a continuação para a **primeira desimpedida** (art. 849).\n- **Celeridade**: razoável duração do processo (CF, art. 5º, LXXVIII); prazos curtos e rito sumaríssimo.\n- **Irrecorribilidade imediata das decisões interlocutórias** (CLT, art. 893, § 1º): elas só são impugnadas no **recurso contra a decisão definitiva**. Exceções da **Súmula 214 do TST**: decisão de TRT contrária a súmula ou OJ do TST; decisão que cabe recurso para o mesmo tribunal; e decisão que acolhe **exceção de incompetência territorial** com remessa para **TRT distinto**.\n- **Jus postulandi** (CLT, art. 791): empregados e empregadores podem **reclamar pessoalmente** e acompanhar a causa até o fim. Pela **Súmula 425 do TST**, ele vale nas Varas e nos TRTs, mas **não** na **ação rescisória**, na **ação cautelar**, no **mandado de segurança** nem nos **recursos de competência do TST**.\n- **Informalidade e simplicidade**: menos forma, mais aproveitamento dos atos.\n- **Proteção (no processo)**: regras que compensam a desigualdade das partes, como o **depósito recursal** exigido do empregador e a diferença entre **arquivamento** (ausência do reclamante) e **revelia** (ausência do reclamado) (art. 844).\n- **Impulso oficial limitado**: depois da Reforma de 2017, a **execução de ofício** só é permitida quando as partes **não têm advogado** (art. 878).\n\n## 2. Aplicação subsidiária do processo comum\n- **CLT, art. 769**: nos casos **omissos**, o direito processual comum é fonte **subsidiária**, **exceto no que for incompatível** com as normas da CLT. São dois requisitos: **omissão + compatibilidade**.\n- **CPC, art. 15**: na ausência de normas sobre processos trabalhistas, o CPC se aplica de forma **supletiva e subsidiária**.\n- **Na execução** (CLT, art. 889): a fonte subsidiária primeira é a **Lei de Execução Fiscal (Lei 6.830/1980)**; o CPC vem depois.\n- **Prazos**: a própria CLT, desde 2017, manda contar **em dias úteis**, excluindo o dia do começo e incluindo o do vencimento (art. 775).\n\n## 3. IN 39/2016 do TST\n- **Art. 1º**: o CPC aplica-se ao processo do trabalho **em caso de omissão** e desde que haja **compatibilidade** com as normas e princípios do direito processual do trabalho.\n- **Art. 2º, não se aplicam** (incisos I a VII):\n  - **eleição de foro** e modificação da competência territorial (CPC, art. 63);\n  - **negócio jurídico processual** (CPC, art. 190);\n  - contagem de prazos em **dias úteis** do CPC (art. 219), hoje sem efeito prático porque a CLT já conta em dias úteis;\n  - **audiência de conciliação ou de mediação** do CPC (art. 334);\n  - **prazo de contestação** do CPC (art. 335): na JT a defesa é na audiência;\n  - **adiamento por atraso de mais de 30 minutos** (CPC, art. 362, III);\n  - **distribuição do ônus da prova por convenção das partes** (CPC, art. 373, §§ 3º e 4º).\n- **Art. 3º, aplicam-se** (exemplos): saneamento de incapacidade ou irregularidade de representação (art. 76); **amicus curiae** (art. 138); poderes do juiz (art. 139); valor da causa em ação indenizatória, inclusive por **dano moral** (art. 292, V); **tutela provisória** (arts. 294 a 311); **distribuição dinâmica do ônus da prova** pelo juiz (art. 373, §§ 1º e 2º); juízo de retratação no recurso ordinário (art. 485, § 7º); **fundamentação da sentença** (art. 489); remessa necessária (art. 496).\n\n## Quadro comparativo\n| CPC | Aplica-se ao processo do trabalho? |\n|---|---|\n| Eleição de foro (art. 63) | Não |\n| Negócio jurídico processual (art. 190) | Não |\n| Audiência de conciliação ou mediação (art. 334) | Não |\n| Prazo de 15 dias para contestar (art. 335) | Não |\n| Ônus da prova por convenção (art. 373, §§ 3º e 4º) | Não |\n| Ônus da prova dinâmico pelo juiz (art. 373, §§ 1º e 2º) | Sim |\n| Tutela provisória (arts. 294 a 311) | Sim |\n| Amicus curiae (art. 138) | Sim |\n| Fundamentação da sentença (art. 489) | Sim |\n\n| Fase | Fonte subsidiária |\n|---|---|\n| Conhecimento | Processo comum (CPC), com omissão e compatibilidade (CLT, art. 769) |\n| Execução | Lei 6.830/1980 primeiro, depois o CPC (CLT, art. 889) |\n\n## Pontos de memorização\n- Conciliação obrigatória: **abertura da audiência** e **após as razões finais**.\n- Defesa oral **20 minutos**; razões finais **10 minutos** por parte.\n- Interlocutória: **sem recurso imediato**, salvo Súmula 214.\n- *Jus postulandi*: **não** em rescisória, cautelar, mandado de segurança e recursos para o TST (Súmula 425).\n- Subsidiariedade: **omissão + compatibilidade**; execução: **Lei 6.830** antes do CPC.\n\n## Pegadinhas de prova\n> \"O CPC aplica-se ao processo do trabalho sempre que a CLT for omissa\": **incompleto**. Precisa também ser **compatível** (art. 769).\n> \"Na execução trabalhista, o CPC é a primeira fonte subsidiária\": **errado**. É a **Lei 6.830/1980** (art. 889).\n> \"O jus postulandi permite à parte interpor recurso de revista sem advogado\": **errado** (Súmula 425).\n> \"As partes podem eleger o foro no contrato de trabalho\": **errado**. O art. 63 do CPC não se aplica (IN 39, art. 2º, I).\n> \"Cabe recurso imediato contra decisão interlocutória que acolhe exceção de incompetência e remete os autos a Vara do mesmo TRT\": **errado**. A exceção da Súmula 214 é só para remessa a **TRT distinto**.\n\n## Revisão rápida\nO processo do trabalho tem princípios próprios: conciliação a todo tempo (obrigatória na abertura e depois das razões finais), oralidade, concentração em audiência contínua, celeridade, irrecorribilidade imediata das interlocutórias e jus postulandi limitado pela Súmula 425. O CPC só entra se a CLT for omissa e a regra for compatível; na execução, antes vem a Lei 6.830. A IN 39 afasta, por exemplo, eleição de foro, negócio processual e a audiência do art. 334, e admite tutela provisória, amicus curiae e ônus dinâmico.",
+ "mapa": {
+  "n": "Princípios e CPC subsidiário",
+  "c": [
+   {
+    "n": "Conciliação (CLT 764)",
+    "c": [
+     {
+      "n": "Sempre possível, até depois do juízo conciliatório"
+     },
+     {
+      "n": "Obrigatória: abertura (846) e após razões finais (850)"
+     },
+     {
+      "n": "Sumaríssimo: em qualquer fase (852-E)"
+     }
+    ]
+   },
+   {
+    "n": "Oralidade e concentração",
+    "c": [
+     {
+      "n": "Reclamação verbal (840)"
+     },
+     {
+      "n": "Defesa oral 20 min (847)"
+     },
+     {
+      "n": "Razões finais 10 min (850)"
+     },
+     {
+      "n": "Audiência contínua (849)"
+     }
+    ]
+   },
+   {
+    "n": "Outros princípios",
+    "c": [
+     {
+      "n": "Celeridade (CF 5º, LXXVIII)"
+     },
+     {
+      "n": "Interlocutórias irrecorríveis (893, § 1º; Súm. 214)"
+     },
+     {
+      "n": "Jus postulandi (791; limites da Súm. 425)"
+     },
+     {
+      "n": "Proteção: depósito recursal, arquivamento x revelia"
+     },
+     {
+      "n": "Execução de ofício só sem advogado (878)"
+     }
+    ]
+   },
+   {
+    "n": "Subsidiariedade",
+    "c": [
+     {
+      "n": "CLT 769: omissão + compatibilidade"
+     },
+     {
+      "n": "CPC 15: supletiva e subsidiária"
+     },
+     {
+      "n": "Execução: Lei 6.830 antes do CPC (889)"
+     },
+     {
+      "n": "Prazos em dias úteis (775)"
+     }
+    ]
+   },
+   {
+    "n": "IN 39: não se aplica",
+    "c": [
+     {
+      "n": "Eleição de foro (63)"
+     },
+     {
+      "n": "Negócio processual (190)"
+     },
+     {
+      "n": "Audiência do 334 e prazo do 335"
+     },
+     {
+      "n": "Ônus da prova por convenção"
+     }
+    ]
+   },
+   {
+    "n": "IN 39: aplica-se",
+    "c": [
+     {
+      "n": "Tutela provisória"
+     },
+     {
+      "n": "Amicus curiae"
+     },
+     {
+      "n": "Ônus dinâmico pelo juiz"
+     },
+     {
+      "n": "Fundamentação (489)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Em que dois momentos a proposta de conciliação é obrigatória no rito ordinário?",
+   "Na abertura da audiência (CLT, art. 846) e depois das razões finais (art. 850)."
+  ],
+  [
+   "Pode haver acordo depois de encerrado o juízo conciliatório?",
+   "Sim (CLT, art. 764, § 3º)."
+  ],
+  [
+   "Tempo da defesa oral e das razões finais na audiência trabalhista",
+   "Defesa: 20 minutos (art. 847). Razões finais: 10 minutos para cada parte (art. 850)."
+  ],
+  [
+   "Cabe recurso imediato contra decisão interlocutória no processo do trabalho?",
+   "Em regra, não (CLT, art. 893, § 1º); só nas exceções da Súmula 214 do TST."
+  ],
+  [
+   "Quais são as exceções da Súmula 214 do TST?",
+   "Decisão de TRT contrária a súmula ou OJ do TST; decisão que admite recurso para o mesmo tribunal; decisão que acolhe exceção de incompetência territorial e remete os autos a TRT distinto."
+  ],
+  [
+   "Onde não vale o jus postulandi (Súmula 425 do TST)?",
+   "Na ação rescisória, na ação cautelar, no mandado de segurança e nos recursos de competência do TST."
+  ],
+  [
+   "Quando o juiz pode iniciar a execução de ofício (CLT, art. 878)?",
+   "Só quando as partes não estiverem representadas por advogado."
+  ],
+  [
+   "Requisitos para aplicar o processo comum ao processo do trabalho (CLT, art. 769)",
+   "Omissão da CLT e compatibilidade com as normas do processo do trabalho."
+  ],
+  [
+   "Qual é a primeira fonte subsidiária na execução trabalhista (CLT, art. 889)?",
+   "A Lei de Execução Fiscal (Lei 6.830/1980)."
+  ],
+  [
+   "Como se contam os prazos processuais na CLT (art. 775)?",
+   "Em dias úteis, excluindo o dia do começo e incluindo o do vencimento."
+  ],
+  [
+   "Cite três institutos do CPC que não se aplicam ao processo do trabalho (IN 39, art. 2º)",
+   "Por exemplo: eleição de foro (art. 63), negócio jurídico processual (art. 190) e audiência de conciliação ou mediação do art. 334."
+  ],
+  [
+   "Cite três institutos do CPC que se aplicam ao processo do trabalho (IN 39, art. 3º)",
+   "Por exemplo: tutela provisória, amicus curiae e distribuição dinâmica do ônus da prova pelo juiz."
+  ],
+  [
+   "A distribuição do ônus da prova por acordo entre as partes vale no processo do trabalho?",
+   "Não (IN 39, art. 2º, VII). Só a distribuição dinâmica feita pelo juiz (art. 3º, VII)."
+  ]
+ ]
+}

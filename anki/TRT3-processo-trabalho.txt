@@ -56,3 +56,29 @@ O juiz pode parcelar os honorários periciais? Há teto?	Pode parcelar (§ 2º) 
 Quem paga os honorários do assistente técnico?	A parte que o indicou, ainda que vencedora no objeto da perícia (Súmula 341 do TST).	TRT3::P._Trabalho::t140
 No rito sumaríssimo, quando se defere prova técnica e qual o prazo para falar do laudo?	Só quando o fato exigir ou a lei impuser; as partes se manifestam em 5 dias comuns (CLT, art. 852-H, §§ 4º e 6º).	TRT3::P._Trabalho::t140
 O juiz está vinculado ao laudo pericial?	Não. Pode decidir de outra forma, indicando os motivos (CPC, art. 479).	TRT3::P._Trabalho::t140
+De qual Ministério Público o MPT faz parte (LC 75, art. 24)?	Do Ministério Público da União, com o MPF, o MPM e o MPDFT.	TRT3::P._Trabalho::t141
+Quais são os princípios institucionais do Ministério Público (CF, art. 127, § 1º)?	Unidade, indivisibilidade e independência funcional.	TRT3::P._Trabalho::t141
+Qual é o cargo inicial e o cargo final da carreira do MPT (LC 75, art. 86)?	Inicial: Procurador do Trabalho. Final: Subprocurador-Geral do Trabalho.	TRT3::P._Trabalho::t141
+Quem nomeia o Procurador-Geral do Trabalho e a partir de quê (art. 88)?	O Procurador-Geral da República, a partir de lista tríplice do Colégio de Procuradores do Trabalho.	TRT3::P._Trabalho::t141
+Requisitos e mandato do Procurador-Geral do Trabalho	Mais de 35 anos de idade e 5 anos de carreira; mandato de 2 anos, permitida uma recondução.	TRT3::P._Trabalho::t141
+Como o PGT pode ser exonerado antes do fim do mandato?	Por proposta do Conselho Superior do MPT, aprovada por 2/3 em voto secreto.	TRT3::P._Trabalho::t141
+Para que o MPT promove ação civil pública na Justiça do Trabalho (art. 83, III)?	Para defesa de interesses coletivos, quando desrespeitados os direitos sociais constitucionalmente garantidos.	TRT3::P._Trabalho::t141
+O MPT pode recorrer em processo em que atua só como fiscal da lei?	Sim (art. 83, VI).	TRT3::P._Trabalho::t141
+Quando o MPT pode atuar como árbitro (art. 83, XI)?	Se solicitado pelas partes, nos dissídios de competência da Justiça do Trabalho.	TRT3::P._Trabalho::t141
+Quando a intervenção do MPT é obrigatória (art. 83, XIII)?	No segundo e no terceiro graus, quando a parte for pessoa jurídica de direito público, Estado estrangeiro ou organismo internacional.	TRT3::P._Trabalho::t141
+Que procedimento investigatório o MPT pode instaurar (art. 84, II)?	Inquérito civil e outros procedimentos administrativos.	TRT3::P._Trabalho::t141
+Em que caso o MPT ajuíza dissídio coletivo segundo a CF (art. 114, § 3º)?	Greve em atividade essencial com possibilidade de lesão ao interesse público.	TRT3::P._Trabalho::t141
+Junto a qual tribunal atuam os Procuradores do Trabalho (LC 75, art. 112)?	Junto aos Tribunais Regionais do Trabalho.	TRT3::P._Trabalho::t141
+Em que dois momentos a proposta de conciliação é obrigatória no rito ordinário?	Na abertura da audiência (CLT, art. 846) e depois das razões finais (art. 850).	TRT3::P._Trabalho::t142
+Pode haver acordo depois de encerrado o juízo conciliatório?	Sim (CLT, art. 764, § 3º).	TRT3::P._Trabalho::t142
+Tempo da defesa oral e das razões finais na audiência trabalhista	Defesa: 20 minutos (art. 847). Razões finais: 10 minutos para cada parte (art. 850).	TRT3::P._Trabalho::t142
+Cabe recurso imediato contra decisão interlocutória no processo do trabalho?	Em regra, não (CLT, art. 893, § 1º); só nas exceções da Súmula 214 do TST.	TRT3::P._Trabalho::t142
+Quais são as exceções da Súmula 214 do TST?	Decisão de TRT contrária a súmula ou OJ do TST; decisão que admite recurso para o mesmo tribunal; decisão que acolhe exceção de incompetência territorial e remete os autos a TRT distinto.	TRT3::P._Trabalho::t142
+Onde não vale o jus postulandi (Súmula 425 do TST)?	Na ação rescisória, na ação cautelar, no mandado de segurança e nos recursos de competência do TST.	TRT3::P._Trabalho::t142
+Quando o juiz pode iniciar a execução de ofício (CLT, art. 878)?	Só quando as partes não estiverem representadas por advogado.	TRT3::P._Trabalho::t142
+Requisitos para aplicar o processo comum ao processo do trabalho (CLT, art. 769)	Omissão da CLT e compatibilidade com as normas do processo do trabalho.	TRT3::P._Trabalho::t142
+Qual é a primeira fonte subsidiária na execução trabalhista (CLT, art. 889)?	A Lei de Execução Fiscal (Lei 6.830/1980).	TRT3::P._Trabalho::t142
+Como se contam os prazos processuais na CLT (art. 775)?	Em dias úteis, excluindo o dia do começo e incluindo o do vencimento.	TRT3::P._Trabalho::t142
+Cite três institutos do CPC que não se aplicam ao processo do trabalho (IN 39, art. 2º)	Por exemplo: eleição de foro (art. 63), negócio jurídico processual (art. 190) e audiência de conciliação ou mediação do art. 334.	TRT3::P._Trabalho::t142
+Cite três institutos do CPC que se aplicam ao processo do trabalho (IN 39, art. 3º)	Por exemplo: tutela provisória, amicus curiae e distribuição dinâmica do ônus da prova pelo juiz.	TRT3::P._Trabalho::t142
+A distribuição do ônus da prova por acordo entre as partes vale no processo do trabalho?	Não (IN 39, art. 2º, VII). Só a distribuição dinâmica feita pelo juiz (art. 3º, VII).	TRT3::P._Trabalho::t142
