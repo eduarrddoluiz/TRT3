@@ -52,3 +52,23 @@ Percentual e limite do serviço extraordinário (arts. 73 e 74)	50% sobre a hora
 Adicional noturno na Lei 8.112 (art. 75)	Das 22h às 5h, acréscimo de 25%, com hora de 52 minutos e 30 segundos.	TRT3::Legislação::t086
 Adicional de férias (art. 76)	1/3 da remuneração das férias, pago independentemente de solicitação.	TRT3::Legislação::t086
 Limite de horas da gratificação por encargo de curso ou concurso (art. 76-A)	120 horas por ano, com acréscimo de até 120 horas em situação excepcional.	TRT3::Legislação::t086
+Quantos períodos de férias o servidor pode acumular (art. 77)?	Até 2 períodos, no caso de necessidade do serviço.	TRT3::Legislação::t087
+Em quantas etapas as férias podem ser parceladas?	Até 3 etapas, a pedido do servidor e no interesse da Administração (art. 77, § 3º).	TRT3::Legislação::t087
+Até quando é pago o valor das férias (art. 78)?	Até 2 dias antes do início do período.	TRT3::Legislação::t087
+Em que casos as férias podem ser interrompidas (art. 80)?	Calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou necessidade do serviço declarada pela autoridade máxima do órgão.	TRT3::Legislação::t087
+Quais são as licenças do art. 81?	Doença em pessoa da família, afastamento do cônjuge ou companheiro, serviço militar, atividade política, capacitação, interesses particulares e mandato classista.	TRT3::Legislação::t087
+Quando uma nova licença é considerada prorrogação (art. 82)?	Quando concedida dentro de 60 dias do término de outra da mesma espécie.	TRT3::Legislação::t087
+Limites da licença por doença em pessoa da família (art. 83, § 2º)	A cada 12 meses: até 60 dias com remuneração e até 90 dias sem remuneração.	TRT3::Legislação::t087
+Licença para acompanhar cônjuge: prazo e remuneração	Prazo indeterminado e sem remuneração (art. 84, § 1º).	TRT3::Legislação::t087
+Licença para atividade política: quando é remunerada e por quanto tempo?	Do registro da candidatura até o 10º dia após a eleição, com o vencimento do cargo efetivo, mas só por 3 meses (art. 86).	TRT3::Legislação::t087
+Licença para capacitação (art. 87)	Após cada quinquênio de efetivo exercício, até 3 meses, com remuneração; os períodos não se acumulam.	TRT3::Legislação::t087
+Licença para tratar de interesses particulares (art. 91)	Até 3 anos consecutivos, sem remuneração, para servidor efetivo fora do estágio probatório; pode ser interrompida.	TRT3::Legislação::t087
+Limites de servidores licenciados para mandato classista (art. 92)	Até 5.000 associados: 2; de 5.001 a 30.000: 4; acima de 30.000: 8.	TRT3::Legislação::t087
+Servidor eleito vereador: o que acontece com o cargo (art. 94, III)?	Com compatibilidade de horário, mantém o cargo e recebe as duas remunerações; sem compatibilidade, é afastado e pode optar pela remuneração.	TRT3::Legislação::t087
+Prazo máximo de ausência para estudo ou missão no exterior (art. 95)	4 anos; nova ausência só depois de igual período.	TRT3::Legislação::t087
+Tempo de exercício exigido para afastamento para mestrado e doutorado (art. 96-A)	3 anos para mestrado e 4 anos para doutorado.	TRT3::Legislação::t087
+Ausências sem prejuízo do art. 97	1 dia para doação de sangue; até 2 dias para alistamento eleitoral; 8 dias consecutivos por casamento ou falecimento de cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos.	TRT3::Legislação::t087
+O servidor com deficiência precisa compensar o horário especial?	Não. O estudante compensa; o servidor com deficiência, não (art. 98).	TRT3::Legislação::t087
+A quem se dirige o pedido de reconsideração e em quanto tempo é decidido?	À autoridade que expediu o ato ou proferiu a primeira decisão; despachado em 5 dias e decidido em 30 dias (art. 106).	TRT3::Legislação::t087
+Prazo para pedido de reconsideração ou recurso (art. 108)	30 dias da publicação ou da ciência da decisão.	TRT3::Legislação::t087
+Prazos de prescrição do direito de petição (art. 110)	5 anos para demissão, cassação de aposentadoria ou disponibilidade e atos que afetem interesse patrimonial; 120 dias nos demais casos, salvo prazo especial em lei.	TRT3::Legislação::t087

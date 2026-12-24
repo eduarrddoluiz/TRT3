@@ -82,3 +82,29 @@ Como se contam os prazos processuais na CLT (art. 775)?	Em dias úteis, excluind
 Cite três institutos do CPC que não se aplicam ao processo do trabalho (IN 39, art. 2º)	Por exemplo: eleição de foro (art. 63), negócio jurídico processual (art. 190) e audiência de conciliação ou mediação do art. 334.	TRT3::P._Trabalho::t142
 Cite três institutos do CPC que se aplicam ao processo do trabalho (IN 39, art. 3º)	Por exemplo: tutela provisória, amicus curiae e distribuição dinâmica do ônus da prova pelo juiz.	TRT3::P._Trabalho::t142
 A distribuição do ônus da prova por acordo entre as partes vale no processo do trabalho?	Não (IN 39, art. 2º, VII). Só a distribuição dinâmica feita pelo juiz (art. 3º, VII).	TRT3::P._Trabalho::t142
+Prazos de prescrição dos créditos trabalhistas (CF, art. 7º, XXIX; CLT, art. 11)	5 anos, até o limite de 2 anos após a extinção do contrato, para urbanos e rurais.	TRT3::P._Trabalho::t143
+De quando se contam os 5 anos da prescrição quinquenal (Súmula 308, I, do TST)?	Do ajuizamento da ação, para trás.	TRT3::P._Trabalho::t143
+O aviso prévio indenizado conta para o início da prescrição bienal?	Sim. A prescrição começa no fim do aviso prévio, ainda que indenizado (OJ 83 da SDI-1).	TRT3::P._Trabalho::t143
+Que ação trabalhista não prescreve (CLT, art. 11, § 1º)?	A que tem por objeto anotações para fins de prova junto à Previdência Social.	TRT3::P._Trabalho::t143
+Corre prescrição contra o empregado menor de 18 anos?	Não (CLT, art. 440).	TRT3::P._Trabalho::t143
+Prestações sucessivas por alteração do pactuado: prescrição total ou parcial?	Total, salvo quando o direito à parcela também está assegurado por preceito de lei (CLT, art. 11, § 2º).	TRT3::P._Trabalho::t143
+Como se interrompe a prescrição trabalhista (CLT, art. 11, § 3º)?	Só pelo ajuizamento de reclamação trabalhista, mesmo em juízo incompetente e ainda que extinta sem resolução do mérito, e só quanto aos pedidos idênticos.	TRT3::P._Trabalho::t143
+Até quando a prescrição pode ser arguida (Súmula 153 do TST)?	Na instância ordinária.	TRT3::P._Trabalho::t143
+Prazo e termo inicial da prescrição intercorrente (CLT, art. 11-A)	2 anos, contados de quando o exequente deixa de cumprir determinação judicial no curso da execução.	TRT3::P._Trabalho::t143
+A prescrição intercorrente pode ser declarada de ofício?	Sim, em qualquer grau de jurisdição (art. 11-A, § 2º).	TRT3::P._Trabalho::t143
+A partir de quando se aplica a prescrição intercorrente (IN 41/2018, art. 2º)?	Quando a determinação judicial descumprida foi feita depois de 11/11/2017.	TRT3::P._Trabalho::t143
+Prescrição do FGTS para lesão conhecida a partir de 13/11/2014 (Súmula 362)	Quinquenal, observado o prazo de 2 anos após o fim do contrato.	TRT3::P._Trabalho::t143
+Prazo para ajuizar inquérito para apuração de falta grave e sua natureza	30 dias da suspensão do empregado (CLT, art. 853); prazo decadencial (Súmula 403 do STF).	TRT3::P._Trabalho::t143
+Em que dias e horário se realizam os atos processuais trabalhistas (CLT, art. 770)?	Em dias úteis, das 6h às 20h.	TRT3::P._Trabalho::t144
+A penhora pode ser feita em domingo ou feriado?	Sim, mediante autorização expressa do juiz (art. 770, parágrafo único).	TRT3::P._Trabalho::t144
+Os atos processuais são sempre públicos?	Sim, salvo quando o interesse social determinar o contrário (art. 770).	TRT3::P._Trabalho::t144
+Como assina o ato a parte que, por motivo justificado, não pode assinar e não tem procurador (art. 772)?	A rogo, na presença de 2 testemunhas.	TRT3::P._Trabalho::t144
+Como se contam os prazos na CLT desde 2017 (art. 775)?	Em dias úteis, excluindo o dia do começo e incluindo o do vencimento.	TRT3::P._Trabalho::t144
+Hipóteses de prorrogação de prazo (art. 775, § 1º)	Quando o juízo entender necessário ou por força maior comprovada, pelo tempo estritamente necessário.	TRT3::P._Trabalho::t144
+Período de suspensão dos prazos no fim do ano (art. 775-A)	De 20 de dezembro a 20 de janeiro, inclusive; sem audiências nem sessões de julgamento.	TRT3::P._Trabalho::t144
+Quando se presume recebida a notificação postal (Súmula 16 do TST)?	48 horas depois da postagem; a prova em contrário cabe ao destinatário.	TRT3::P._Trabalho::t144
+Intimação feita na sexta-feira: quando começa o prazo?	Na segunda-feira seguinte, ou no primeiro dia útil (Súmula 1 do TST).	TRT3::P._Trabalho::t144
+Intimação feita no sábado: como se conta?	Considera-se feita no primeiro dia útil seguinte, e o prazo começa no dia útil subsequente (Súmula 262, I, do TST).	TRT3::P._Trabalho::t144
+Prazos dos entes públicos no processo do trabalho (DL 779/1969)	Quádruplo para a audiência inicial e dobro para recorrer.	TRT3::P._Trabalho::t144
+Litisconsortes com advogados diferentes têm prazo em dobro na JT?	Não. O art. 229 do CPC é inaplicável (OJ 310 da SDI-1 do TST).	TRT3::P._Trabalho::t144
+Quem certifica nos autos o vencimento dos prazos (art. 776)?	Os secretários (diretores de secretaria) ou escrivães.	TRT3::P._Trabalho::t144

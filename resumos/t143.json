@@ -1,0 +1,160 @@
+{
+ "t": "t143",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Prescrição e prescrição intercorrente",
+ "criado": "2026-12-24",
+ "base": "CLT, arts. 11 e 11-A (texto conferido em 24/12/2026 no Jurídico AI, que reproduz o texto compilado do Planalto); CF, art. 7º, XXIX, CLT, arts. 440 e 853, CPC, art. 975, IN 41/2018 do TST (art. 2º), Súmulas 153, 268, 294, 308 e 362 e OJ 83 da SDI-1 do TST e Súmula 403 do STF citados pelo conteúdo conhecido, sem nova leitura hoje.",
+ "resumo": "## Visão geral\nPrescrição é a perda da **pretensão** (o poder de exigir em juízo) pelo decurso do tempo. No trabalho há dois prazos que andam juntos, o **bienal** e o **quinquenal**, e, desde a Reforma de 2017, a **prescrição intercorrente** na execução. A FCC gosta de casos com datas: \"contrato extinto em 10/03/2024, ação ajuizada em 05/03/2026...\"\n\n## 1. Prescrição bienal e quinquenal (CF, art. 7º, XXIX; CLT, art. 11)\n- **Quinquenal**: só se cobram os créditos dos **últimos 5 anos**, contados **para trás a partir do ajuizamento da ação** (Súmula 308, I, do TST), e não da extinção do contrato.\n- **Bienal**: extinto o contrato, o trabalhador tem **até 2 anos** para ajuizar a ação. Passados 2 anos, perde tudo.\n- Os dois prazos **valem para urbanos e rurais**.\n- A extinção conta do **fim do aviso prévio, ainda que indenizado** (OJ 83 da SDI-1 do TST).\n- **Exceção** (art. 11, § 1º): não prescrevem as ações **declaratórias** para **anotações para fins de prova junto à Previdência Social**.\n- **Menores**: **contra menores de 18 anos não corre prescrição** (CLT, art. 440).\n- **FGTS** (Súmula 362 do TST): para ciência da lesão **a partir de 13/11/2014**, a prescrição é **quinquenal**, observado o prazo de **2 anos** após o fim do contrato; para prazos já em curso naquela data, vale o que se consumar primeiro: **30 anos** do termo inicial ou **5 anos** a partir de 13/11/2014.\n\n## 2. Prescrição total e parcial (CLT, art. 11, § 2º)\n- Pedido de **prestações sucessivas** decorrente de **alteração ou descumprimento do pactuado**: a prescrição é **total** (conta da alteração; passados 5 anos, perde-se o direito inteiro).\n- **Exceção**: quando o direito à parcela também é **assegurado por preceito de lei**, a prescrição é **parcial** (renova-se mês a mês). A regra veio da antiga Súmula 294 do TST.\n\n## 3. Interrupção (CLT, art. 11, § 3º)\n- A prescrição **só se interrompe pelo ajuizamento de reclamação trabalhista**, **mesmo em juízo incompetente** e **ainda que extinta sem resolução do mérito**.\n- A interrupção alcança **apenas os pedidos idênticos** (antiga Súmula 268 do TST).\n- Interrompida, o prazo **recomeça do zero**.\n\n## 4. Momento de arguir\n- A prescrição deve ser arguida na **instância ordinária** (Vara ou TRT), **não** pela primeira vez em recurso de revista no TST (Súmula 153 do TST).\n- Pelo entendimento que prevalece no TST, a prescrição **bienal e quinquenal não é pronunciada de ofício** pelo juiz na fase de conhecimento.\n\n## 5. Prescrição intercorrente (CLT, art. 11-A)\n- Ocorre **no curso da execução**, no prazo de **2 anos**.\n- Começa a correr quando o **exequente deixa de cumprir determinação judicial** no curso da execução (§ 1º).\n- Pode ser **requerida ou declarada de ofício**, **em qualquer grau de jurisdição** (§ 2º).\n- Só se aplica quando a determinação judicial descumprida foi feita **depois de 11/11/2017** (IN 41/2018 do TST, art. 2º).\n\n## 6. Prazos de decadência que caem junto\n- **Inquérito para apuração de falta grave**: **30 dias** da suspensão do empregado estável (CLT, art. 853); o prazo é **decadencial** (Súmula 403 do STF).\n- **Ação rescisória**: **2 anos** do trânsito em julgado (CPC, art. 975), também decadencial.\n\n## Quadro comparativo\n| | Bienal | Quinquenal | Intercorrente |\n|---|---|---|---|\n| Prazo | 2 anos | 5 anos | 2 anos |\n| Conta de | Extinção do contrato (fim do aviso) | Ajuizamento, para trás | Descumprimento de ordem judicial na execução |\n| Fase | Antes do ajuizamento | Conhecimento | Execução |\n| De ofício | Não (TST) | Não (TST) | Sim, em qualquer grau |\n| Base | CF 7º, XXIX; CLT 11 | CF 7º, XXIX; CLT 11; Súm. 308 | CLT 11-A |\n\n| Situação | Resultado |\n|---|---|\n| Contrato extinto em 10/03/2024 (fim do aviso prévio), ação em 05/03/2026 | Dentro do bienal; cobra de 05/03/2021 em diante |\n| Mesma ação ajuizada em 15/03/2026 | Prescrição bienal: tudo prescrito |\n| Ação anterior arquivada com os mesmos pedidos | Interrompeu a prescrição desses pedidos |\n| Empregado com 16 anos | Prescrição não corre |\n\n## Pontos de memorização\n- **5 anos para trás do ajuizamento**, **até 2 anos depois do fim do contrato**.\n- Aviso prévio, mesmo indenizado, **projeta** o fim do contrato.\n- **Imprescritível**: declaratória para fins previdenciários.\n- Interrupção: **só pela ação**, mesmo em juízo incompetente ou extinta sem mérito, **só para pedidos idênticos**.\n- Intercorrente: **2 anos**, **de ofício**, **qualquer grau**.\n\n## Pegadinhas de prova\n> \"Os 5 anos contam-se da extinção do contrato\": **errado**. Contam-se do **ajuizamento** (Súmula 308, I).\n> \"A ação extinta sem resolução do mérito não interrompe a prescrição\": **errado** (art. 11, § 3º).\n> \"A interrupção alcança todos os pedidos do contrato\": **errado**. **Só os idênticos**.\n> \"A prescrição intercorrente não pode ser declarada de ofício\": **errado** (art. 11-A, § 2º).\n> \"Contra o trabalhador de 17 anos corre a prescrição bienal\": **errado** (CLT, art. 440).\n> \"A prescrição pode ser arguida pela primeira vez no recurso de revista\": **errado** (Súmula 153).\n\n## Revisão rápida\nO trabalhador tem 2 anos após o fim do contrato (contado do fim do aviso, mesmo indenizado) para ajuizar a ação e cobra os 5 anos anteriores ao ajuizamento. A ação interrompe a prescrição dos pedidos idênticos, mesmo arquivada ou em juízo incompetente. Prestações sucessivas por alteração do pactuado: prescrição total, salvo direito previsto em lei. Na execução, a intercorrente é de 2 anos, começa no descumprimento de ordem judicial e pode ser declarada de ofício. Contra menores não corre prescrição.",
+ "mapa": {
+  "n": "Prescrição no processo do trabalho",
+  "c": [
+   {
+    "n": "Bienal e quinquenal (CF 7º, XXIX; CLT 11)",
+    "c": [
+     {
+      "n": "2 anos após a extinção (fim do aviso, OJ 83)"
+     },
+     {
+      "n": "5 anos para trás do ajuizamento (Súm. 308)"
+     },
+     {
+      "n": "Urbanos e rurais"
+     }
+    ]
+   },
+   {
+    "n": "Exceções",
+    "c": [
+     {
+      "n": "Declaratória para a Previdência: imprescritível"
+     },
+     {
+      "n": "Menor de 18: não corre (CLT 440)"
+     },
+     {
+      "n": "FGTS: Súmula 362"
+     }
+    ]
+   },
+   {
+    "n": "Total x parcial (11, § 2º)",
+    "c": [
+     {
+      "n": "Alteração do pactuado: total"
+     },
+     {
+      "n": "Parcela prevista em lei: parcial"
+     }
+    ]
+   },
+   {
+    "n": "Interrupção (11, § 3º)",
+    "c": [
+     {
+      "n": "Só pelo ajuizamento"
+     },
+     {
+      "n": "Mesmo juízo incompetente ou extinta sem mérito"
+     },
+     {
+      "n": "Só pedidos idênticos"
+     }
+    ]
+   },
+   {
+    "n": "Arguição",
+    "c": [
+     {
+      "n": "Instância ordinária (Súm. 153)"
+     },
+     {
+      "n": "Sem pronúncia de ofício no conhecimento (TST)"
+     }
+    ]
+   },
+   {
+    "n": "Intercorrente (11-A)",
+    "c": [
+     {
+      "n": "2 anos, na execução"
+     },
+     {
+      "n": "Conta do descumprimento de ordem judicial"
+     },
+     {
+      "n": "De ofício, em qualquer grau"
+     },
+     {
+      "n": "Ordem feita depois de 11/11/2017 (IN 41)"
+     }
+    ]
+   },
+   {
+    "n": "Decadência",
+    "c": [
+     {
+      "n": "Inquérito de falta grave: 30 dias (CLT 853)"
+     },
+     {
+      "n": "Rescisória: 2 anos (CPC 975)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Prazos de prescrição dos créditos trabalhistas (CF, art. 7º, XXIX; CLT, art. 11)",
+   "5 anos, até o limite de 2 anos após a extinção do contrato, para urbanos e rurais."
+  ],
+  [
+   "De quando se contam os 5 anos da prescrição quinquenal (Súmula 308, I, do TST)?",
+   "Do ajuizamento da ação, para trás."
+  ],
+  [
+   "O aviso prévio indenizado conta para o início da prescrição bienal?",
+   "Sim. A prescrição começa no fim do aviso prévio, ainda que indenizado (OJ 83 da SDI-1)."
+  ],
+  [
+   "Que ação trabalhista não prescreve (CLT, art. 11, § 1º)?",
+   "A que tem por objeto anotações para fins de prova junto à Previdência Social."
+  ],
+  [
+   "Corre prescrição contra o empregado menor de 18 anos?",
+   "Não (CLT, art. 440)."
+  ],
+  [
+   "Prestações sucessivas por alteração do pactuado: prescrição total ou parcial?",
+   "Total, salvo quando o direito à parcela também está assegurado por preceito de lei (CLT, art. 11, § 2º)."
+  ],
+  [
+   "Como se interrompe a prescrição trabalhista (CLT, art. 11, § 3º)?",
+   "Só pelo ajuizamento de reclamação trabalhista, mesmo em juízo incompetente e ainda que extinta sem resolução do mérito, e só quanto aos pedidos idênticos."
+  ],
+  [
+   "Até quando a prescrição pode ser arguida (Súmula 153 do TST)?",
+   "Na instância ordinária."
+  ],
+  [
+   "Prazo e termo inicial da prescrição intercorrente (CLT, art. 11-A)",
+   "2 anos, contados de quando o exequente deixa de cumprir determinação judicial no curso da execução."
+  ],
+  [
+   "A prescrição intercorrente pode ser declarada de ofício?",
+   "Sim, em qualquer grau de jurisdição (art. 11-A, § 2º)."
+  ],
+  [
+   "A partir de quando se aplica a prescrição intercorrente (IN 41/2018, art. 2º)?",
+   "Quando a determinação judicial descumprida foi feita depois de 11/11/2017."
+  ],
+  [
+   "Prescrição do FGTS para lesão conhecida a partir de 13/11/2014 (Súmula 362)",
+   "Quinquenal, observado o prazo de 2 anos após o fim do contrato."
+  ],
+  [
+   "Prazo para ajuizar inquérito para apuração de falta grave e sua natureza",
+   "30 dias da suspensão do empregado (CLT, art. 853); prazo decadencial (Súmula 403 do STF)."
+  ]
+ ]
+}

@@ -97,7 +97,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t074 | Lei 8.112/1990, Bloco 1: disposições preliminares | gêmeo de t084 | | | |
 | t075 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | gêmeo de t085 | | | |
 | t076 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | gêmeo de t086 | | | |
-| t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | | | | |
+| t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | gêmeo de t087 | | | |
 | t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
 | t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
 | t080 | Lei 14.133/2021 (licitações e contratos) | | | | |
@@ -112,7 +112,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t084 | Lei 8.112/1990, Bloco 1: disposições preliminares | ✔ | ✔ | 10 | 2026-12-24 |
 | t085 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | ✔ | ✔ | 23 | 2026-12-24 |
 | t086 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | ✔ | ✔ | 18 | 2026-12-24 |
-| t087 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | | | | |
+| t087 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | ✔ | ✔ | 20 | 2026-12-24 |
 | t088 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | | | | |
 | t089 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
 | t090 | Lei 8.112/1990, Bloco 7: seguridade social do servidor | | | | |
@@ -178,8 +178,8 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t140 | Peritos | ✔ | ✔ | 13 | 2026-12-24 |
 | t141 | Ministério Público do Trabalho | ✔ | ✔ | 13 | 2026-12-24 |
 | t142 | Princípios e aplicação subsidiária do CPC | ✔ | ✔ | 13 | 2026-12-24 |
-| t143 | Prescrição e prescrição intercorrente | | | | |
-| t144 | Atos, termos e prazos | | | | |
+| t143 | Prescrição e prescrição intercorrente | ✔ | ✔ | 13 | 2026-12-24 |
+| t144 | Atos, termos e prazos | ✔ | ✔ | 13 | 2026-12-24 |
 | t145 | Distribuição e valor da causa | | | | |
 | t146 | Custas | | | | |
 | t147 | Partes, procuradores e jus postulandi | | | | |
