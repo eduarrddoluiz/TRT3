@@ -1,0 +1,151 @@
+{
+ "t": "t016",
+ "m": "Noções de Informática",
+ "a": "Sistemas e arquivos",
+ "s": "Windows 10: arquivos e pastas",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Windows 10). Conteúdo pelo funcionamento do Windows 10 em português, sem consulta à documentação oficial nesta rodada.",
+ "resumo": "## Visão geral\nO tema é o **Explorador de Arquivos** do Windows 10: abrir, **copiar, mover, renomear, excluir** e **organizar** arquivos e pastas. A FCC cobra **atalhos**, o que acontece ao **arrastar** (copia ou move?), a **Lixeira** e as **regras de nomes**.\n\n## 1. Explorador de Arquivos\n- Abre com **Windows+E**.\n- Painel de navegação: **Acesso rápido** (pastas fixadas e usadas recentemente), **Este Computador** (unidades e pastas do usuário), **Rede** e, se configurado, **OneDrive**.\n- Faixa de opções com as guias **Arquivo, Início, Compartilhar e Exibir**.\n- **Exibir**: modos de exibição (ícones, lista, **detalhes**, blocos, conteúdo), **painel de visualização**, **painel de detalhes**, **Extensões de nomes de arquivos** e **Itens ocultos**.\n- Por padrão, o Windows **oculta as extensões** de tipos conhecidos.\n\n## 2. Copiar, mover e atalhos de teclado\n| Ação | Atalho |\n|---|---|\n| Copiar | **Ctrl+C** |\n| Recortar | **Ctrl+X** |\n| Colar | **Ctrl+V** |\n| Desfazer | **Ctrl+Z** |\n| Selecionar tudo | **Ctrl+A** |\n| Renomear | **F2** |\n| Nova pasta | **Ctrl+Shift+N** |\n| Propriedades | **Alt+Enter** |\n| Pasta acima | **Alt+Seta para cima** |\n| Excluir para a Lixeira | **Delete** (ou Ctrl+D) |\n| Excluir permanentemente | **Shift+Delete** |\n- **Seleção**: **Ctrl+clique** seleciona itens **não contíguos**; **Shift+clique** seleciona um **intervalo**.\n\n## 3. Arrastar e soltar\n- Na **mesma unidade**, arrastar **move**.\n- Para **outra unidade** (por exemplo, para o pen drive), arrastar **copia**.\n- **Ctrl** + arrastar força **cópia**; **Shift** + arrastar força **mover**; **Alt** + arrastar cria **atalho**.\n- Arrastar com o **botão direito** abre um menu para escolher entre copiar, mover ou criar atalho.\n\n## 4. Lixeira\n- Itens excluídos do **disco local** vão para a **Lixeira** e podem ser **restaurados** ao local original.\n- **Shift+Delete** exclui **sem passar pela Lixeira** (com confirmação).\n- Itens de **pen drive, cartão de memória ou pasta de rede** normalmente são excluídos **direto**, sem Lixeira.\n- A Lixeira tem **tamanho máximo** configurável; ao lotar, os itens mais antigos são removidos.\n\n## 5. Nomes de arquivos e pastas\n- Não podem conter os caracteres **\\ / : * ? \" < > |**.\n- A **extensão** (por exemplo, .docx, .pdf) indica o **tipo** e o programa que abre o arquivo; mudar a extensão no nome **não converte** o arquivo.\n- Na mesma pasta, não pode haver **dois itens com o mesmo nome** (o Windows não diferencia maiúsculas de minúsculas).\n\n## Quadro comparativo\n| Arrastar | Mesma unidade | Outra unidade |\n|---|---|---|\n| Sem tecla | Move | Copia |\n| Com Ctrl | Copia | Copia |\n| Com Shift | Move | Move |\n| Com Alt | Cria atalho | Cria atalho |\n\n## Pontos de memorização\n- **Windows+E** abre o Explorador; **F2** renomeia; **Ctrl+Shift+N** cria pasta.\n- **Shift+Delete** exclui **sem Lixeira**.\n- Arrastar: **mesma unidade move, outra unidade copia**.\n- Proibidos no nome: **\\ / : * ? \" < > |**.\n\n## Pegadinhas de prova\n> \"Arrastar um arquivo do disco C: para o pen drive move o arquivo\": **errado**. Em unidades diferentes, **copia**.\n> \"Arquivos apagados do pen drive vão para a Lixeira\": **errado**, em regra são excluídos direto.\n> \"F2 abre as propriedades do arquivo\": **errado**. **F2 renomeia**; propriedades é **Alt+Enter**.\n> \"Renomear relatorio.docx para relatorio.pdf converte o arquivo em PDF\": **errado**.\n> \"Ctrl+N cria nova pasta no Explorador\": **errado**. Ctrl+N abre **nova janela**; pasta é **Ctrl+Shift+N**.\n\n## Revisão rápida\nO Explorador (Windows+E) tem Acesso rápido, Este Computador e Rede. Copiar, recortar e colar são Ctrl+C, X e V; F2 renomeia; Ctrl+Shift+N cria pasta. Arrastar move na mesma unidade e copia para outra; Ctrl copia, Shift move, Alt cria atalho. Delete manda para a Lixeira, Shift+Delete apaga de vez, e itens de pen drive ou rede não passam pela Lixeira.",
+ "mapa": {
+  "n": "Windows 10: arquivos e pastas",
+  "c": [
+   {
+    "n": "Explorador (Windows+E)",
+    "c": [
+     {
+      "n": "Acesso rápido, Este Computador, Rede"
+     },
+     {
+      "n": "Guias Arquivo, Início, Compartilhar, Exibir"
+     },
+     {
+      "n": "Exibir: extensões e itens ocultos"
+     }
+    ]
+   },
+   {
+    "n": "Atalhos",
+    "c": [
+     {
+      "n": "Ctrl+C, Ctrl+X, Ctrl+V"
+     },
+     {
+      "n": "F2 renomear"
+     },
+     {
+      "n": "Ctrl+Shift+N nova pasta"
+     },
+     {
+      "n": "Alt+Enter propriedades"
+     },
+     {
+      "n": "Ctrl+A tudo; Ctrl+Z desfazer"
+     }
+    ]
+   },
+   {
+    "n": "Seleção",
+    "c": [
+     {
+      "n": "Ctrl+clique: não contíguos"
+     },
+     {
+      "n": "Shift+clique: intervalo"
+     }
+    ]
+   },
+   {
+    "n": "Arrastar",
+    "c": [
+     {
+      "n": "Mesma unidade: move"
+     },
+     {
+      "n": "Outra unidade: copia"
+     },
+     {
+      "n": "Ctrl copia, Shift move, Alt atalho"
+     }
+    ]
+   },
+   {
+    "n": "Lixeira",
+    "c": [
+     {
+      "n": "Delete: vai para a Lixeira"
+     },
+     {
+      "n": "Shift+Delete: definitivo"
+     },
+     {
+      "n": "Pen drive e rede: sem Lixeira"
+     }
+    ]
+   },
+   {
+    "n": "Nomes",
+    "c": [
+     {
+      "n": "Proibidos: \\ / : * ? \" < > |"
+     },
+     {
+      "n": "Extensão indica o tipo"
+     },
+     {
+      "n": "Sem nomes repetidos na pasta"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Atalho para abrir o Explorador de Arquivos",
+   "Windows+E."
+  ],
+  [
+   "Atalho para renomear um arquivo selecionado",
+   "F2."
+  ],
+  [
+   "Atalho para criar nova pasta no Explorador",
+   "Ctrl+Shift+N."
+  ],
+  [
+   "Atalho para abrir as propriedades do item selecionado",
+   "Alt+Enter."
+  ],
+  [
+   "Como excluir um arquivo sem mandá-lo para a Lixeira?",
+   "Shift+Delete."
+  ],
+  [
+   "Arrastar um arquivo para outra pasta da mesma unidade: copia ou move?",
+   "Move."
+  ],
+  [
+   "Arrastar um arquivo do disco local para um pen drive: copia ou move?",
+   "Copia."
+  ],
+  [
+   "Que tecla, ao arrastar, força a cópia? E a que cria atalho?",
+   "Ctrl força a cópia; Alt cria atalho (Shift força mover)."
+  ],
+  [
+   "Como selecionar itens não contíguos?",
+   "Ctrl+clique em cada item."
+  ],
+  [
+   "Arquivos excluídos de um pen drive vão para a Lixeira?",
+   "Em regra, não: são excluídos direto."
+  ],
+  [
+   "Quais caracteres não podem estar no nome de um arquivo no Windows?",
+   "\\ / : * ? \" < > |"
+  ],
+  [
+   "Mudar a extensão no nome converte o arquivo?",
+   "Não. Só muda o nome; o conteúdo continua no formato original."
+  ]
+ ]
+}

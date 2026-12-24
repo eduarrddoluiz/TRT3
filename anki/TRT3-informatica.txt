@@ -1,0 +1,25 @@
+#separator:tab
+#html:false
+#tags column:3
+Extensões ODF de Writer, Calc e Impress	.odt, .ods e .odp.	TRT3::Informática::t015
+Extensões de Draw e Base	.odg e .odb.	TRT3::Informática::t015
+O que é ODF?	Open Document Format, o formato aberto padrão do LibreOffice.	TRT3::Informática::t015
+O LibreOffice salva em .docx e .xlsx?	Sim, avisando que parte da formatação pode se perder e perguntando se quer manter o formato ou usar o ODF.	TRT3::Informática::t015
+Atalho de Salvar como no LibreOffice	Ctrl+Shift+S.	TRT3::Informática::t015
+Como gerar PDF no LibreOffice?	Arquivo > Exportar como > Exportar como PDF (ou o botão de exportar diretamente como PDF).	TRT3::Informática::t015
+Onde ficam as configurações do LibreOffice e qual o atalho?	Ferramentas > Opções, atalho Alt+F12.	TRT3::Informática::t015
+Onde se escolhe o formato padrão de salvamento?	Ferramentas > Opções > Carregar/Salvar > Geral.	TRT3::Informática::t015
+O que acontece ao abrir um modelo (.ott)?	O LibreOffice cria um documento novo baseado nele, sem alterar o modelo.	TRT3::Informática::t015
+Exportar e Salvar como são a mesma coisa?	Não. Exportar gera outro arquivo em outro formato e o documento aberto continua no original.	TRT3::Informática::t015
+Atalho para abrir o Explorador de Arquivos	Windows+E.	TRT3::Informática::t016
+Atalho para renomear um arquivo selecionado	F2.	TRT3::Informática::t016
+Atalho para criar nova pasta no Explorador	Ctrl+Shift+N.	TRT3::Informática::t016
+Atalho para abrir as propriedades do item selecionado	Alt+Enter.	TRT3::Informática::t016
+Como excluir um arquivo sem mandá-lo para a Lixeira?	Shift+Delete.	TRT3::Informática::t016
+Arrastar um arquivo para outra pasta da mesma unidade: copia ou move?	Move.	TRT3::Informática::t016
+Arrastar um arquivo do disco local para um pen drive: copia ou move?	Copia.	TRT3::Informática::t016
+Que tecla, ao arrastar, força a cópia? E a que cria atalho?	Ctrl força a cópia; Alt cria atalho (Shift força mover).	TRT3::Informática::t016
+Como selecionar itens não contíguos?	Ctrl+clique em cada item.	TRT3::Informática::t016
+Arquivos excluídos de um pen drive vão para a Lixeira?	Em regra, não: são excluídos direto.	TRT3::Informática::t016
+Quais caracteres não podem estar no nome de um arquivo no Windows?	\ / : * ? " < > |	TRT3::Informática::t016
+Mudar a extensão no nome converte o arquivo?	Não. Só muda o nome; o conteúdo continua no formato original.	TRT3::Informática::t016

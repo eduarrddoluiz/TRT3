@@ -1,0 +1,144 @@
+{
+ "t": "t015",
+ "m": "Noções de Informática",
+ "a": "Sistemas e arquivos",
+ "s": "LibreOffice: arquivos/pastas e configurações",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (LibreOffice). Conteúdo pelo funcionamento do LibreOffice 7 em português, sem consulta à ajuda oficial nesta rodada; confira os atalhos na sua versão.",
+ "resumo": "## Visão geral\nO LibreOffice é uma suíte **livre e gratuita**. A prova cobra **qual programa faz o quê**, as **extensões** do formato aberto (**ODF**), como **salvar, salvar como e exportar** (inclusive em **PDF** e em formato do Microsoft Office) e onde ficam as **opções** do programa.\n\n## 1. Programas da suíte e extensões (formato ODF)\n| Programa | Função | Documento | Modelo |\n|---|---|---|---|\n| **Writer** | Texto | **.odt** | .ott |\n| **Calc** | Planilha | **.ods** | .ots |\n| **Impress** | Apresentação | **.odp** | .otp |\n| **Draw** | Desenho | **.odg** | .otg |\n| **Base** | Banco de dados | **.odb** | |\n| **Math** | Fórmulas | **.odf** | |\n- **ODF** (Open Document Format) é o **formato padrão** do LibreOffice e é um **padrão aberto**.\n- O LibreOffice **abre e salva** em formatos do Microsoft Office (**.docx, .xlsx, .pptx**, e os antigos .doc, .xls, .ppt).\n\n## 2. Abrir, salvar, salvar como\n- **Novo**: Ctrl+N. **Abrir**: Ctrl+O. **Salvar**: Ctrl+S. **Salvar como**: Ctrl+Shift+S. **Imprimir**: Ctrl+P. **Fechar janela**: Ctrl+W.\n- **Salvar como** permite escolher **outro nome, outra pasta e outro formato**.\n- Ao salvar em formato que **não é ODF** (por exemplo, .docx), o programa pergunta se quer **usar o formato ODF** ou **manter o formato atual**, avisando que parte da formatação pode se perder.\n- Em **Salvar como** há a opção **Salvar com senha** (proteção do arquivo).\n- Arquivo **somente leitura**: dá para abrir e editar uma cópia, mas para salvar é preciso **Salvar como** com outro nome.\n\n## 3. Exportar\n- **Exportar como PDF**: menu **Arquivo > Exportar como > Exportar como PDF** (há também um botão na barra de ferramentas para exportar **diretamente** como PDF).\n- **Exportar** gera **outro arquivo** em formato diferente; o documento aberto continua no formato original.\n- O PDF exportado pode ter opções como **intervalo de páginas**, **qualidade de imagem** e **senha**.\n\n## 4. Configurações (Ferramentas > Opções)\n- Atalho: **Alt+F12**.\n- **Carregar/Salvar > Geral**: escolher o **formato padrão** de salvamento de cada tipo de documento (por exemplo, sempre salvar o Writer como .docx) e o intervalo das **informações de autorrecuperação**.\n- **LibreOffice > Caminhos**: pastas padrão de documentos, modelos e cópias de segurança.\n- **Idiomas e localidades**: idioma da interface e da **verificação ortográfica**.\n- **Segurança**: senhas e macros.\n\n## 5. Modelos\n- **Modelo** (.ott, .ots, .otp) é um arquivo-base: ao abri-lo, o LibreOffice cria um **documento novo** a partir dele, sem alterar o modelo.\n- Para guardar um documento como modelo: **Arquivo > Modelos > Salvar como modelo**.\n\n## Quadro comparativo\n| | LibreOffice | Microsoft Office |\n|---|---|---|\n| Texto | Writer (.odt) | Word (.docx) |\n| Planilha | Calc (.ods) | Excel (.xlsx) |\n| Apresentação | Impress (.odp) | PowerPoint (.pptx) |\n| Licença | Livre e gratuita | Proprietária |\n| Opções do programa | Ferramentas > Opções (Alt+F12) | Arquivo > Opções |\n\n## Pontos de memorização\n- **.odt Writer, .ods Calc, .odp Impress, .odg Draw, .odb Base**.\n- Salvar **Ctrl+S**; Salvar como **Ctrl+Shift+S**; Abrir **Ctrl+O**; Novo **Ctrl+N**.\n- PDF: **Exportar como PDF**, não \"Salvar como\".\n- Opções: **Ferramentas > Opções**, **Alt+F12**; formato padrão em **Carregar/Salvar > Geral**.\n\n## Pegadinhas de prova\n> \"O LibreOffice não consegue salvar em .docx\": **errado**. Salva, com aviso de possível perda de formatação.\n> \".ods é a extensão do Writer\": **errado**. É do **Calc**; o Writer usa **.odt**.\n> \"Para gerar PDF, use Salvar como e escolha PDF\": no LibreOffice o caminho próprio é **Exportar como PDF**.\n> \"Ferramentas > Opções fica no menu Arquivo\": **errado**. Fica no menu **Ferramentas**.\n> \"Abrir um modelo altera o modelo ao salvar\": **errado**. Cria um **documento novo**.\n\n## Revisão rápida\nWriter, Calc, Impress, Draw e Base salvam em ODF (.odt, .ods, .odp, .odg, .odb) e também abrem e salvam formatos do Office. Salvar como (Ctrl+Shift+S) troca nome, pasta e formato; PDF sai por Exportar como PDF. As configurações ficam em Ferramentas > Opções (Alt+F12), onde se escolhe o formato padrão e a autorrecuperação.",
+ "mapa": {
+  "n": "LibreOffice: arquivos e configurações",
+  "c": [
+   {
+    "n": "Programas e extensões",
+    "c": [
+     {
+      "n": "Writer .odt"
+     },
+     {
+      "n": "Calc .ods"
+     },
+     {
+      "n": "Impress .odp"
+     },
+     {
+      "n": "Draw .odg"
+     },
+     {
+      "n": "Base .odb"
+     },
+     {
+      "n": "Modelos .ott, .ots, .otp"
+     }
+    ]
+   },
+   {
+    "n": "Salvar",
+    "c": [
+     {
+      "n": "Ctrl+S salvar"
+     },
+     {
+      "n": "Ctrl+Shift+S salvar como"
+     },
+     {
+      "n": "Formato Office: manter ou usar ODF"
+     },
+     {
+      "n": "Salvar com senha"
+     }
+    ]
+   },
+   {
+    "n": "Exportar",
+    "c": [
+     {
+      "n": "Exportar como PDF"
+     },
+     {
+      "n": "Gera outro arquivo"
+     },
+     {
+      "n": "Opções: páginas, imagens, senha"
+     }
+    ]
+   },
+   {
+    "n": "Opções (Alt+F12)",
+    "c": [
+     {
+      "n": "Carregar/Salvar: formato padrão, autorrecuperação"
+     },
+     {
+      "n": "Caminhos"
+     },
+     {
+      "n": "Idiomas"
+     },
+     {
+      "n": "Segurança"
+     }
+    ]
+   },
+   {
+    "n": "Atalhos gerais",
+    "c": [
+     {
+      "n": "Ctrl+N novo"
+     },
+     {
+      "n": "Ctrl+O abrir"
+     },
+     {
+      "n": "Ctrl+P imprimir"
+     },
+     {
+      "n": "Ctrl+W fechar"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Extensões ODF de Writer, Calc e Impress",
+   ".odt, .ods e .odp."
+  ],
+  [
+   "Extensões de Draw e Base",
+   ".odg e .odb."
+  ],
+  [
+   "O que é ODF?",
+   "Open Document Format, o formato aberto padrão do LibreOffice."
+  ],
+  [
+   "O LibreOffice salva em .docx e .xlsx?",
+   "Sim, avisando que parte da formatação pode se perder e perguntando se quer manter o formato ou usar o ODF."
+  ],
+  [
+   "Atalho de Salvar como no LibreOffice",
+   "Ctrl+Shift+S."
+  ],
+  [
+   "Como gerar PDF no LibreOffice?",
+   "Arquivo > Exportar como > Exportar como PDF (ou o botão de exportar diretamente como PDF)."
+  ],
+  [
+   "Onde ficam as configurações do LibreOffice e qual o atalho?",
+   "Ferramentas > Opções, atalho Alt+F12."
+  ],
+  [
+   "Onde se escolhe o formato padrão de salvamento?",
+   "Ferramentas > Opções > Carregar/Salvar > Geral."
+  ],
+  [
+   "O que acontece ao abrir um modelo (.ott)?",
+   "O LibreOffice cria um documento novo baseado nele, sem alterar o modelo."
+  ],
+  [
+   "Exportar e Salvar como são a mesma coisa?",
+   "Não. Exportar gera outro arquivo em outro formato e o documento aberto continua no original."
+  ]
+ ]
+}

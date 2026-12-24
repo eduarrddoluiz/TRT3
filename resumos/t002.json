@@ -1,0 +1,104 @@
+{
+ "t": "t002",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Inferências",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Compreensão e interpretação de textos; inferências) e padrões das provas FCC de Técnico Judiciário dos TRTs (base de provas do app). Sem base legal; os exemplos são textos originais.",
+ "resumo": "## Visão geral\n**Inferir** é tirar do texto uma conclusão que **não está escrita**, mas que o texto **autoriza**. A FCC pergunta \"Depreende-se do texto que...\", \"Infere-se que...\", \"O autor deixa implícito que...\". A inferência certa é **obrigatória** a partir do texto; a errada é só **possível** ou **opinião do leitor**.\n\n## 1. Tipos de informação implícita\n- **Pressuposto**: informação que vem **marcada por uma palavra** e não depende do contexto. \"Ele **voltou a** estudar\" pressupõe que **já estudou antes**; \"**Ainda** não saiu o edital\" pressupõe que **se espera** que saia; \"**Até** o diretor compareceu\" pressupõe que **não se esperava** a presença dele.\n- **Subentendido**: insinuação que **depende do contexto** e o falante pode negar (\"Está frio aqui\" pode ser um pedido para fechar a janela).\n- **Conclusão lógica**: decorre de duas ou mais informações do texto juntas.\n\n## 2. Marcadores de pressuposição que mais caem\n- Verbos de **mudança de estado**: deixar de, passar a, voltar a, continuar, começar.\n- Advérbios e palavras como **ainda, já, até, também, só, apenas, mesmo, nem**.\n- Adjetivos e expressões comparativas: \"o **novo** sistema\" pressupõe um anterior.\n- Orações adjetivas **explicativas**, entre vírgulas, que apresentam algo como dado.\n\n## 3. Como testar uma inferência\n- **Teste da base**: aponte o trecho que sustenta a conclusão. Sem base, não é inferência, é **suposição**.\n- **Teste da obrigatoriedade**: a conclusão **tem de ser verdadeira** se o texto for verdadeiro? Se puder ser falsa, descarte.\n- **Teste do exagero**: a alternativa generaliza ou atribui ao autor **intenção** ou **sentimento** que o texto não mostra?\n- **Teste do ponto de vista**: a conclusão é **do autor** ou de um **personagem** citado? A FCC troca uma pela outra.\n\n## Exemplo comentado\nTrecho (texto original): \"Na Vara de Uberaba, a servidora que **ainda** guarda o carimbo antigo **já** não precisa usá-lo: as intimações **passaram a** sair pelo sistema.\"\n- \"Antes, as intimações não saíam pelo sistema\": **certo** (pressuposto de \"passaram a\").\n- \"A servidora usava o carimbo no passado\": **certo** (\"já não precisa\" pressupõe que precisava).\n- \"A servidora resiste à tecnologia\": **errado** (atribui sentimento sem base; guardar o carimbo não prova resistência).\n- \"Todas as Varas de Minas abandonaram o carimbo\": **errado** (generalização).\n\n## Quadro comparativo\n| | Pressuposto | Subentendido |\n|---|---|---|\n| Fonte | Uma palavra ou estrutura do texto | O contexto e a intenção do falante |\n| Pode ser negado pelo autor? | Não, sem contradição | Sim (\"eu não quis dizer isso\") |\n| Exemplo | \"Voltou a fumar\" (fumava antes) | \"Já são dez horas\" (hora de ir embora) |\n\n## Pontos de memorização\n- Inferência certa é **obrigatória**, não apenas **possível**.\n- Pressupostos nascem de **deixar de, passar a, voltar a, ainda, já, até, só, também, novo**.\n- Testes: **base**, **obrigatoriedade**, **exagero**, **ponto de vista**.\n\n## Pegadinhas de prova\n> Alternativa que expressa **opinião sensata do leitor**, mas que o texto não sustenta: **errada**.\n> Alternativa que atribui ao **autor** a opinião de um **entrevistado** citado: **errada**.\n> Alternativa que transforma \"**alguns** servidores\" em \"**os servidores**\": **errada**.\n> \"**Ainda** não\" e \"**não**\" não são equivalentes: o primeiro pressupõe expectativa.\n\n## Revisão rápida\nInferir é concluir o que o texto obriga, sem que esteja escrito. Pressupostos vêm de palavras como voltar a, deixar de, ainda, já e até; subentendidos dependem do contexto. Teste cada alternativa: tem base no texto, é obrigatória, não exagera e é mesmo do autor?",
+ "mapa": {
+  "n": "Inferências",
+  "c": [
+   {
+    "n": "Comandos",
+    "c": [
+     {
+      "n": "Infere-se / depreende-se / conclui-se"
+     },
+     {
+      "n": "O autor sugere ou deixa implícito"
+     }
+    ]
+   },
+   {
+    "n": "Tipos de implícito",
+    "c": [
+     {
+      "n": "Pressuposto: marcado por palavra"
+     },
+     {
+      "n": "Subentendido: depende do contexto"
+     },
+     {
+      "n": "Conclusão lógica: soma de trechos"
+     }
+    ]
+   },
+   {
+    "n": "Marcadores",
+    "c": [
+     {
+      "n": "Deixar de, passar a, voltar a, continuar"
+     },
+     {
+      "n": "Ainda, já, até, também, só, nem"
+     },
+     {
+      "n": "Novo, outro, de novo"
+     }
+    ]
+   },
+   {
+    "n": "Testes",
+    "c": [
+     {
+      "n": "Base no texto"
+     },
+     {
+      "n": "Obrigatória, não só possível"
+     },
+     {
+      "n": "Sem exagero ou sentimento inventado"
+     },
+     {
+      "n": "Ponto de vista do autor"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que é inferir em questão de interpretação?",
+   "Concluir algo que não está escrito, mas que o texto obriga a aceitar."
+  ],
+  [
+   "Diferença entre pressuposto e subentendido",
+   "Pressuposto vem marcado por palavra do texto e não pode ser negado sem contradição; subentendido depende do contexto e pode ser negado pelo falante."
+  ],
+  [
+   "O que pressupõe a frase 'Ele voltou a estudar'?",
+   "Que ele já estudava antes e parou."
+  ],
+  [
+   "O que pressupõe 'O edital ainda não saiu'?",
+   "Que se espera que o edital saia."
+  ],
+  [
+   "O que pressupõe 'Até o diretor compareceu'?",
+   "Que a presença do diretor não era esperada."
+  ],
+  [
+   "Qual o teste decisivo para aceitar uma inferência?",
+   "Ela tem de ser obrigatória (verdadeira sempre que o texto for verdadeiro), e não apenas possível."
+  ],
+  [
+   "Por que é errado atribuir ao autor a opinião de um entrevistado citado?",
+   "Porque muda o ponto de vista: o autor pode apenas relatar a opinião alheia."
+  ],
+  [
+   "Cite três verbos que criam pressupostos de mudança de estado",
+   "Deixar de, passar a, voltar a (também continuar e começar)."
+  ]
+ ]
+}

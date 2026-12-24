@@ -1,0 +1,128 @@
+{
+ "t": "t001",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Informações literais",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Compreensão e interpretação de textos) e padrões das provas FCC de Técnico Judiciário dos TRTs (base de provas do app). Sem base legal; o exemplo é texto original.",
+ "resumo": "## Visão geral\nQuestões de **informação literal** perguntam o que o texto **diz de fato**: \"De acordo com o texto...\", \"Segundo o autor...\", \"O texto afirma que...\". Na FCC, elas vêm em **blocos de 6 a 10 questões sobre um texto longo** (crônica, ensaio ou reportagem). O erro mais comum é marcar a alternativa **verdadeira no mundo**, mas que **não está no texto**, ou a que **exagera** o que o texto disse.\n\n## 1. Compreender x interpretar\n- **Compreender** (informação literal): localizar o que está **escrito**. A resposta pode ser **apontada** em uma frase do texto, ainda que com outras palavras.\n- **Interpretar** (inferência, tópico seguinte): concluir o que o texto **permite deduzir**, sem estar escrito.\n- Pergunte sempre: \"**Em que linha isso está?**\" Se não achar, não é informação literal.\n\n## 2. Como a FCC monta as alternativas erradas\n- **Extrapolação**: vai **além** do texto (\"sempre\", \"todos\", \"jamais\", \"exclusivamente\").\n- **Redução**: diz **menos** ou corta uma condição (\"em alguns casos\" vira regra).\n- **Contradição**: afirma o **oposto** do texto.\n- **Troca de agente ou de causa**: atribui ao personagem A o que foi de B; inverte causa e consequência.\n- **Verdade externa**: frase **correta no mundo**, mas que o texto **não diz**.\n- **Mistura**: junta dois trechos verdadeiros numa relação que o texto **não fez**.\n\n## 3. Método em quatro passos\n- **1. Leia o enunciado antes** e marque a palavra de comando: \"de acordo com\", \"segundo\", \"afirma\" (literal) ou \"conclui-se\", \"depreende-se\", \"infere-se\" (inferência).\n- **2. Leia o texto inteiro uma vez**, marcando a **ideia central de cada parágrafo** em 3 ou 4 palavras.\n- **3. Para cada alternativa, volte ao parágrafo** que trata do assunto e compare **termo a termo**.\n- **4. Desconfie de palavras absolutas** e de alternativas longas demais que somam ideias.\n\n## 4. Reformulação (paráfrase)\n- A alternativa correta quase nunca **copia** o texto: ela **diz o mesmo com outras palavras**.\n- Uma paráfrase correta mantém **quem**, **o quê**, **quando**, **quantidade** e **modalidade** (pode, deve, talvez).\n- Mudar \"**pode** reduzir\" para \"**reduz**\" já altera o sentido: o texto sugeria uma possibilidade, a alternativa afirma certeza.\n\n## Exemplo comentado\nTrecho (texto original): \"Desde que o processo eletrônico chegou às Varas, a fila do balcão diminuiu, mas a fila invisível, a dos autos que aguardam despacho, nem sempre acompanhou essa mudança.\"\n- \"O processo eletrônico eliminou as filas nas Varas\": **errado** (extrapolação: diminuiu a do balcão; a outra nem sempre).\n- \"O texto afirma que todos os despachos atrasam\": **errado** (\"nem sempre acompanhou\" não é \"todos atrasam\").\n- \"Segundo o texto, a redução da fila do balcão não garantiu, em todos os casos, a redução da espera pelo despacho\": **certo** (paráfrase fiel).\n\n## Quadro comparativo\n| Comando | Tipo | O que fazer |\n|---|---|---|\n| De acordo com o texto / segundo o autor | Literal | Achar a frase correspondente |\n| O texto afirma / menciona | Literal | Achar a frase correspondente |\n| Conclui-se / depreende-se / infere-se | Inferência | Achar a base e checar se a conclusão é obrigatória |\n| O autor sugere / deixa implícito | Inferência | Idem |\n\n## Pontos de memorização\n- Literal = **está escrito**, ainda que com outras palavras.\n- Erros clássicos: **extrapolar, reduzir, contradizer, trocar agente ou causa, verdade externa**.\n- Palavras de alerta: **sempre, nunca, todos, apenas, exclusivamente, necessariamente**.\n- A paráfrase correta mantém **modalidade e quantidade**.\n\n## Pegadinhas de prova\n> Alternativa com informação **verdadeira, mas ausente** do texto: **errada** em questão de compreensão.\n> Troca de \"**pode**\" por \"**é**\" ou de \"**alguns**\" por \"**todos**\": muda o sentido.\n> Alternativa que junta dois fatos do texto com \"**porque**\" quando o texto não ligou um ao outro: **errada**.\n\n## Revisão rápida\nNa questão literal, a resposta tem endereço no texto. Leia o comando, marque a ideia de cada parágrafo e confira cada alternativa contra o trecho certo. Elimine a que extrapola, reduz, contradiz, troca agente ou causa, ou traz verdade de fora do texto.",
+ "mapa": {
+  "n": "Informações literais",
+  "c": [
+   {
+    "n": "Comandos",
+    "c": [
+     {
+      "n": "De acordo com o texto"
+     },
+     {
+      "n": "Segundo o autor"
+     },
+     {
+      "n": "O texto afirma ou menciona"
+     }
+    ]
+   },
+   {
+    "n": "Compreender x interpretar",
+    "c": [
+     {
+      "n": "Literal: está escrito"
+     },
+     {
+      "n": "Inferência: decorre do texto"
+     }
+    ]
+   },
+   {
+    "n": "Erros armados pela banca",
+    "c": [
+     {
+      "n": "Extrapolação"
+     },
+     {
+      "n": "Redução"
+     },
+     {
+      "n": "Contradição"
+     },
+     {
+      "n": "Troca de agente ou causa"
+     },
+     {
+      "n": "Verdade externa"
+     },
+     {
+      "n": "Mistura de trechos"
+     }
+    ]
+   },
+   {
+    "n": "Método",
+    "c": [
+     {
+      "n": "Enunciado primeiro"
+     },
+     {
+      "n": "Ideia de cada parágrafo"
+     },
+     {
+      "n": "Comparar termo a termo"
+     },
+     {
+      "n": "Desconfiar de absolutos"
+     }
+    ]
+   },
+   {
+    "n": "Paráfrase fiel",
+    "c": [
+     {
+      "n": "Mantém quem, o quê, quando"
+     },
+     {
+      "n": "Mantém quantidade e modalidade"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que diferencia questão de informação literal de questão de inferência?",
+   "A literal pede o que está escrito no texto (ainda que com outras palavras); a inferência pede o que se pode concluir a partir dele."
+  ],
+  [
+   "Cite três comandos típicos de questão de informação literal",
+   "De acordo com o texto; segundo o autor; o texto afirma ou menciona."
+  ],
+  [
+   "O que é extrapolação numa alternativa?",
+   "Ir além do que o texto disse, por exemplo transformando um caso em regra geral."
+  ],
+  [
+   "Alternativa verdadeira no mundo, mas que o texto não diz, deve ser marcada na questão literal?",
+   "Não. Em compreensão, vale só o que o texto diz."
+  ],
+  [
+   "Quais palavras costumam denunciar alternativa errada?",
+   "Absolutas: sempre, nunca, todos, apenas, exclusivamente, necessariamente."
+  ],
+  [
+   "O que uma paráfrase correta precisa manter?",
+   "Quem faz, o quê, quando, a quantidade e a modalidade (pode, deve, talvez)."
+  ],
+  [
+   "Trocar 'pode reduzir' por 'reduz' mantém o sentido?",
+   "Não. Transforma possibilidade em certeza."
+  ],
+  [
+   "Qual é o primeiro passo do método para questões de texto?",
+   "Ler o enunciado e marcar a palavra de comando antes de reler o texto."
+  ],
+  [
+   "O que é 'mistura' como armadilha da banca?",
+   "Juntar dois trechos verdadeiros numa relação (causa, condição) que o texto não estabeleceu."
+  ]
+ ]
+}

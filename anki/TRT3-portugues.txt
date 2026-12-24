@@ -1,0 +1,20 @@
+#separator:tab
+#html:false
+#tags column:3
+O que diferencia questão de informação literal de questão de inferência?	A literal pede o que está escrito no texto (ainda que com outras palavras); a inferência pede o que se pode concluir a partir dele.	TRT3::Português::t001
+Cite três comandos típicos de questão de informação literal	De acordo com o texto; segundo o autor; o texto afirma ou menciona.	TRT3::Português::t001
+O que é extrapolação numa alternativa?	Ir além do que o texto disse, por exemplo transformando um caso em regra geral.	TRT3::Português::t001
+Alternativa verdadeira no mundo, mas que o texto não diz, deve ser marcada na questão literal?	Não. Em compreensão, vale só o que o texto diz.	TRT3::Português::t001
+Quais palavras costumam denunciar alternativa errada?	Absolutas: sempre, nunca, todos, apenas, exclusivamente, necessariamente.	TRT3::Português::t001
+O que uma paráfrase correta precisa manter?	Quem faz, o quê, quando, a quantidade e a modalidade (pode, deve, talvez).	TRT3::Português::t001
+Trocar 'pode reduzir' por 'reduz' mantém o sentido?	Não. Transforma possibilidade em certeza.	TRT3::Português::t001
+Qual é o primeiro passo do método para questões de texto?	Ler o enunciado e marcar a palavra de comando antes de reler o texto.	TRT3::Português::t001
+O que é 'mistura' como armadilha da banca?	Juntar dois trechos verdadeiros numa relação (causa, condição) que o texto não estabeleceu.	TRT3::Português::t001
+O que é inferir em questão de interpretação?	Concluir algo que não está escrito, mas que o texto obriga a aceitar.	TRT3::Português::t002
+Diferença entre pressuposto e subentendido	Pressuposto vem marcado por palavra do texto e não pode ser negado sem contradição; subentendido depende do contexto e pode ser negado pelo falante.	TRT3::Português::t002
+O que pressupõe a frase 'Ele voltou a estudar'?	Que ele já estudava antes e parou.	TRT3::Português::t002
+O que pressupõe 'O edital ainda não saiu'?	Que se espera que o edital saia.	TRT3::Português::t002
+O que pressupõe 'Até o diretor compareceu'?	Que a presença do diretor não era esperada.	TRT3::Português::t002
+Qual o teste decisivo para aceitar uma inferência?	Ela tem de ser obrigatória (verdadeira sempre que o texto for verdadeiro), e não apenas possível.	TRT3::Português::t002
+Por que é errado atribuir ao autor a opinião de um entrevistado citado?	Porque muda o ponto de vista: o autor pode apenas relatar a opinião alheia.	TRT3::Português::t002
+Cite três verbos que criam pressupostos de mudança de estado	Deixar de, passar a, voltar a (também continuar e começar).	TRT3::Português::t002
