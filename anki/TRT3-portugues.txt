@@ -19,3 +19,12 @@ O que pressupõe 'Até o diretor compareceu'?	Que a presença do diretor não er
 Qual o teste decisivo para aceitar uma inferência?	Ela tem de ser obrigatória (verdadeira sempre que o texto for verdadeiro), e não apenas possível.	TRT3::Português::t002
 Por que é errado atribuir ao autor a opinião de um entrevistado citado?	Porque muda o ponto de vista: o autor pode apenas relatar a opinião alheia.	TRT3::Português::t002
 Cite três verbos que criam pressupostos de mudança de estado	Deixar de, passar a, voltar a (também continuar e começar).	TRT3::Português::t002
+Diferença entre anáfora e catáfora na coesão	Anáfora retoma um termo dito antes; catáfora antecipa um termo que vem depois.	TRT3::Português::t003
+O que é elipse como recurso de coesão?	A omissão de um termo que o contexto permite recuperar.	TRT3::Português::t003
+Esse ou este para retomar algo já dito?	Esse (e essa, isso).	TRT3::Português::t003
+Em 'Ana e Pedro passaram; este em MG, aquela em SP', a quem se referem este e aquela?	Este = Pedro (mais próximo); aquela = Ana (mais distante).	TRT3::Português::t003
+O que é hiperônimo? Dê exemplo de retomada	Palavra de sentido mais geral: 'o ônibus' retomado por 'o veículo'.	TRT3::Português::t003
+O que é hipônimo?	Palavra de sentido mais específico, que é parte ou tipo de um termo geral (sofá é hipônimo de móvel).	TRT3::Português::t003
+Como testar a que termo um pronome se refere?	Ver a concordância e substituir o pronome pelo candidato para conferir se o sentido se mantém.	TRT3::Português::t003
+'Anáfora' tem dois sentidos. Quais?	Na coesão, retomada de termo anterior; como figura de linguagem, repetição de palavra no início de frases seguidas.	TRT3::Português::t003
+Pronome 'isso' pode retomar uma oração inteira?	Sim, pode retomar uma ideia ou um período inteiro.	TRT3::Português::t003

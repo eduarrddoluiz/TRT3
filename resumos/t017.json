@@ -1,0 +1,130 @@
+{
+ "t": "t017",
+ "m": "Noções de Informática",
+ "a": "Sistemas e arquivos",
+ "s": "Windows 10: configurações e permissões",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Windows 10). Conferido em 24/12/2026 com a parte de Windows 11 da apostila de Informática (Gran) do Google Drive do Eduardo (tipos de conta, NTFS e permissões, aplicativo Configurações). Atalhos pelo funcionamento do Windows, sem consulta à documentação oficial nesta rodada.",
+ "resumo": "## Visão geral\nO tópico cobra **onde** se configura o Windows (aplicativo **Configurações** e **Painel de Controle**), os **tipos de conta** de usuário, o **Controle de Conta de Usuário (UAC)** e as **permissões NTFS** de arquivos e pastas. A sua apostila trata do Windows 11, e essas regras são as mesmas no Windows 10.\n\n## 1. Onde configurar\n- **Configurações** (ícone de engrenagem): abre com **Windows+I**. Categorias como Sistema, Dispositivos, Rede e Internet, **Personalização**, Aplicativos, **Contas**, Hora e idioma, Privacidade, **Atualização e Segurança**.\n- **Painel de Controle**: a ferramenta clássica, que ainda existe para ajustes mais antigos ou avançados.\n- Clicar com o **botão direito na barra de tarefas** dá acesso às **configurações da barra de tarefas** (dentro de Personalização).\n- Atalhos úteis: **Windows+L** bloqueia a sessão; **Windows+D** mostra a área de trabalho; **Ctrl+Shift+Esc** abre o **Gerenciador de Tarefas**.\n\n## 2. Contas de usuário\n- **Administrador**: pode instalar programas, mudar configurações do sistema e de outras contas.\n- **Padrão**: usa o computador, mas **não** faz mudanças que afetem outros usuários ou a segurança sem a senha de um administrador.\n- Conta **local** ou **conta Microsoft** (com e-mail, que sincroniza configurações e OneDrive).\n- **UAC (Controle de Conta de Usuário)**: janela que pede **confirmação ou senha de administrador** antes de mudanças importantes, para impedir alterações não autorizadas.\n\n## 3. Sistema de arquivos e permissões\n- **NTFS** é o sistema de arquivos padrão do Windows. Permite **permissões de acesso**, **criptografia** e **arquivos maiores que 4 GB**, e tem **journaling** (registro que ajuda a recuperar após queda de energia).\n- **FAT32** não aceita arquivos acima de **4 GB** e não tem permissões por usuário.\n- As permissões ficam em **Propriedades (Alt+Enter) > Segurança**.\n- Permissões NTFS padrão: **Controle total**, **Modificar**, **Ler e executar**, **Listar conteúdo da pasta** (só em pastas), **Leitura** e **Gravação**.\n- Um arquivo **herda** as permissões da pasta onde está, salvo se a herança for desativada.\n- Quando há conflito, **Negar prevalece sobre Permitir**.\n- **Compartilhamento** (guia Compartilhamento) controla o acesso **pela rede**; as permissões NTFS controlam o acesso **no próprio disco**.\n\n## Quadro comparativo\n| | Administrador | Padrão |\n|---|---|---|\n| Instalar programas | Sim | Só com senha de administrador |\n| Mudar configurações do sistema | Sim | Não |\n| Usar programas e arquivos próprios | Sim | Sim |\n\n| | NTFS | FAT32 |\n|---|---|---|\n| Arquivo maior que 4 GB | Sim | Não |\n| Permissões por usuário | Sim | Não |\n| Journaling | Sim | Não |\n\n## Pontos de memorização\n- **Windows+I** abre Configurações; **Ctrl+Shift+Esc**, Gerenciador de Tarefas; **Windows+L**, bloqueio.\n- Contas: **Administrador** e **Padrão**; UAC pede confirmação.\n- NTFS: **permissões, criptografia, arquivos acima de 4 GB, journaling**.\n- Permissões em **Propriedades > Segurança**; **Negar vence Permitir**.\n\n## Pegadinhas de prova\n> \"O Windows 10 só se configura pelo Painel de Controle\": **errado**. Há o aplicativo **Configurações** (Windows+I).\n> \"Usuário padrão instala qualquer programa\": **errado**. Precisa da senha de um administrador.\n> \"Pen drive em FAT32 guarda arquivo de 6 GB\": **errado**. O limite é **4 GB**.\n> \"Permitir prevalece sobre Negar\": **errado**.\n> \"A guia Segurança define quem acessa a pasta pela rede\": a rede é na guia **Compartilhamento**; Segurança são as permissões **NTFS**.\n\n## Revisão rápida\nConfigurações (Windows+I) e Painel de Controle concentram os ajustes. Conta administrador altera o sistema; conta padrão depende da senha do administrador, e o UAC pede confirmação. O NTFS permite permissões (Controle total, Modificar, Ler e executar, Listar, Leitura, Gravação), herdadas da pasta, com Negar acima de Permitir, e aceita arquivos maiores que 4 GB, ao contrário do FAT32.",
+ "mapa": {
+  "n": "Windows 10: configurações e permissões",
+  "c": [
+   {
+    "n": "Onde configurar",
+    "c": [
+     {
+      "n": "Configurações: Windows+I"
+     },
+     {
+      "n": "Painel de Controle"
+     },
+     {
+      "n": "Barra de tarefas: botão direito"
+     },
+     {
+      "n": "Ctrl+Shift+Esc: Gerenciador de Tarefas"
+     }
+    ]
+   },
+   {
+    "n": "Contas",
+    "c": [
+     {
+      "n": "Administrador"
+     },
+     {
+      "n": "Padrão"
+     },
+     {
+      "n": "Local ou conta Microsoft"
+     },
+     {
+      "n": "UAC pede confirmação"
+     }
+    ]
+   },
+   {
+    "n": "NTFS",
+    "c": [
+     {
+      "n": "Permissões e criptografia"
+     },
+     {
+      "n": "Arquivos acima de 4 GB"
+     },
+     {
+      "n": "Journaling"
+     },
+     {
+      "n": "FAT32: até 4 GB, sem permissões"
+     }
+    ]
+   },
+   {
+    "n": "Permissões",
+    "c": [
+     {
+      "n": "Propriedades > Segurança"
+     },
+     {
+      "n": "Controle total, Modificar, Ler e executar"
+     },
+     {
+      "n": "Listar conteúdo, Leitura, Gravação"
+     },
+     {
+      "n": "Herança da pasta"
+     },
+     {
+      "n": "Negar vence Permitir"
+     },
+     {
+      "n": "Rede: guia Compartilhamento"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Atalho para abrir o aplicativo Configurações do Windows",
+   "Windows+I."
+  ],
+  [
+   "Atalho para abrir o Gerenciador de Tarefas diretamente",
+   "Ctrl+Shift+Esc."
+  ],
+  [
+   "Diferença entre conta Administrador e conta Padrão",
+   "O administrador instala programas e muda o sistema; a conta padrão precisa da senha de um administrador para isso."
+  ],
+  [
+   "Para que serve o UAC (Controle de Conta de Usuário)?",
+   "Pede confirmação ou senha de administrador antes de mudanças importantes, evitando alterações não autorizadas."
+  ],
+  [
+   "Qual o sistema de arquivos padrão do Windows e três vantagens dele?",
+   "NTFS: permissões por usuário, criptografia, arquivos maiores que 4 GB e journaling."
+  ],
+  [
+   "Qual o limite de tamanho de arquivo no FAT32?",
+   "4 GB."
+  ],
+  [
+   "Onde se definem as permissões NTFS de uma pasta?",
+   "Em Propriedades > guia Segurança."
+  ],
+  [
+   "Cite as permissões NTFS padrão",
+   "Controle total, Modificar, Ler e executar, Listar conteúdo da pasta, Leitura e Gravação."
+  ],
+  [
+   "Em conflito entre Permitir e Negar, o que vale?",
+   "Negar."
+  ],
+  [
+   "Diferença entre guia Segurança e guia Compartilhamento",
+   "Segurança define as permissões NTFS no disco; Compartilhamento define o acesso pela rede."
+  ]
+ ]
+}

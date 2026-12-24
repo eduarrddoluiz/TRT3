@@ -25,3 +25,13 @@ Como selecionar itens não contíguos?	Ctrl+clique em cada item.	TRT3::Informát
 Arquivos excluídos de um pen drive vão para a Lixeira?	Em regra, não: são excluídos direto.	TRT3::Informática::t016
 Quais caracteres não podem estar no nome de um arquivo no Windows?	\ / : * ? " < > |	TRT3::Informática::t016
 Mudar a extensão no nome converte o arquivo?	Não. Só muda o nome; o conteúdo continua no formato original.	TRT3::Informática::t016
+Atalho para abrir o aplicativo Configurações do Windows	Windows+I.	TRT3::Informática::t017
+Atalho para abrir o Gerenciador de Tarefas diretamente	Ctrl+Shift+Esc.	TRT3::Informática::t017
+Diferença entre conta Administrador e conta Padrão	O administrador instala programas e muda o sistema; a conta padrão precisa da senha de um administrador para isso.	TRT3::Informática::t017
+Para que serve o UAC (Controle de Conta de Usuário)?	Pede confirmação ou senha de administrador antes de mudanças importantes, evitando alterações não autorizadas.	TRT3::Informática::t017
+Qual o sistema de arquivos padrão do Windows e três vantagens dele?	NTFS: permissões por usuário, criptografia, arquivos maiores que 4 GB e journaling.	TRT3::Informática::t017
+Qual o limite de tamanho de arquivo no FAT32?	4 GB.	TRT3::Informática::t017
+Onde se definem as permissões NTFS de uma pasta?	Em Propriedades > guia Segurança.	TRT3::Informática::t017
+Cite as permissões NTFS padrão	Controle total, Modificar, Ler e executar, Listar conteúdo da pasta, Leitura e Gravação.	TRT3::Informática::t017
+Em conflito entre Permitir e Negar, o que vale?	Negar.	TRT3::Informática::t017
+Diferença entre guia Segurança e guia Compartilhamento	Segurança define as permissões NTFS no disco; Compartilhamento define o acesso pela rede.	TRT3::Informática::t017

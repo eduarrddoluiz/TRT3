@@ -8,7 +8,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 |---|---|---|---|---|---|
 | t001 | Informações literais | ✔ | ✔ | 9 | 2026-12-24 |
 | t002 | Inferências | ✔ | ✔ | 9 | 2026-12-24 |
-| t003 | Expressões referenciais | | | | |
+| t003 | Expressões referenciais | ✔ | ✔ | 9 | 2026-12-24 |
 | t004 | Nexos e operadores sequenciais | | | | |
 | t005 | Coerência e coesão | | | | |
 | t006 | Significação contextual | | | | |
@@ -27,7 +27,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 |---|---|---|---|---|---|
 | t015 | LibreOffice: arquivos/pastas e configurações | ✔ | ✔ | 10 | 2026-12-24 |
 | t016 | Windows 10: arquivos e pastas | ✔ | ✔ | 14 | 2026-12-24 |
-| t017 | Windows 10: configurações e permissões | | | | |
+| t017 | Windows 10: configurações e permissões | ✔ | ✔ | 10 | 2026-12-24 |
 | t018 | Estrutura e modelos | | | | |
 | t019 | Edição e formatação | | | | |
 | t020 | Marcadores, tabelas e colunas | | | | |

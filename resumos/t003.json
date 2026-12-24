@@ -1,0 +1,128 @@
+{
+ "t": "t003",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Expressões referenciais",
+ "criado": "2026-12-24",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (mecanismos de coesão, emprego de elementos de referenciação) e padrões das provas FCC. Conferido em 24/12/2026 com a parte de coesão referencial e semântica (substituição lexical, hiperônimos e hipônimos, anáfora) da apostila de Português (Gran) do Google Drive do Eduardo. Exemplos originais.",
+ "resumo": "## Visão geral\nExpressões referenciais são as palavras que **retomam** ou **antecipam** outro termo do texto, evitando repetição e costurando as ideias: é a **coesão referencial**. A FCC pergunta \"**O termo sublinhado refere-se a...**\" e \"**A substituição de X por Y mantém o sentido?**\". Errar o referente é o erro mais comum em Português.\n\n## 1. Anáfora, catáfora e elipse\n- **Anáfora**: o termo **retoma** algo dito **antes**. \"O juiz chegou. **Ele** abriu a audiência.\"\n- **Catáfora**: o termo **antecipa** algo que vem **depois**. \"O problema é **este**: faltam servidores.\"\n- **Elipse**: **omite-se** um termo recuperável pelo contexto. \"O reclamante chegou cedo; [ele] trouxe os documentos.\"\n- Atenção: **anáfora** também é o nome de uma **figura de linguagem** (repetir a mesma palavra no início de frases seguidas). Na coesão, o sentido é **retomada**.\n\n## 2. Recursos de retomada\n- **Pronomes pessoais** (ele, ela, o, a, lhe), **possessivos** (seu, sua) e **demonstrativos** (este, esse, aquele, isso).\n- **Pronomes relativos**: que, o qual, cujo, onde (\"o fórum **onde** trabalho\").\n- **Advérbios**: lá, aí, ali, então.\n- **Substituição lexical**: retomar por **sinônimo** (\"o magistrado\" por \"o juiz\"), por **hiperônimo**, palavra mais geral (\"o veículo\" retomando \"o ônibus\"), por **hipônimo**, mais específica, ou por **expressão que caracteriza** (\"a capital mineira\" retomando \"Belo Horizonte\").\n- **Numerais e expressões resumidoras**: \"o primeiro... o segundo\"; \"**essa medida**\", \"**tal decisão**\", \"**o fato**\" retomando uma ideia inteira.\n\n## 3. Demonstrativos: regras que caem\n- **Esse, essa, isso**: retomam o que **já foi dito** (anafórico).\n- **Este, esta, isto**: anunciam o que **vai ser dito** (catafórico).\n- Em pares, **este** retoma o **mais próximo** e **aquele**, o **mais distante**: \"Ana e Pedro passaram; **este** em MG, **aquela** em SP\" (este = Pedro; aquela = Ana).\n\n## 4. Como resolver \"a que se refere\"\n- **Volte no texto** e procure o candidato mais próximo que **concorde em gênero e número**.\n- **Substitua**: troque o pronome pelo candidato e veja se a frase mantém o sentido.\n- Cuidado com **ambiguidade**: quando dois termos concordam, decida pelo sentido.\n- Pronome que retoma **uma ideia** (isso, o fato, tal situação) não retoma uma palavra só, mas a **oração ou o período** anterior.\n\n## Exemplo comentado\n\"O TRT publicou o novo regimento e o código de ética. **Este** trata das condutas dos servidores; **aquele**, da organização do tribunal. **Essas** normas entram em vigor em março.\"\n- **Este** = o código de ética (mais próximo).\n- **Aquele** = o regimento (mais distante).\n- **Essas normas** = o regimento e o código (retomada por expressão resumidora).\n\n## Quadro comparativo\n| Recurso | Função | Exemplo |\n|---|---|---|\n| Anáfora | Retoma termo anterior | \"...a lei. **Ela** prevê...\" |\n| Catáfora | Antecipa termo seguinte | \"Só peço **isto**: atenção.\" |\n| Elipse | Omite termo recuperável | \"Chegou e [ele] assinou.\" |\n| Hiperônimo | Retoma com termo geral | \"o cão\" → \"o animal\" |\n| Hipônimo | Retoma com termo específico | \"a fruta\" → \"a manga\" |\n\n## Pontos de memorização\n- **Anáfora** retoma, **catáfora** antecipa, **elipse** omite.\n- **Esse** = já dito; **este** = vai ser dito; **este** (próximo) x **aquele** (distante).\n- Substituição lexical: **sinônimo, hiperônimo, hipônimo, expressão caracterizadora**.\n- Para achar o referente: **concordância** + **teste de substituição**.\n\n## Pegadinhas de prova\n> Pronome que parece retomar o substantivo mais próximo, mas pelo sentido retoma outro: teste a substituição.\n> Trocar \"**essa legislação**\" por um termo de **sentido diferente** (como \"compêndio\", que é resumo) **não mantém** o sentido.\n> \"Este\" e \"esse\" trocados num texto formal podem mudar o referente.\n> \"Isso\" retomando um **período inteiro**, e não só a última palavra.\n\n## Revisão rápida\nExpressões referenciais retomam (anáfora), antecipam (catáfora) ou omitem (elipse) termos do texto. Os recursos são pronomes, advérbios e substituição lexical por sinônimo, hiperônimo, hipônimo ou expressão que caracteriza. Esse retoma, este anuncia; em pares, este é o mais próximo e aquele o mais distante. Para achar o referente, use concordância e teste de substituição.",
+ "mapa": {
+  "n": "Expressões referenciais",
+  "c": [
+   {
+    "n": "Tipos",
+    "c": [
+     {
+      "n": "Anáfora: retoma"
+     },
+     {
+      "n": "Catáfora: antecipa"
+     },
+     {
+      "n": "Elipse: omite"
+     }
+    ]
+   },
+   {
+    "n": "Pronomes",
+    "c": [
+     {
+      "n": "Pessoais e possessivos"
+     },
+     {
+      "n": "Demonstrativos"
+     },
+     {
+      "n": "Relativos: que, o qual, cujo, onde"
+     }
+    ]
+   },
+   {
+    "n": "Substituição lexical",
+    "c": [
+     {
+      "n": "Sinônimo"
+     },
+     {
+      "n": "Hiperônimo (geral)"
+     },
+     {
+      "n": "Hipônimo (específico)"
+     },
+     {
+      "n": "Expressão caracterizadora"
+     },
+     {
+      "n": "Expressão resumidora: essa medida, tal fato"
+     }
+    ]
+   },
+   {
+    "n": "Demonstrativos",
+    "c": [
+     {
+      "n": "Esse: já dito"
+     },
+     {
+      "n": "Este: vai ser dito"
+     },
+     {
+      "n": "Este próximo x aquele distante"
+     }
+    ]
+   },
+   {
+    "n": "Método",
+    "c": [
+     {
+      "n": "Concordância de gênero e número"
+     },
+     {
+      "n": "Teste de substituição"
+     },
+     {
+      "n": "Pode retomar uma ideia inteira"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Diferença entre anáfora e catáfora na coesão",
+   "Anáfora retoma um termo dito antes; catáfora antecipa um termo que vem depois."
+  ],
+  [
+   "O que é elipse como recurso de coesão?",
+   "A omissão de um termo que o contexto permite recuperar."
+  ],
+  [
+   "Esse ou este para retomar algo já dito?",
+   "Esse (e essa, isso)."
+  ],
+  [
+   "Em 'Ana e Pedro passaram; este em MG, aquela em SP', a quem se referem este e aquela?",
+   "Este = Pedro (mais próximo); aquela = Ana (mais distante)."
+  ],
+  [
+   "O que é hiperônimo? Dê exemplo de retomada",
+   "Palavra de sentido mais geral: 'o ônibus' retomado por 'o veículo'."
+  ],
+  [
+   "O que é hipônimo?",
+   "Palavra de sentido mais específico, que é parte ou tipo de um termo geral (sofá é hipônimo de móvel)."
+  ],
+  [
+   "Como testar a que termo um pronome se refere?",
+   "Ver a concordância e substituir o pronome pelo candidato para conferir se o sentido se mantém."
+  ],
+  [
+   "'Anáfora' tem dois sentidos. Quais?",
+   "Na coesão, retomada de termo anterior; como figura de linguagem, repetição de palavra no início de frases seguidas."
+  ],
+  [
+   "Pronome 'isso' pode retomar uma oração inteira?",
+   "Sim, pode retomar uma ideia ou um período inteiro."
+  ]
+ ]
+}
