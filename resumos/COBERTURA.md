@@ -11,7 +11,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t003 | Expressões referenciais | ✔ | ✔ | 9 | 2026-12-24 |
 | t004 | Nexos e operadores sequenciais | ✔ | ✔ | 10 | 2026-12-25 |
 | t005 | Coerência e coesão | ✔ | ✔ | 8 | 2026-12-25 |
-| t006 | Significação contextual | | | | |
+| t006 | Significação contextual | ✔ | ✔ | 11 | 2026-12-25 |
 | t007 | Crase | | | | |
 | t008 | Tempos e modos verbais | | | | |
 | t009 | Pronomes (emprego e colocação) | | | | |
@@ -30,7 +30,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t017 | Windows 10: configurações e permissões | ✔ | ✔ | 10 | 2026-12-24 |
 | t018 | Estrutura e modelos | ✔ | ✔ | 12 | 2026-12-25 |
 | t019 | Edição e formatação | ✔ | ✔ | 12 | 2026-12-25 |
-| t020 | Marcadores, tabelas e colunas | | | | |
+| t020 | Marcadores, tabelas e colunas | ✔ | ✔ | 10 | 2026-12-25 |
 | t021 | Configuração de página e impressão | | | | |
 | t022 | Quebras, numeração, legendas e índices | | | | |
 | t023 | Objetos, campos e caixas de texto | | | | |

@@ -1,0 +1,148 @@
+{
+ "t": "t006",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Significação contextual",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (significação contextual de palavras e expressões) e padrões das provas FCC. Conferido em 25/12/2026 com a parte de semântica (denotação e conotação, sinonímia, homonímia, paronímia, hiperonímia) e figuras de linguagem da apostila de Português (Gran) do Drive do Eduardo. Exemplos originais.",
+ "resumo": "## Visão geral\nO sentido de uma palavra **depende do contexto**. A FCC pergunta: \"**No contexto, a palavra X pode ser substituída, sem prejuízo do sentido, por...**\" ou \"**X tem o sentido de...**\". A resposta certa é o **sinônimo naquele contexto**, que muitas vezes **não** é o sentido mais comum da palavra.\n\n## 1. Denotação e conotação\n- **Denotação (sentido literal)**: o significado de dicionário, objetivo. \"O **coração** bombeia o sangue.\"\n- **Conotação (sentido figurado)**: o sentido ampliado por associação. \"Ele é o **coração** da equipe\" (a parte central, que dá vida).\n- Textos técnicos e jurídicos tendem à **denotação**; crônicas e poemas exploram a **conotação**.\n\n## 2. Relações entre palavras\n- **Sinonímia**: sentido igual ou próximo **no contexto** (\"célere\" e \"rápido\").\n- **Antonímia**: sentidos opostos (\"deferir\" x \"indeferir\").\n- **Polissemia**: uma palavra com **vários sentidos relacionados** (\"banco\" de sentar, de dinheiro, de dados).\n- **Homonímia**: palavras de **mesma forma** e **sentidos sem relação** (\"são\" santo, \"são\" verbo ser, \"são\" sadio).\n- **Paronímia**: palavras **parecidas** na escrita e na pronúncia, com sentidos diferentes. Pares que caem: **deferir** (atender) x **diferir** (adiar, divergir); **descrição** x **discrição**; **eminente** (ilustre) x **iminente** (prestes a acontecer); **ratificar** (confirmar) x **retificar** (corrigir); **infligir** (aplicar pena) x **infringir** (violar); **mandado** (ordem judicial) x **mandato** (procuração, período de cargo).\n- **Hiperonímia e hiponímia**: termo **geral** x termo **específico** (\"móvel\" e \"sofá\").\n\n## 3. Figuras de linguagem que mudam o sentido\n- **Metáfora**: comparação implícita (\"Aquela audiência foi uma **batalha**\").\n- **Metonímia**: troca por relação de proximidade (\"ler **Machado**\" = obra de Machado; \"a **toga** decidiu\" = o juiz).\n- **Ironia**: dizer o contrário do que se pensa (\"Que **pontual**!\", para quem chegou atrasado).\n- **Eufemismo**: suavizar (\"**partiu**\" por \"morreu\").\n- **Hipérbole**: exagero (\"já disse **mil vezes**\").\n- **Antítese**: ideias opostas lado a lado (\"luz\" e \"trevas\"); **paradoxo** (oxímoro): opostos que se fundem (\"**silêncio ensurdecedor**\").\n- **Catacrese**: metáfora já gasta, que virou nome (\"**pé** da mesa\", \"**braço** da poltrona\").\n\n## 4. Como resolver a substituição\n- Releia a **frase inteira** e o **parágrafo**; o sentido vem dali.\n- Troque a palavra pela alternativa e veja se a frase **mantém o sentido e a correção** (regência e concordância também contam).\n- Desconfie do **sentido mais comum** quando o contexto é figurado ou técnico.\n- Atenção às **palavras de valor** (positivo x negativo): \"**ambicioso**\" pode ser elogio ou crítica, conforme o contexto.\n\n## Quadro comparativo\n| Par de parônimos | Sentido |\n|---|---|\n| deferir / diferir | conceder / adiar ou divergir |\n| ratificar / retificar | confirmar / corrigir |\n| eminente / iminente | ilustre / prestes a ocorrer |\n| infligir / infringir | aplicar (pena) / violar |\n| mandado / mandato | ordem judicial / cargo ou procuração |\n| descrição / discrição | descrever / ser discreto |\n\n## Pontos de memorização\n- Sentido **depende do contexto**; teste de substituição.\n- **Denotação** = literal; **conotação** = figurado.\n- **Polissemia** (sentidos ligados) x **homonímia** (sem relação) x **paronímia** (palavras parecidas).\n- Figuras: **metáfora, metonímia, ironia, eufemismo, hipérbole, antítese, paradoxo, catacrese**.\n\n## Pegadinhas de prova\n> Alternativa com o **sentido de dicionário** quando o texto usa a palavra em **sentido figurado**.\n> Troca de **parônimos** (ratificar por retificar) em reescrita: **muda o sentido**.\n> Sinônimo correto, mas que **exige outra regência** (\"assistir **ao** jogo\" x \"ver o jogo\"): verifique a correção.\n> Ironia lida ao pé da letra.\n\n## Revisão rápida\nNa prova, o sentido certo é o do contexto. Diferencie denotação e conotação, sinonímia contextual, polissemia, homonímia e paronímia (deferir e diferir, ratificar e retificar, mandado e mandato), e reconheça as figuras que mudam o sentido. Teste a troca na frase inteira.",
+ "mapa": {
+  "n": "Significação contextual",
+  "c": [
+   {
+    "n": "Sentido",
+    "c": [
+     {
+      "n": "Denotação: literal"
+     },
+     {
+      "n": "Conotação: figurado"
+     },
+     {
+      "n": "Contexto decide"
+     }
+    ]
+   },
+   {
+    "n": "Relações",
+    "c": [
+     {
+      "n": "Sinonímia e antonímia"
+     },
+     {
+      "n": "Polissemia: sentidos ligados"
+     },
+     {
+      "n": "Homonímia: mesma forma, sem relação"
+     },
+     {
+      "n": "Paronímia: palavras parecidas"
+     },
+     {
+      "n": "Hiperônimo e hipônimo"
+     }
+    ]
+   },
+   {
+    "n": "Parônimos que caem",
+    "c": [
+     {
+      "n": "Deferir x diferir"
+     },
+     {
+      "n": "Ratificar x retificar"
+     },
+     {
+      "n": "Eminente x iminente"
+     },
+     {
+      "n": "Infligir x infringir"
+     },
+     {
+      "n": "Mandado x mandato"
+     }
+    ]
+   },
+   {
+    "n": "Figuras",
+    "c": [
+     {
+      "n": "Metáfora e metonímia"
+     },
+     {
+      "n": "Ironia e eufemismo"
+     },
+     {
+      "n": "Hipérbole"
+     },
+     {
+      "n": "Antítese e paradoxo"
+     },
+     {
+      "n": "Catacrese"
+     }
+    ]
+   },
+   {
+    "n": "Método",
+    "c": [
+     {
+      "n": "Ler a frase e o parágrafo"
+     },
+     {
+      "n": "Testar a troca"
+     },
+     {
+      "n": "Checar regência"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Diferença entre denotação e conotação",
+   "Denotação é o sentido literal; conotação é o sentido figurado, ampliado pelo contexto."
+  ],
+  [
+   "Diferença entre polissemia e homonímia",
+   "Polissemia: uma palavra com vários sentidos relacionados. Homonímia: palavras de mesma forma e sentidos sem relação."
+  ],
+  [
+   "O que são parônimos?",
+   "Palavras parecidas na escrita e na pronúncia, mas com sentidos diferentes."
+  ],
+  [
+   "Deferir x diferir",
+   "Deferir é conceder, atender; diferir é adiar ou divergir."
+  ],
+  [
+   "Ratificar x retificar",
+   "Ratificar é confirmar; retificar é corrigir."
+  ],
+  [
+   "Eminente x iminente",
+   "Eminente é ilustre; iminente é prestes a acontecer."
+  ],
+  [
+   "Infligir x infringir",
+   "Infligir é aplicar (pena, castigo); infringir é violar (lei, regra)."
+  ],
+  [
+   "Mandado x mandato",
+   "Mandado é ordem judicial; mandato é procuração ou período de exercício de cargo."
+  ],
+  [
+   "O que é metonímia? Dê exemplo",
+   "Troca de um termo por outro com relação de proximidade: 'ler Machado' (a obra de Machado)."
+  ],
+  [
+   "Diferença entre antítese e paradoxo",
+   "Antítese aproxima ideias opostas; paradoxo as funde numa ideia que parece impossível ('silêncio ensurdecedor')."
+  ],
+  [
+   "O que é catacrese?",
+   "Metáfora já incorporada ao uso, que supre a falta de nome: pé da mesa, braço da poltrona."
+  ]
+ ]
+}

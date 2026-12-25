@@ -46,3 +46,14 @@ Quais são os cinco critérios de textualidade?	Intencionalidade, aceitabilidade
 O que é informatividade?	O equilíbrio entre informações já conhecidas e novas no texto.	TRT3::Português::t005
 O que é situacionalidade?	A adequação do texto à situação comunicativa em que circula.	TRT3::Português::t005
 Cite três formas de intertextualidade	Citação, paródia e alusão (também paráfrase e epígrafe).	TRT3::Português::t005
+Diferença entre denotação e conotação	Denotação é o sentido literal; conotação é o sentido figurado, ampliado pelo contexto.	TRT3::Português::t006
+Diferença entre polissemia e homonímia	Polissemia: uma palavra com vários sentidos relacionados. Homonímia: palavras de mesma forma e sentidos sem relação.	TRT3::Português::t006
+O que são parônimos?	Palavras parecidas na escrita e na pronúncia, mas com sentidos diferentes.	TRT3::Português::t006
+Deferir x diferir	Deferir é conceder, atender; diferir é adiar ou divergir.	TRT3::Português::t006
+Ratificar x retificar	Ratificar é confirmar; retificar é corrigir.	TRT3::Português::t006
+Eminente x iminente	Eminente é ilustre; iminente é prestes a acontecer.	TRT3::Português::t006
+Infligir x infringir	Infligir é aplicar (pena, castigo); infringir é violar (lei, regra).	TRT3::Português::t006
+Mandado x mandato	Mandado é ordem judicial; mandato é procuração ou período de exercício de cargo.	TRT3::Português::t006
+O que é metonímia? Dê exemplo	Troca de um termo por outro com relação de proximidade: 'ler Machado' (a obra de Machado).	TRT3::Português::t006
+Diferença entre antítese e paradoxo	Antítese aproxima ideias opostas; paradoxo as funde numa ideia que parece impossível ('silêncio ensurdecedor').	TRT3::Português::t006
+O que é catacrese?	Metáfora já incorporada ao uso, que supre a falta de nome: pé da mesa, braço da poltrona.	TRT3::Português::t006

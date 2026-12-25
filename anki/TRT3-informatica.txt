@@ -59,3 +59,13 @@ Atalho para mostrar marcas de parágrafo e símbolos ocultos	Ctrl+* (Mostrar tud
 Atalhos de espaçamento simples, duplo e 1,5	Ctrl+1, Ctrl+2 e Ctrl+5.	TRT3::Informática::t019
 O que é preciso para gerar sumário automático?	Aplicar estilos de título aos títulos do documento.	TRT3::Informática::t019
 Recuo e margem são a mesma coisa?	Não: margem é da página; recuo é a distância do parágrafo em relação à margem.	TRT3::Informática::t019
+Como encerrar uma lista com marcadores no Word?	Pressionar Enter duas vezes num item vazio (ou desligar o botão Marcadores).	TRT3::Informática::t020
+Que teclas mudam o nível de um item da lista?	Tab desce um nível; Shift+Tab sobe um nível.	TRT3::Informática::t020
+O que faz Tab na última célula de uma tabela?	Cria uma nova linha.	TRT3::Informática::t020
+Como inserir uma tabulação dentro de uma célula?	Ctrl+Tab.	TRT3::Informática::t020
+Diferença entre mesclar e dividir células	Mesclar junta várias células em uma; dividir separa uma célula em várias.	TRT3::Informática::t020
+Onde fica Converter Texto em Tabela?	Inserir > Tabela > Converter Texto em Tabela.	TRT3::Informática::t020
+Quais guias contextuais aparecem com a tabela selecionada?	Design e Layout da tabela.	TRT3::Informática::t020
+Para que serve 'Repetir linhas de cabeçalho'?	Repetir a primeira linha da tabela no topo de cada página em que ela continua.	TRT3::Informática::t020
+Onde ficam as colunas de texto no Word 2016?	Na guia Layout, grupo Configurar Página, botão Colunas.	TRT3::Informática::t020
+Atalho de quebra de coluna e de quebra de página	Coluna: Ctrl+Shift+Enter. Página: Ctrl+Enter.	TRT3::Informática::t020

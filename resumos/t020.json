@@ -1,0 +1,132 @@
+{
+ "t": "t020",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Marcadores, tabelas e colunas",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016). Conferido em 25/12/2026 com a apostila de Informática (Gran) do Drive do Eduardo (marcadores, numeração, lista de vários níveis, guia Inserir > Tabela, converter texto em tabela, guias contextuais da tabela). Demais comandos e atalhos pelo funcionamento do Word em português.",
+ "resumo": "## Visão geral\nTrês recursos de organização do texto: **listas** (marcadores e numeração), **tabelas** e **colunas**. A FCC cobra **onde fica** cada comando (guia e grupo), as **teclas dentro da tabela** e a diferença entre **mesclar e dividir** células.\n\n## 1. Marcadores e numeração (Página Inicial > Parágrafo)\n- **Marcadores**: lista com símbolos; **Numeração**: lista com números ou letras; **Lista de Vários Níveis**: lista hierárquica (1, 1.1, 1.1.1).\n- Ao pressionar **Enter**, o Word cria um novo item. **Enter duas vezes** num item vazio **encerra** a lista.\n- **Tab** no início do item **desce um nível**; **Shift+Tab** **sobe um nível**.\n- **AutoFormatação**: começar a linha com \"1.\" ou \"*\" e um espaço cria a lista automaticamente.\n- É possível **reiniciar a numeração** ou **continuar** a anterior (botão direito no número).\n\n## 2. Tabelas\n- Criar: **Inserir > Tabela** (escolher linhas e colunas, **Inserir Tabela**, **Desenhar Tabela**, **Planilha do Excel**, **Tabelas Rápidas**).\n- **Converter texto em tabela**: selecionar o texto separado por tabulações, vírgulas ou parágrafos e usar **Inserir > Tabela > Converter Texto em Tabela**. O caminho inverso fica em **Layout (da tabela) > Converter em Texto**.\n- Selecionada a tabela, surgem as guias contextuais **Design** (estilos, sombreamento, bordas) e **Layout** (inserir e excluir linhas e colunas, **mesclar**, **dividir**, alinhamento, **fórmula**, **classificar**, **repetir linhas de cabeçalho**).\n- **Teclas na tabela**:\n  - **Tab**: vai para a **próxima célula**; na **última célula**, cria **nova linha**.\n  - **Shift+Tab**: volta para a célula anterior.\n  - **Ctrl+Tab**: insere uma **tabulação dentro** da célula.\n- **Mesclar células**: junta várias células em **uma**. **Dividir células**: separa uma em **várias**. **Dividir tabela**: parte a tabela em duas.\n- **Repetir linhas de cabeçalho**: repete a primeira linha no topo de cada página quando a tabela continua.\n- **Fórmula** (Layout > Dados): soma simples, como **=SUM(ABOVE)** para somar a coluna acima.\n\n## 3. Colunas (Layout > Configurar Página > Colunas)\n- Divide o texto em **colunas como de jornal** (uma, duas, três, esquerda, direita ou personalizadas, com **linha entre colunas**).\n- Pode valer para o documento inteiro ou **daqui em diante**, criando uma **quebra de seção** automática.\n- **Quebra de coluna**: **Ctrl+Shift+Enter** (ou Layout > Quebras > Coluna) leva o texto para o início da próxima coluna.\n\n## Quadro comparativo\n| Comando | Onde fica |\n|---|---|\n| Marcadores, Numeração, Vários Níveis | Página Inicial > Parágrafo |\n| Inserir tabela, Converter texto em tabela | Inserir > Tabelas |\n| Mesclar, Dividir, Fórmula, Converter em texto | Layout (contextual da tabela) |\n| Estilos e bordas da tabela | Design (contextual da tabela) |\n| Colunas e quebra de coluna | Layout > Configurar Página |\n\n| Tecla na tabela | Efeito |\n|---|---|\n| Tab | Próxima célula; nova linha na última |\n| Shift+Tab | Célula anterior |\n| Ctrl+Tab | Tabulação dentro da célula |\n\n## Pontos de memorização\n- **Enter duas vezes** encerra a lista; **Tab / Shift+Tab** mudam o nível.\n- Tabela: **Tab** avança e cria linha no fim; **Ctrl+Tab** tabula dentro da célula.\n- **Mesclar** junta; **dividir** separa.\n- Converter texto em tabela: **Inserir > Tabela**; tabela em texto: **Layout**.\n- Quebra de coluna: **Ctrl+Shift+Enter**; quebra de página: **Ctrl+Enter**.\n\n## Pegadinhas de prova\n> \"Tab na última célula da tabela sai da tabela\": **errado**. Cria **nova linha**.\n> \"Mesclar células divide uma célula em várias\": **errado**. É **dividir**.\n> \"Colunas ficam na guia Inserir\": **errado**. Ficam em **Layout**.\n> \"Ctrl+Enter insere quebra de coluna\": **errado**. Ctrl+Enter é **quebra de página**; coluna é **Ctrl+Shift+Enter**.\n\n## Revisão rápida\nListas ficam no grupo Parágrafo: Enter cria item, Enter duas vezes encerra, Tab e Shift+Tab mudam o nível. Tabelas se criam ou convertem pela guia Inserir e se editam pelas guias contextuais Design e Layout; Tab avança (e cria linha no fim), Ctrl+Tab tabula dentro da célula, mesclar junta e dividir separa. Colunas e quebra de coluna (Ctrl+Shift+Enter) ficam na guia Layout.",
+ "mapa": {
+  "n": "Word: marcadores, tabelas e colunas",
+  "c": [
+   {
+    "n": "Listas",
+    "c": [
+     {
+      "n": "Marcadores, Numeração, Vários Níveis"
+     },
+     {
+      "n": "Enter duas vezes encerra"
+     },
+     {
+      "n": "Tab desce nível; Shift+Tab sobe"
+     },
+     {
+      "n": "AutoFormatação com '1.' ou '*'"
+     }
+    ]
+   },
+   {
+    "n": "Criar tabela",
+    "c": [
+     {
+      "n": "Inserir > Tabela"
+     },
+     {
+      "n": "Desenhar, planilha do Excel, tabelas rápidas"
+     },
+     {
+      "n": "Converter texto em tabela"
+     }
+    ]
+   },
+   {
+    "n": "Editar tabela",
+    "c": [
+     {
+      "n": "Design: estilos e bordas"
+     },
+     {
+      "n": "Layout: mesclar, dividir, fórmula, classificar"
+     },
+     {
+      "n": "Repetir linhas de cabeçalho"
+     },
+     {
+      "n": "Converter em texto"
+     }
+    ]
+   },
+   {
+    "n": "Teclas",
+    "c": [
+     {
+      "n": "Tab: próxima célula, nova linha no fim"
+     },
+     {
+      "n": "Shift+Tab: anterior"
+     },
+     {
+      "n": "Ctrl+Tab: tabulação na célula"
+     }
+    ]
+   },
+   {
+    "n": "Colunas",
+    "c": [
+     {
+      "n": "Layout > Colunas"
+     },
+     {
+      "n": "Daqui em diante: quebra de seção"
+     },
+     {
+      "n": "Ctrl+Shift+Enter: quebra de coluna"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Como encerrar uma lista com marcadores no Word?",
+   "Pressionar Enter duas vezes num item vazio (ou desligar o botão Marcadores)."
+  ],
+  [
+   "Que teclas mudam o nível de um item da lista?",
+   "Tab desce um nível; Shift+Tab sobe um nível."
+  ],
+  [
+   "O que faz Tab na última célula de uma tabela?",
+   "Cria uma nova linha."
+  ],
+  [
+   "Como inserir uma tabulação dentro de uma célula?",
+   "Ctrl+Tab."
+  ],
+  [
+   "Diferença entre mesclar e dividir células",
+   "Mesclar junta várias células em uma; dividir separa uma célula em várias."
+  ],
+  [
+   "Onde fica Converter Texto em Tabela?",
+   "Inserir > Tabela > Converter Texto em Tabela."
+  ],
+  [
+   "Quais guias contextuais aparecem com a tabela selecionada?",
+   "Design e Layout da tabela."
+  ],
+  [
+   "Para que serve 'Repetir linhas de cabeçalho'?",
+   "Repetir a primeira linha da tabela no topo de cada página em que ela continua."
+  ],
+  [
+   "Onde ficam as colunas de texto no Word 2016?",
+   "Na guia Layout, grupo Configurar Página, botão Colunas."
+  ],
+  [
+   "Atalho de quebra de coluna e de quebra de página",
+   "Coluna: Ctrl+Shift+Enter. Página: Ctrl+Enter."
+  ]
+ ]
+}
