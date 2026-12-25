@@ -35,3 +35,27 @@ Onde se definem as permissões NTFS de uma pasta?	Em Propriedades > guia Seguran
 Cite as permissões NTFS padrão	Controle total, Modificar, Ler e executar, Listar conteúdo da pasta, Leitura e Gravação.	TRT3::Informática::t017
 Em conflito entre Permitir e Negar, o que vale?	Negar.	TRT3::Informática::t017
 Diferença entre guia Segurança e guia Compartilhamento	Segurança define as permissões NTFS no disco; Compartilhamento define o acesso pela rede.	TRT3::Informática::t017
+Como se organiza a Faixa de Opções do Word?	Os comandos ficam em grupos, e os grupos ficam em guias.	TRT3::Informática::t018
+Que guias aparecem ao inserir uma tabela no Word?	As guias contextuais Design e Layout da tabela.	TRT3::Informática::t018
+Extensões do documento padrão, do documento com macros e do modelo no Word	.docx, .docm e .dotx.	TRT3::Informática::t018
+O que acontece ao abrir um modelo .dotx?	O Word cria um documento novo baseado nele; o modelo fica intacto.	TRT3::Informática::t018
+Atalhos de Novo, Abrir e Salvar no Word em português	Ctrl+O, Ctrl+A e Ctrl+B.	TRT3::Informática::t018
+Atalho de Salvar como no Word	F12.	TRT3::Informática::t018
+Atalho de Selecionar tudo no Word em português	Ctrl+T.	TRT3::Informática::t018
+No campo Páginas da impressão, o que significam '2-6' e '2,6'?	2-6 imprime da página 2 à 6; 2,6 imprime só as páginas 2 e 6.	TRT3::Informática::t018
+Intervalo padrão de autorrecuperação do Word	10 minutos (ajustável de 1 a 120).	TRT3::Informática::t018
+O Word salva um documento como .jpg pelo Salvar como?	Não.	TRT3::Informática::t018
+Desde qual versão o Word abre e edita arquivos PDF?	Desde o Word 2013 (também no 2016 e no 365).	TRT3::Informática::t018
+Quais são os modos de exibição do Word?	Modo de Leitura, Layout de Impressão, Layout da Web, Estrutura de Tópicos e Rascunho.	TRT3::Informática::t018
+Atalhos de negrito, itálico e sublinhado no Word em português	Ctrl+N, Ctrl+I e Ctrl+S.	TRT3::Informática::t019
+Atalhos de alinhamento no Word em português	Ctrl+Q esquerda, Ctrl+E centralizar, Ctrl+G direita, Ctrl+J justificar.	TRT3::Informática::t019
+Atalhos de Localizar e Substituir no Word em português	Ctrl+L localizar; Ctrl+U substituir.	TRT3::Informática::t019
+Como deixar o Pincel de Formatação ativo para vários trechos?	Dar duplo clique no botão; Esc desativa.	TRT3::Informática::t019
+Atalhos para copiar e colar só a formatação	Ctrl+Shift+C e Ctrl+Shift+V.	TRT3::Informática::t019
+Atalhos de subscrito e sobrescrito	Ctrl+= subscrito; Ctrl+Shift++ sobrescrito.	TRT3::Informática::t019
+Atalho que alterna maiúsculas e minúsculas	Shift+F3.	TRT3::Informática::t019
+Atalho de colar especial	Ctrl+Alt+V.	TRT3::Informática::t019
+Atalho para mostrar marcas de parágrafo e símbolos ocultos	Ctrl+* (Mostrar tudo).	TRT3::Informática::t019
+Atalhos de espaçamento simples, duplo e 1,5	Ctrl+1, Ctrl+2 e Ctrl+5.	TRT3::Informática::t019
+O que é preciso para gerar sumário automático?	Aplicar estilos de título aos títulos do documento.	TRT3::Informática::t019
+Recuo e margem são a mesma coisa?	Não: margem é da página; recuo é a distância do parágrafo em relação à margem.	TRT3::Informática::t019

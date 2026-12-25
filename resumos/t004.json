@@ -1,0 +1,137 @@
+{
+ "t": "t004",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Nexos e operadores sequenciais",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (emprego de elementos de sequenciação textual e relações de sentido entre orações) e padrões das provas FCC. Conferido em 25/12/2026 com o quadro de coesão sequencial da apostila de Português (Gran) do Drive do Eduardo, até onde a cópia lida alcança. Classificação das conjunções pela gramática normativa; exemplos originais.",
+ "resumo": "## Visão geral\nNexos (conectivos, conjunções, operadores) ligam orações e parágrafos e dizem **qual é a relação** entre as ideias: causa, oposição, conclusão, condição. A FCC cobra quase sempre a **substituição**: \"a troca de X por Y **mantém o sentido** e a correção?\". Para acertar, é preciso saber o **valor** de cada conectivo e o **modo verbal** que ele pede.\n\n## 1. Conectivos por valor\n| Valor | Conectivos | Exemplo |\n|---|---|---|\n| **Adição** | e, nem, não só... mas também, além disso | Estudou e trabalhou. |\n| **Oposição (adversativa)** | mas, porém, contudo, todavia, entretanto, no entanto | Estudou, **porém** não passou. |\n| **Concessão** | embora, ainda que, mesmo que, conquanto, apesar de (que), se bem que | **Embora** tenha estudado, não passou. |\n| **Causa** | porque, visto que, já que, uma vez que, como (no início) | **Como** choveu, a audiência atrasou. |\n| **Explicação** | pois (antes do verbo), porque, que | Volte cedo, **pois** a sessão começa às 9h. |\n| **Conclusão** | logo, portanto, por isso, assim, então, pois (depois do verbo, entre vírgulas) | Choveu; a audiência, **pois**, atrasou. |\n| **Consequência** | tão... que, tanto... que, de modo que, de sorte que | Falou **tanto que** perdeu a voz. |\n| **Condição** | se, caso, desde que, contanto que, a menos que | **Caso** chova, a sessão será virtual. |\n| **Finalidade** | para que, a fim de que, para | Estudou **para que** pudesse passar. |\n| **Tempo** | quando, enquanto, assim que, logo que, depois que | **Assim que** saiu o edital, inscreveu-se. |\n| **Proporção** | à medida que, à proporção que, quanto mais... mais | **À medida que** estuda, aprende. |\n| **Conformidade** | conforme, segundo, consoante, como | **Conforme** prevê a lei, ... |\n| **Comparação** | como, tal qual, mais... (do) que, menos... (do) que | Corre **como** um atleta. |\n| **Alternância** | ou... ou, ora... ora, quer... quer | **Ora** chove, **ora** faz sol. |\n\n## 2. Regras que mais caem\n- **Oposição x concessão**: dizem quase o mesmo, mas a **concessão** vem com **subjuntivo** (\"embora **tenha**\"), e a adversativa com indicativo (\"mas **teve**\"). Trocar \"mas\" por \"embora\" exige **mudar o verbo e a ordem**.\n- **Pois**: **antes** do verbo é **explicativo/causal**; **depois** do verbo, entre vírgulas, é **conclusivo**.\n- **Como**: no início da frase, é **causal**; no meio, pode ser **comparativo** ou **conformativo**.\n- **À medida que** = **proporção**; **na medida em que** = **causa**. Não troque uma pela outra.\n- **Desde que**: com **subjuntivo** é **condição** (\"desde que **estude**\"); com indicativo é **tempo** (\"desde que **chegou**\").\n- **Se**: condição (\"se chover\"), mas também pode ser **integrante** (\"não sei **se** vem\").\n\n## 3. Operadores de sequência no texto\n- **Ordem e prioridade**: em primeiro lugar, primeiramente, sobretudo, principalmente, acima de tudo.\n- **Tempo**: a princípio, em seguida, posteriormente, por fim, atualmente, enquanto isso.\n- **Exemplificação e explicação**: por exemplo, isto é, ou seja, a saber.\n- **Resumo e conclusão**: em suma, em síntese, enfim, dessa forma.\n- **Retificação**: aliás, ou melhor, quer dizer.\n\n## Quadro comparativo\n| Troca | Mantém o sentido? |\n|---|---|\n| porém → contudo | Sim (ambas adversativas) |\n| porque → visto que | Sim (ambas causais) |\n| mas → embora | Só mudando o verbo para o subjuntivo e a estrutura |\n| portanto → porque | Não (conclusão x causa) |\n| à medida que → na medida em que | Não (proporção x causa) |\n| caso → se | Sim, ajustando o verbo (caso **chova** / se **chover**) |\n\n## Pontos de memorização\n- Adversativas: **mas, porém, contudo, todavia, entretanto, no entanto**.\n- Concessivas: **embora, ainda que, mesmo que, conquanto** + **subjuntivo**.\n- Conclusivas: **logo, portanto, por isso, pois (posposto)**.\n- Causais: **porque, visto que, já que, uma vez que, como (anteposto)**.\n- **À medida que** proporção; **na medida em que** causa.\n\n## Pegadinhas de prova\n> Trocar \"**portanto**\" por \"**porque**\" inverte a relação: conclusão vira causa.\n> Trocar \"**mas**\" por \"**embora**\" sem ajustar o verbo gera erro gramatical.\n> \"**Pois**\" entre vírgulas depois do verbo é **conclusivo**, não explicativo.\n> \"**Como**\" no início da frase é **causa**, não comparação.\n\n## Revisão rápida\nCada conectivo carrega uma relação: adição, oposição, concessão, causa, explicação, conclusão, consequência, condição, finalidade, tempo, proporção, conformidade, comparação. Na troca, a relação tem de ser a mesma e o verbo tem de concordar com o conectivo (concessão e condição pedem subjuntivo). Atenção a pois, como, desde que e à medida que.",
+ "mapa": {
+  "n": "Nexos e operadores sequenciais",
+  "c": [
+   {
+    "n": "Oposição",
+    "c": [
+     {
+      "n": "Adversativas: mas, porém, contudo, todavia"
+     },
+     {
+      "n": "Concessivas: embora, ainda que + subjuntivo"
+     }
+    ]
+   },
+   {
+    "n": "Causa e efeito",
+    "c": [
+     {
+      "n": "Causa: porque, visto que, já que, como (início)"
+     },
+     {
+      "n": "Explicação: pois (antes do verbo)"
+     },
+     {
+      "n": "Conclusão: logo, portanto, pois (depois)"
+     },
+     {
+      "n": "Consequência: tão... que, de modo que"
+     }
+    ]
+   },
+   {
+    "n": "Hipótese e objetivo",
+    "c": [
+     {
+      "n": "Condição: se, caso, desde que + subjuntivo"
+     },
+     {
+      "n": "Finalidade: para que, a fim de que"
+     }
+    ]
+   },
+   {
+    "n": "Tempo e proporção",
+    "c": [
+     {
+      "n": "Tempo: quando, assim que, enquanto"
+     },
+     {
+      "n": "Proporção: à medida que"
+     },
+     {
+      "n": "Na medida em que = causa"
+     }
+    ]
+   },
+   {
+    "n": "Outros",
+    "c": [
+     {
+      "n": "Conformidade: conforme, segundo, consoante"
+     },
+     {
+      "n": "Comparação: como, tal qual"
+     },
+     {
+      "n": "Adição: e, nem, não só... mas também"
+     }
+    ]
+   },
+   {
+    "n": "Sequenciadores",
+    "c": [
+     {
+      "n": "Em primeiro lugar, em seguida, por fim"
+     },
+     {
+      "n": "Isto é, ou seja"
+     },
+     {
+      "n": "Em suma, enfim"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Cite quatro conjunções adversativas",
+   "Mas, porém, contudo, todavia (também entretanto, no entanto)."
+  ],
+  [
+   "Cite três conjunções concessivas e o modo verbal que pedem",
+   "Embora, ainda que, mesmo que (conquanto); pedem subjuntivo."
+  ],
+  [
+   "Pois antes do verbo e pois depois do verbo: que valores?",
+   "Antes do verbo: explicativo ou causal. Depois do verbo, entre vírgulas: conclusivo."
+  ],
+  [
+   "'Como' no início da frase tem que valor?",
+   "Causal (Como choveu, a sessão atrasou)."
+  ],
+  [
+   "Diferença entre 'à medida que' e 'na medida em que'",
+   "À medida que indica proporção; na medida em que indica causa."
+  ],
+  [
+   "'Desde que' com subjuntivo e com indicativo",
+   "Com subjuntivo, condição; com indicativo, tempo."
+  ],
+  [
+   "Trocar 'portanto' por 'porque' mantém o sentido?",
+   "Não: portanto é conclusão; porque é causa."
+  ],
+  [
+   "Como trocar 'mas' por 'embora' corretamente?",
+   "Mudando o verbo para o subjuntivo e ajustando a estrutura: 'Estudou, mas não passou' → 'Embora tenha estudado, não passou'."
+  ],
+  [
+   "Cite três conjunções conclusivas",
+   "Logo, portanto, por isso (também pois posposto, assim, então)."
+  ],
+  [
+   "Valor de 'tão... que' e 'de modo que'",
+   "Consequência."
+  ]
+ ]
+}

@@ -28,3 +28,21 @@ O que é hipônimo?	Palavra de sentido mais específico, que é parte ou tipo de
 Como testar a que termo um pronome se refere?	Ver a concordância e substituir o pronome pelo candidato para conferir se o sentido se mantém.	TRT3::Português::t003
 'Anáfora' tem dois sentidos. Quais?	Na coesão, retomada de termo anterior; como figura de linguagem, repetição de palavra no início de frases seguidas.	TRT3::Português::t003
 Pronome 'isso' pode retomar uma oração inteira?	Sim, pode retomar uma ideia ou um período inteiro.	TRT3::Português::t003
+Cite quatro conjunções adversativas	Mas, porém, contudo, todavia (também entretanto, no entanto).	TRT3::Português::t004
+Cite três conjunções concessivas e o modo verbal que pedem	Embora, ainda que, mesmo que (conquanto); pedem subjuntivo.	TRT3::Português::t004
+Pois antes do verbo e pois depois do verbo: que valores?	Antes do verbo: explicativo ou causal. Depois do verbo, entre vírgulas: conclusivo.	TRT3::Português::t004
+'Como' no início da frase tem que valor?	Causal (Como choveu, a sessão atrasou).	TRT3::Português::t004
+Diferença entre 'à medida que' e 'na medida em que'	À medida que indica proporção; na medida em que indica causa.	TRT3::Português::t004
+'Desde que' com subjuntivo e com indicativo	Com subjuntivo, condição; com indicativo, tempo.	TRT3::Português::t004
+Trocar 'portanto' por 'porque' mantém o sentido?	Não: portanto é conclusão; porque é causa.	TRT3::Português::t004
+Como trocar 'mas' por 'embora' corretamente?	Mudando o verbo para o subjuntivo e ajustando a estrutura: 'Estudou, mas não passou' → 'Embora tenha estudado, não passou'.	TRT3::Português::t004
+Cite três conjunções conclusivas	Logo, portanto, por isso (também pois posposto, assim, então).	TRT3::Português::t004
+Valor de 'tão... que' e 'de modo que'	Consequência.	TRT3::Português::t004
+Diferença entre coesão e coerência	Coesão é a ligação gramatical entre as partes do texto; coerência é a lógica e a unidade de sentido.	TRT3::Português::t005
+Quais são os dois tipos de coesão?	Referencial (retoma ou antecipa termos) e sequencial (faz o texto avançar com conectivos).	TRT3::Português::t005
+Um texto coeso é sempre coerente?	Não.	TRT3::Português::t005
+Cite três princípios da coerência	Não contradição, progressão e relação com o conhecimento de mundo (e articulação lógica das ideias).	TRT3::Português::t005
+Quais são os cinco critérios de textualidade?	Intencionalidade, aceitabilidade, situacionalidade, informatividade e intertextualidade.	TRT3::Português::t005
+O que é informatividade?	O equilíbrio entre informações já conhecidas e novas no texto.	TRT3::Português::t005
+O que é situacionalidade?	A adequação do texto à situação comunicativa em que circula.	TRT3::Português::t005
+Cite três formas de intertextualidade	Citação, paródia e alusão (também paráfrase e epígrafe).	TRT3::Português::t005

@@ -1,0 +1,113 @@
+{
+ "t": "t005",
+ "m": "Língua Portuguesa",
+ "a": "Interpretação e textualidade",
+ "s": "Coerência e coesão",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (coesão e coerência) e padrões das provas FCC. Conferido em 25/12/2026 com a parte de coesão e coerência e critérios de textualidade da apostila de Português (Gran) do Drive do Eduardo. Exemplos originais.",
+ "resumo": "## Visão geral\n**Coesão** é a **ligação gramatical** entre as partes do texto (pronomes, conectivos, retomadas). **Coerência** é a **lógica do sentido**: o texto faz sentido, não se contradiz e combina com o mundo e com o contexto. Um texto pode ser coeso e incoerente, ou ter pouca coesão e ainda ser coerente. A FCC cobra os **dois tipos de coesão** e a **manutenção do sentido** em reescritas.\n\n## 1. Coesão\n- **Coesão referencial**: liga termos que se referem à **mesma coisa** (pronomes, sinônimos, hiperônimos, elipse). Ver o tópico de expressões referenciais.\n- **Coesão sequencial**: faz o texto **avançar**, ligando orações e parágrafos por **conectivos** com valor de tempo, causa, oposição, conclusão etc. Ver o tópico de nexos.\n- Recursos de coesão: **referência** (pronomes), **substituição** (outra palavra no lugar), **elipse** (omissão), **conjunção** (conectivos) e **coesão lexical** (repetição, sinônimos, hiperônimos).\n\n## 2. Coerência\n- **Não contradição**: o texto não afirma e nega a mesma coisa.\n- **Progressão**: acrescenta informação nova, sem girar em círculos.\n- **Relação com o mundo**: respeita o conhecimento compartilhado (\"O sol nasceu à meia-noite\" é incoerente, salvo em contexto ficcional).\n- **Articulação**: as ideias se relacionam de modo lógico; um conectivo de **conclusão** depois de algo que não sustenta a conclusão quebra a coerência.\n\n## 3. Critérios de textualidade (que a sua apostila lista)\n- **Intencionalidade**: o produtor quer construir um texto coerente para um propósito.\n- **Aceitabilidade**: o leitor reconhece aquilo como texto com sentido.\n- **Situacionalidade**: o texto é adequado à **situação** em que circula.\n- **Informatividade**: equilíbrio entre **informação conhecida e nova**.\n- **Intertextualidade**: relação com **outros textos** (citação, paródia, alusão, paráfrase).\n\n## 4. Como a FCC cobra\n- \"A substituição de X por Y **prejudica a coesão** ou **altera o sentido**?\" Checar se o novo termo tem o **mesmo referente** e o **mesmo valor**.\n- \"O termo X **retoma**...\" (referência) ou \"**estabelece relação de**...\" (sequencial).\n- Reescrita em que se **junta** duas frases: o conectivo escolhido precisa manter a **relação lógica** original.\n\n## Quadro comparativo\n| | Coesão | Coerência |\n|---|---|---|\n| O que é | Ligação gramatical entre as partes | Lógica e unidade de sentido |\n| Onde está | Na superfície do texto (palavras) | No sentido global |\n| Recursos | Pronomes, conectivos, elipse, sinônimos | Não contradição, progressão, relação com o mundo |\n| Pode faltar sem a outra? | Sim | Sim |\n\n| Coesão referencial | Coesão sequencial |\n|---|---|\n| Retoma ou antecipa termos | Faz o texto avançar |\n| Pronomes, sinônimos, hiperônimos, elipse | Conectivos e operadores |\n\n## Pontos de memorização\n- **Coesão** = conexão; **coerência** = sentido.\n- Dois tipos de coesão: **referencial** e **sequencial**.\n- Coerência: **não contradição, progressão, relação com o mundo, articulação lógica**.\n- Critérios de textualidade: **intencionalidade, aceitabilidade, situacionalidade, informatividade, intertextualidade**.\n\n## Pegadinhas de prova\n> \"Todo texto coeso é coerente\": **errado**. Dá para ligar bem frases sem sentido.\n> \"Um texto sem conectivos é necessariamente incoerente\": **errado**.\n> Troca de conectivo que **mantém a gramática** mas **muda a relação lógica**: altera o sentido.\n> Trocar um termo por **sinônimo de outro sentido** no contexto (\"legislação\" por \"compêndio\") quebra a coesão referencial.\n\n## Revisão rápida\nCoesão é a costura gramatical do texto: referencial (retomadas) e sequencial (conectivos). Coerência é a lógica: o texto não se contradiz, avança e faz sentido no mundo e na situação. Na prova, toda troca precisa manter referente e relação lógica.",
+ "mapa": {
+  "n": "Coerência e coesão",
+  "c": [
+   {
+    "n": "Coesão",
+    "c": [
+     {
+      "n": "Referencial: retomadas"
+     },
+     {
+      "n": "Sequencial: conectivos"
+     },
+     {
+      "n": "Referência, substituição, elipse, conjunção, léxico"
+     }
+    ]
+   },
+   {
+    "n": "Coerência",
+    "c": [
+     {
+      "n": "Não contradição"
+     },
+     {
+      "n": "Progressão"
+     },
+     {
+      "n": "Relação com o mundo"
+     },
+     {
+      "n": "Articulação lógica"
+     }
+    ]
+   },
+   {
+    "n": "Textualidade",
+    "c": [
+     {
+      "n": "Intencionalidade"
+     },
+     {
+      "n": "Aceitabilidade"
+     },
+     {
+      "n": "Situacionalidade"
+     },
+     {
+      "n": "Informatividade"
+     },
+     {
+      "n": "Intertextualidade"
+     }
+    ]
+   },
+   {
+    "n": "Na prova",
+    "c": [
+     {
+      "n": "Troca mantém referente?"
+     },
+     {
+      "n": "Troca mantém relação lógica?"
+     },
+     {
+      "n": "Junção de frases com o conectivo certo"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Diferença entre coesão e coerência",
+   "Coesão é a ligação gramatical entre as partes do texto; coerência é a lógica e a unidade de sentido."
+  ],
+  [
+   "Quais são os dois tipos de coesão?",
+   "Referencial (retoma ou antecipa termos) e sequencial (faz o texto avançar com conectivos)."
+  ],
+  [
+   "Um texto coeso é sempre coerente?",
+   "Não."
+  ],
+  [
+   "Cite três princípios da coerência",
+   "Não contradição, progressão e relação com o conhecimento de mundo (e articulação lógica das ideias)."
+  ],
+  [
+   "Quais são os cinco critérios de textualidade?",
+   "Intencionalidade, aceitabilidade, situacionalidade, informatividade e intertextualidade."
+  ],
+  [
+   "O que é informatividade?",
+   "O equilíbrio entre informações já conhecidas e novas no texto."
+  ],
+  [
+   "O que é situacionalidade?",
+   "A adequação do texto à situação comunicativa em que circula."
+  ],
+  [
+   "Cite três formas de intertextualidade",
+   "Citação, paródia e alusão (também paráfrase e epígrafe)."
+  ]
+ ]
+}

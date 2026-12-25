@@ -1,0 +1,158 @@
+{
+ "t": "t018",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Estrutura e modelos",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016). Conferido em 25/12/2026 com a parte de Word 365 da apostila de Informática (Gran) do Drive do Eduardo (formatos, guias, guia Arquivo, autorrecuperação). Atalhos do Word em português pelo funcionamento do programa.",
+ "resumo": "## Visão geral\nO edital de 2022 fala em **Word 2016**, e a sua apostila trata do **Word 365**: a estrutura é a mesma, com poucas diferenças de guias. A prova cobra **formatos de arquivo**, **modelos**, a **Faixa de Opções** (guias e grupos), a **guia Arquivo** e os **atalhos do Word em português**, que são diferentes dos do Word em inglês.\n\n## 1. Estrutura da janela\n- **Faixa de Opções**: comandos organizados em **grupos**, e os grupos em **guias**. Guias do Word 2016: **Arquivo, Página Inicial, Inserir, Design, Layout, Referências, Correspondências, Revisão e Exibir** (no 365 aparecem também **Desenhar** e **Ajuda**).\n- **Guias contextuais** surgem só quando há algo selecionado: ao inserir **tabela**, aparecem **Design e Layout** da tabela; ao selecionar **imagem**, a guia **Formatar**.\n- **Barra de Ferramentas de Acesso Rápido**: comandos frequentes (salvar, desfazer, refazer), personalizável.\n- **Barra de status**: número de páginas, de palavras, idioma, modos de exibição e **zoom**.\n- **Modos de exibição** (guia Exibir): **Modo de Leitura**, **Layout de Impressão** (padrão), **Layout da Web**, **Estrutura de Tópicos** e **Rascunho**.\n- A Faixa pode ser **personalizada** (ordem de guias, ocultar comandos) e **ocultada**, mas não dá para reduzir o tamanho dos ícones.\n\n## 2. Formatos de arquivo\n| Extensão | O que é |\n|---|---|\n| **.docx** | Documento padrão (XML) desde o Word 2007 |\n| .doc | Documento do Word 97-2003 |\n| **.docm** | Documento **com macros** |\n| **.dotx** | **Modelo** |\n| .dotm | Modelo com macros |\n| .dot | Modelo do Word 97-2003 |\n| .pdf / .xps | Formatos de página fixa (exportação) |\n| .rtf | Rich Text Format |\n| .odt | Formato do LibreOffice Writer |\n| .txt | Texto sem formatação |\n- O .docx ocupa **menos espaço** que o .doc e aceita mais recursos.\n- **Não** dá para salvar o documento como **.jpg** pelo Salvar como; só uma imagem do documento pode ser salva como imagem (botão direito > Salvar como Imagem).\n- O Word **abre e edita PDF** (converte o PDF em documento editável). A apostila apresenta isso como novidade do 365, mas o recurso já existe desde o **Word 2013**, portanto também no 2016.\n\n## 3. Modelos\n- **Modelo (.dotx)** é um arquivo-base com formatação, estilos e textos prontos (carta, currículo, relatório).\n- Ao abrir um modelo, o Word cria um **documento novo** baseado nele; o modelo continua intacto.\n- **Normal.dotm** é o modelo padrão em que se baseia o **Documento em branco**.\n- Para criar um modelo: **Salvar como** e escolher o tipo **Modelo do Word (.dotx)**.\n\n## 4. Guia Arquivo (modo Backstage)\n- Trata o **documento inteiro**: **Novo, Abrir, Informações, Salvar, Salvar como, Imprimir, Compartilhar, Exportar, Fechar, Conta e Opções**.\n- **Informações**: **propriedades** (metadados como autor, título, palavras-chave), **Proteger Documento** (senha, marcar como final, restringir edição), **Inspecionar** e **Gerenciar documento**.\n- **Salvar x Salvar como**: na **primeira vez**, os dois abrem a mesma janela; depois, **Salvar** só atualiza e **Salvar como** permite novo nome, local ou formato.\n- **Imprimir**: no campo de páginas, **hífen** indica intervalo (2-6 imprime da 2 à 6) e **vírgula** indica páginas avulsas (2,6 imprime só a 2 e a 6).\n- **Exportar**: gera **PDF/XPS** ou muda o tipo de arquivo.\n- **Opções > Salvar**: as **informações de autorrecuperação** são salvas por padrão a cada **10 minutos** (ajustável de 1 a 120).\n\n## 5. Atalhos do Word em português\n| Ação | Atalho |\n|---|---|\n| Novo documento | **Ctrl+O** |\n| Abrir | **Ctrl+A** |\n| Salvar | **Ctrl+B** |\n| Salvar como | **F12** |\n| Imprimir | **Ctrl+P** |\n| Fechar documento | **Ctrl+W** |\n| Selecionar tudo | **Ctrl+T** |\n| Desfazer / Refazer | **Ctrl+Z** / **Ctrl+R** |\n| Verificar ortografia e gramática | **F7** |\n\n## Quadro comparativo\n| | Word (português) | LibreOffice Writer |\n|---|---|---|\n| Salvar | Ctrl+B | Ctrl+S |\n| Abrir | Ctrl+A | Ctrl+O |\n| Novo | Ctrl+O | Ctrl+N |\n| Selecionar tudo | Ctrl+T | Ctrl+A |\n| Formato padrão | .docx | .odt |\n| Modelo | .dotx | .ott |\n\n## Pontos de memorização\n- Comandos em **grupos**, grupos em **guias**.\n- **.docx** padrão, **.docm** com macro, **.dotx** modelo.\n- **Ctrl+O novo, Ctrl+A abrir, Ctrl+B salvar, F12 salvar como, Ctrl+T selecionar tudo**.\n- Autorrecuperação: **10 minutos** por padrão.\n- Imprimir: **hífen = intervalo; vírgula = páginas avulsas**.\n\n## Pegadinhas de prova\n> \"Na Faixa de Opções, os comandos estão em guias, organizadas em grupos\": **errado**, é o contrário (grupos dentro de guias).\n> \"Ctrl+S salva o documento no Word em português\": **errado**. Ctrl+S é **sublinhado**; salvar é **Ctrl+B**.\n> \"O Word salva o documento como .jpg pelo Salvar como\": **errado**.\n> \"A autorrecuperação garante cópia de segurança do documento\": inverter causa e efeito. A autorrecuperação **salva periodicamente** informações para **recuperar** o documento depois de uma falha.\n> \"Imprimir 3,7 imprime da página 3 à 7\": **errado**. Imprime só a **3 e a 7**.\n\n## Revisão rápida\nO Word organiza comandos em grupos dentro de guias, com guias contextuais para tabela e imagem. O formato padrão é .docx; .docm tem macros e .dotx é modelo, que gera documento novo. A guia Arquivo cuida do documento inteiro: salvar, imprimir (hífen para intervalo, vírgula para avulsas), exportar PDF e proteger. Atalhos em português: Ctrl+O novo, Ctrl+A abrir, Ctrl+B salvar, F12 salvar como.",
+ "mapa": {
+  "n": "Word: estrutura e modelos",
+  "c": [
+   {
+    "n": "Janela",
+    "c": [
+     {
+      "n": "Faixa de Opções: guias > grupos > comandos"
+     },
+     {
+      "n": "Guias contextuais: tabela, imagem"
+     },
+     {
+      "n": "Acesso Rápido e barra de status"
+     },
+     {
+      "n": "Modos: Leitura, Impressão, Web, Tópicos, Rascunho"
+     }
+    ]
+   },
+   {
+    "n": "Formatos",
+    "c": [
+     {
+      "n": ".docx padrão"
+     },
+     {
+      "n": ".docm com macros"
+     },
+     {
+      "n": ".dotx modelo"
+     },
+     {
+      "n": ".pdf e .xps exportação"
+     },
+     {
+      "n": ".rtf, .odt, .txt"
+     },
+     {
+      "n": "Não salva como .jpg"
+     }
+    ]
+   },
+   {
+    "n": "Modelos",
+    "c": [
+     {
+      "n": "Arquivo-base com estilos"
+     },
+     {
+      "n": "Abre um documento novo"
+     },
+     {
+      "n": "Normal.dotm = documento em branco"
+     }
+    ]
+   },
+   {
+    "n": "Guia Arquivo",
+    "c": [
+     {
+      "n": "Informações: propriedades e proteção"
+     },
+     {
+      "n": "Salvar x Salvar como"
+     },
+     {
+      "n": "Imprimir: 2-6 intervalo; 2,6 avulsas"
+     },
+     {
+      "n": "Exportar PDF/XPS"
+     },
+     {
+      "n": "Autorrecuperação a cada 10 min"
+     }
+    ]
+   },
+   {
+    "n": "Atalhos (português)",
+    "c": [
+     {
+      "n": "Ctrl+O novo"
+     },
+     {
+      "n": "Ctrl+A abrir"
+     },
+     {
+      "n": "Ctrl+B salvar; F12 salvar como"
+     },
+     {
+      "n": "Ctrl+T selecionar tudo"
+     },
+     {
+      "n": "Ctrl+Z desfazer; Ctrl+R refazer"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Como se organiza a Faixa de Opções do Word?",
+   "Os comandos ficam em grupos, e os grupos ficam em guias."
+  ],
+  [
+   "Que guias aparecem ao inserir uma tabela no Word?",
+   "As guias contextuais Design e Layout da tabela."
+  ],
+  [
+   "Extensões do documento padrão, do documento com macros e do modelo no Word",
+   ".docx, .docm e .dotx."
+  ],
+  [
+   "O que acontece ao abrir um modelo .dotx?",
+   "O Word cria um documento novo baseado nele; o modelo fica intacto."
+  ],
+  [
+   "Atalhos de Novo, Abrir e Salvar no Word em português",
+   "Ctrl+O, Ctrl+A e Ctrl+B."
+  ],
+  [
+   "Atalho de Salvar como no Word",
+   "F12."
+  ],
+  [
+   "Atalho de Selecionar tudo no Word em português",
+   "Ctrl+T."
+  ],
+  [
+   "No campo Páginas da impressão, o que significam '2-6' e '2,6'?",
+   "2-6 imprime da página 2 à 6; 2,6 imprime só as páginas 2 e 6."
+  ],
+  [
+   "Intervalo padrão de autorrecuperação do Word",
+   "10 minutos (ajustável de 1 a 120)."
+  ],
+  [
+   "O Word salva um documento como .jpg pelo Salvar como?",
+   "Não."
+  ],
+  [
+   "Desde qual versão o Word abre e edita arquivos PDF?",
+   "Desde o Word 2013 (também no 2016 e no 365)."
+  ],
+  [
+   "Quais são os modos de exibição do Word?",
+   "Modo de Leitura, Layout de Impressão, Layout da Web, Estrutura de Tópicos e Rascunho."
+  ]
+ ]
+}

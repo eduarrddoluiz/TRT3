@@ -1,0 +1,146 @@
+{
+ "t": "t019",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Edição e formatação",
+ "criado": "2026-12-25",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016: edição e formatação). Conferido em 25/12/2026 com a guia Página Inicial da apostila de Informática (Gran) do Drive do Eduardo (Área de Transferência, Fonte, Parágrafo, Estilos, Edição e seus atalhos). Atalhos do Word em português.",
+ "resumo": "## Visão geral\nQuase toda questão de Word na FCC cai na **guia Página Inicial**: **Área de Transferência, Fonte, Parágrafo, Estilos e Edição**. O que mais se cobra é o **atalho certo em português** e a diferença entre **formatar caractere** (fonte) e **formatar parágrafo** (alinhamento, recuo, espaçamento).\n\n## 1. Área de Transferência\n- **Copiar Ctrl+C**, **Recortar Ctrl+X**, **Colar Ctrl+V**.\n- **Colar especial**: **Ctrl+Alt+V** (escolher o formato, por exemplo texto sem formatação).\n- **Pincel de Formatação**: copia a **formatação** de um trecho e aplica em outro. **Um clique** aplica uma vez; **duplo clique** mantém o pincel ativo para vários trechos (Esc encerra). Atalhos: **Ctrl+Shift+C** copia a formatação e **Ctrl+Shift+V** cola.\n\n## 2. Fonte (formatação de caractere)\n| Comando | Atalho |\n|---|---|\n| Negrito | **Ctrl+N** |\n| Itálico | **Ctrl+I** |\n| Sublinhado | **Ctrl+S** |\n| Subscrito (H₂O) | **Ctrl+=** |\n| Sobrescrito (m²) | **Ctrl+Shift++** |\n| Caixa de diálogo Fonte | **Ctrl+Shift+F** ou **Ctrl+Shift+P** |\n| Aumentar / diminuir fonte | **Ctrl+Shift+>** / **Ctrl+Shift+<** |\n| Alternar maiúsculas e minúsculas | **Shift+F3** |\n| Limpar formatação de caractere | **Ctrl+Espaço** |\n- Também no grupo Fonte: **tachado**, **cor da fonte**, **realce** (marca-texto) e **Limpar toda a formatação** (botão com borracha).\n\n## 3. Parágrafo\n| Comando | Atalho |\n|---|---|\n| Alinhar à esquerda | **Ctrl+Q** |\n| Centralizar | **Ctrl+E** |\n| Alinhar à direita | **Ctrl+G** |\n| Justificar | **Ctrl+J** |\n| Mostrar tudo (marcas de parágrafo ¶) | Ctrl+* (asterisco) |\n| Espaçamento simples / duplo / 1,5 | **Ctrl+1** / **Ctrl+2** / **Ctrl+5** |\n- Grupo Parágrafo também tem **marcadores, numeração, lista de vários níveis**, **aumentar e diminuir recuo**, **classificar**, **sombreamento** e **bordas**.\n- **Justificar** distribui o texto entre as margens esquerda e direita.\n- **Recuo** é a distância do texto em relação à **margem**; a margem é da página.\n\n## 4. Estilos\n- Conjunto de formatações salvo com um nome (**Normal, Título 1, Título 2**...).\n- Usar **estilos de título** permite gerar **sumário automático** (guia Referências) e navegar pelo **Painel de Navegação**.\n- Alterar um estilo atualiza **todos** os trechos que o usam.\n\n## 5. Edição\n- **Localizar**: **Ctrl+L** (abre o Painel de Navegação).\n- **Substituir**: **Ctrl+U** (troca uma palavra por outra, uma a uma ou todas).\n- **Ir para**: **F5** (ir a página, seção, linha).\n- **Selecionar**: tudo com **Ctrl+T**.\n\n## Quadro comparativo\n| Formatação de caractere (Fonte) | Formatação de parágrafo (Parágrafo) |\n|---|---|\n| Negrito, itálico, sublinhado | Alinhamento |\n| Tipo, tamanho e cor da fonte | Recuo |\n| Subscrito e sobrescrito | Espaçamento entre linhas e parágrafos |\n| Realce | Marcadores e numeração |\n\n| Atalho | Word (português) | O que muitos confundem |\n|---|---|---|\n| Ctrl+S | Sublinhado | Em inglês é salvar |\n| Ctrl+N | Negrito | Em inglês é novo |\n| Ctrl+E | Centralizar | |\n| Ctrl+G | Alinhar à direita | |\n| Ctrl+L | Localizar | Em inglês é alinhar à esquerda |\n| Ctrl+U | Substituir | Em inglês é sublinhado |\n\n## Pontos de memorização\n- **Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado**.\n- **Ctrl+Q esquerda, Ctrl+E centro, Ctrl+G direita, Ctrl+J justificar**.\n- **Ctrl+L localizar, Ctrl+U substituir**.\n- Pincel: **duplo clique** fixa; **Ctrl+Shift+C / Ctrl+Shift+V**.\n- **Ctrl+=** subscrito; **Ctrl+Shift++** sobrescrito; **Shift+F3** maiúsculas.\n\n## Pegadinhas de prova\n> \"Ctrl+U sublinha o texto no Word em português\": **errado**. Ctrl+U **substitui**; sublinhado é **Ctrl+S**.\n> \"Ctrl+L alinha à esquerda\": **errado** no Word em português. Ctrl+L **localiza**; à esquerda é **Ctrl+Q**.\n> \"Com um clique no Pincel de Formatação, ele fica ativo até pressionar Esc\": **errado**. Isso é com **duplo clique**.\n> \"Recuo e margem são a mesma coisa\": **errado**.\n> \"Para gerar sumário automático, basta deixar os títulos em negrito\": **errado**. É preciso usar os **estilos de título**.\n\n## Revisão rápida\nA guia Página Inicial reúne Área de Transferência (copiar, colar, pincel), Fonte (Ctrl+N, I, S, subscrito, sobrescrito), Parágrafo (Ctrl+Q, E, G, J, espaçamento, listas, recuos), Estilos (base do sumário) e Edição (Ctrl+L localizar, Ctrl+U substituir). Os atalhos em português diferem dos em inglês, e a prova explora isso.",
+ "mapa": {
+  "n": "Word: edição e formatação",
+  "c": [
+   {
+    "n": "Área de Transferência",
+    "c": [
+     {
+      "n": "Ctrl+C, Ctrl+X, Ctrl+V"
+     },
+     {
+      "n": "Colar especial Ctrl+Alt+V"
+     },
+     {
+      "n": "Pincel: 1 clique uma vez, 2 cliques fixa"
+     },
+     {
+      "n": "Ctrl+Shift+C / Ctrl+Shift+V"
+     }
+    ]
+   },
+   {
+    "n": "Fonte",
+    "c": [
+     {
+      "n": "Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado"
+     },
+     {
+      "n": "Ctrl+= subscrito; Ctrl+Shift++ sobrescrito"
+     },
+     {
+      "n": "Shift+F3 maiúsculas"
+     },
+     {
+      "n": "Ctrl+Espaço limpa formatação"
+     }
+    ]
+   },
+   {
+    "n": "Parágrafo",
+    "c": [
+     {
+      "n": "Ctrl+Q, Ctrl+E, Ctrl+G, Ctrl+J"
+     },
+     {
+      "n": "Ctrl+1, Ctrl+2, Ctrl+5 espaçamento"
+     },
+     {
+      "n": "Ctrl+* mostrar tudo"
+     },
+     {
+      "n": "Listas, recuos, bordas"
+     }
+    ]
+   },
+   {
+    "n": "Estilos",
+    "c": [
+     {
+      "n": "Normal, Título 1, Título 2"
+     },
+     {
+      "n": "Base do sumário automático"
+     },
+     {
+      "n": "Mudar o estilo muda todos"
+     }
+    ]
+   },
+   {
+    "n": "Edição",
+    "c": [
+     {
+      "n": "Ctrl+L localizar"
+     },
+     {
+      "n": "Ctrl+U substituir"
+     },
+     {
+      "n": "F5 ir para"
+     },
+     {
+      "n": "Ctrl+T selecionar tudo"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Atalhos de negrito, itálico e sublinhado no Word em português",
+   "Ctrl+N, Ctrl+I e Ctrl+S."
+  ],
+  [
+   "Atalhos de alinhamento no Word em português",
+   "Ctrl+Q esquerda, Ctrl+E centralizar, Ctrl+G direita, Ctrl+J justificar."
+  ],
+  [
+   "Atalhos de Localizar e Substituir no Word em português",
+   "Ctrl+L localizar; Ctrl+U substituir."
+  ],
+  [
+   "Como deixar o Pincel de Formatação ativo para vários trechos?",
+   "Dar duplo clique no botão; Esc desativa."
+  ],
+  [
+   "Atalhos para copiar e colar só a formatação",
+   "Ctrl+Shift+C e Ctrl+Shift+V."
+  ],
+  [
+   "Atalhos de subscrito e sobrescrito",
+   "Ctrl+= subscrito; Ctrl+Shift++ sobrescrito."
+  ],
+  [
+   "Atalho que alterna maiúsculas e minúsculas",
+   "Shift+F3."
+  ],
+  [
+   "Atalho de colar especial",
+   "Ctrl+Alt+V."
+  ],
+  [
+   "Atalho para mostrar marcas de parágrafo e símbolos ocultos",
+   "Ctrl+* (Mostrar tudo)."
+  ],
+  [
+   "Atalhos de espaçamento simples, duplo e 1,5",
+   "Ctrl+1, Ctrl+2 e Ctrl+5."
+  ],
+  [
+   "O que é preciso para gerar sumário automático?",
+   "Aplicar estilos de título aos títulos do documento."
+  ],
+  [
+   "Recuo e margem são a mesma coisa?",
+   "Não: margem é da página; recuo é a distância do parágrafo em relação à margem."
+  ]
+ ]
+}
