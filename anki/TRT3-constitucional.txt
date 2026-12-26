@@ -70,3 +70,22 @@ Quem pode propor ação popular e o que ela protege?	O cidadão; protege o patri
 Quais ações são gratuitas por força do art. 5º, LXXVII?	Habeas corpus e habeas data, além dos atos necessários ao exercício da cidadania, na forma da lei.	TRT3::Constitucional::t042
 O rol de direitos do art. 5º é exaustivo?	Não. O § 2º admite outros decorrentes do regime, dos princípios e dos tratados.	TRT3::Constitucional::t042
 Que emenda incluiu a razoável duração do processo e qual incluiu a proteção de dados pessoais?	EC 45/2004 (inciso LXXVIII) e EC 115/2022 (inciso LXXIX).	TRT3::Constitucional::t042
+Quais são os direitos sociais do art. 6º?	Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.	TRT3::Constitucional::t043
+Que emenda incluiu o transporte no art. 6º?	A EC 90/2015 (a alimentação veio com a EC 64/2010).	TRT3::Constitucional::t043
+Características do salário mínimo (art. 7º, IV)	Fixado em lei, nacionalmente unificado, capaz de atender às necessidades vitais básicas, com reajustes periódicos e vedada a vinculação para qualquer fim.	TRT3::Constitucional::t043
+Quando o salário pode ser reduzido?	Por convenção ou acordo coletivo (art. 7º, VI).	TRT3::Constitucional::t043
+Duração do trabalho e jornada em turnos ininterruptos	Até 8 horas diárias e 44 semanais; 6 horas em turnos ininterruptos de revezamento, salvo negociação coletiva.	TRT3::Constitucional::t043
+Adicional mínimo de hora extra	50% sobre a hora normal (art. 7º, XVI).	TRT3::Constitucional::t043
+Licença à gestante e estabilidade da gestante	Licença de 120 dias (art. 7º, XVIII); vedada a dispensa arbitrária da confirmação da gravidez até 5 meses após o parto (ADCT, art. 10, II, b).	TRT3::Constitucional::t043
+Licença-paternidade hoje e com a Lei 15.371/2026	5 dias pelo ADCT; a lei, em vigor em 1º/01/2027, amplia para 10 dias em 2027, 15 em 2028 e 20 em 2029 (este só se cumprida a meta fiscal). Para o servidor da Lei 8.112 continuam 5 dias.	TRT3::Constitucional::t043
+Aviso prévio na CF	Proporcional ao tempo de serviço, sendo no mínimo de 30 dias (art. 7º, XXI).	TRT3::Constitucional::t043
+Prazo de prescrição dos créditos trabalhistas (art. 7º, XXIX)	5 anos para trabalhadores urbanos e rurais, até o limite de 2 anos após a extinção do contrato.	TRT3::Constitucional::t043
+Regras de trabalho do menor (art. 7º, XXXIII)	Proibido trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, salvo como aprendiz, a partir de 14.	TRT3::Constitucional::t043
+Até que idade vai a assistência em creches e pré-escolas (art. 7º, XXV)?	Até 5 anos de idade.	TRT3::Constitucional::t043
+O seguro contra acidentes de trabalho exclui a indenização do empregador?	Não, quando o empregador agir com dolo ou culpa (art. 7º, XXVIII).	TRT3::Constitucional::t043
+A lei pode exigir autorização do Estado para fundar sindicato?	Não; ressalva-se apenas o registro no órgão competente (art. 8º, I).	TRT3::Constitucional::t043
+O que é a unicidade sindical?	Vedação de mais de uma organização sindical da mesma categoria na mesma base territorial, que não pode ser inferior à área de um Município (art. 8º, II).	TRT3::Constitucional::t043
+Estabilidade do dirigente sindical (art. 8º, VIII)	Desde o registro da candidatura e, se eleito, ainda que suplente, até 1 ano após o fim do mandato, salvo falta grave.	TRT3::Constitucional::t043
+De quem é exigível a contribuição confederativa?	Só dos filiados ao sindicato (Súmula Vinculante 40).	TRT3::Constitucional::t043
+Quem decide sobre a oportunidade da greve (art. 9º)?	Os trabalhadores; a lei define os serviços essenciais e o atendimento das necessidades inadiáveis.	TRT3::Constitucional::t043
+Quando a CF assegura representante dos empregados na empresa (art. 11)?	Nas empresas com mais de 200 empregados, com a eleição de um representante.	TRT3::Constitucional::t043

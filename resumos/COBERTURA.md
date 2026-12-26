@@ -58,7 +58,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t040 | Aplicabilidade e interpretação | ✔ | ✔ | 18 | 2026-12-26 |
 | t041 | Princípios fundamentais | ✔ | ✔ | 15 | 2026-12-26 |
 | t042 | Direitos individuais e coletivos | ✔ | ✔ | 21 | 2026-12-26 |
-| t043 | Direitos sociais | | | | |
+| t043 | Direitos sociais | ✔ | ✔ | 19 | 2026-12-26 |
 | t044 | Nacionalidade | | | | |
 | t045 | Direitos políticos | | | | |
 | t046 | Organização político-administrativa | | | | |
