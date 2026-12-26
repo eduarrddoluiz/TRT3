@@ -1,0 +1,144 @@
+{
+ "t": "t065",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Poderes hierárquico e disciplinar",
+ "criado": "2026-12-26",
+ "base": "Lei 9.784/1999, arts. 11 a 17; Lei 8.112/1990, arts. 116, IV, 127 a 130 e 143; CF/1988, art. 84, parágrafo único; Súmula 510 do STF. Conceitos conforme a doutrina usual.",
+ "resumo": "## Visão geral\nOs **poderes administrativos** são **poderes-deveres**: instrumentos que a lei dá ao agente para cumprir o interesse público, e que ele **não pode deixar de usar**. O **hierárquico** organiza a estrutura interna (quem manda em quem). O **disciplinar** pune quem tem **vínculo especial** com a Administração. A FCC cobra a diferença entre os dois e as regras de **delegação e avocação** da Lei 9.784.\n\n## 1. Poder hierárquico\n- É o poder de **distribuir e escalonar** funções entre os órgãos e de **ordenar e rever** a atuação dos subordinados.\n- Só existe **dentro da mesma pessoa jurídica**. **Não há hierarquia** entre a Administração direta e as entidades da indireta (há **tutela**), nem no exercício das funções típicas de **legislar e julgar** (o juiz não recebe ordens sobre como decidir).\n- **Prerrogativas** do superior:\n  - **dar ordens**, que o subordinado deve cumprir, **salvo quando manifestamente ilegais** (Lei 8.112, art. 116, IV);\n  - **fiscalizar** a atuação dos subordinados;\n  - **rever** os atos dos subordinados (anular ou revogar);\n  - **delegar** e **avocar** competências;\n  - **resolver conflitos** de competência.\n\n## 2. Delegação e avocação (Lei 9.784)\n- **Delegação** (arts. 11 a 14): um órgão ou autoridade transfere **parte** da sua competência a outro, **mesmo sem subordinação hierárquica**, quando for conveniente por razões técnicas, sociais, econômicas, jurídicas ou territoriais.\n  - **Não podem ser delegados** (art. 13): a edição de **atos normativos**, a **decisão de recursos** administrativos e as matérias de **competência exclusiva**. Dica: **CE-NO-RE** (exclusiva, normativos, recursos).\n  - O ato de delegação e sua revogação devem ser **publicados** no meio oficial; o ato especifica as matérias, os limites e a duração, e pode ter ressalva de exercício da atribuição delegada.\n  - A delegação é **revogável a qualquer tempo**.\n  - As decisões tomadas por delegação mencionam essa qualidade e são consideradas **editadas pelo delegado** (art. 14, § 3º). Por isso o mandado de segurança vai contra o **delegado** (Súmula 510 do STF).\n- **Avocação** (art. 15): o superior chama para si a competência do **subordinado**. É **excepcional e temporária**, por **motivos relevantes devidamente justificados**. Diferente da delegação, **exige hierarquia**.\n- Na CF, o Presidente pode delegar a ministros, ao PGR e ao AGU as atribuições do art. 84, **VI, XII e XXV** (primeira parte).\n\n## 3. Poder disciplinar\n- É o poder de **apurar infrações e aplicar penalidades** aos **servidores** e às pessoas sujeitas à **disciplina administrativa** por **vínculo especial** (por exemplo, empresa contratada, aluno de escola pública, usuário de biblioteca pública).\n- **Não** alcança o particular comum sem vínculo: sobre ele age o **poder de polícia**.\n- **Dever de apurar**: a autoridade que souber de irregularidade é **obrigada** a promover a apuração imediata, por **sindicância ou processo administrativo disciplinar** (Lei 8.112, art. 143). Deixar de apurar pode configurar crime de **condescendência criminosa**.\n- **Discricionariedade limitada**: a autoridade avalia a gravidade, os danos e os antecedentes ao escolher a pena (Lei 8.112, art. 128), mas, comprovada a infração, **punir é obrigatório**; e para certas faltas a lei já fixa a pena (demissão nos casos do art. 132).\n- Sempre com **contraditório e ampla defesa** e **motivação** do ato punitivo (art. 128, parágrafo único).\n- Ligação com o hierárquico: o disciplinar costuma **derivar** da hierarquia, mas **não depende** dela (a empresa contratada não é subordinada e mesmo assim sofre sanção).\n\n## 4. Os poderes em conjunto\n- **Vinculado**: a lei fixa todos os elementos do ato, sem escolha (por exemplo, aposentadoria compulsória).\n- **Discricionário**: a lei dá margem de **conveniência e oportunidade** dentro dos seus limites.\n- **Hierárquico** e **disciplinar** (este tópico); **regulamentar** e **de polícia** (próximo tópico).\n\n## Quadro comparativo\n| | Hierárquico | Disciplinar |\n|---|---|---|\n| Finalidade | Organizar, ordenar, rever | Apurar e punir |\n| Alcance | Subordinados da mesma pessoa jurídica | Servidores e quem tem vínculo especial |\n| Particular sem vínculo | Não | Não (é poder de polícia) |\n| Exemplo | Avocar um processo | Suspender servidor faltoso |\n\n## Pontos de memorização\n- Poderes são **poderes-deveres** e **irrenunciáveis**.\n- Não há hierarquia entre direta e indireta, nem na função típica de legislar e julgar.\n- Indelegáveis: **atos normativos, recursos e competência exclusiva**.\n- Delegação: **sem precisar de hierarquia**, revogável, publicada; ato tido como do **delegado**.\n- Avocação: **excepcional, temporária, justificada**, e **exige hierarquia**.\n- Disciplinar alcança quem tem **vínculo especial**; apurar é **obrigatório** (art. 143).\n\n## Pegadinhas de prova\n> \"A delegação de competência só é possível para órgão hierarquicamente subordinado\": **errado**. Cabe **mesmo sem subordinação** (art. 12).\n> \"A decisão de recurso administrativo pode ser delegada\": **errado** (art. 13, II).\n> \"Praticado o ato por delegação, o mandado de segurança é dirigido contra a autoridade delegante\": **errado**. Contra o **delegado** (Súmula 510).\n> \"A multa aplicada a empresa que descumpriu contrato administrativo decorre do poder de polícia\": **errado**. Há **vínculo especial**; é poder **disciplinar**.\n> \"A avocação é a regra e pode ser permanente\": **errado**. É **excepcional e temporária**.\n> \"Diante de infração comprovada, a autoridade pode deixar de punir por conveniência\": **errado**. Punir é **dever**; a margem está na escolha e dosagem da pena, quando a lei permite.\n\n## Revisão rápida\nO poder hierárquico organiza a estrutura dentro da mesma pessoa jurídica: o superior ordena, fiscaliza, revê, delega e avoca. Pela Lei 9.784, pode-se delegar mesmo sem hierarquia, menos atos normativos, recursos e competência exclusiva; a delegação é publicada e revogável, e o ato se considera do delegado. A avocação é excepcional, temporária, justificada e exige hierarquia. O poder disciplinar apura e pune servidores e quem tem vínculo especial (como contratados); a apuração é obrigatória, com ampla defesa e motivação. Sobre o particular comum, o que existe é poder de polícia.",
+ "mapa": {
+  "n": "Poderes hierárquico e disciplinar",
+  "c": [
+   {
+    "n": "Poderes-deveres",
+    "c": [
+     {
+      "n": "Irrenunciáveis"
+     },
+     {
+      "n": "Vinculado x discricionário"
+     }
+    ]
+   },
+   {
+    "n": "Hierárquico",
+    "c": [
+     {
+      "n": "Ordenar, fiscalizar, rever"
+     },
+     {
+      "n": "Só na mesma pessoa jurídica"
+     },
+     {
+      "n": "Não na indireta nem em legislar e julgar"
+     },
+     {
+      "n": "Ordem manifestamente ilegal não se cumpre"
+     }
+    ]
+   },
+   {
+    "n": "Delegação (arts. 11 a 14)",
+    "c": [
+     {
+      "n": "Mesmo sem hierarquia"
+     },
+     {
+      "n": "Não: normativos, recursos, exclusiva"
+     },
+     {
+      "n": "Publicada; revogável"
+     },
+     {
+      "n": "Ato do delegado (Súmula 510)"
+     }
+    ]
+   },
+   {
+    "n": "Avocação (art. 15)",
+    "c": [
+     {
+      "n": "Excepcional e temporária"
+     },
+     {
+      "n": "Motivos relevantes justificados"
+     },
+     {
+      "n": "Exige hierarquia"
+     }
+    ]
+   },
+   {
+    "n": "Disciplinar",
+    "c": [
+     {
+      "n": "Servidores e vínculo especial"
+     },
+     {
+      "n": "Apurar é obrigatório (art. 143)"
+     },
+     {
+      "n": "Ampla defesa e motivação"
+     },
+     {
+      "n": "Particular comum: poder de polícia"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que é poder hierárquico?",
+   "Poder de distribuir e escalonar funções e de ordenar, fiscalizar e rever a atuação dos subordinados dentro da mesma pessoa jurídica."
+  ],
+  [
+   "Existe hierarquia entre a Administração direta e a indireta?",
+   "Não. Existe vinculação e controle finalístico (tutela)."
+  ],
+  [
+   "O subordinado deve cumprir qualquer ordem do superior?",
+   "Não. Deve cumprir as ordens, salvo as manifestamente ilegais (Lei 8.112, art. 116, IV)."
+  ],
+  [
+   "Delegação exige subordinação hierárquica?",
+   "Não. Pode ser feita a órgão ou autoridade não subordinado (Lei 9.784, art. 12)."
+  ],
+  [
+   "O que não pode ser delegado (Lei 9.784, art. 13)?",
+   "Edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva."
+  ],
+  [
+   "A delegação pode ser revogada?",
+   "Sim, a qualquer tempo; o ato de delegação e sua revogação devem ser publicados no meio oficial."
+  ],
+  [
+   "Quem é considerado autor do ato praticado por delegação?",
+   "O delegado (art. 14, § 3º); contra ele cabe o mandado de segurança (Súmula 510 do STF)."
+  ],
+  [
+   "Requisitos da avocação (Lei 9.784, art. 15)",
+   "É excepcional e temporária, por motivos relevantes devidamente justificados, e recai sobre competência de órgão hierarquicamente inferior."
+  ],
+  [
+   "O que é poder disciplinar?",
+   "Poder de apurar infrações e aplicar penalidades a servidores e a quem tem vínculo especial com a Administração."
+  ],
+  [
+   "Multa a empresa contratada por descumprir o contrato: qual poder?",
+   "Disciplinar, porque há vínculo especial (contrato)."
+  ],
+  [
+   "A autoridade pode deixar de apurar irregularidade de que teve ciência?",
+   "Não. É obrigada a promover a apuração imediata por sindicância ou PAD (Lei 8.112, art. 143)."
+  ],
+  [
+   "O que a autoridade considera ao aplicar a penalidade (Lei 8.112, art. 128)?",
+   "A natureza e a gravidade da infração, os danos ao serviço, as circunstâncias agravantes ou atenuantes e os antecedentes funcionais."
+  ],
+  [
+   "Quais atribuições do Presidente podem ser delegadas (art. 84, parágrafo único)?",
+   "As dos incisos VI, XII e XXV, primeira parte, a ministros, ao Procurador-Geral da República e ao Advogado-Geral da União."
+  ]
+ ]
+}

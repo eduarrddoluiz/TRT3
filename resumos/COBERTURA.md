@@ -57,7 +57,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t039 | Conceito de Constituição | ✔ | ✔ | 15 | 2026-12-26 |
 | t040 | Aplicabilidade e interpretação | ✔ | ✔ | 18 | 2026-12-26 |
 | t041 | Princípios fundamentais | ✔ | ✔ | 15 | 2026-12-26 |
-| t042 | Direitos individuais e coletivos | | | | |
+| t042 | Direitos individuais e coletivos | ✔ | ✔ | 21 | 2026-12-26 |
 | t043 | Direitos sociais | | | | |
 | t044 | Nacionalidade | | | | |
 | t045 | Direitos políticos | | | | |
@@ -85,8 +85,8 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t062 | Administração direta e indireta | ✔ | ✔ | 16 | 2026-12-26 |
 | t063 | Centralização e descentralização | ✔ | ✔ | 14 | 2026-12-26 |
 | t064 | Autarquias, fundações, empresas públicas e sociedades de economia mista | ✔ | ✔ | 17 | 2026-12-26 |
-| t065 | Poderes hierárquico e disciplinar | | | | |
-| t066 | Poderes regulamentar e de polícia | | | | |
+| t065 | Poderes hierárquico e disciplinar | ✔ | ✔ | 13 | 2026-12-26 |
+| t066 | Poderes regulamentar e de polícia | ✔ | ✔ | 14 | 2026-12-26 |
 | t067 | Uso e abuso do poder | | | | |
 | t068 | Cargo, emprego e função | | | | |
 | t069 | Ato administrativo: conceito | | | | |

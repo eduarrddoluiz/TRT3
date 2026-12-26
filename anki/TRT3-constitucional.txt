@@ -49,3 +49,24 @@ Quando o Brasil foi parlamentarista?	No Império e entre 1961 e 1963.	TRT3::Cons
 A dignidade da pessoa humana está expressa na CF?	Sim, é fundamento expresso no art. 1º, III.	TRT3::Constitucional::t041
 Erradicar a pobreza é fundamento ou objetivo?	Objetivo (art. 3º, III).	TRT3::Constitucional::t041
 Concessão de asilo político está em qual artigo?	No art. 4º, X, entre os princípios das relações internacionais.	TRT3::Constitucional::t041
+Quais os cinco direitos do caput do art. 5º?	Vida, liberdade, igualdade, segurança e propriedade.	TRT3::Constitucional::t042
+Em que casos se pode entrar na casa sem consentimento do morador (art. 5º, XI)?	Em flagrante delito, desastre ou para prestar socorro, a qualquer hora; por determinação judicial, só durante o dia.	TRT3::Constitucional::t042
+Quando pode haver quebra do sigilo das comunicações telefônicas (art. 5º, XII)?	Por ordem judicial, nas hipóteses da lei, para investigação criminal ou instrução processual penal.	TRT3::Constitucional::t042
+CPI pode decretar interceptação telefônica?	Não. Pode quebrar sigilo bancário, fiscal e de dados, mas a interceptação depende de ordem judicial.	TRT3::Constitucional::t042
+Requisitos da reunião (art. 5º, XVI)	Pacífica, sem armas, em local aberto ao público, sem frustrar outra antes convocada, independentemente de autorização, exigido prévio aviso à autoridade.	TRT3::Constitucional::t042
+Como uma associação pode ser dissolvida ou suspensa (art. 5º, XIX)?	Só por decisão judicial; para a dissolução compulsória, exige-se trânsito em julgado.	TRT3::Constitucional::t042
+Quando a escusa de consciência leva à perda de direitos (art. 5º, VIII)?	Quando a pessoa a invoca para se eximir de obrigação legal a todos imposta e recusa a prestação alternativa fixada em lei.	TRT3::Constitucional::t042
+Como é a indenização na desapropriação e na requisição?	Desapropriação: justa e prévia, em dinheiro (salvo exceções da CF). Requisição: ulterior, se houver dano.	TRT3::Constitucional::t042
+Quais crimes são inafiançáveis e imprescritíveis?	Racismo (art. 5º, XLII) e ação de grupos armados contra a ordem constitucional e o Estado Democrático (XLIV).	TRT3::Constitucional::t042
+Quais crimes são inafiançáveis e insuscetíveis de graça ou anistia (art. 5º, XLIII)?	Tortura, tráfico ilícito de drogas, terrorismo e crimes hediondos.	TRT3::Constitucional::t042
+Penas proibidas pelo art. 5º, XLVII	Morte (salvo guerra declarada), caráter perpétuo, trabalhos forçados, banimento e penas cruéis.	TRT3::Constitucional::t042
+Regras de extradição (art. 5º, LI e LII)	Brasileiro nato nunca; naturalizado por crime comum anterior à naturalização ou tráfico comprovado; estrangeiro não por crime político ou de opinião.	TRT3::Constitucional::t042
+Quando cabe prisão civil por dívida?	Só do devedor voluntário e inescusável de alimentos; a do depositário infiel é ilícita (Súmula Vinculante 25).	TRT3::Constitucional::t042
+Princípios do júri (art. 5º, XXXVIII)	Plenitude de defesa, sigilo das votações, soberania dos veredictos e competência para os crimes dolosos contra a vida.	TRT3::Constitucional::t042
+Quando cabe mandado de segurança?	Para proteger direito líquido e certo não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de autoridade pública ou agente no exercício de atribuição pública.	TRT3::Constitucional::t042
+Quem pode impetrar mandado de segurança coletivo (art. 5º, LXX)?	Partido político com representação no Congresso Nacional; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 1 ano.	TRT3::Constitucional::t042
+Para que serve o habeas data?	Para conhecer ou retificar informações sobre a própria pessoa do impetrante em registros de entidades governamentais ou de caráter público.	TRT3::Constitucional::t042
+Quem pode propor ação popular e o que ela protege?	O cidadão; protege o patrimônio público, a moralidade administrativa, o meio ambiente e o patrimônio histórico e cultural; isenta de custas, salvo má-fé.	TRT3::Constitucional::t042
+Quais ações são gratuitas por força do art. 5º, LXXVII?	Habeas corpus e habeas data, além dos atos necessários ao exercício da cidadania, na forma da lei.	TRT3::Constitucional::t042
+O rol de direitos do art. 5º é exaustivo?	Não. O § 2º admite outros decorrentes do regime, dos princípios e dos tratados.	TRT3::Constitucional::t042
+Que emenda incluiu a razoável duração do processo e qual incluiu a proteção de dados pessoais?	EC 45/2004 (inciso LXXVIII) e EC 115/2022 (inciso LXXIX).	TRT3::Constitucional::t042
