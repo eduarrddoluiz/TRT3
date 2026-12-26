@@ -1,0 +1,51 @@
+#separator:tab
+#html:false
+#tags column:3
+Concepção sociológica de Constituição: autor e ideia	Ferdinand Lassalle: a Constituição real é a soma dos fatores reais de poder; sem eles, o texto é uma folha de papel.	TRT3::Constitucional::t039
+Concepção política de Constituição: autor e ideia	Carl Schmitt: Constituição é a decisão política fundamental; ele a distingue das leis constitucionais.	TRT3::Constitucional::t039
+Concepção jurídica de Constituição: autor e ideia	Hans Kelsen: Constituição é norma pura, no topo do ordenamento, fundamento de validade das demais (sentidos lógico-jurídico e jurídico-positivo).	TRT3::Constitucional::t039
+Quem defendeu a força normativa da Constituição?	Konrad Hesse, em resposta a Lassalle.	TRT3::Constitucional::t039
+O que é Constituição cesarista (bonapartista)?	A elaborada pelo governante e submetida ao povo só para ratificação, por plebiscito ou referendo.	TRT3::Constitucional::t039
+O que é Constituição rígida?	A que exige, para ser alterada, processo mais difícil que o das leis comuns.	TRT3::Constitucional::t039
+Qual Constituição brasileira foi semirrígida?	A de 1824.	TRT3::Constitucional::t039
+Constituição material e formal	Material: só normas de conteúdo constitucional (poder, competências, direitos). Formal: tudo o que está no texto solene, qualquer que seja o tema.	TRT3::Constitucional::t039
+Classificação da CF/1988	Promulgada, escrita, dogmática, rígida (super-rígida para parte da doutrina), formal, analítica, dirigente e eclética.	TRT3::Constitucional::t039
+Quais Constituições brasileiras foram outorgadas?	1824, 1937 e, para a maioria da doutrina, 1967 e a EC 1/1969.	TRT3::Constitucional::t039
+O preâmbulo da CF tem força normativa?	Não. Tem valor interpretativo, não é parâmetro de controle nem de reprodução obrigatória (STF, ADI 2076).	TRT3::Constitucional::t039
+Normas constitucionais originárias podem ser declaradas inconstitucionais?	Não. Não há hierarquia entre elas (STF, ADI 815).	TRT3::Constitucional::t039
+Status dos tratados de direitos humanos	Com aprovação em cada Casa, em dois turnos, por 3/5, equivalem a emenda (art. 5º, § 3º); sem esse rito, têm status supralegal (RE 466.343).	TRT3::Constitucional::t039
+Características do poder constituinte originário	Inicial, ilimitado juridicamente, incondicionado e autônomo; o titular é o povo.	TRT3::Constitucional::t039
+O que é Constituição dirigente?	A que fixa programas, metas e tarefas para o Estado, como a CF/1988.	TRT3::Constitucional::t039
+Características da norma de eficácia plena	Aplicabilidade direta, imediata e integral; não depende de lei e não pode ser restringida por ela.	TRT3::Constitucional::t040
+Características da norma de eficácia contida	Aplicabilidade direta e imediata, mas possivelmente não integral: produz todos os efeitos até que a lei os restrinja.	TRT3::Constitucional::t040
+Exemplo clássico de norma de eficácia contida	Art. 5º, XIII: livre exercício de profissão, atendidas as qualificações que a lei estabelecer.	TRT3::Constitucional::t040
+Características da norma de eficácia limitada	Aplicabilidade indireta, mediata e reduzida; depende de lei para produzir os efeitos principais.	TRT3::Constitucional::t040
+Quais as espécies de normas de eficácia limitada?	De princípio institutivo ou organizativo (estruturam órgãos) e de princípio programático (fixam programas e metas).	TRT3::Constitucional::t040
+O art. 113 da CF (lei disporá sobre os órgãos da Justiça do Trabalho) é norma de que tipo?	De eficácia limitada, de princípio institutivo.	TRT3::Constitucional::t040
+Normas de eficácia limitada produzem algum efeito antes da lei?	Sim, a eficácia negativa: revogam normas contrárias, impedem leis contrárias e orientam a interpretação.	TRT3::Constitucional::t040
+Qual a eficácia do direito de greve do servidor (art. 37, VII) e o que decidiu o STF?	Eficácia limitada; nos MI 670, 708 e 712 o STF mandou aplicar a lei de greve do setor privado no que couber.	TRT3::Constitucional::t040
+Classificação de Maria Helena Diniz	Supereficazes (cláusulas pétreas), de eficácia plena, relativa restringível (contida) e relativa complementável (limitada).	TRT3::Constitucional::t040
+O que diz o art. 5º, § 1º?	As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.	TRT3::Constitucional::t040
+Método tópico-problemático	Parte do problema concreto para encontrar a norma (Viehweg).	TRT3::Constitucional::t040
+Método hermenêutico-concretizador	Parte da norma e da pré-compreensão do intérprete para o caso concreto (Hesse).	TRT3::Constitucional::t040
+Método normativo-estruturante	Texto não se confunde com norma; a norma resulta do texto somado à realidade (Müller).	TRT3::Constitucional::t040
+Princípio da unidade da Constituição	A Constituição é interpretada como um todo harmônico, sem hierarquia entre suas normas originárias.	TRT3::Constitucional::t040
+Princípio da concordância prática (harmonização)	Em conflito entre bens constitucionais, conciliá-los sem sacrificar totalmente nenhum.	TRT3::Constitucional::t040
+Princípio da justeza (conformidade funcional)	O intérprete não pode alterar a repartição de funções estabelecida pela Constituição.	TRT3::Constitucional::t040
+O que é interpretação conforme a Constituição?	Diante de norma com mais de um sentido possível, adotar o que é compatível com a CF; não vale contra texto claro.	TRT3::Constitucional::t040
+Diferença entre mutação e reforma constitucional	Mutação muda o sentido da norma sem alterar o texto; reforma altera o texto por emenda.	TRT3::Constitucional::t040
+Quais são os fundamentos da República (art. 1º)?	Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.	TRT3::Constitucional::t041
+Quais são os objetivos fundamentais da República (art. 3º)?	Construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; promover o bem de todos, sem preconceitos.	TRT3::Constitucional::t041
+Dica para separar objetivos de princípios internacionais	Os objetivos (art. 3º) começam por verbo; os princípios das relações internacionais (art. 4º) são substantivos.	TRT3::Constitucional::t041
+Cite os princípios das relações internacionais (art. 4º)	Independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político.	TRT3::Constitucional::t041
+O que diz o parágrafo único do art. 4º?	O Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, para formar uma comunidade latino-americana de nações.	TRT3::Constitucional::t041
+Como o povo exerce o poder (art. 1º, parágrafo único)?	Por meio de representantes eleitos ou diretamente, nos termos da Constituição (democracia semidireta).	TRT3::Constitucional::t041
+Diferença entre plebiscito e referendo	Plebiscito é consulta prévia ao ato; referendo é consulta posterior, para ratificar ou rejeitar.	TRT3::Constitucional::t041
+Como são os Poderes segundo o art. 2º?	Independentes e harmônicos entre si.	TRT3::Constitucional::t041
+Quem tem soberania e quem tem autonomia?	A República Federativa do Brasil tem soberania; União, Estados, DF e Municípios têm autonomia.	TRT3::Constitucional::t041
+Quem forma a união indissolúvel do art. 1º?	Os Estados, os Municípios e o Distrito Federal.	TRT3::Constitucional::t041
+Desde quando o Brasil é república e federação?	Desde 1891 (a Constituição de 1891 consolidou as duas).	TRT3::Constitucional::t041
+Quando o Brasil foi parlamentarista?	No Império e entre 1961 e 1963.	TRT3::Constitucional::t041
+A dignidade da pessoa humana está expressa na CF?	Sim, é fundamento expresso no art. 1º, III.	TRT3::Constitucional::t041
+Erradicar a pobreza é fundamento ou objetivo?	Objetivo (art. 3º, III).	TRT3::Constitucional::t041
+Concessão de asilo político está em qual artigo?	No art. 4º, X, entre os princípios das relações internacionais.	TRT3::Constitucional::t041

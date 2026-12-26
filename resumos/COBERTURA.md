@@ -54,9 +54,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 
 | Tópico | Assunto | R | M | F | Publicado |
 |---|---|---|---|---|---|
-| t039 | Conceito de Constituição | | | | |
-| t040 | Aplicabilidade e interpretação | | | | |
-| t041 | Princípios fundamentais | | | | |
+| t039 | Conceito de Constituição | ✔ | ✔ | 15 | 2026-12-26 |
+| t040 | Aplicabilidade e interpretação | ✔ | ✔ | 18 | 2026-12-26 |
+| t041 | Princípios fundamentais | ✔ | ✔ | 15 | 2026-12-26 |
 | t042 | Direitos individuais e coletivos | | | | |
 | t043 | Direitos sociais | | | | |
 | t044 | Nacionalidade | | | | |
@@ -81,10 +81,10 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 
 | Tópico | Assunto | R | M | F | Publicado |
 |---|---|---|---|---|---|
-| t061 | Princípios básicos | | | | |
-| t062 | Administração direta e indireta | | | | |
-| t063 | Centralização e descentralização | | | | |
-| t064 | Autarquias, fundações, empresas públicas e sociedades de economia mista | | | | |
+| t061 | Princípios básicos | ✔ | ✔ | 21 | 2026-12-26 |
+| t062 | Administração direta e indireta | ✔ | ✔ | 16 | 2026-12-26 |
+| t063 | Centralização e descentralização | ✔ | ✔ | 14 | 2026-12-26 |
+| t064 | Autarquias, fundações, empresas públicas e sociedades de economia mista | ✔ | ✔ | 17 | 2026-12-26 |
 | t065 | Poderes hierárquico e disciplinar | | | | |
 | t066 | Poderes regulamentar e de polícia | | | | |
 | t067 | Uso e abuso do poder | | | | |

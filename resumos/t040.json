@@ -1,0 +1,182 @@
+{
+ "t": "t040",
+ "m": "Noções de Direito Constitucional",
+ "a": "Constituição e direitos fundamentais",
+ "s": "Aplicabilidade e interpretação",
+ "criado": "2026-12-26",
+ "base": "CF/1988, arts. 5º, XIII e § 1º, 7º, XX e XXVII, 37, I e VII, 102, § 1º, 103, § 2º, 113, 196 e 205; STF, MI 670, 708 e 712 (greve do servidor) e ADI 815. Classificação de eficácia de José Afonso da Silva e de Maria Helena Diniz, e métodos e princípios de interpretação conforme a doutrina usual (Canotilho, Hesse, Müller). Conferido com a sua apostila de Direito Constitucional, que usa a classificação de José Afonso da Silva.",
+ "resumo": "## Visão geral\nToda norma constitucional tem **alguma eficácia**. A pergunta da prova é **quanta** e **quando**: a norma já produz todos os efeitos sozinha, pode ser **restringida** por lei, ou **depende** de lei para funcionar? A classificação de **José Afonso da Silva** (plena, contida e limitada) responde à maioria das questões. A segunda metade do tema são os **princípios de interpretação**, cobrados por definição.\n\n## 1. Classificação de José Afonso da Silva\n- **Eficácia plena**: aplicabilidade **direta, imediata e integral**. Produz todos os efeitos desde a promulgação e **não admite restrição** por lei. Exemplos: art. 1º, art. 2º (separação dos Poderes), art. 14, § 2º (estrangeiros e conscritos não podem se alistar).\n- **Eficácia contida** (ou **restringível**, prospectiva): aplicabilidade **direta, imediata, mas possivelmente não integral**. Já vale por inteiro, mas a **lei pode reduzir** o alcance (ou outra norma constitucional, ou conceitos como ordem pública). Enquanto a lei não vem, vale **sem restrição**. Exemplo clássico: **art. 5º, XIII**, livre exercício de profissão, \"atendidas as qualificações profissionais que a **lei** estabelecer\" (o exame da OAB).\n- **Eficácia limitada**: aplicabilidade **indireta, mediata e reduzida**. **Depende de lei** para produzir os efeitos principais. Duas espécies:\n  - **de princípio institutivo ou organizativo**: traçam a estrutura de órgãos e institutos para a lei criar. Exemplos: art. 113 (a **lei** disporá sobre a constituição, a competência e as garantias dos órgãos da **Justiça do Trabalho**) e art. 102, § 1º (ADPF \"na forma da lei\");\n  - **de princípio programático**: traçam **programas e metas** do Estado. Exemplos: saúde (art. 196), educação (art. 205), proteção do mercado de trabalho da mulher (art. 7º, XX), proteção em face da **automação** (art. 7º, XXVII).\n- **Mesmo a limitada tem eficácia**: revoga as normas anteriores contrárias, impede leis contrárias (é parâmetro de controle) e orienta a interpretação. É a chamada **eficácia negativa**.\n- **Greve do servidor** (art. 37, VII) é norma **limitada**; como a lei não veio, o STF mandou aplicar a **lei de greve do setor privado** no que couber (MI 670, 708 e 712).\n- A falta da lei que regulamenta norma limitada é combatida por **mandado de injunção** (caso concreto) e por **ação direta de inconstitucionalidade por omissão** (art. 103, § 2º).\n\n## 2. Outras classificações\n- **Maria Helena Diniz**: normas **supereficazes ou de eficácia absoluta** (não podem ser abolidas nem por emenda, as **cláusulas pétreas**), de **eficácia plena**, de **eficácia relativa restringível** (= contida) e de **eficácia relativa complementável** (= limitada).\n- **Art. 5º, § 1º**: as normas que definem **direitos e garantias fundamentais** têm **aplicação imediata**. Isso não transforma todas em plenas; é uma diretriz de máxima efetividade.\n\n## 3. Métodos de interpretação\n- **Jurídico ou clássico** (hermenêutico clássico): a Constituição é uma lei e se interpreta pelos métodos tradicionais: **gramatical, lógico, sistemático, histórico e teleológico**.\n- **Tópico-problemático** (Viehweg): parte do **problema concreto** para a norma.\n- **Hermenêutico-concretizador** (Hesse): parte da **norma** e da **pré-compreensão** do intérprete para o caso.\n- **Científico-espiritual** (Smend): a Constituição como expressão dos **valores** da comunidade, fator de integração.\n- **Normativo-estruturante** (Müller): **texto não é norma**; a norma resulta do texto mais a realidade (programa normativo e âmbito normativo).\n\n## 4. Princípios de interpretação\n- **Unidade da Constituição**: interpretar o texto como um **todo harmônico**, sem hierarquia entre normas originárias (\"a Constituição não se interpreta em tiras\").\n- **Efeito integrador**: preferir as soluções que favorecem a **integração política e social**.\n- **Máxima efetividade (eficiência)**: dar à norma, sobretudo aos direitos fundamentais, o **maior alcance** possível.\n- **Justeza ou conformidade funcional**: o intérprete **não pode alterar a repartição de funções** feita pela Constituição (o juiz não vira legislador).\n- **Concordância prática ou harmonização**: em conflito entre bens constitucionais, **conciliar** os dois, sem sacrificar um por inteiro.\n- **Força normativa**: preferir a interpretação que dá **eficácia e permanência** à Constituição.\n- **Interpretação conforme a Constituição**: diante de norma **com mais de um sentido**, escolher o que se ajusta à CF. Tem limite: não vale contra texto claro nem para criar norma nova.\n- **Mutação constitucional**: mudança **informal** do sentido da norma **sem mudar o texto** (por exemplo, por nova interpretação do STF). Difere da **reforma**, que muda o texto por emenda.\n\n## Quadro comparativo\n| Eficácia | Aplicabilidade | Lei | Exemplo |\n|---|---|---|---|\n| Plena | Direta, imediata, integral | Não restringe | Art. 2º |\n| Contida | Direta, imediata, talvez não integral | Pode restringir | Art. 5º, XIII |\n| Limitada | Indireta, mediata, reduzida | É necessária | Arts. 37, VII, 113, 196 |\n\n## Pontos de memorização\n- **Contida**: vale tudo **até** a lei restringir. **Limitada**: vale pouco **até** a lei completar.\n- Limitada tem duas espécies: **institutiva** (órgãos) e **programática** (programas).\n- Greve do servidor: **limitada**; aplica-se a lei privada (MI 670, 708 e 712).\n- **Concordância prática** = harmonizar bens em conflito. **Justeza** = não mudar funções.\n- **Mutação** muda o sentido; **emenda** muda o texto.\n\n## Pegadinhas de prova\n> \"A norma de eficácia contida depende de lei para produzir efeitos\": **errado**. Já produz todos; a lei só pode **restringir**.\n> \"Normas de eficácia limitada não produzem nenhum efeito antes da lei\": **errado**. Têm **eficácia negativa** (revogam e servem de parâmetro).\n> \"Normas programáticas são meros conselhos, sem caráter jurídico\": **errado**. São **normas** e vinculam o legislador.\n> \"O art. 5º, § 1º, torna todas as normas de direitos fundamentais de eficácia plena\": **errado**. Algumas continuam limitadas (por exemplo, art. 7º, XXVII).\n> \"Mutação constitucional altera o texto da Constituição\": **errado**. Muda a **interpretação**, sem mudar o texto.\n> \"Pelo princípio da justeza, o intérprete pode corrigir a repartição de funções\": **errado**. O princípio **proíbe** isso.\n\n## Revisão rápida\nPlena: tudo, já e sem restrição (art. 2º). Contida: tudo, já, mas a lei pode encolher (art. 5º, XIII). Limitada: precisa de lei, institutiva (art. 113, Justiça do Trabalho) ou programática (saúde, educação), com eficácia negativa; contra a omissão, mandado de injunção e ADO. Maria Helena Diniz acrescenta as supereficazes (cláusulas pétreas). Princípios de interpretação: unidade, efeito integrador, máxima efetividade, justeza, concordância prática, força normativa e interpretação conforme. Mutação muda o sentido sem mudar o texto.",
+ "mapa": {
+  "n": "Aplicabilidade e interpretação",
+  "c": [
+   {
+    "n": "José Afonso da Silva",
+    "c": [
+     {
+      "n": "Plena: direta, imediata, integral"
+     },
+     {
+      "n": "Contida: lei pode restringir"
+     },
+     {
+      "n": "Limitada: depende de lei"
+     }
+    ]
+   },
+   {
+    "n": "Limitada",
+    "c": [
+     {
+      "n": "Institutiva: órgãos (art. 113)"
+     },
+     {
+      "n": "Programática: metas (art. 196)"
+     },
+     {
+      "n": "Eficácia negativa"
+     },
+     {
+      "n": "Omissão: MI e ADO"
+     }
+    ]
+   },
+   {
+    "n": "Maria Helena Diniz",
+    "c": [
+     {
+      "n": "Supereficazes: cláusulas pétreas"
+     },
+     {
+      "n": "Plena"
+     },
+     {
+      "n": "Restringível = contida"
+     },
+     {
+      "n": "Complementável = limitada"
+     }
+    ]
+   },
+   {
+    "n": "Métodos",
+    "c": [
+     {
+      "n": "Clássico: gramatical, sistemático, histórico, teleológico"
+     },
+     {
+      "n": "Tópico-problemático: parte do problema"
+     },
+     {
+      "n": "Hermenêutico-concretizador: parte da norma"
+     },
+     {
+      "n": "Científico-espiritual: valores"
+     },
+     {
+      "n": "Normativo-estruturante: texto não é norma"
+     }
+    ]
+   },
+   {
+    "n": "Princípios",
+    "c": [
+     {
+      "n": "Unidade"
+     },
+     {
+      "n": "Efeito integrador"
+     },
+     {
+      "n": "Máxima efetividade"
+     },
+     {
+      "n": "Justeza"
+     },
+     {
+      "n": "Concordância prática"
+     },
+     {
+      "n": "Força normativa"
+     },
+     {
+      "n": "Interpretação conforme"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Características da norma de eficácia plena",
+   "Aplicabilidade direta, imediata e integral; não depende de lei e não pode ser restringida por ela."
+  ],
+  [
+   "Características da norma de eficácia contida",
+   "Aplicabilidade direta e imediata, mas possivelmente não integral: produz todos os efeitos até que a lei os restrinja."
+  ],
+  [
+   "Exemplo clássico de norma de eficácia contida",
+   "Art. 5º, XIII: livre exercício de profissão, atendidas as qualificações que a lei estabelecer."
+  ],
+  [
+   "Características da norma de eficácia limitada",
+   "Aplicabilidade indireta, mediata e reduzida; depende de lei para produzir os efeitos principais."
+  ],
+  [
+   "Quais as espécies de normas de eficácia limitada?",
+   "De princípio institutivo ou organizativo (estruturam órgãos) e de princípio programático (fixam programas e metas)."
+  ],
+  [
+   "O art. 113 da CF (lei disporá sobre os órgãos da Justiça do Trabalho) é norma de que tipo?",
+   "De eficácia limitada, de princípio institutivo."
+  ],
+  [
+   "Normas de eficácia limitada produzem algum efeito antes da lei?",
+   "Sim, a eficácia negativa: revogam normas contrárias, impedem leis contrárias e orientam a interpretação."
+  ],
+  [
+   "Qual a eficácia do direito de greve do servidor (art. 37, VII) e o que decidiu o STF?",
+   "Eficácia limitada; nos MI 670, 708 e 712 o STF mandou aplicar a lei de greve do setor privado no que couber."
+  ],
+  [
+   "Classificação de Maria Helena Diniz",
+   "Supereficazes (cláusulas pétreas), de eficácia plena, relativa restringível (contida) e relativa complementável (limitada)."
+  ],
+  [
+   "O que diz o art. 5º, § 1º?",
+   "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata."
+  ],
+  [
+   "Método tópico-problemático",
+   "Parte do problema concreto para encontrar a norma (Viehweg)."
+  ],
+  [
+   "Método hermenêutico-concretizador",
+   "Parte da norma e da pré-compreensão do intérprete para o caso concreto (Hesse)."
+  ],
+  [
+   "Método normativo-estruturante",
+   "Texto não se confunde com norma; a norma resulta do texto somado à realidade (Müller)."
+  ],
+  [
+   "Princípio da unidade da Constituição",
+   "A Constituição é interpretada como um todo harmônico, sem hierarquia entre suas normas originárias."
+  ],
+  [
+   "Princípio da concordância prática (harmonização)",
+   "Em conflito entre bens constitucionais, conciliá-los sem sacrificar totalmente nenhum."
+  ],
+  [
+   "Princípio da justeza (conformidade funcional)",
+   "O intérprete não pode alterar a repartição de funções estabelecida pela Constituição."
+  ],
+  [
+   "O que é interpretação conforme a Constituição?",
+   "Diante de norma com mais de um sentido possível, adotar o que é compatível com a CF; não vale contra texto claro."
+  ],
+  [
+   "Diferença entre mutação e reforma constitucional",
+   "Mutação muda o sentido da norma sem alterar o texto; reforma altera o texto por emenda."
+  ]
+ ]
+}

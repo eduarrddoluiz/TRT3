@@ -1,0 +1,71 @@
+#separator:tab
+#html:false
+#tags column:3
+Quais são os dois supraprincípios do Direito Administrativo?	Supremacia do interesse público sobre o privado e indisponibilidade do interesse público. Ambos são implícitos.	TRT3::Administrativo::t061
+Qual supraprincípio gera prerrogativas e qual gera sujeições?	Supremacia: prerrogativas (poderes). Indisponibilidade: sujeições (deveres, como licitação, concurso e prestação de contas).	TRT3::Administrativo::t061
+A supremacia do interesse público está presente em toda a atividade administrativa?	Não. Nos atos de gestão a Administração age quase como particular. A indisponibilidade, sim, está em toda atividade.	TRT3::Administrativo::t061
+Quais são os princípios expressos no art. 37, caput, da CF?	Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).	TRT3::Administrativo::t061
+A quem se aplicam os princípios do art. 37, caput?	À Administração direta e indireta de qualquer dos Poderes da União, dos Estados, do DF e dos Municípios.	TRT3::Administrativo::t061
+Diferença entre legalidade para o particular e para a Administração	O particular pode fazer tudo o que a lei não proíbe (art. 5º, II). A Administração só pode fazer o que a lei determina ou autoriza.	TRT3::Administrativo::t061
+O que é reserva legal?	Exigência de lei formal para tratar de certa matéria, sem medida provisória nem decreto.	TRT3::Administrativo::t061
+Quais os três sentidos da impessoalidade?	Finalidade (interesse público), isonomia (tratamento igual) e vedação à promoção pessoal de autoridades (art. 37, § 1º).	TRT3::Administrativo::t061
+Remover um servidor para puni-lo viola qual princípio e gera qual vício?	Impessoalidade (finalidade); é desvio de finalidade e o ato é nulo.	TRT3::Administrativo::t061
+O que a publicidade oficial não pode conter (art. 37, § 1º)?	Nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. Deve ter caráter educativo, informativo ou de orientação social.	TRT3::Administrativo::t061
+Ato legal, mas imoral: qual a consequência?	É nulo e deve ser anulado; a moralidade é princípio jurídico e objetivo.	TRT3::Administrativo::t061
+O que proíbe a Súmula Vinculante 13?	Nomear cônjuge, companheiro ou parente até o 3º grau, inclusive por afinidade, da autoridade nomeante ou de servidor da mesma pessoa jurídica em cargo de direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, inclusive por designações recíprocas.	TRT3::Administrativo::t061
+A SV 13 alcança cargos de natureza política, como secretário municipal?	Em regra não, segundo o STF, salvo fraude ou falta de qualificação do nomeado.	TRT3::Administrativo::t061
+A publicidade é requisito de validade ou de eficácia do ato?	De eficácia.	TRT3::Administrativo::t061
+Quais as exceções constitucionais à publicidade?	Sigilo imprescindível à segurança da sociedade e do Estado (art. 5º, XXXIII) e defesa da intimidade ou do interesse social (art. 5º, LX).	TRT3::Administrativo::t061
+Que emenda incluiu o princípio da eficiência no art. 37?	A EC 19/1998 (reforma administrativa).	TRT3::Administrativo::t061
+O que dizem as Súmulas 346 e 473 do STF?	A Administração pode anular seus próprios atos ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos e ressalvada a apreciação judicial (autotutela).	TRT3::Administrativo::t061
+Prazo para a Administração anular ato que favorece destinatário de boa-fé	5 anos da data em que foi praticado, salvo má-fé (art. 54 da Lei 9.784/1999).	TRT3::Administrativo::t061
+Diferença entre autotutela e tutela administrativa	Autotutela: a Administração revê os próprios atos. Tutela: controle finalístico da direta sobre a indireta, sem hierarquia.	TRT3::Administrativo::t061
+O que é motivação aliunde?	Motivação que remete a parecer, informação ou decisão anterior, que passa a fazer parte do ato (art. 50, § 1º, da Lei 9.784).	TRT3::Administrativo::t061
+O que exige o princípio da especialidade?	Que a entidade da Administração indireta atue só na finalidade prevista na lei que a criou ou autorizou.	TRT3::Administrativo::t061
+Quais entidades compõem a Administração indireta (DL 200, art. 4º, II)?	Autarquias, fundações públicas, empresas públicas e sociedades de economia mista.	TRT3::Administrativo::t062
+O que compõe a Administração direta federal?	Os serviços integrados na estrutura da Presidência da República e dos Ministérios (DL 200, art. 4º, I).	TRT3::Administrativo::t062
+Diferença entre órgão e entidade (Lei 9.784, art. 1º, § 2º)	Órgão é unidade de atuação sem personalidade jurídica; entidade é unidade de atuação dotada de personalidade jurídica.	TRT3::Administrativo::t062
+O que é autoridade para a Lei 9.784?	O servidor ou agente público dotado de poder de decisão.	TRT3::Administrativo::t062
+O que diz a teoria do órgão?	A atuação do agente é imputada à pessoa jurídica a que o órgão pertence, não ao agente nem ao órgão.	TRT3::Administrativo::t062
+Existem órgãos na Administração indireta?	Sim. Uma autarquia, por exemplo, tem órgãos internos (Lei 9.784, art. 1º, § 2º, I).	TRT3::Administrativo::t062
+Órgão público pode ir a juízo?	Órgãos independentes e autônomos têm capacidade processual para defender suas prerrogativas institucionais (Súmula 525 do STJ, sobre Câmara de Vereadores).	TRT3::Administrativo::t062
+Cite exemplos de órgãos independentes	Presidência da República, Casas do Congresso, tribunais e juízos, Ministério Público e tribunais de contas.	TRT3::Administrativo::t062
+O que é um órgão colegiado?	Aquele em que a decisão é tomada pelo conjunto dos membros, como um conselho.	TRT3::Administrativo::t062
+Critério de Administração Pública adotado no Brasil	O formal (subjetivo): integra a Administração quem a lei põe nela, ainda que explore atividade econômica.	TRT3::Administrativo::t062
+Como são criadas as entidades da indireta (art. 37, XIX)?	Lei específica cria a autarquia e autoriza a instituição de empresa pública, sociedade de economia mista e fundação; lei complementar define as áreas da fundação.	TRT3::Administrativo::t062
+Criação de subsidiárias de empresa estatal (art. 37, XX)	Depende de autorização legislativa, em cada caso; o STF aceita autorização genérica na lei que criou a estatal.	TRT3::Administrativo::t062
+Há hierarquia entre a Administração direta e a indireta?	Não. Há vinculação e controle finalístico (tutela ou supervisão ministerial).	TRT3::Administrativo::t062
+O que a supervisão ministerial busca assegurar na indireta (DL 200, art. 26)?	Os objetivos da entidade, a harmonia com a política do governo, a eficiência e a autonomia administrativa, operacional e financeira.	TRT3::Administrativo::t062
+Concessionárias e entidades do terceiro setor integram a Administração indireta?	Não. Concessionárias são particulares que prestam serviço por delegação; OS, OSCIP e Sistema S são do terceiro setor.	TRT3::Administrativo::t062
+Associação pública integra a Administração indireta de quem?	De todos os entes da Federação consorciados (Lei 11.107/2005, art. 6º, § 1º).	TRT3::Administrativo::t062
+Qual a diferença essencial entre descentralização e desconcentração?	Na descentralização a atividade passa a outra pessoa; na desconcentração ela é dividida dentro da mesma pessoa jurídica, por meio de órgãos.	TRT3::Administrativo::t063
+Há hierarquia na descentralização?	Não. Há vinculação e controle finalístico (tutela).	TRT3::Administrativo::t063
+Há hierarquia na desconcentração?	Sim. Os órgãos criados ficam subordinados hierarquicamente.	TRT3::Administrativo::t063
+O que é descentralização por outorga?	A lei cria ou autoriza uma entidade da indireta e transfere a ela a titularidade e a execução do serviço; também chamada por serviços, funcional ou técnica.	TRT3::Administrativo::t063
+O que é descentralização por delegação?	Por contrato ou ato unilateral, transfere-se só a execução do serviço a um particular; a titularidade fica com o Poder Público.	TRT3::Administrativo::t063
+A quem pode ser feita a concessão de serviço público?	A pessoa jurídica ou consórcio de empresas, mediante licitação, por sua conta e risco e por prazo determinado (Lei 8.987, art. 2º, II).	TRT3::Administrativo::t063
+A permissão de serviço público pode ser dada a pessoa física?	Sim. É dada a pessoa física ou jurídica, a título precário, por contrato de adesão (Lei 8.987, arts. 2º, IV, e 40).	TRT3::Administrativo::t063
+O que é descentralização territorial?	Pessoa jurídica de direito público com capacidade administrativa genérica sobre uma área, como os Territórios Federais.	TRT3::Administrativo::t063
+Desconcentração pode ocorrer na Administração indireta?	Sim, por exemplo quando uma autarquia cria superintendências regionais.	TRT3::Administrativo::t063
+Critérios de desconcentração	Por matéria, territorial (geográfico) e hierárquico.	TRT3::Administrativo::t063
+Recurso hierárquico próprio e impróprio	Próprio: dentro da mesma pessoa, independe de lei. Impróprio: dirigido a autoridade de outra pessoa jurídica (por exemplo, ministério), só cabe se a lei previr.	TRT3::Administrativo::t063
+O que diz o art. 175 da CF sobre serviços públicos?	Incumbe ao Poder Público prestá-los diretamente ou sob regime de concessão ou permissão, sempre por licitação.	TRT3::Administrativo::t063
+O que não pode ser objeto de delegação de competência (Lei 9.784, art. 13)?	Edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva do órgão ou autoridade.	TRT3::Administrativo::t063
+Criar uma autarquia é que tipo de descentralização?	Por outorga (por serviços, funcional ou técnica).	TRT3::Administrativo::t063
+Conceito de autarquia (DL 200, art. 5º, I)	Serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública.	TRT3::Administrativo::t064
+Como é criada a autarquia?	Diretamente por lei específica (art. 37, XIX); não depende de registro.	TRT3::Administrativo::t064
+Natureza dos bens da autarquia	Bens públicos: impenhoráveis e imprescritíveis; as condenações judiciais são pagas por precatório.	TRT3::Administrativo::t064
+O que são agências reguladoras?	Autarquias em regime especial, com dirigentes de mandato fixo e autonomia decisória e financeira (Lei 13.848/2019).	TRT3::Administrativo::t064
+O que é agência executiva?	Qualificação dada a autarquia ou fundação que tenha plano estratégico e contrato de gestão (Lei 9.649, art. 51).	TRT3::Administrativo::t064
+A OAB integra a Administração indireta?	Não. Para o STF (ADI 3026), é entidade sui generis; os demais conselhos profissionais são autarquias.	TRT3::Administrativo::t064
+Quais os tipos de fundação pública admitidos pelo STF?	De direito público (criada por lei, regime de autarquia) e de direito privado (autorizada por lei, personalidade com o registro).	TRT3::Administrativo::t064
+Quem define as áreas de atuação das fundações?	Lei complementar (art. 37, XIX).	TRT3::Administrativo::t064
+Capital e forma da empresa pública (Lei 13.303, art. 3º)	Capital integralmente público; pode adotar qualquer forma societária.	TRT3::Administrativo::t064
+Capital e forma da sociedade de economia mista (Lei 13.303, art. 4º)	Sociedade anônima obrigatória, com a maioria das ações com direito a voto do ente público ou de entidade da indireta.	TRT3::Administrativo::t064
+Foro da empresa pública federal e da sociedade de economia mista federal	Empresa pública federal: Justiça Federal (art. 109, I). Sociedade de economia mista: Justiça Estadual (Súmula 556 do STF).	TRT3::Administrativo::t064
+Estatais podem falir?	Não. A Lei 11.101 não se aplica a empresa pública e sociedade de economia mista (art. 2º, I).	TRT3::Administrativo::t064
+Regime de pessoal das estatais	Empregados celetistas, admitidos por concurso público; teto remuneratório se receberem recursos do ente para pessoal ou custeio (art. 37, § 9º).	TRT3::Administrativo::t064
+Estatal responde objetivamente por danos?	Sim, se presta serviço público (art. 37, § 6º). Se explora atividade econômica, segue o direito privado.	TRT3::Administrativo::t064
+Qual lei rege licitações e contratos das estatais?	A Lei 13.303/2016.	TRT3::Administrativo::t064
+As autarquias têm imunidade tributária?	Sim, a imunidade recíproca alcança autarquias e fundações instituídas e mantidas pelo Poder Público, quanto ao patrimônio, renda e serviços ligados às finalidades (art. 150, § 2º).	TRT3::Administrativo::t064
+Exemplos de empresa pública e de sociedade de economia mista federais	Empresa pública: Caixa, Correios, Serpro. Sociedade de economia mista: Banco do Brasil, Petrobras.	TRT3::Administrativo::t064
