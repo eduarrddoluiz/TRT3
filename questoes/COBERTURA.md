@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4255 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 27/12/2026 (lote 110) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4280 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -8,14 +8,14 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Língua Portuguesa | 14 | 14 | 623 | 208 | 248 | 167 | 41 de 41 |
+| Língua Portuguesa | 14 | 14 | 631 | 211 | 251 | 169 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 623 | 215 | 227 | 181 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 622 | 203 | 239 | 180 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 630 | 206 | 241 | 183 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 625 | 204 | 227 | 194 | 86 de 86 |
 | Legislação | 13 | 13 | 624 | 201 | 239 | 184 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 620 | 181 | 254 | 185 | 84 de 84 |
-| **Total** | **172** | **172** | **4255** | **1354** | **1661** | **1240** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 629 | 184 | 257 | 188 | 84 de 84 |
+| **Total** | **172** | **172** | **4280** | **1363** | **1669** | **1248** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -30,17 +30,17 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t001 | Interpretação e textualidade | Informações literais | 63 | 34 | 17 | 12 | 3 de 3 | Completo |
-| t002 | Interpretação e textualidade | Inferências | 58 | 8 | 35 | 15 | 3 de 3 | Completo |
+| t001 | Interpretação e textualidade | Informações literais | 64 | 34 | 18 | 12 | 3 de 3 | Completo |
+| t002 | Interpretação e textualidade | Inferências | 59 | 8 | 36 | 15 | 3 de 3 | Completo |
 | t003 | Interpretação e textualidade | Expressões referenciais | 43 | 17 | 21 | 5 | 3 de 3 | Completo |
-| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 56 | 28 | 20 | 8 | 4 de 4 | Completo |
-| t005 | Interpretação e textualidade | Coerência e coesão | 30 | 7 | 13 | 10 | 2 de 2 | Completo |
+| t004 | Interpretação e textualidade | Nexos e operadores sequenciais | 57 | 29 | 20 | 8 | 4 de 4 | Completo |
+| t005 | Interpretação e textualidade | Coerência e coesão | 31 | 8 | 13 | 10 | 2 de 2 | Completo |
 | t006 | Interpretação e textualidade | Significação contextual | 43 | 21 | 16 | 6 | 2 de 2 | Completo |
 | t007 | Norma-padrão | Crase | 38 | 11 | 19 | 8 | 3 de 3 | Completo |
-| t008 | Norma-padrão | Tempos e modos verbais | 53 | 13 | 22 | 18 | 4 de 4 | Completo |
-| t009 | Norma-padrão | Pronomes (emprego e colocação) | 49 | 16 | 17 | 16 | 4 de 4 | Completo |
-| t010 | Norma-padrão | Regência | 35 | 3 | 16 | 16 | 3 de 3 | Completo |
-| t011 | Norma-padrão | Concordância | 46 | 12 | 12 | 22 | 3 de 3 | Completo |
+| t008 | Norma-padrão | Tempos e modos verbais | 54 | 13 | 23 | 18 | 4 de 4 | Completo |
+| t009 | Norma-padrão | Pronomes (emprego e colocação) | 50 | 17 | 17 | 16 | 4 de 4 | Completo |
+| t010 | Norma-padrão | Regência | 36 | 3 | 16 | 17 | 3 de 3 | Completo |
+| t011 | Norma-padrão | Concordância | 47 | 12 | 12 | 23 | 3 de 3 | Completo |
 | t012 | Norma-padrão | Pontuação | 54 | 20 | 20 | 14 | 3 de 3 | Completo |
 | t013 | Linguística | Variação linguística | 26 | 10 | 8 | 8 | 2 de 2 | Completo |
 | t014 | Linguística | Norma linguística | 29 | 8 | 12 | 9 | 2 de 2 | Completo |
@@ -81,7 +81,7 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t039 | Constituição e direitos fundamentais | Conceito de Constituição | 15 | 6 | 7 | 2 | 2 de 2 | Completo |
 | t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 21 | 5 | 8 | 8 | 2 de 2 | Completo |
 | t041 | Constituição e direitos fundamentais | Princípios fundamentais | 31 | 18 | 8 | 5 | 4 de 4 | Completo |
-| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 51 | 15 | 21 | 15 | 6 de 6 | Completo |
+| t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 52 | 16 | 21 | 15 | 6 de 6 | Completo |
 | t043 | Constituição e direitos fundamentais | Direitos sociais | 32 | 12 | 13 | 7 | 4 de 4 | Completo |
 | t044 | Constituição e direitos fundamentais | Nacionalidade | 28 | 9 | 11 | 8 | 4 de 4 | Completo |
 | t045 | Constituição e direitos fundamentais | Direitos políticos | 36 | 13 | 11 | 12 | 4 de 4 | Completo |
@@ -89,13 +89,13 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 29 | 9 | 11 | 9 | 5 de 5 | Completo |
 | t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 42 | 15 | 17 | 10 | 5 de 5 | Completo |
 | t049 | Organização do Estado e Administração Pública | Servidores públicos | 35 | 6 | 15 | 14 | 4 de 4 | Completo |
-| t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 16 | 3 | 7 | 6 | 2 de 2 | Completo |
+| t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 20 | 4 | 8 | 8 | 2 de 2 | Completo |
 | t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 40 | 16 | 14 | 10 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 15 | 6 | 7 | 2 | 2 de 2 | Completo |
 | t053 | Poderes e Justiça do Trabalho | Processo legislativo | 42 | 10 | 17 | 15 | 5 de 5 | Completo |
 | t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 32 | 5 | 14 | 13 | 4 de 4 | Completo |
 | t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 33 | 11 | 12 | 10 | 4 de 4 | Completo |
-| t056 | Poderes e Justiça do Trabalho | STF | 32 | 11 | 9 | 12 | 4 de 4 | Completo |
+| t056 | Poderes e Justiça do Trabalho | STF | 35 | 12 | 10 | 13 | 4 de 4 | Completo |
 | t057 | Poderes e Justiça do Trabalho | CNJ | 19 | 6 | 6 | 7 | 2 de 2 | Completo |
 | t058 | Poderes e Justiça do Trabalho | STJ | 26 | 10 | 9 | 7 | 3 de 3 | Completo |
 | t059 | Poderes e Justiça do Trabalho | Tribunais e Juízes do Trabalho | 23 | 10 | 9 | 4 | 4 de 4 | Completo |
@@ -197,7 +197,7 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t137 | Estrutura e competência | Justiça do Trabalho | 28 | 8 | 14 | 6 | 3 de 3 | Completo |
-| t138 | Estrutura e competência | Varas, TRTs e TST | 15 | 6 | 6 | 3 | 3 de 3 | Completo |
+| t138 | Estrutura e competência | Varas, TRTs e TST | 16 | 7 | 6 | 3 | 3 de 3 | Completo |
 | t139 | Estrutura e competência | Serviços auxiliares | 22 | 11 | 5 | 6 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 14 | 2 | 9 | 3 | 2 de 2 | Completo |
 | t141 | Estrutura e competência | Ministério Público do Trabalho | 13 | 4 | 6 | 3 | 2 de 2 | Completo |
@@ -207,11 +207,11 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 17 | 6 | 6 | 5 | 2 de 2 | Completo |
 | t146 | Atos, partes e conhecimento | Custas | 22 | 8 | 8 | 6 | 3 de 3 | Completo |
 | t147 | Atos, partes e conhecimento | Partes, procuradores e jus postulandi | 15 | 4 | 8 | 3 | 2 de 2 | Completo |
-| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 16 | 4 | 6 | 6 | 3 de 3 | Completo |
-| t149 | Atos, partes e conhecimento | Conflitos de competência | 9 | 3 | 4 | 2 | 1 de 1 | Completo |
+| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 18 | 5 | 6 | 7 | 3 de 3 | Completo |
+| t149 | Atos, partes e conhecimento | Conflitos de competência | 11 | 4 | 5 | 2 | 1 de 1 | Completo |
 | t150 | Atos, partes e conhecimento | Audiências | 26 | 9 | 10 | 7 | 3 de 3 | Completo |
 | t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 28 | 5 | 14 | 9 | 3 de 3 | Completo |
-| t152 | Atos, partes e conhecimento | Provas | 23 | 10 | 9 | 4 | 3 de 3 | Completo |
+| t152 | Atos, partes e conhecimento | Provas | 26 | 10 | 11 | 5 | 3 de 3 | Completo |
 | t153 | Atos, partes e conhecimento | Dissídios individuais | 23 | 7 | 8 | 8 | 3 de 3 | Completo |
 | t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 19 | 3 | 8 | 8 | 2 de 2 | Completo |
 | t155 | Atos, partes e conhecimento | Desconsideração da personalidade jurídica | 10 | 2 | 3 | 5 | 1 de 1 | Completo |
@@ -220,7 +220,7 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t158 | Liquidação, execução e recursos | Liquidação | 13 | 3 | 7 | 3 | 2 de 2 | Completo |
 | t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 14 | 2 | 7 | 5 | 2 de 2 | Completo |
 | t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 21 | 5 | 9 | 7 | 3 de 3 | Completo |
-| t161 | Liquidação, execução e recursos | Citação e depósito | 15 | 6 | 6 | 3 | 2 de 2 | Completo |
+| t161 | Liquidação, execução e recursos | Citação e depósito | 16 | 6 | 6 | 4 | 2 de 2 | Completo |
 | t162 | Liquidação, execução e recursos | Garantias da execução | 11 | 3 | 4 | 4 | 2 de 2 | Completo |
 | t163 | Liquidação, execução e recursos | Mandado e penhora | 12 | 4 | 4 | 4 | 2 de 2 | Completo |
 | t164 | Liquidação, execução e recursos | Embargos e impugnação | 16 | 3 | 7 | 6 | 3 de 3 | Completo |
@@ -240,20 +240,20 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t001 | Localização de informação explícita | 20 | 16 | 2 | 2 | Com questão | LP-001, LP2-001, LP3-001 |
-| t001 | Paráfrase e reescrita fiel ao sentido | 18 | 3 | 8 | 7 | Com questão | LP7-001, LP8-001, LP10-001 |
+| t001 | Localização de informação explícita | 21 | 16 | 3 | 2 | Com questão | LP-001, LP2-001, LP3-001 |
+| t001 | Paráfrase e reescrita fiel ao sentido | 19 | 3 | 9 | 7 | Com questão | LP7-001, LP8-001, LP10-001 |
 | t001 | Ideia central e tema do texto | 28 | 15 | 7 | 6 | Com questão | LP7-002, LP8-001, LP8-002 |
-| t002 | Inferência autorizada pelo texto | 58 | 8 | 35 | 15 | Com questão | LP-002, LP2-003, LP3-002 |
-| t002 | Pressupostos e subentendidos | 18 | 2 | 10 | 6 | Com questão | LP-002, LP8-003, LP10-002 |
+| t002 | Inferência autorizada pelo texto | 59 | 8 | 36 | 15 | Com questão | LP-002, LP2-003, LP3-002 |
+| t002 | Pressupostos e subentendidos | 19 | 2 | 11 | 6 | Com questão | LP-002, LP8-003, LP10-002 |
 | t002 | Inferência indevida (extrapolação) | 19 | 4 | 8 | 7 | Com questão | LP7-003, LP8-004, LP10-003 |
 | t003 | Retomada por pronome (anáfora) | 33 | 12 | 17 | 4 | Com questão | LP-003, LP2-002, LP2-010 |
 | t003 | Retomada por sinônimo, hiperônimo ou expressão nominal | 25 | 11 | 11 | 3 | Com questão | LP-003, LP2-002, LP4-003 |
 | t003 | Catáfora e elipse | 18 | 6 | 8 | 4 | Com questão | LP7-004, LP8-005, LP10-004 |
-| t004 | Conectivos de causa, consequência e conclusão | 20 | 8 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
+| t004 | Conectivos de causa, consequência e conclusão | 21 | 9 | 9 | 3 | Com questão | LP-004, LP-005, LP3-015 |
 | t004 | Conectivos de oposição e concessão | 23 | 10 | 9 | 4 | Com questão | LP-004, LP2-009, LP2-018 |
 | t004 | Conectivos de condição, finalidade, tempo e adição | 21 | 9 | 9 | 3 | Com questão | LP2-004, LP3-014, LP4-004 |
-| t004 | Operadores sequenciais e organização do texto | 16 | 9 | 4 | 3 | Com questão | LP6-008, LP10-005, LP11-009 |
-| t005 | Coesão referencial e sequencial | 16 | 4 | 6 | 6 | Com questão | LP-014, LP4-005, LP5-008 |
+| t004 | Operadores sequenciais e organização do texto | 17 | 10 | 4 | 3 | Com questão | LP6-008, LP10-005, LP11-009 |
+| t005 | Coesão referencial e sequencial | 17 | 5 | 6 | 6 | Com questão | LP-014, LP4-005, LP5-008 |
 | t005 | Coerência (lógica e não contradição) | 17 | 3 | 8 | 6 | Com questão | LP3-004, LP3-016, LP4-005 |
 | t006 | Sentido de palavra ou expressão no contexto | 32 | 19 | 10 | 3 | Com questão | LP-016, LP3-005, LP5-010 |
 | t006 | Linguagem figurada e conotação | 17 | 6 | 7 | 4 | Com questão | LP2-008, LP3-005, LP5-011 |
@@ -263,17 +263,17 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t008 | Modo indicativo (tempos) | 25 | 5 | 10 | 10 | Com questão | LP3-012, LP5-014, LP5-015 |
 | t008 | Modo subjuntivo | 17 | 7 | 5 | 5 | Com questão | LP5-016, LP6-016, LP6-017 |
 | t008 | Futuro do pretérito e correlação verbal | 18 | 3 | 6 | 9 | Com questão | LP3-020, LP6-017, LP10-007 |
-| t008 | Imperativo, formas nominais e locuções | 17 | 6 | 7 | 4 | Com questão | LP7-007, LP8-010, LP10-008 |
+| t008 | Imperativo, formas nominais e locuções | 18 | 6 | 8 | 4 | Com questão | LP7-007, LP8-010, LP10-008 |
 | t009 | Colocação pronominal (próclise, ênclise, mesóclise) | 17 | 3 | 8 | 6 | Com questão | LP-012, LP3-022, LP5-017 |
 | t009 | Pronomes relativos | 17 | 5 | 5 | 7 | Com questão | LP-012, LP2-014, LP5-017 |
-| t009 | Pronomes pessoais, oblíquos e de tratamento | 20 | 6 | 11 | 3 | Com questão | LP2-013, LP3-022, LP3-023 |
+| t009 | Pronomes pessoais, oblíquos e de tratamento | 21 | 7 | 11 | 3 | Com questão | LP2-013, LP3-022, LP3-023 |
 | t009 | Pronomes demonstrativos e indefinidos | 17 | 7 | 5 | 5 | Com questão | LP-012, LP5-017, LP6-018 |
-| t010 | Regência verbal | 35 | 3 | 16 | 16 | Com questão | LP-013, LP2-015, LP3-024 |
-| t010 | Regência nominal | 17 | 2 | 6 | 9 | Com questão | LP7-008, LP8-012, LP10-009 |
-| t010 | Pronome relativo regido por preposição | 21 | 1 | 13 | 7 | Com questão | LP-013, LP2-015, LP3-024 |
-| t011 | Concordância verbal | 44 | 11 | 12 | 21 | Com questão | LP-008, LP-009, LP2-005 |
+| t010 | Regência verbal | 36 | 3 | 16 | 17 | Com questão | LP-013, LP2-015, LP3-024 |
+| t010 | Regência nominal | 18 | 2 | 6 | 10 | Com questão | LP7-008, LP8-012, LP10-009 |
+| t010 | Pronome relativo regido por preposição | 22 | 1 | 13 | 8 | Com questão | LP-013, LP2-015, LP3-024 |
+| t011 | Concordância verbal | 45 | 11 | 12 | 22 | Com questão | LP-008, LP-009, LP2-005 |
 | t011 | Concordância nominal | 17 | 6 | 4 | 7 | Com questão | LP-009, LP3-027, LP5-022 |
-| t011 | Casos especiais (haver, fazer, se, coletivos) | 19 | 6 | 5 | 8 | Com questão | LP-008, LP2-005, LP6-022 |
+| t011 | Casos especiais (haver, fazer, se, coletivos) | 20 | 6 | 5 | 9 | Com questão | LP-008, LP2-005, LP6-022 |
 | t012 | Vírgula | 33 | 11 | 10 | 12 | Com questão | LP-010, LP-011, LP5-023 |
 | t012 | Ponto, ponto e vírgula, dois-pontos | 23 | 8 | 8 | 7 | Com questão | LP3-007, LP7-009, LP10-010 |
 | t012 | Travessão, parênteses, aspas | 18 | 8 | 7 | 3 | Com questão | LP7-009, LP8-014, LP10-011 |
@@ -376,7 +376,7 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t042 | Igualdade, legalidade e liberdades (art. 5º) | 12 | 5 | 5 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
 | t042 | Inviolabilidades (domicílio, sigilo, intimidade) | 17 | 2 | 8 | 7 | Com questão | CF-007, CF3-008, CF3-011 |
 | t042 | Propriedade e desapropriação | 11 | 4 | 5 | 2 | Com questão | CF3-009, CF8-004, CF10-003 |
-| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 17 | 3 | 8 | 6 | Com questão | CF-007, CF-009, CF3-010 |
+| t042 | Garantias penais e processuais (prisão, júri, devido processo) | 18 | 4 | 8 | 6 | Com questão | CF-007, CF-009, CF3-010 |
 | t042 | Remédios constitucionais (HC, MS, MI, HD, ação popular) | 10 | 5 | 2 | 3 | Com questão | CF-008, CF2-028, CF3-012 |
 | t042 | Direito adquirido, ato jurídico perfeito, coisa julgada; tratados | 11 | 1 | 4 | 6 | Com questão | CF3-011, CF8-005, CF10-004 |
 | t043 | Direitos sociais (art. 6º) | 10 | 6 | 2 | 2 | Com questão | CF-010, CF3-042, CF5-006 |
@@ -407,8 +407,8 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t049 | Aposentadoria do servidor (art. 40) | 6 | 2 | 1 | 3 | Com questão | CF7-008, CF8-013, CF10-012 |
 | t049 | Disponibilidade, reintegração, recondução e aproveitamento | 9 | 1 | 3 | 5 | Com questão | CF2-017, CF5-016, CF5-017 |
 | t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 10 | 1 | 3 | 6 | Com questão | CF8-014, CF9-004, CF12-022 |
-| t050 | Separação dos Poderes e funções típicas/atípicas | 10 | 2 | 4 | 4 | Com questão | CF3-038, CF4-001, CF5-018 |
-| t050 | Cláusulas pétreas e organização geral | 8 | 2 | 3 | 3 | Com questão | CF4-001, CF5-018, CF7-009 |
+| t050 | Separação dos Poderes e funções típicas/atípicas | 11 | 3 | 4 | 4 | Com questão | CF3-038, CF4-001, CF5-018 |
+| t050 | Cláusulas pétreas e organização geral | 12 | 3 | 4 | 5 | Com questão | CF4-001, CF5-018, CF7-009 |
 | t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 12 | 5 | 3 | 4 | Com questão | CF4-003, CF6-019, CF10-013 |
 | t051 | Atribuições do Congresso (arts. 48 e 49) | 10 | 6 | 3 | 1 | Com questão | CF3-040, CF5-019, CF9-016 |
 | t051 | Imunidades e vedações dos parlamentares | 10 | 2 | 4 | 4 | Com questão | CF7-010, CF8-016, CF10-014 |
@@ -428,9 +428,9 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t055 | Estatuto da Magistratura e ingresso na carreira (art. 93) | 9 | 2 | 5 | 2 | Com questão | CF2-012, CF5-025, CF6-026 |
 | t055 | Quinto constitucional e autonomia do Judiciário | 9 | 2 | 3 | 4 | Com questão | CF7-013, CF8-022, CF10-019 |
 | t055 | Órgãos do Judiciário (art. 92) e precatórios | 8 | 3 | 1 | 4 | Com questão | CF2-012, CF4-004, CF5-025 |
-| t056 | Composição do STF | 9 | 6 | 1 | 2 | Com questão | CF4-006, CF9-014, CF10-020 |
+| t056 | Composição do STF | 11 | 7 | 2 | 2 | Com questão | CF4-006, CF9-014, CF10-020 |
 | t056 | Competência originária do STF | 7 | 1 | 2 | 4 | Com questão | CF3-033, CF8-024, CF10-021 |
-| t056 | Recurso extraordinário e repercussão geral | 9 | 1 | 3 | 5 | Com questão | CF6-028, CF6-029, CF8-023 |
+| t056 | Recurso extraordinário e repercussão geral | 10 | 1 | 3 | 6 | Com questão | CF6-028, CF6-029, CF8-023 |
 | t056 | Súmula vinculante | 9 | 3 | 3 | 3 | Com questão | CF3-034, CF5-027, CF10-022 |
 | t057 | Composição do CNJ | 9 | 4 | 3 | 2 | Com questão | CF2-011, CF4-007, CF7-014 |
 | t057 | Competências do CNJ | 8 | 1 | 2 | 5 | Com questão | CF4-008, CF5-028, CF6-030 |
@@ -711,9 +711,9 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t137 | Organização da Justiça do Trabalho (órgãos) | 8 | 4 | 3 | 1 | Com questão | DPT-001, DPT6-001, DPT11-001 |
 | t137 | Competência material (art. 114 da CF) | 9 | 1 | 7 | 1 | Com questão | DPT-002, DPT2-001, DPT2-002 |
 | t137 | Competência territorial (art. 651 da CLT) | 12 | 3 | 5 | 4 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
-| t138 | Varas do Trabalho (jurisdição e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
+| t138 | Varas do Trabalho (jurisdição e competência) | 8 | 3 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
 | t138 | TRTs (composição, competência) | 7 | 2 | 2 | 3 | Com questão | DPT-005, DPT5-005, DPT7-002 |
-| t138 | TST (composição, órgãos e competência) | 7 | 2 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
+| t138 | TST (composição, órgãos e competência) | 8 | 3 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
 | t139 | Secretarias das Varas e diretor de secretaria (arts. 710 a 712) | 8 | 3 | 2 | 3 | Com questão | DPT3-002, DPT3-003, DPT5-007 |
 | t139 | Distribuidores (arts. 713 a 715) | 9 | 5 | 2 | 2 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
 | t139 | Oficiais de justiça e avaliadores (art. 721) | 8 | 4 | 1 | 3 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
@@ -736,18 +736,18 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t147 | Capacidade postulatória e jus postulandi (art. 791; Súmula 425) | 11 | 3 | 6 | 2 | Com questão | DPT2-009, DPT4-009, DPT5-019 |
 | t147 | Partes, representação e procuração (mandato tácito, preposto) | 10 | 2 | 7 | 1 | Com questão | DPT2-008, DPT2-009, DPT4-009 |
 | t148 | Assistência judiciária gratuita (Lei 5.584; sindicato) | 8 | 2 | 4 | 2 | Com questão | DPT2-013, DPT2-015, DPT5-021 |
-| t148 | Honorários de sucumbência (art. 791-A) | 8 | 1 | 3 | 4 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
-| t148 | Honorários contratados e periciais | 10 | 2 | 3 | 5 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
-| t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 8 | 3 | 3 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
+| t148 | Honorários de sucumbência (art. 791-A) | 10 | 2 | 3 | 5 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t148 | Honorários contratados e periciais | 12 | 3 | 3 | 6 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 10 | 4 | 4 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
 | t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 24 | 9 | 8 | 7 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
 | t150 | Conciliação obrigatória (arts. 846 e 850) | 12 | 5 | 2 | 5 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
 | t150 | Instrução e julgamento (arts. 847 a 852) | 11 | 3 | 3 | 5 | Com questão | DPT5-023, DPT6-026, DPT6-027 |
 | t151 | Notificação das partes (art. 841) | 10 | 2 | 6 | 2 | Com questão | DPT2-022, DPT2-023, DPT4-016 |
 | t151 | Arquivamento e ausência do reclamante (art. 844) | 9 | 2 | 4 | 3 | Com questão | DPT3-011, DPT5-027, DPT10-004 |
 | t151 | Revelia e confissão ficta | 11 | 1 | 5 | 5 | Com questão | DPT2-019, DPT2-020, DPT5-025 |
-| t152 | Ônus da prova (art. 818) | 8 | 3 | 3 | 2 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
+| t152 | Ônus da prova (art. 818) | 9 | 3 | 4 | 2 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
 | t152 | Prova testemunhal (art. 821 e ss.) | 12 | 5 | 6 | 1 | Com questão | DPT2-025, DPT2-026, DPT4-017 |
-| t152 | Prova documental, pericial e depoimento pessoal | 7 | 3 | 2 | 2 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
+| t152 | Prova documental, pericial e depoimento pessoal | 9 | 3 | 3 | 3 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
 | t153 | Reclamação escrita e verbal (art. 840) | 10 | 3 | 4 | 3 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
 | t153 | Requisitos da petição inicial e notificação | 8 | 2 | 3 | 3 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
 | t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 8 | 3 | 1 | 4 | Com questão | DT5-009, DPT6-035, DPT10-006 |
@@ -766,7 +766,7 @@ Gerado em 27/12/2026 (lote 109) por `ferramentas/cobertura.py`, a partir de `edi
 | t160 | Execução contra a Fazenda Pública (precatório, RPV) | 6 | 1 | 3 | 2 | Com questão | DPT4-032, DPT5-039, DPT9-014 |
 | t160 | Execução contra a massa falida e empresa em recuperação | 6 | 1 | 3 | 2 | Com questão | DPT3-014, DPT3-015, DPT4-031 |
 | t161 | Citação na execução (art. 880) | 10 | 5 | 2 | 3 | Com questão | DPT3-016, DPT3-017, DPT5-041 |
-| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 7 | 1 | 4 | 2 | Com questão | DPT4-033, DPT4-034, DPT6-050 |
+| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 8 | 1 | 4 | 3 | Com questão | DPT4-033, DPT4-034, DPT6-050 |
 | t162 | Garantia do juízo (depósito, nomeação, penhora) | 10 | 3 | 4 | 3 | Com questão | DPT2-043, DPT4-035, DPT4-036 |
 | t162 | Seguro-garantia judicial e fiança bancária | 7 | 2 | 2 | 3 | Com questão | DPT2-043, DPT4-035, DPT8-015 |
 | t163 | Mandado de penhora e avaliação | 6 | 2 | 2 | 2 | Com questão | DPT4-037, DPT4-038, DPT10-009 |
