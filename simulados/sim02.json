@@ -1,0 +1,1474 @@
+{
+ "id": "sim02",
+ "n": 2,
+ "titulo": "Simulado nº 2 · TRT3 Técnico Judiciário (Área Administrativa)",
+ "criado": "2026-12-27",
+ "duracao_min": 270,
+ "banca_ref": "FCC (padrão das provas de Técnico de TRT desde 2020)",
+ "textos": [
+  {
+   "id": "tx1",
+   "titulo": "Texto 1 · O escritório que cabe na mochila",
+   "corpo": "O escritório que cabe na mochila\n\n(1) Há pouco mais de uma década, trabalhar em casa era privilégio de poucos profissionais, quase sempre vistos com desconfiança pelos colegas que enfrentavam o trânsito todas as manhãs. A pandemia mudou esse quadro de forma abrupta: da noite para o dia, salas de estar viraram escritórios, e mesas de jantar passaram a abrigar reuniões com pessoas de diferentes cidades. O que parecia solução provisória acabou se incorporando à rotina de milhões de brasileiros.\n\n(2) Os entusiastas do teletrabalho apontam ganhos evidentes. Quem deixa de gastar duas horas no deslocamento ganha tempo para a família, para o descanso e para o estudo. As empresas, por sua vez, reduzem custos com aluguel e energia, e muitas descobriram que a produtividade não caiu; em alguns setores, chegou a aumentar. Há ainda um efeito menos lembrado: cidades com menos carros nas ruas respiram melhor.\n\n(3) Não se trata, porém, de um paraíso sem sombras. A casa que acolhe o trabalho nem sempre oferece as condições adequadas para ele. Cadeiras improvisadas cobram seu preço da coluna, a iluminação deficiente cansa os olhos, e o barulho doméstico interrompe o raciocínio. Mais grave do que o desconforto físico, contudo, é a dissolução das fronteiras entre a vida profissional e a pessoal. Quando o escritório cabe na mochila, ele também pode acompanhar o trabalhador ao jantar, ao fim de semana e às férias.\n\n(4) Foi justamente para enfrentar esse risco que surgiu a discussão sobre o chamado direito à desconexão. A ideia é simples, embora sua aplicação seja complexa: o empregado deve poder ignorar mensagens e e-mails fora do horário combinado, sem que isso lhe traga prejuízo. Afinal, o descanso não é um favor concedido pelo empregador, mas uma condição para que o trabalho continue saudável e produtivo.\n\n(5) A experiência dos últimos anos sugere que o melhor caminho talvez não esteja nos extremos. Modelos híbridos, que combinam dias no escritório e dias em casa, têm conquistado adeptos por preservarem o convívio entre colegas sem renunciar à flexibilidade. Qualquer que seja o formato, uma lição parece ter ficado: o lugar do trabalho mudou, mas a necessidade de limites continua a mesma.\n\n(Texto elaborado para este simulado.)"
+  },
+  {
+   "id": "tx2",
+   "titulo": "Texto 2 · Escrever para ser entendido",
+   "corpo": "Escrever para ser entendido\n\n(1) Quem já recebeu uma carta de um órgão público e precisou lê-la três vezes para descobrir o que deveria fazer conhece bem o problema. Frases longas, palavras raras e expressões técnicas transformam um simples aviso em um enigma. O cidadão, que só queria saber se seu pedido havia sido aceito, termina a leitura mais confuso do que começou.\n\n(2) Nos últimos anos, cresceu no país o movimento pela linguagem simples, que propõe uma mudança de atitude: em vez de exigir que o leitor se esforce para decifrar o texto, cabe a quem escreve torná-lo claro. Isso não significa empobrecer a língua nem abandonar a norma-padrão. Significa escolher a palavra mais conhecida quando ela diz o mesmo que a mais rebuscada, organizar as informações em ordem lógica e ir direto ao ponto.\n\n(3) Alguns resistem à proposta por acreditarem que a clareza tira a autoridade do texto oficial. Esse receio, no entanto, se baseia num equívoco antigo: o de que escrever difícil é sinal de competência. Na verdade, a obscuridade costuma esconder ideias mal resolvidas, ao passo que a clareza exige que o redator saiba exatamente o que quer dizer.\n\n(4) Há também uma dimensão democrática nessa discussão. Um direito que o cidadão não compreende é um direito que ele dificilmente conseguirá exercer. Se uma decisão administrativa não for entendida por quem é afetado por ela, o prazo para recorrer pode se esgotar antes mesmo que a pessoa perceba que tinha algo a contestar.\n\n(5) Vale lembrar, por fim, que a língua portuguesa não é uma só. O modo de falar varia de uma região para outra, entre gerações e conforme a situação de comunicação. A linguagem simples não pretende apagar essas diferenças; procura apenas garantir que o texto público seja compreendido pelo maior número possível de pessoas, independentemente de sua escolaridade.\n\n(Texto elaborado para este simulado.)"
+  }
+ ],
+ "questoes": [
+  {
+   "n": 1,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t001",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Informações literais"
+   },
+   "nivel": 1,
+   "enun": "De acordo com o Texto 1,",
+   "alts": [
+    "o teletrabalho sempre foi bem aceito no Brasil, mas só se tornou viável com a melhora das conexões de internet.",
+    "as empresas passaram a preferir o trabalho presencial depois de constatarem o aumento dos custos com energia.",
+    "a pandemia mostrou que o teletrabalho reduz a produtividade em todos os setores da economia.",
+    "o trabalho em casa, antes restrito a poucos e visto com desconfiança, ganhou espaço com a pandemia e passou a integrar a rotina de muitos brasileiros.",
+    "o direito à desconexão já está plenamente aplicado, por ser uma ideia simples."
+   ],
+   "gab": "D",
+   "com": "O 1º parágrafo diz que trabalhar em casa era \"privilégio de poucos\", \"visto com desconfiança\", e que a pandemia mudou o quadro de forma abrupta, até o teletrabalho se incorporar \"à rotina de milhões de brasileiros\". A) o texto não fala em internet nem diz que o teletrabalho sempre foi bem aceito. C) o 2º parágrafo diz que a produtividade não caiu e, em alguns setores, aumentou. B) o texto diz que as empresas reduziram custos com energia. E) o 4º parágrafo diz que a aplicação da ideia é complexa.",
+   "texto": "tx1"
+  },
+  {
+   "n": 2,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t002",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Inferências"
+   },
+   "nivel": 2,
+   "enun": "Infere-se corretamente do Texto 1 que a expressão \"o escritório que cabe na mochila\" sugere que",
+   "alts": [
+    "o teletrabalho exige equipamentos leves e baratos, ao alcance de qualquer empregado.",
+    "o modelo híbrido eliminou a necessidade de ambientes de trabalho fixos.",
+    "as empresas deixaram de oferecer escritórios por falta de espaço nas cidades.",
+    "o trabalhador prefere carregar seus documentos a deixá-los na empresa.",
+    "o trabalho, por depender apenas de aparelhos portáteis, pode ser levado a qualquer lugar e invadir momentos de descanso."
+   ],
+   "gab": "E",
+   "com": "No fim do 3º parágrafo, o autor liga a imagem ao risco de o escritório \"acompanhar o trabalhador ao jantar, ao fim de semana e às férias\". A ideia é que o trabalho portátil pode ocupar o tempo pessoal. As demais leituras não têm apoio: o texto não trata de preço de equipamentos (A), de falta de espaço (C), de preferência do trabalhador (D) nem diz que o modelo híbrido eliminou escritórios fixos (B); ao contrário, ele combina dias no escritório e em casa.",
+   "texto": "tx1"
+  },
+  {
+   "n": 3,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t003",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Expressões referenciais"
+   },
+   "nivel": 2,
+   "enun": "No 3º parágrafo do Texto 1, o pronome \"ele\", em \"nem sempre oferece as condições adequadas para ele\", retoma",
+   "alts": [
+    "o trabalho.",
+    "o paraíso.",
+    "a casa.",
+    "o escritório.",
+    "o trabalhador."
+   ],
+   "gab": "A",
+   "com": "A frase é \"A casa que acolhe o trabalho nem sempre oferece as condições adequadas para ele\": a casa oferece condições para o trabalho. \"A casa\" é o sujeito de \"oferece\" e é feminino; \"o paraíso\" está em outra frase; \"o escritório\" e \"o trabalhador\" aparecem depois, no fim do parágrafo, onde há outro \"ele\" (que retoma \"o escritório\").",
+   "texto": "tx1"
+  },
+  {
+   "n": 4,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t004",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Nexos e operadores sequenciais"
+   },
+   "nivel": 2,
+   "enun": "No 4º parágrafo do Texto 1, o conectivo \"embora\", em \"A ideia é simples, embora sua aplicação seja complexa\", pode ser substituído, sem prejuízo do sentido e da correção, por",
+   "alts": [
+    "porque.",
+    "portanto.",
+    "visto que.",
+    "ainda que.",
+    "desde que."
+   ],
+   "gab": "D",
+   "com": "\"Embora\" introduz uma concessão: admite-se a complexidade da aplicação, sem que ela anule a simplicidade da ideia. \"Ainda que\" tem o mesmo valor concessivo e também pede o subjuntivo (\"seja\"). \"Porque\" e \"visto que\" são causais; \"portanto\" é conclusivo; \"desde que\" é condicional.",
+   "texto": "tx1"
+  },
+  {
+   "n": 5,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t006",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Significação contextual"
+   },
+   "nivel": 1,
+   "enun": "No 1º parágrafo do Texto 1, a palavra \"abrupta\", em \"A pandemia mudou esse quadro de forma abrupta\", tem sentido equivalente ao de",
+   "alts": [
+    "gradual.",
+    "previsível.",
+    "discreta.",
+    "planejada.",
+    "repentina."
+   ],
+   "gab": "E",
+   "com": "\"Abrupta\" é súbita, repentina; o próprio texto reforça o sentido com \"da noite para o dia\". \"Gradual\", \"planejada\" e \"previsível\" dizem o contrário; \"discreta\" não cabe para uma mudança que alterou a rotina de milhões.",
+   "texto": "tx1"
+  },
+  {
+   "n": 6,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t007",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Crase"
+   },
+   "nivel": 2,
+   "enun": "Considerando o tema do Texto 1, está correto o emprego do sinal indicativo de crase em:",
+   "alts": [
+    "O trabalhador não deve ficar à disposição da empresa durante as férias.",
+    "Os empregados se referiram à problemas de iluminação e de barulho.",
+    "O teletrabalho passou à ser adotado por muitas empresas durante a pandemia.",
+    "A empresa enviou o comunicado sobre a desconexão à todos os funcionários.",
+    "As reuniões, às vezes, começavam à partir das oito horas."
+   ],
+   "gab": "A",
+   "com": "\"À disposição\" é locução com núcleo feminino e leva crase. C) não há crase antes de verbo (\"passou a ser\"). B) não há crase antes de palavra no plural quando o \"a\" está no singular (\"a problemas\"). D) não há crase antes de pronome indefinido (\"a todos\"). E) \"às vezes\" está correto, mas \"a partir\" não leva crase, porque \"partir\" é verbo.",
+   "texto": "tx1"
+  },
+  {
+   "n": 7,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t011",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Concordância"
+   },
+   "nivel": 2,
+   "enun": "No 2º parágrafo do Texto 1, colocando-se no plural o segmento \"um efeito menos lembrado\", em \"Há ainda um efeito menos lembrado\", a frase correta, de acordo com a norma-padrão, será:",
+   "alts": [
+    "Hão ainda efeitos menos lembrados.",
+    "Existe ainda efeitos menos lembrados.",
+    "Devem haver ainda efeitos menos lembrados.",
+    "Há ainda efeitos menos lembrados.",
+    "Houveram ainda efeitos menos lembrados."
+   ],
+   "gab": "D",
+   "com": "\"Haver\" no sentido de existir é impessoal e fica no singular, inclusive quando é o verbo principal de uma locução (\"deve haver\"); por isso estão erradas A, C e E. Já \"existir\" é pessoal e concorda com o sujeito: o certo seria \"Existem ainda efeitos\" (B está errada).",
+   "texto": "tx1"
+  },
+  {
+   "n": 8,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t012",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Pontuação"
+   },
+   "nivel": 3,
+   "enun": "Considere a frase do 2º parágrafo do Texto 1: \"Quem deixa de gastar duas horas no deslocamento ganha tempo para a família, para o descanso e para o estudo\". A respeito da pontuação, é correto afirmar:",
+   "alts": [
+    "Uma vírgula depois de \"deslocamento\" seria obrigatória, por separar uma oração subordinada.",
+    "A troca da vírgula depois de \"família\" por ponto e vírgula seria obrigatória.",
+    "As vírgulas depois de \"família\" e \"descanso\" poderiam ser retiradas sem prejuízo da correção.",
+    "Uma vírgula depois de \"ganha\" seria facultativa, por isolar o objeto direto.",
+    "Uma vírgula depois de \"deslocamento\" prejudicaria a correção, pois separaria o sujeito oracional do verbo \"ganha\"."
+   ],
+   "gab": "E",
+   "com": "\"Quem deixa de gastar duas horas no deslocamento\" é o sujeito (oração subjetiva) de \"ganha\"; vírgula entre sujeito e verbo é erro. C) as vírgulas separam termos de uma enumeração, e sem elas os termos ficariam soltos, o que prejudica a correção. D) não se separa o verbo do seu complemento. B) o ponto e vírgula não é exigido numa enumeração simples. A está errada pelo mesmo motivo de E.",
+   "texto": "tx1"
+  },
+  {
+   "n": 9,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t005",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Coerência e coesão"
+   },
+   "nivel": 2,
+   "enun": "O argumento central do Texto 2 é o de que",
+   "alts": [
+    "a clareza é responsabilidade de quem escreve e condição para que o cidadão exerça seus direitos.",
+    "escrever difícil é sinal de competência e reforça a autoridade do texto público.",
+    "os textos oficiais devem abandonar a norma-padrão para alcançar o maior número de leitores.",
+    "o leitor deve se esforçar mais para entender os documentos que recebe dos órgãos públicos.",
+    "as variações regionais da língua impedem a comunicação entre o Estado e o cidadão."
+   ],
+   "gab": "A",
+   "com": "O 2º parágrafo diz que \"cabe a quem escreve torná-lo claro\", e o 4º liga a clareza ao exercício de direitos (\"Um direito que o cidadão não compreende é um direito que ele dificilmente conseguirá exercer\"). C) o texto diz que a linguagem simples não abandona a norma-padrão. B) o autor chama essa ideia de \"equívoco antigo\". D) é a atitude que o movimento quer mudar. E) o 5º parágrafo reconhece a variação, mas não diz que ela impede a comunicação.",
+   "texto": "tx2"
+  },
+  {
+   "n": 10,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t008",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Tempos e modos verbais"
+   },
+   "nivel": 3,
+   "enun": "No 4º parágrafo do Texto 2, mantém-se a correção e a relação de sentido entre as orações na seguinte reescrita de \"Se uma decisão administrativa não for entendida por quem é afetado por ela, o prazo para recorrer pode se esgotar\":",
+   "alts": [
+    "Caso uma decisão administrativa não for entendida por quem é afetado por ela, o prazo para recorrer pode se esgotar.",
+    "Se uma decisão administrativa não fosse entendida por quem é afetado por ela, o prazo para recorrer pode se esgotar.",
+    "Se uma decisão administrativa não seria entendida por quem é afetado por ela, o prazo para recorrer pode se esgotar.",
+    "Caso uma decisão administrativa não seja entendida por quem é afetado por ela, o prazo para recorrer poderá se esgotar.",
+    "Caso uma decisão administrativa não é entendida por quem é afetado por ela, o prazo para recorrer poderá se esgotar."
+   ],
+   "gab": "D",
+   "com": "\"Caso\" pede o presente do subjuntivo (\"seja\"), e o futuro do presente (\"poderá\") mantém a ideia de hipótese futura do original. A) \"caso\" não combina com o futuro do subjuntivo (\"for\"). B) o pretérito imperfeito do subjuntivo (\"fosse\") pediria o futuro do pretérito (\"poderia\"). C) \"se\" não se usa com o futuro do pretérito (\"seria\"). E) \"caso\" não se usa com o indicativo (\"é\").",
+   "texto": "tx2"
+  },
+  {
+   "n": 11,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t009",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Pronomes (emprego e colocação)"
+   },
+   "nivel": 2,
+   "enun": "Considerando o assunto do Texto 2, está correta a colocação do pronome oblíquo em:",
+   "alts": [
+    "Os documentos que enviaram-lhe eram confusos.",
+    "Ninguém explicou-lhe o que deveria fazer.",
+    "Me disseram que o prazo já havia terminado.",
+    "O servidor não deu-me nenhuma explicação sobre a decisão.",
+    "A carta que lhe enviaram estava escrita em linguagem técnica."
+   ],
+   "gab": "E",
+   "com": "O pronome relativo \"que\" atrai o pronome oblíquo: \"que lhe enviaram\" (E está certa e A está errada). Palavras negativas e pronomes indefinidos também atraem o pronome: \"Ninguém lhe explicou\" (B) e \"não me deu\" (D). Na norma-padrão, não se inicia frase com pronome oblíquo átono: \"Disseram-me\" (C).",
+   "texto": "tx2"
+  },
+  {
+   "n": 12,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t010",
+    "m": "Língua Portuguesa",
+    "a": "Norma-padrão",
+    "s": "Regência"
+   },
+   "nivel": 2,
+   "enun": "No 3º parágrafo do Texto 2, o verbo \"resistir\" rege a preposição \"a\" (\"resistem à proposta\"). Está correta a regência verbal em:",
+   "alts": [
+    "O cidadão aspira a uma resposta clara do órgão público.",
+    "Muitos leitores preferem mais a clareza do que a obscuridade.",
+    "O servidor assistiu o vídeo sobre linguagem simples.",
+    "Os redatores obedeceram o manual de redação do órgão.",
+    "A pessoa esqueceu-se o prazo para recorrer."
+   ],
+   "gab": "A",
+   "com": "\"Aspirar\", no sentido de desejar, pede a preposição \"a\". B) \"preferir\" pede \"algo a algo\", sem \"mais\" e sem \"do que\" (preferem a clareza à obscuridade). C) \"assistir\", no sentido de ver, pede \"a\" (assistiu ao vídeo). D) \"obedecer\" pede \"a\" (obedeceram ao manual). E) o pronominal \"esquecer-se\" pede \"de\" (esqueceu-se do prazo).",
+   "texto": "tx2"
+  },
+  {
+   "n": 13,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t013",
+    "m": "Língua Portuguesa",
+    "a": "Linguística",
+    "s": "Variação linguística"
+   },
+   "nivel": 1,
+   "enun": "No 5º parágrafo do Texto 2, ao afirmar que \"a língua portuguesa não é uma só\", o autor",
+   "alts": [
+    "defende que a linguagem simples deve eliminar as diferenças regionais da fala.",
+    "sustenta que o português falado no Brasil é uma língua diferente do português escrito.",
+    "afirma que só a fala das pessoas mais escolarizadas deve ser aceita nos textos públicos.",
+    "considera erro toda forma de falar diferente da norma-padrão.",
+    "reconhece que a língua varia conforme a região, a geração e a situação de comunicação."
+   ],
+   "gab": "E",
+   "com": "O parágrafo cita a variação de região para região (geográfica), entre gerações (histórica) e conforme a situação (situacional), e diz que a linguagem simples \"não pretende apagar essas diferenças\". Por isso A está errada. C e D contrariam a ideia de alcançar todos, \"independentemente de sua escolaridade\". B não está no texto.",
+   "texto": "tx2"
+  },
+  {
+   "n": 14,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t014",
+    "m": "Língua Portuguesa",
+    "a": "Linguística",
+    "s": "Norma linguística"
+   },
+   "nivel": 1,
+   "enun": "De acordo com o 2º parágrafo do Texto 2, a linguagem simples",
+   "alts": [
+    "mantém a norma-padrão, mas prefere palavras conhecidas, ordem lógica e objetividade.",
+    "proíbe o uso de qualquer termo técnico nos documentos oficiais.",
+    "dispensa a norma-padrão, por ser voltada ao cidadão comum.",
+    "empobrece a língua em troca de rapidez na comunicação.",
+    "exige que o leitor decifre o texto com mais atenção."
+   ],
+   "gab": "A",
+   "com": "O parágrafo diz que a linguagem simples \"não significa empobrecer a língua nem abandonar a norma-padrão\" e que significa escolher a palavra mais conhecida, organizar as informações em ordem lógica e ir direto ao ponto. C e D contrariam o texto. B exagera: o texto fala em preferir a palavra conhecida \"quando ela diz o mesmo\", não em proibir termos técnicos. E é a atitude que o movimento quer mudar.",
+   "texto": "tx2"
+  },
+  {
+   "n": 15,
+   "area": "G",
+   "mat": "Língua Portuguesa",
+   "link": {
+    "id": "t003",
+    "m": "Língua Portuguesa",
+    "a": "Interpretação e textualidade",
+    "s": "Expressões referenciais"
+   },
+   "nivel": 2,
+   "enun": "No 3º parágrafo do Texto 2, a expressão \"Esse receio\" retoma",
+   "alts": [
+    "a crença de que a clareza tira a autoridade do texto oficial.",
+    "a dificuldade do cidadão em ler cartas de órgãos públicos.",
+    "o movimento pela linguagem simples.",
+    "a obscuridade que esconde ideias mal resolvidas.",
+    "a exigência de que o redator saiba o que quer dizer."
+   ],
+   "gab": "A",
+   "com": "A frase anterior diz que alguns resistem à proposta \"por acreditarem que a clareza tira a autoridade do texto oficial\". \"Esse receio\" resume essa crença, que o autor chama, em seguida, de \"equívoco antigo\". As demais alternativas trazem ideias que aparecem em outros pontos do texto, mas não são o que a expressão retoma.",
+   "texto": "tx2"
+  },
+  {
+   "n": 16,
+   "area": "G",
+   "mat": "Noções de Informática",
+   "link": {
+    "id": "t019",
+    "m": "Noções de Informática",
+    "a": "Word 2016",
+    "s": "Edição e formatação"
+   },
+   "nivel": 1,
+   "enun": "No Microsoft Word, em português, com a configuração padrão, as teclas de atalho Ctrl+N, Ctrl+I e Ctrl+S aplicam, respectivamente, os efeitos",
+   "alts": [
+    "negrito, itálico e sublinhado.",
+    "novo documento, inserir e salvar.",
+    "negrito, inserir e sublinhado.",
+    "novo documento, itálico e salvar.",
+    "negrito, itálico e salvar."
+   ],
+   "gab": "A",
+   "com": "No Word em português, Ctrl+N aplica negrito, Ctrl+I aplica itálico e Ctrl+S aplica sublinhado. Para salvar, usa-se Ctrl+B; para novo documento, Ctrl+O. A troca com os atalhos em inglês (Ctrl+N para novo, Ctrl+S para salvar) é a pegadinha mais comum."
+  },
+  {
+   "n": 17,
+   "area": "G",
+   "mat": "Noções de Informática",
+   "link": {
+    "id": "t028",
+    "m": "Noções de Informática",
+    "a": "Excel 2016",
+    "s": "Fórmulas, funções e macros"
+   },
+   "nivel": 2,
+   "enun": "Em uma planilha do Microsoft Excel, as células A1, A2, A3, A4 e A5 contêm, respectivamente, os valores 5, 12, 10, 18 e 7. Ao digitar, na célula B1, a fórmula =CONT.SE(A1:A5;\">10\"), o resultado exibido será",
+   "alts": [
+    "2.",
+    "3.",
+    "30.",
+    "40.",
+    "52."
+   ],
+   "gab": "A",
+   "com": "CONT.SE conta as células do intervalo que atendem ao critério. Maiores que 10 são só 12 e 18: resultado 2. O 10 não entra, porque o critério é \"maior que\", não \"maior ou igual\". 30 seria a soma de 12 e 18 (função SOMASE), e 52 é a soma de todos os valores."
+  },
+  {
+   "n": 18,
+   "area": "G",
+   "mat": "Noções de Informática",
+   "link": {
+    "id": "t026",
+    "m": "Noções de Informática",
+    "a": "Excel 2016",
+    "s": "Estrutura de planilhas"
+   },
+   "nivel": 2,
+   "enun": "No Microsoft Excel, a célula C1 contém a fórmula =A1*$B$1. Se essa célula for copiada e colada na célula C3, a fórmula em C3 será",
+   "alts": [
+    "=A1*$B$1",
+    "=A3*$B$3",
+    "=C3*$B$1",
+    "=A3*$B$1",
+    "=A3*B3"
+   ],
+   "gab": "D",
+   "com": "Ao copiar uma linha para baixo duas vezes, a referência relativa A1 vira A3. A referência absoluta $B$1 fica travada, por causa dos cifrões na coluna e na linha. A tecla F4 alterna entre os tipos de referência enquanto se edita a fórmula."
+  },
+  {
+   "n": 19,
+   "area": "G",
+   "mat": "Noções de Informática",
+   "link": {
+    "id": "t035",
+    "m": "Noções de Informática",
+    "a": "Outros (prioridade Média)",
+    "s": "Outlook 2016"
+   },
+   "nivel": 1,
+   "enun": "Um servidor quer enviar, pelo Microsoft Outlook, uma mensagem a vários colegas sem que cada destinatário veja os endereços dos demais. Para isso, ele deve incluir os endereços no campo",
+   "alts": [
+    "Para.",
+    "Cc.",
+    "De.",
+    "Assunto.",
+    "Cco."
+   ],
+   "gab": "E",
+   "com": "O campo Cco (cópia carbono oculta) envia a mensagem sem mostrar esses endereços aos outros destinatários. Quem está em Para ou em Cc é visto por todos. Assunto é o título da mensagem, e De indica o remetente."
+  },
+  {
+   "n": 20,
+   "area": "G",
+   "mat": "Noções de Informática",
+   "link": {
+    "id": "t037",
+    "m": "Noções de Informática",
+    "a": "Outros (prioridade Média)",
+    "s": "Segurança: vírus, trojans, malware e worms"
+   },
+   "nivel": 2,
+   "enun": "O tipo de código malicioso que se propaga automaticamente pelas redes, enviando cópias de si mesmo de um computador para outro e explorando vulnerabilidades, sem precisar se anexar a outro arquivo nem ser executado pelo usuário, é chamado de",
+   "alts": [
+    "worm.",
+    "vírus.",
+    "cavalo de troia.",
+    "spyware.",
+    "keylogger."
+   ],
+   "gab": "A",
+   "com": "O worm (verme) é autônomo: não precisa de hospedeiro e se replica sozinho pela rede, consumindo recursos. O vírus precisa de um arquivo hospedeiro e de ser executado. O cavalo de troia se disfarça de programa útil. Spyware e keylogger coletam informações do usuário."
+  },
+  {
+   "n": 21,
+   "area": "G",
+   "mat": "Legislação",
+   "link": {
+    "id": "t086",
+    "m": "Legislação",
+    "a": "Regime jurídico",
+    "s": "Lei 8.112/1990, Bloco 3: vencimento e vantagens"
+   },
+   "nivel": 2,
+   "enun": "Lúcia, técnica judiciária do TRT, foi convocada para trabalhar das 22h às 2h em uma situação excepcional. Nos termos da Lei nº 8.112/1990, pelo serviço noturno prestado, o valor-hora de Lúcia será acrescido de",
+   "alts": [
+    "20%, computando-se a hora como 60 minutos.",
+    "20%, computando-se cada hora como 52 minutos e 30 segundos.",
+    "25%, computando-se a hora como 60 minutos.",
+    "25%, computando-se cada hora como 52 minutos e 30 segundos.",
+    "50%, por se tratar sempre de serviço extraordinário."
+   ],
+   "gab": "D",
+   "com": "Art. 75 da Lei 8.112: o serviço noturno, entre 22h de um dia e 5h do dia seguinte, tem o valor-hora acrescido de 25%, computando-se cada hora como 52 minutos e 30 segundos. O adicional de 20% é o da CLT (art. 73), que vale para empregados, não para servidores estatutários. Os 50% são do serviço extraordinário (art. 73 da Lei 8.112), que, se for também noturno, soma os dois adicionais (art. 75, parágrafo único)."
+  },
+  {
+   "n": 22,
+   "area": "G",
+   "mat": "Legislação",
+   "link": {
+    "id": "t087",
+    "m": "Legislação",
+    "a": "Regime jurídico",
+    "s": "Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição"
+   },
+   "nivel": 2,
+   "enun": "Considere as seguintes situações de servidores regidos pela Lei nº 8.112/1990:\nI. Pedro, em estágio probatório, requereu licença para tratar de interesses particulares por dois anos.\nII. Ana completou cinco anos de efetivo exercício e requereu licença para capacitação de três meses, com remuneração.\nIII. Rui ausentou-se do serviço por oito dias consecutivos em razão do falecimento de seu irmão, sem desconto na remuneração.\nEstá de acordo com a lei o que consta em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "III, apenas.",
+    "I, II e III."
+   ],
+   "gab": "C",
+   "com": "I) errado: a licença para tratar de interesses particulares só é concedida a servidor que não esteja em estágio probatório (art. 91). II) certo: após cada quinquênio de efetivo exercício, até 3 meses de licença para capacitação, com remuneração (art. 87). III) certo: o servidor pode se ausentar por 8 dias consecutivos pelo falecimento de irmão, sem prejuízo (art. 97, III, b)."
+  },
+  {
+   "n": 23,
+   "area": "G",
+   "mat": "Legislação",
+   "link": {
+    "id": "t089",
+    "m": "Legislação",
+    "a": "Regime jurídico",
+    "s": "Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD"
+   },
+   "nivel": 3,
+   "enun": "De acordo com a Lei nº 8.112/1990, a penalidade de suspensão",
+   "alts": [
+    "pode chegar a 120 dias e, quando houver conveniência para o serviço, ser convertida em multa de 50% por dia de remuneração, ficando o servidor obrigado a permanecer em serviço.",
+    "é aplicada só em caso de reincidência em faltas punidas com advertência, e a ação disciplinar prescreve em 5 anos.",
+    "não pode exceder 90 dias e terá o registro cancelado após 3 anos de efetivo exercício, se o servidor não praticar nova infração.",
+    "não pode exceder 30 dias e prescreve em 180 dias.",
+    "não pode exceder 90 dias e, quando houver conveniência para o serviço, pode ser convertida em multa de 50% por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço."
+   ],
+   "gab": "E",
+   "com": "Art. 130: a suspensão não excede 90 dias e, havendo conveniência para o serviço, pode ser convertida em multa de 50% por dia de vencimento ou remuneração, permanecendo o servidor em serviço (§ 2º). C) o registro da suspensão é cancelado após 5 anos (3 anos é o da advertência), conforme o art. 131. D) a ação disciplinar quanto à suspensão prescreve em 2 anos (art. 142, II). B) a suspensão também cabe para violação das demais proibições que não tipifiquem demissão, e não só na reincidência (art. 130)."
+  },
+  {
+   "n": 24,
+   "area": "G",
+   "mat": "Legislação",
+   "link": {
+    "id": "t092",
+    "m": "Legislação",
+    "a": "Regime jurídico",
+    "s": "Lei 9.784/1999"
+   },
+   "nivel": 2,
+   "enun": "Nos termos da Lei nº 9.784/1999, salvo disposição legal específica, o recurso administrativo",
+   "alts": [
+    "deve ser interposto em 10 dias, é dirigido à autoridade que proferiu a decisão, que poderá reconsiderá-la em 5 dias, e tramita por no máximo três instâncias administrativas.",
+    "deve ser interposto em 15 dias e tem efeito suspensivo.",
+    "deve ser interposto em 10 dias, diretamente à autoridade superior, e tramita por até duas instâncias.",
+    "deve ser interposto em 30 dias e depende de caução para ser conhecido.",
+    "deve ser interposto em 5 dias e só pode tratar de razões de legalidade."
+   ],
+   "gab": "A",
+   "com": "Art. 59: prazo de 10 dias, contado da ciência ou divulgação oficial da decisão. Art. 56, § 1º: o recurso é dirigido à autoridade que decidiu, que, se não reconsiderar em 5 dias, o encaminha à superior. Art. 57: no máximo três instâncias, salvo disposição legal diversa. Art. 61: em regra, não tem efeito suspensivo. Art. 56, § 2º: independe de caução. Art. 56, caput: cabe por razões de legalidade e de mérito."
+  },
+  {
+   "n": 25,
+   "area": "G",
+   "mat": "Legislação",
+   "link": {
+    "id": "t094",
+    "m": "Legislação",
+    "a": "Normas institucionais",
+    "s": "LGPD (Lei 13.709/2018)"
+   },
+   "nivel": 2,
+   "enun": "Segundo a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), a pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados é o",
+   "alts": [
+    "operador.",
+    "agente de tratamento.",
+    "titular.",
+    "encarregado.",
+    "controlador conjunto."
+   ],
+   "gab": "D",
+   "com": "Art. 5º, VIII: o encarregado é o canal de comunicação entre controlador, titulares e ANPD. O controlador toma as decisões sobre o tratamento (VI); o operador realiza o tratamento em nome do controlador (VII); o titular é a pessoa natural a quem os dados se referem (V); agentes de tratamento são o controlador e o operador (IX)."
+  },
+  {
+   "n": 26,
+   "area": "G",
+   "mat": "Noções de Direito Administrativo",
+   "link": {
+    "id": "t064",
+    "m": "Noções de Direito Administrativo",
+    "a": "Princípios e organização",
+    "s": "Autarquias, fundações, empresas públicas e sociedades de economia mista"
+   },
+   "nivel": 2,
+   "enun": "A União pretende criar uma entidade, com personalidade jurídica de direito privado, para prestar serviços de tecnologia da informação a órgãos federais, com capital formado exclusivamente por recursos públicos e organizada sob a forma de sociedade limitada. Essa entidade",
+   "alts": [
+    "é uma autarquia e deve ser criada diretamente por lei específica.",
+    "é uma sociedade de economia mista, cuja criação depende de autorização em lei específica.",
+    "é uma fundação pública de direito privado, por não ter finalidade lucrativa.",
+    "não pode existir, porque a empresa pública deve adotar obrigatoriamente a forma de sociedade anônima.",
+    "é uma empresa pública, cuja criação depende de autorização em lei específica, e suas causas, como regra, serão julgadas pela Justiça Federal."
+   ],
+   "gab": "E",
+   "com": "Capital exclusivamente público, personalidade de direito privado e qualquer forma societária são traços da empresa pública (Lei 13.303, art. 3º). A criação é autorizada por lei específica (CF, art. 37, XIX), e a empresa pública federal litiga na Justiça Federal (CF, art. 109, I). A sociedade de economia mista é que deve ser sociedade anônima e admite capital privado (art. 4º). Autarquia tem personalidade de direito público."
+  },
+  {
+   "n": 27,
+   "area": "G",
+   "mat": "Noções de Direito Administrativo",
+   "link": {
+    "id": "t070",
+    "m": "Noções de Direito Administrativo",
+    "a": "Poderes, atos e agentes",
+    "s": "Ato administrativo: requisitos"
+   },
+   "nivel": 3,
+   "enun": "Um ato administrativo foi praticado por autoridade incompetente, que não detinha competência exclusiva sobre a matéria, e sem a forma prevista em lei, que não era essencial à validade do ato. Considerando os requisitos do ato administrativo, esses vícios",
+   "alts": [
+    "tornam o ato inexistente, sem possibilidade de correção.",
+    "atingem o motivo e o objeto, que nunca admitem convalidação.",
+    "só podem ser corrigidos pelo Poder Judiciário.",
+    "recaem sobre elementos que, em regra, admitem convalidação, desde que não haja lesão ao interesse público nem prejuízo a terceiros.",
+    "obrigam a revogação do ato, com efeitos a partir da decisão."
+   ],
+   "gab": "D",
+   "com": "Os requisitos são competência, finalidade, forma, motivo e objeto. A doutrina admite convalidar vícios de competência (salvo competência exclusiva) e de forma (salvo forma essencial). A Lei 9.784, art. 55, permite à própria Administração convalidar atos com defeitos sanáveis, se não houver lesão ao interesse público nem prejuízo a terceiros. Motivo, finalidade e objeto viciados, em regra, não se convalidam. Revogação é para ato válido, por conveniência e oportunidade."
+  },
+  {
+   "n": 28,
+   "area": "G",
+   "mat": "Noções de Direito Administrativo",
+   "link": {
+    "id": "t072",
+    "m": "Noções de Direito Administrativo",
+    "a": "Poderes, atos e agentes",
+    "s": "Anulação, revogação e convalidação"
+   },
+   "nivel": 2,
+   "enun": "Sobre a anulação e a revogação dos atos administrativos, é correto afirmar:",
+   "alts": [
+    "A revogação pode ser feita pelo Poder Judiciário, no controle de mérito dos atos administrativos.",
+    "A anulação decorre de razões de conveniência e oportunidade e produz efeitos a partir da decisão.",
+    "A revogação atinge atos ilegais e produz efeitos retroativos.",
+    "A anulação decorre de ilegalidade, pode ser feita pela Administração ou pelo Judiciário e, em regra, produz efeitos retroativos.",
+    "Os atos vinculados e os que geraram direitos adquiridos podem ser revogados a qualquer tempo."
+   ],
+   "gab": "D",
+   "com": "Anulação: ilegalidade, pela Administração (autotutela, Súmula 473 do STF) ou pelo Judiciário, com efeitos ex tunc, em regra. Revogação: ato válido que se tornou inconveniente ou inoportuno, só pela Administração que o praticou (o Judiciário não revoga atos de outro Poder no controle externo), com efeitos ex nunc. Não se revogam atos vinculados nem os que geraram direitos adquiridos."
+  },
+  {
+   "n": 29,
+   "area": "G",
+   "mat": "Noções de Direito Constitucional",
+   "link": {
+    "id": "t044",
+    "m": "Noções de Direito Constitucional",
+    "a": "Constituição e direitos fundamentais",
+    "s": "Nacionalidade"
+   },
+   "nivel": 2,
+   "enun": "Segundo a Constituição Federal, são privativos de brasileiro nato, entre outros, os cargos de",
+   "alts": [
+    "Senador, Ministro do Superior Tribunal de Justiça e Ministro de Estado da Justiça.",
+    "Presidente da Câmara dos Deputados, Ministro do Superior Tribunal de Justiça e carreira diplomática.",
+    "Deputado Federal, Procurador-Geral da República e Governador de Estado.",
+    "Ministro do Tribunal Superior do Trabalho, Presidente do Senado Federal e Senador.",
+    "Presidente do Senado Federal, oficial das Forças Armadas e Ministro de Estado da Defesa."
+   ],
+   "gab": "E",
+   "com": "Art. 12, § 3º: são privativos de nato os cargos de Presidente e Vice-Presidente da República, Presidente da Câmara, Presidente do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. Senador, Deputado, Ministros do STJ e do TST, Ministro da Justiça, PGR e Governador não estão na lista."
+  },
+  {
+   "n": 30,
+   "area": "G",
+   "mat": "Noções de Direito Constitucional",
+   "link": {
+    "id": "t055",
+    "m": "Noções de Direito Constitucional",
+    "a": "Poderes e Justiça do Trabalho",
+    "s": "Judiciário (disposições gerais)"
+   },
+   "nivel": 3,
+   "enun": "Sobre as garantias e as vedações dos magistrados previstas na Constituição Federal, é correto afirmar:",
+   "alts": [
+    "A vitaliciedade, no primeiro grau, é adquirida após três anos de exercício, e a perda do cargo, nesse período, depende de sentença judicial transitada em julgado.",
+    "O juiz pode exercer outro cargo ou função, desde que haja compatibilidade de horários.",
+    "A vitaliciedade, no primeiro grau, é adquirida após dois anos de exercício, e, nesse período, a perda do cargo depende de deliberação do tribunal a que o juiz estiver vinculado.",
+    "O juiz aposentado pode advogar no tribunal do qual se afastou logo após a aposentadoria.",
+    "A inamovibilidade é absoluta e não admite remoção por interesse público."
+   ],
+   "gab": "C",
+   "com": "Art. 95, I: no primeiro grau, a vitaliciedade vem após 2 anos de exercício; nesse período, a perda do cargo depende de deliberação do tribunal; depois, de sentença transitada em julgado. Art. 95, parágrafo único: o juiz não pode exercer outro cargo ou função, salvo uma de magistério (I), e não pode advogar no juízo ou tribunal de que se afastou antes de 3 anos do afastamento (V). A inamovibilidade admite remoção por interesse público, por decisão da maioria absoluta do tribunal ou do CNJ (art. 93, VIII)."
+  },
+  {
+   "n": 31,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t097",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Fundamentos e sujeitos",
+    "s": "Princípios e fontes"
+   },
+   "nivel": 2,
+   "enun": "Carlos assinou com uma empresa um contrato chamado de \"prestação de serviços autônomos\". Na prática, cumpria horário fixado pela empresa, recebia ordens diárias de um supervisor, não podia mandar outra pessoa em seu lugar e recebia pagamento mensal. Reconhecido o vínculo de emprego, a decisão aplica, sobretudo, o princípio da",
+   "alts": [
+    "condição mais benéfica.",
+    "norma mais favorável.",
+    "irredutibilidade salarial.",
+    "primazia da realidade.",
+    "inalterabilidade contratual lesiva."
+   ],
+   "gab": "D",
+   "com": "Pela primazia da realidade, valem os fatos, não o nome dado ao contrato. Os fatos mostram pessoalidade, não eventualidade, onerosidade e subordinação (CLT, arts. 2º e 3º), e o art. 9º da CLT diz que são nulos os atos destinados a fraudar a aplicação da lei trabalhista. A condição mais benéfica protege vantagens já incorporadas ao contrato; a norma mais favorável escolhe, entre normas, a melhor para o empregado."
+  },
+  {
+   "n": 32,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t101",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Fundamentos e sujeitos",
+    "s": "Empregado e empregador"
+   },
+   "nivel": 1,
+   "enun": "Nos termos da CLT, considera-se empregado",
+   "alts": [
+    "toda pessoa física ou jurídica que presta serviços de natureza eventual a empregador, mediante salário.",
+    "toda pessoa física que presta serviços eventuais, desde que haja pessoalidade.",
+    "toda pessoa física que presta serviços a outrem, ainda que de forma gratuita e sem subordinação.",
+    "apenas a pessoa física que trabalha no estabelecimento do empregador, excluído o trabalho a distância.",
+    "toda pessoa física que presta serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário."
+   ],
+   "gab": "E",
+   "com": "Art. 3º da CLT: empregado é a pessoa física que presta serviços de natureza não eventual a empregador, sob a dependência deste (subordinação) e mediante salário (onerosidade); a pessoalidade decorre do art. 2º. Pessoa jurídica não é empregada; serviço eventual ou gratuito não forma vínculo. O art. 6º não distingue o trabalho no estabelecimento, no domicílio ou a distância."
+  },
+  {
+   "n": 33,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t102",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Fundamentos e sujeitos",
+    "s": "Poderes do empregador"
+   },
+   "nivel": 2,
+   "enun": "No exercício do poder disciplinar, o empregador aplicou a um empregado faltoso suspensão de 35 dias consecutivos. De acordo com a CLT, essa suspensão",
+   "alts": [
+    "é válida, pois o limite legal é de 60 dias.",
+    "é válida, desde que prevista no regulamento da empresa.",
+    "importa rescisão injusta do contrato de trabalho, por ultrapassar 30 dias consecutivos.",
+    "deve ser convertida em multa equivalente a 50% do salário do período.",
+    "depende de autorização prévia da Justiça do Trabalho."
+   ],
+   "gab": "C",
+   "com": "Art. 474 da CLT: a suspensão do empregado por mais de 30 dias consecutivos importa rescisão injusta do contrato. As penalidades admitidas são advertência, suspensão (até 30 dias) e dispensa por justa causa; multa, em regra, não é permitida ao empregado comum, e a suspensão não depende de autorização judicial."
+  },
+  {
+   "n": 34,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t105",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Contrato individual de trabalho"
+   },
+   "nivel": 2,
+   "enun": "Sobre o contrato de trabalho por prazo determinado, de acordo com a CLT, é correto afirmar:",
+   "alts": [
+    "O contrato de experiência pode durar até 2 anos e ser prorrogado várias vezes.",
+    "Considera-se por prazo indeterminado o contrato que suceder a outro por prazo determinado dentro de 1 ano, sem exceções.",
+    "O contrato de experiência pode durar até 120 dias, prorrogável uma vez.",
+    "O contrato por prazo determinado pode durar até 2 anos e, se prorrogado mais de uma vez, passa a vigorar sem determinação de prazo.",
+    "O contrato por prazo determinado é admitido para qualquer atividade permanente da empresa."
+   ],
+   "gab": "D",
+   "com": "Art. 445: até 2 anos; experiência, até 90 dias. Art. 451: prorrogado, tácita ou expressamente, mais de uma vez, passa a vigorar sem prazo. Art. 452: é indeterminado o contrato que suceder a outro por prazo determinado dentro de 6 meses, salvo se a expiração dependeu da execução de serviços especializados ou de certos acontecimentos. Art. 443, § 2º: só cabe para serviço transitório, atividades empresariais transitórias ou experiência."
+  },
+  {
+   "n": 35,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t107",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Suspensão e interrupção"
+   },
+   "nivel": 2,
+   "enun": "Considere as seguintes ausências de um empregado:\nI. Dois dias consecutivos, pelo falecimento de seu pai.\nII. Um dia, para doação voluntária de sangue comprovada, sendo a primeira doação nos últimos 12 meses.\nIII. Três dias consecutivos, em razão de seu casamento.\nIV. Dez dias de suspensão disciplinar.\nSão hipóteses de interrupção do contrato de trabalho, em que o empregado não trabalha e continua recebendo salário, as situações",
+   "alts": [
+    "I e II, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gab": "B",
+   "com": "O art. 473 da CLT permite faltar sem prejuízo do salário: até 2 dias consecutivos por falecimento de ascendente (inciso I), até 3 dias consecutivos por casamento (inciso II) e 1 dia a cada 12 meses para doação voluntária de sangue (inciso IV). São casos de interrupção. A suspensão disciplinar (IV do enunciado) é suspensão do contrato: o empregado não trabalha e não recebe."
+  },
+  {
+   "n": 36,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t108",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Justas causas"
+   },
+   "nivel": 3,
+   "enun": "Joana, empregada de um escritório, recusou-se a cumprir uma ordem direta e pessoal de seu supervisor, que era lícita e compatível com suas funções. Já Paulo, do mesmo escritório, descumpriu uma norma geral do regulamento interno que proibia fumar nas dependências da empresa. Nos termos do art. 482 da CLT, as condutas de Joana e de Paulo configuram, respectivamente,",
+   "alts": [
+    "indisciplina e insubordinação.",
+    "mau procedimento e indisciplina.",
+    "desídia e mau procedimento.",
+    "insubordinação e desídia.",
+    "insubordinação e indisciplina."
+   ],
+   "gab": "E",
+   "com": "A alínea h do art. 482 trata de \"ato de indisciplina ou de insubordinação\". Insubordinação é descumprir ordem pessoal e direta do superior (Joana); indisciplina é descumprir ordens gerais, como normas do regulamento (Paulo). Desídia é a negligência no trabalho, em regra reiterada (alínea e)."
+  },
+  {
+   "n": 37,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t109",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Despedida indireta, arbitrária e coletiva"
+   },
+   "nivel": 3,
+   "enun": "Na rescisão indireta do contrato de trabalho, nos termos do art. 483 da CLT, o empregado poderá pleitear a rescisão e o pagamento das indenizações permanecendo ou não no serviço até a decisão final do processo nas hipóteses em que o empregador",
+   "alts": [
+    "tratar o empregado com rigor excessivo ou ofendê-lo fisicamente.",
+    "exigir serviços superiores às suas forças ou contrários aos bons costumes.",
+    "não cumprir as obrigações do contrato ou reduzir o trabalho, sendo este por peça ou tarefa, de modo a afetar sensivelmente o salário.",
+    "praticar ato lesivo da honra e boa fama do empregado ou de sua família.",
+    "colocar o empregado em perigo manifesto de mal considerável."
+   ],
+   "gab": "C",
+   "com": "Art. 483, § 3º: nas hipóteses das letras d (não cumprir as obrigações do contrato) e g (reduzir o trabalho por peça ou tarefa, afetando sensivelmente o salário), o empregado pode pleitear a rescisão permanecendo ou não no serviço. Nas demais, a lógica é o afastamento, porque a permanência seria incompatível com a falta grave do empregador."
+  },
+  {
+   "n": 38,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t111",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Aviso-prévio"
+   },
+   "nivel": 2,
+   "enun": "Sobre o aviso-prévio, de acordo com a CLT e com a Lei nº 12.506/2011, é correto afirmar:",
+   "alts": [
+    "O aviso-prévio proporcional pode chegar a até 90 dias e, na dispensa sem justa causa, o empregado pode optar por reduzir em 2 horas a jornada diária ou faltar 7 dias corridos.",
+    "O aviso-prévio é sempre de 30 dias, qualquer que seja o tempo de serviço.",
+    "O aviso-prévio proporcional pode chegar a 120 dias, e a redução de jornada é de 1 hora diária.",
+    "No pedido de demissão, o empregado tem direito à redução de 2 horas diárias de jornada.",
+    "A redução da jornada durante o aviso-prévio pode ser substituída pelo pagamento das horas correspondentes."
+   ],
+   "gab": "A",
+   "com": "Lei 12.506: ao aviso de 30 dias somam-se 3 dias por ano de serviço, até 60 dias, num total de até 90. Art. 488 da CLT: quando a rescisão parte do empregador, a jornada é reduzida em 2 horas diárias, ou o empregado falta 7 dias corridos (parágrafo único). A redução é para procurar novo emprego e não vale no pedido de demissão; o TST entende que pagar as horas no lugar da redução é ilegal e torna o aviso nulo (Súmula 230)."
+  },
+  {
+   "n": 39,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t112",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Contrato e extinção",
+    "s": "Estabilidades e garantias provisórias"
+   },
+   "nivel": 2,
+   "enun": "Marcos sofreu acidente do trabalho, ficou afastado por 4 meses e recebeu auxílio-doença acidentário. Ao retornar, foi dispensado sem justa causa após 2 meses. De acordo com a Lei nº 8.213/1991, a dispensa",
+   "alts": [
+    "é válida, porque a garantia de emprego só existe durante o afastamento.",
+    "é válida, porque a garantia de emprego acidentária dura 30 dias após o retorno.",
+    "viola a garantia de emprego de, no mínimo, 12 meses após a cessação do auxílio-doença acidentário.",
+    "viola a garantia de emprego, que dura 5 meses após o retorno, como a da gestante.",
+    "é válida, se a empresa pagar a indenização de 40% do FGTS em dobro."
+   ],
+   "gab": "C",
+   "com": "Art. 118 da Lei 8.213: o segurado que sofreu acidente do trabalho tem garantida, pelo prazo mínimo de 12 meses, a manutenção do contrato após a cessação do auxílio-doença acidentário. Segundo a Súmula 378 do TST, os pressupostos são o afastamento superior a 15 dias e a percepção do auxílio, ambos presentes no caso."
+  },
+  {
+   "n": 40,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t113",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Jornada e horas in itinere"
+   },
+   "nivel": 2,
+   "enun": "Após a Lei nº 13.467/2017 (Reforma Trabalhista), de acordo com a CLT, o tempo gasto pelo empregado entre sua residência e o posto de trabalho, em transporte fornecido pelo empregador,",
+   "alts": [
+    "é sempre computado na jornada, por ser tempo à disposição do empregador.",
+    "é computado na jornada quando o local for de difícil acesso ou não servido por transporte público.",
+    "não é computado na jornada, por não ser tempo à disposição do empregador.",
+    "é computado pela metade, como sobreaviso.",
+    "só não é computado se houver acordo individual escrito."
+   ],
+   "gab": "C",
+   "com": "Art. 58, § 2º, da CLT (redação da Lei 13.467): o tempo despendido da residência até a efetiva ocupação do posto de trabalho e no retorno, por qualquer meio de transporte, inclusive o fornecido pelo empregador, não é computado na jornada, por não ser tempo à disposição. A regra antiga das horas in itinere (local de difícil acesso) foi suprimida."
+  },
+  {
+   "n": 41,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t114",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Intervalos"
+   },
+   "nivel": 3,
+   "enun": "Uma empresa concedeu a seu empregado, que trabalha 8 horas por dia, apenas 30 minutos de intervalo para repouso e alimentação, sem norma coletiva que autorizasse a redução. Nos termos do art. 71 da CLT, a empresa deverá",
+   "alts": [
+    "pagar 1 hora inteira, com acréscimo de 50%, com natureza salarial e reflexos nas demais verbas.",
+    "conceder 30 minutos de folga compensatória no dia seguinte, sem pagamento.",
+    "pagar os 30 minutos suprimidos como hora simples, sem adicional.",
+    "pagar apenas os 30 minutos suprimidos, com acréscimo de 50% sobre o valor da hora normal, com natureza indenizatória.",
+    "nada pagar, pois a lei admite intervalo de 30 minutos em jornadas de até 8 horas."
+   ],
+   "gab": "D",
+   "com": "Art. 71, § 4º (Lei 13.467): a não concessão ou a concessão parcial do intervalo intrajornada implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% sobre a hora normal. Em jornada de mais de 6 horas, o intervalo mínimo é de 1 hora (art. 71, caput); a negociação coletiva pode reduzi-lo até 30 minutos (art. 611-A, III), o que não houve."
+  },
+  {
+   "n": 42,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t115",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "DSR"
+   },
+   "nivel": 2,
+   "enun": "Sobre o descanso semanal remunerado e os feriados, é correto afirmar:",
+   "alts": [
+    "O repouso semanal deve ser obrigatoriamente concedido aos domingos, sem exceção.",
+    "O empregado perde a remuneração do repouso se, sem motivo justificado, não tiver trabalhado toda a semana anterior, cumprindo integralmente seu horário.",
+    "O trabalho em feriado, mesmo não compensado, é pago como hora simples.",
+    "O repouso semanal é de 12 horas consecutivas.",
+    "O repouso semanal não é remunerado para quem recebe por mês."
+   ],
+   "gab": "B",
+   "com": "Lei 605/1949, art. 6º: não é devida a remuneração do repouso quando, sem motivo justificado, o empregado não trabalhou toda a semana anterior, cumprindo integralmente o horário. O repouso é de 24 horas consecutivas, preferencialmente aos domingos (CF, art. 7º, XV; CLT, art. 67). O trabalho em domingo ou feriado não compensado é pago em dobro (Súmula 146 do TST). Para o mensalista, o repouso já está incluído no salário."
+  },
+  {
+   "n": 43,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t116",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Trabalho noturno, extraordinário e compensação"
+   },
+   "nivel": 2,
+   "enun": "Um empregado urbano trabalha das 22h às 5h e, por necessidade do serviço, permaneceu trabalhando até as 7h. De acordo com a CLT e com a jurisprudência do TST, é correto afirmar que",
+   "alts": [
+    "o adicional noturno é de 25% e só incide até as 5h.",
+    "o adicional noturno é de 20%, a hora noturna é de 52 minutos e 30 segundos, e o adicional também é devido sobre as horas prorrogadas após as 5h.",
+    "o adicional noturno é de 20%, mas não incide sobre as horas trabalhadas após as 5h, por serem diurnas.",
+    "a hora noturna do empregado urbano é de 60 minutos, com adicional de 25%.",
+    "o adicional noturno só é devido se a jornada noturna for eventual."
+   ],
+   "gab": "B",
+   "com": "Art. 73 da CLT: trabalho noturno urbano das 22h às 5h, adicional de no mínimo 20% e hora de 52 minutos e 30 segundos. Súmula 60, II, do TST: cumprida integralmente a jornada noturna e prorrogada, também é devido o adicional nas horas prorrogadas. O adicional de 25% é do rural (Lei 5.889) e do servidor estatutário (Lei 8.112)."
+  },
+  {
+   "n": 44,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t118",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Férias"
+   },
+   "nivel": 2,
+   "enun": "De acordo com a CLT, havendo concordância do empregado, as férias",
+   "alts": [
+    "podem ser fracionadas em até quatro períodos, cada um com no mínimo 7 dias.",
+    "podem ser usufruídas em até três períodos, sendo um deles de no mínimo 14 dias corridos e os demais de no mínimo 5 dias corridos cada.",
+    "podem ser usufruídas em até dois períodos, um deles de 20 dias.",
+    "podem começar na véspera de feriado, desde que o empregado concorde.",
+    "podem ser convertidas integralmente em dinheiro."
+   ],
+   "gab": "B",
+   "com": "Art. 134, § 1º: até três períodos, um não inferior a 14 dias corridos e os demais não inferiores a 5 dias corridos cada. § 3º: é vedado o início das férias nos 2 dias que antecedem feriado ou repouso semanal remunerado. Art. 143: o empregado pode converter apenas 1/3 das férias em abono pecuniário."
+  },
+  {
+   "n": 45,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t120",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Salário x remuneração"
+   },
+   "nivel": 2,
+   "enun": "Segundo o art. 457 da CLT, com a redação dada pela Lei nº 13.467/2017, integram o salário",
+   "alts": [
+    "as gorjetas, as diárias para viagem e os prêmios.",
+    "a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador.",
+    "a ajuda de custo e o auxílio-alimentação pago em dinheiro.",
+    "os abonos e os prêmios, quando habituais.",
+    "apenas a importância fixa estipulada."
+   ],
+   "gab": "B",
+   "com": "Art. 457, § 1º: integram o salário a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador. § 2º: ajuda de custo, auxílio-alimentação (vedado o pagamento em dinheiro), diárias para viagem, prêmios e abonos não integram a remuneração, ainda que habituais. As gorjetas compõem a remuneração (caput), mas não o salário."
+  },
+  {
+   "n": 46,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t123",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "FGTS"
+   },
+   "nivel": 3,
+   "enun": "Empregado e empregador decidiram, de comum acordo, extinguir o contrato de trabalho, na forma do art. 484-A da CLT. Nesse caso, o empregado",
+   "alts": [
+    "receberá a indenização de 40% sobre o saldo do FGTS, poderá sacar todo o saldo e terá direito ao seguro-desemprego.",
+    "receberá a indenização de 20% sobre o saldo do FGTS, poderá movimentar até 80% dos depósitos e não terá direito ao seguro-desemprego.",
+    "não receberá nenhuma indenização sobre o FGTS, mas terá direito ao seguro-desemprego.",
+    "receberá metade de todas as verbas rescisórias, incluídos o 13º salário e as férias.",
+    "receberá o aviso-prévio trabalhado pela metade e poderá sacar 50% do FGTS."
+   ],
+   "gab": "B",
+   "com": "Art. 484-A: são devidos pela metade o aviso-prévio, se indenizado, e a indenização sobre o saldo do FGTS (que fica em 20%); as demais verbas, integralmente (por isso D está errada). § 1º: a movimentação da conta vinculada fica limitada a 80% dos depósitos. § 2º: não autoriza o ingresso no seguro-desemprego."
+  },
+  {
+   "n": 47,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t124",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Duração e remuneração",
+    "s": "Prescrição e decadência"
+   },
+   "nivel": 2,
+   "enun": "Sobre a prescrição trabalhista, de acordo com a CLT, é correto afirmar:",
+   "alts": [
+    "Contra os menores de 18 anos corre normalmente o prazo de prescrição.",
+    "A reclamação trabalhista arquivada não interrompe a prescrição.",
+    "A interrupção da prescrição pelo ajuizamento de reclamação, ainda que em juízo incompetente, produz efeitos apenas em relação aos pedidos idênticos.",
+    "O prazo de prescrição é de 5 anos contados da extinção do contrato.",
+    "A prescrição não pode ser alegada na fase de recurso ordinário."
+   ],
+   "gab": "C",
+   "com": "Art. 11, § 3º: a interrupção ocorre pelo ajuizamento da reclamação, mesmo em juízo incompetente e ainda que extinta sem resolução do mérito, com efeito só quanto aos pedidos idênticos (por isso B está errada). Art. 440: contra menores de 18 anos não corre prescrição. Art. 7º, XXIX, da CF: 5 anos, até o limite de 2 anos após a extinção do contrato. A Súmula 153 do TST admite a prescrição na instância ordinária."
+  },
+  {
+   "n": 48,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t127",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Proteção e temas especiais",
+    "s": "Gestante e licença-maternidade"
+   },
+   "nivel": 2,
+   "enun": "Bianca foi dispensada sem justa causa e, durante o aviso-prévio indenizado, descobriu que estava grávida. O empregador desconhecia a gravidez. De acordo com a CLT e com a jurisprudência do TST, Bianca",
+   "alts": [
+    "não tem estabilidade, porque a gravidez foi confirmada após a comunicação da dispensa.",
+    "não tem estabilidade, porque o empregador desconhecia o estado gravídico.",
+    "tem garantia de emprego desde a confirmação da gravidez até 5 meses após o parto, mesmo com o desconhecimento do empregador.",
+    "tem garantia de emprego apenas até o parto.",
+    "só terá estabilidade se o contrato fosse por prazo indeterminado e o aviso-prévio fosse trabalhado."
+   ],
+   "gab": "C",
+   "com": "Art. 391-A da CLT: a confirmação da gravidez no curso do contrato, ainda que durante o aviso-prévio trabalhado ou indenizado, garante a estabilidade do ADCT, art. 10, II, b (da confirmação até 5 meses após o parto). Súmula 244, I, do TST: o desconhecimento do empregador não afasta o direito. O item III da súmula estende a garantia também aos contratos por prazo determinado."
+  },
+  {
+   "n": 49,
+   "area": "E",
+   "mat": "Noções de Direito do Trabalho",
+   "link": {
+    "id": "t129",
+    "m": "Noções de Direito do Trabalho",
+    "a": "Proteção e temas especiais",
+    "s": "Greve"
+   },
+   "nivel": 2,
+   "enun": "Os empregados de uma empresa de transporte coletivo, serviço essencial, decidiram entrar em greve. De acordo com a Lei nº 7.783/1989, é correto afirmar que",
+   "alts": [
+    "a paralisação depende de autorização prévia da Justiça do Trabalho.",
+    "os empregadores e os usuários devem ser comunicados da decisão com antecedência mínima de 72 horas da paralisação.",
+    "basta comunicar os empregadores com 48 horas de antecedência, sem necessidade de avisar os usuários.",
+    "durante a greve, o empregador pode contratar livremente trabalhadores substitutos.",
+    "a participação em greve interrompe o contrato de trabalho, garantindo o salário dos dias parados."
+   ],
+   "gab": "B",
+   "com": "Art. 13: em serviços essenciais, a comunicação aos empregadores e aos usuários deve ocorrer com antecedência mínima de 72 horas. Nas demais atividades, o aviso ao empregador é de 48 horas (art. 3º, parágrafo único). Art. 7º: a participação em greve suspende o contrato, e são vedadas a rescisão e a contratação de substitutos, salvo nos casos dos arts. 9º e 14. A greve não depende de autorização judicial."
+  },
+  {
+   "n": 50,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t138",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Estrutura e competência",
+    "s": "Varas, TRTs e TST"
+   },
+   "nivel": 2,
+   "enun": "Segundo a Constituição Federal, os Tribunais Regionais do Trabalho compõem-se de, no mínimo,",
+   "alts": [
+    "sete juízes, nomeados pelo Presidente da República dentre brasileiros com mais de 30 e menos de 70 anos, sendo um quinto dentre advogados e membros do Ministério Público do Trabalho com mais de 10 anos de atividade ou de carreira.",
+    "nove juízes, nomeados pelo Presidente do TST dentre brasileiros com mais de 35 anos.",
+    "sete juízes, eleitos pelos juízes do trabalho da região, todos oriundos da carreira.",
+    "cinco juízes, nomeados pelo Governador do Estado, com aprovação da Assembleia Legislativa.",
+    "sete juízes, nomeados pelo Presidente da República após aprovação pela maioria absoluta do Senado Federal."
+   ],
+   "gab": "A",
+   "com": "Art. 115 da CF (redação da EC 122/2022): no mínimo sete juízes, recrutados, quando possível, na respectiva região, nomeados pelo Presidente da República dentre brasileiros com mais de 30 e menos de 70 anos; um quinto dentre advogados com mais de 10 anos de efetiva atividade e membros do MPT com mais de 10 anos de efetivo exercício (art. 94), e os demais por promoção de juízes do trabalho, por antiguidade e merecimento, alternadamente. A aprovação pelo Senado é exigida para os ministros do TST, não para os juízes dos TRTs."
+  },
+  {
+   "n": 51,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t141",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Estrutura e competência",
+    "s": "Ministério Público do Trabalho"
+   },
+   "nivel": 2,
+   "enun": "Sobre o Ministério Público do Trabalho, de acordo com a Constituição Federal e a Lei Complementar nº 75/1993, é correto afirmar:",
+   "alts": [
+    "É órgão do Poder Judiciário, vinculado ao Tribunal Superior do Trabalho.",
+    "Integra o Ministério Público da União, e seu chefe, o Procurador-Geral do Trabalho, é nomeado pelo Procurador-Geral da República, a partir de lista tríplice, para mandato de dois anos, permitida uma recondução.",
+    "Integra o Ministério Público dos Estados, e seu chefe é nomeado pelo Governador.",
+    "Seu chefe é nomeado pelo Presidente da República, após aprovação do Senado, para mandato de quatro anos.",
+    "Não pode propor ação civil pública na Justiça do Trabalho."
+   ],
+   "gab": "B",
+   "com": "O MPU compreende MPF, MPT, MPM e MPDFT (CF, art. 128, I). LC 75, art. 88: o Procurador-Geral do Trabalho é nomeado pelo Procurador-Geral da República, dentre integrantes com mais de 35 anos de idade e 5 de carreira, a partir de lista tríplice do Colégio de Procuradores, para mandato de 2 anos, permitida uma recondução. O art. 83, III, da LC 75 dá ao MPT a ação civil pública na Justiça do Trabalho. O MP não integra o Judiciário."
+  },
+  {
+   "n": 52,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t143",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Prescrição e prescrição intercorrente"
+   },
+   "nivel": 2,
+   "enun": "No curso da execução trabalhista, o exequente deixou de cumprir determinação judicial para indicar bens do executado. De acordo com o art. 11-A da CLT, a prescrição intercorrente",
+   "alts": [
+    "não se aplica ao processo do trabalho.",
+    "ocorre no prazo de 5 anos e só pode ser declarada a requerimento do executado.",
+    "ocorre no prazo de 2 anos, contado de quando o exequente deixa de cumprir a determinação judicial, e pode ser requerida ou declarada de ofício em qualquer grau de jurisdição.",
+    "ocorre no prazo de 2 anos, contado do trânsito em julgado da sentença.",
+    "ocorre no prazo de 1 ano e só pode ser declarada pelo TST."
+   ],
+   "gab": "C",
+   "com": "Art. 11-A (Lei 13.467): a prescrição intercorrente ocorre em 2 anos (caput); a fluência começa quando o exequente deixa de cumprir determinação judicial no curso da execução (§ 1º); e pode ser requerida ou declarada de ofício em qualquer grau de jurisdição (§ 2º)."
+  },
+  {
+   "n": 53,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t145",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Distribuição e valor da causa"
+   },
+   "nivel": 2,
+   "enun": "Uma autarquia federal foi demandada em reclamação trabalhista cujo valor da causa equivale a 30 salários mínimos. Nesse caso, a ação",
+   "alts": [
+    "seguirá o procedimento sumaríssimo, por não exceder 40 salários mínimos.",
+    "não seguirá o procedimento sumaríssimo, porque dele estão excluídas as demandas em que é parte a Administração Pública direta, autárquica e fundacional.",
+    "seguirá o procedimento sumário, de alçada, cuja sentença é irrecorrível.",
+    "seguirá o procedimento sumaríssimo, desde que a autarquia concorde.",
+    "deverá ser proposta na Justiça Federal, por ser parte uma autarquia federal."
+   ],
+   "gab": "B",
+   "com": "Art. 852-A da CLT: o sumaríssimo cabe nos dissídios de até 40 salários mínimos, mas seu parágrafo único exclui as demandas em que é parte a Administração Pública direta, autárquica e fundacional. O rito de alçada da Lei 5.584 é para causas de até 2 salários mínimos. A relação de emprego com autarquia, regida pela CLT, é de competência da Justiça do Trabalho (CF, art. 114, I)."
+  },
+  {
+   "n": 54,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t149",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Conflitos de competência"
+   },
+   "nivel": 2,
+   "enun": "Foi suscitado conflito de competência entre uma Vara do Trabalho de Belo Horizonte, vinculada ao TRT da 3ª Região, e uma Vara do Trabalho de São Paulo, vinculada ao TRT da 2ª Região. Esse conflito será julgado pelo",
+   "alts": [
+    "Supremo Tribunal Federal.",
+    "Superior Tribunal de Justiça.",
+    "Tribunal Regional do Trabalho da 3ª Região.",
+    "Tribunal Regional do Trabalho da 2ª Região.",
+    "Tribunal Superior do Trabalho."
+   ],
+   "gab": "E",
+   "com": "Conflitos entre Varas do Trabalho sujeitas a TRTs diferentes são julgados pelo TST (CLT, art. 808, b). Entre Varas da mesma região, decide o próprio TRT (art. 808, a). O STJ julga conflitos entre juízes vinculados a tribunais diversos de ramos distintos, como uma Vara do Trabalho e uma vara cível da Justiça Estadual (CF, art. 105, I, d)."
+  },
+  {
+   "n": 55,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t150",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Audiências"
+   },
+   "nivel": 2,
+   "enun": "Sobre as audiências na Justiça do Trabalho, de acordo com a CLT, é correto afirmar:",
+   "alts": [
+    "Realizam-se entre 6 e 20 horas e podem durar até 8 horas seguidas.",
+    "Se, até 15 minutos após a hora marcada, o juiz não tiver comparecido, os presentes poderão retirar-se, devendo o ocorrido constar do livro de registro das audiências.",
+    "As partes têm tolerância de 15 minutos de atraso, assim como o juiz.",
+    "O preposto do empregador deve ser obrigatoriamente seu empregado.",
+    "As audiências são sempre sigilosas, por envolverem relações privadas."
+   ],
+   "gab": "B",
+   "com": "Art. 815, parágrafo único: tolerância de 15 minutos para o juiz; depois disso, os presentes podem retirar-se. Não há tolerância semelhante para as partes (OJ 245 da SDI-1 do TST). Art. 813: audiências públicas, em dias úteis, entre 8 e 18 horas, sem ultrapassar 5 horas seguidas, salvo matéria urgente. Art. 843, § 3º: o preposto não precisa ser empregado do reclamado."
+  },
+  {
+   "n": 56,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t151",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Notificação, arquivamento, revelia e confissão"
+   },
+   "nivel": 3,
+   "enun": "Na audiência de uma reclamação trabalhista, o reclamado não compareceu, mas seu advogado estava presente, com contestação e documentos. Nos termos do art. 844 da CLT,",
+   "alts": [
+    "o reclamado é revel, e a contestação não pode ser recebida.",
+    "a ausência do reclamado leva ao arquivamento da reclamação.",
+    "ainda que ausente o reclamado, presente o advogado, serão aceitos a contestação e os documentos eventualmente apresentados.",
+    "a audiência deve ser adiada, obrigatoriamente, para nova data.",
+    "a presença do advogado afasta qualquer efeito da ausência do reclamado, inclusive a confissão sobre a matéria de fato."
+   ],
+   "gab": "C",
+   "com": "Art. 844, § 5º (Lei 13.467): ausente o reclamado, presente o advogado, aceitam-se a contestação e os documentos. A ausência do reclamado ainda importa revelia e confissão quanto à matéria de fato (caput), e por isso E está errada; mas a defesa escrita é recebida e deve ser considerada. O arquivamento é a consequência da ausência do reclamante."
+  },
+  {
+   "n": 57,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t152",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Provas"
+   },
+   "nivel": 1,
+   "enun": "Em reclamação trabalhista que segue o procedimento ordinário, cada parte poderá indicar, no máximo,",
+   "alts": [
+    "duas testemunhas.",
+    "três testemunhas.",
+    "quatro testemunhas.",
+    "cinco testemunhas.",
+    "seis testemunhas."
+   ],
+   "gab": "B",
+   "com": "Art. 821 da CLT: cada parte pode indicar até 3 testemunhas; no inquérito para apuração de falta grave, até 6. No sumaríssimo, o máximo é de 2 testemunhas por parte (art. 852-H, § 2º)."
+  },
+  {
+   "n": 58,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t156",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Atos, partes e conhecimento",
+    "s": "Sentença e coisa julgada"
+   },
+   "nivel": 2,
+   "enun": "Na audiência, as partes celebraram acordo, homologado pelo juiz e reduzido a termo. Arrependido, o reclamante quer desfazer o acordo. De acordo com a CLT e com a jurisprudência do TST, o termo de conciliação",
+   "alts": [
+    "pode ser impugnado por recurso ordinário, no prazo de 8 dias.",
+    "pode ser impugnado por embargos de declaração, no prazo de 5 dias.",
+    "vale como decisão irrecorrível para as partes e só pode ser desconstituído por ação rescisória.",
+    "pode ser anulado a qualquer tempo, por simples petição nos autos.",
+    "é irrecorrível também para a União, quanto às contribuições previdenciárias."
+   ],
+   "gab": "C",
+   "com": "Art. 831, parágrafo único: o termo de conciliação vale como decisão irrecorrível, salvo para a Previdência Social quanto às contribuições que lhe forem devidas (por isso E está errada). Súmula 259 do TST: só por ação rescisória é atacável o termo de conciliação."
+  },
+  {
+   "n": 59,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t159",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Liquidação, execução e recursos",
+    "s": "Execução provisória e definitiva"
+   },
+   "nivel": 2,
+   "enun": "Após o trânsito em julgado da sentença condenatória, o reclamante, que está representado por advogado, permaneceu inerte. De acordo com o art. 878 da CLT, a execução",
+   "alts": [
+    "deve ser iniciada de ofício pelo juiz, em qualquer caso.",
+    "será promovida pelas partes, permitida a execução de ofício pelo juiz apenas quando as partes não estiverem representadas por advogado.",
+    "só pode ser promovida pelo Ministério Público do Trabalho.",
+    "depende de nova ação, chamada ação de execução, com novo pagamento de custas.",
+    "é extinta automaticamente após 90 dias de inércia."
+   ],
+   "gab": "B",
+   "com": "Art. 878 (redação da Lei 13.467): a execução é promovida pelas partes; o juiz só a inicia de ofício quando as partes não têm advogado (jus postulandi). A inércia do exequente pode, ainda, levar à prescrição intercorrente de 2 anos (art. 11-A), não à extinção automática em 90 dias."
+  },
+  {
+   "n": 60,
+   "area": "E",
+   "mat": "Noções de Direito Processual do Trabalho",
+   "link": {
+    "id": "t166",
+    "m": "Noções de Direito Processual do Trabalho",
+    "a": "Liquidação, execução e recursos",
+    "s": "Recursos"
+   },
+   "nivel": 3,
+   "enun": "Sobre os recursos trabalhistas, de acordo com a CLT, é correto afirmar:",
+   "alts": [
+    "O prazo do recurso ordinário é de 15 dias, como no processo civil.",
+    "Os recursos têm, em regra, efeito suspensivo.",
+    "O depósito recursal é reduzido pela metade para entidades sem fins lucrativos, empregadores domésticos, microempreendedores individuais, microempresas e empresas de pequeno porte, e são isentos os beneficiários da justiça gratuita, as entidades filantrópicas e as empresas em recuperação judicial.",
+    "Os embargos de declaração devem ser opostos em 8 dias.",
+    "O depósito recursal é exigido também do reclamante que recorre."
+   ],
+   "gab": "C",
+   "com": "Art. 899, §§ 9º e 10 (Lei 13.467): depósito pela metade para entidades sem fins lucrativos, empregadores domésticos, MEI, ME e EPP; isenção para beneficiários da justiça gratuita, entidades filantrópicas e empresas em recuperação judicial. O prazo geral dos recursos é de 8 dias (Lei 5.584, art. 6º); os embargos de declaração, 5 dias (art. 897-A). Os recursos têm efeito meramente devolutivo (art. 899). O depósito garante o juízo e é exigido do empregador condenado em pecúnia, não do reclamante."
+  }
+ ],
+ "disc": {
+  "titulo": "Redação · Saúde mental no trabalho",
+  "linhas": 30,
+  "enun": "Leia os excertos a seguir.\n\nI. \"O afastamento do trabalho por transtornos como ansiedade e depressão cresceu nos últimos anos e já figura entre as principais causas de concessão de benefícios por incapacidade.\"\n\nII. \"Metas inalcançáveis, jornadas que invadem a noite e a falta de reconhecimento adoecem tanto quanto um ambiente físico perigoso.\"\n\nIII. \"Cuidar da saúde mental não é tarefa só do trabalhador: envolve a organização do trabalho, as lideranças e as políticas públicas.\"\n\n(Excertos elaborados para este simulado.)\n\nA partir dos excertos e de seus conhecimentos, redija um texto dissertativo-argumentativo, em norma-padrão da língua portuguesa, com 20 a 30 linhas, sobre o tema:\n\n\"Saúde mental no trabalho: uma responsabilidade compartilhada\"\n\nDê um título ao seu texto. Não copie trechos dos excertos.",
+  "dicas": [
+   "Estrutura segura em 4 parágrafos: introdução com tese clara; dois parágrafos de desenvolvimento, cada um com um argumento e um exemplo; conclusão que retome a tese e proponha um caminho.",
+   "A palavra-chave do tema é \"compartilhada\": a tese precisa mostrar quem divide a responsabilidade (empresa ou órgão, lideranças, trabalhador, Estado) e como.",
+   "Bons argumentos: organização do trabalho (metas, jornadas, direito à desconexão); papel das lideranças e da prevenção ao assédio; políticas públicas e programas de apoio; estigma que impede a busca de ajuda.",
+   "Evite tom de desabafo ou relato pessoal; o texto é impessoal e argumentativo.",
+   "Use conectivos variados entre os parágrafos e evite repetir \"saúde mental\" em toda frase: alterne com \"bem-estar psíquico\", \"equilíbrio emocional\" e pronomes.",
+   "Reserve cerca de 40 minutos: 10 para planejar, 20 para o rascunho e 10 para passar a limpo e revisar crase, concordância e vírgulas."
+  ],
+  "grade": [
+   {
+    "q": "Tema e proposta",
+    "itens": [
+     {
+      "t": "Tratou da saúde mental no ambiente de trabalho, sem fugir para saúde em geral",
+      "p": 1.0
+     },
+     {
+      "t": "Apresentou tese explícita sobre a responsabilidade compartilhada",
+      "p": 1.0
+     },
+     {
+      "t": "Usou os excertos como ponto de partida, sem copiá-los",
+      "p": 0.5
+     }
+    ]
+   },
+   {
+    "q": "Argumentação",
+    "itens": [
+     {
+      "t": "Desenvolveu ao menos dois argumentos distintos e pertinentes",
+      "p": 1.0
+     },
+     {
+      "t": "Fundamentou os argumentos com exemplos, dados ou situações concretas",
+      "p": 1.0
+     },
+     {
+      "t": "Mostrou o papel de mais de um ator (empresa, lideranças, trabalhador, Estado)",
+      "p": 0.5
+     },
+     {
+      "t": "Concluiu com proposta ou síntese coerente com a tese",
+      "p": 0.5
+     }
+    ]
+   }
+  ],
+  "expr": [
+   {
+    "t": "Estrutura e coesão (parágrafos, progressão, conectivos)",
+    "niveis": [
+     [
+      "Desorganizado, sem progressão",
+      0
+     ],
+     [
+      "Parágrafos presentes, mas conexão fraca",
+      0.75
+     ],
+     [
+      "Boa organização, com poucos tropeços",
+      1.5
+     ],
+     [
+      "Excelente: progressão clara e conectivos variados",
+      2.0
+     ]
+    ]
+   },
+   {
+    "t": "Domínio da norma-padrão (ortografia, acentuação, crase, concordância, regência, pontuação)",
+    "niveis": [
+     [
+      "Muitos desvios graves",
+      0
+     ],
+     [
+      "Desvios frequentes",
+      0.75
+     ],
+     [
+      "Poucos desvios",
+      1.5
+     ],
+     [
+      "Praticamente sem desvios",
+      2.0
+     ]
+    ]
+   },
+   {
+    "t": "Título adequado e respeito ao limite de 20 a 30 linhas",
+    "p": 0.5
+   }
+  ],
+  "desc": [
+   {
+    "t": "Texto com menos de 20 linhas",
+    "p": 2.0
+   },
+   {
+    "t": "Cópia de trechos dos excertos",
+    "p": 1.0
+   },
+   {
+    "t": "Uso de primeira pessoa ou linguagem informal",
+    "p": 0.5
+   }
+  ],
+  "criterios": "Grade provisória, elaborada para treino no padrão das provas discursivas da FCC: o edital novo dirá se haverá redação, o tipo de texto, o número de linhas e os critérios oficiais. A soma máxima é 10,0. Seja rigoroso ao marcar: só marque o que está escrito e fundamentado no seu texto.",
+  "modelo": "Cuidar de quem trabalha\n\nPor muito tempo, a proteção do trabalhador concentrou-se nos riscos visíveis, como máquinas sem proteção ou ambientes insalubres. Hoje, porém, cresce a percepção de que o adoecimento também nasce de pressões invisíveis, ligadas ao modo como o trabalho é organizado. Diante disso, a saúde mental no trabalho deve ser entendida como responsabilidade compartilhada, que envolve a organização, suas lideranças, o próprio trabalhador e o Estado.\n\nEm primeiro lugar, cabe a quem organiza o trabalho prevenir as causas do sofrimento. Metas definidas sem diálogo, jornadas que se estendem por mensagens fora do expediente e a ausência de reconhecimento produzem desgaste contínuo. Quando a instituição estabelece limites claros, respeita o direito à desconexão e capacita seus gestores para tratar as equipes com respeito, reduz afastamentos e melhora o próprio desempenho do serviço.\n\nAlém disso, a responsabilidade não termina dentro da empresa ou do órgão. Ao Estado compete fiscalizar práticas abusivas, combater o assédio e oferecer redes de atendimento acessíveis. Ao trabalhador, por sua vez, cabe reconhecer sinais de esgotamento e buscar apoio, tarefa que só se torna possível quando o tema deixa de ser cercado de preconceito e passa a ser tratado como questão de saúde.\n\nPortanto, enfrentar o adoecimento psíquico exige ação conjunta. Políticas internas de prevenção, lideranças preparadas, fiscalização efetiva e informação de qualidade formam uma rede que protege quem trabalha. Assim, o cuidado com a saúde mental deixará de depender de esforços isolados e passará a integrar, de fato, a cultura do trabalho."
+ }
+}

@@ -228,5 +228,8 @@ A partir do lote 58 (18/12/2026), todas as questões novas seguem o padrão das 
 ## Simulados
 Coloque arquivos `.json` em `simulados/` e liste os nomes em `simulados/index.json` (`{"arquivos":["sim01.json"]}`).
 
+- `sim01.json`: Simulado nº 1 (15/12/2026), no formato da prova de 2022 (FUMARC).
+- `sim02.json`: Simulado nº 2 (27/12/2026), no padrão FCC: 60 questões inéditas (30 gerais e 30 específicas, na proporção do edital de 2022), gabarito equilibrado (12 por letra), comentário com artigo de lei em cada questão e redação com grade de correção.
+
 ## Fonte do edital
 Base: Anexo II do Edital 01/2022 (TRT3). Pesos e divisões de tópicos são estimativas minhas e devem ser conferidas quando o edital novo sair.
