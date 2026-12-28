@@ -77,3 +77,26 @@ Como pode ser instituído o ponto por exceção (art. 74, § 4º)?	Por acordo in
 Quem define o uniforme e quem o lava (art. 456-A)?	O empregador define o padrão de vestimenta; a higienização é do empregado, salvo se exigir procedimentos ou produtos diferentes dos usados em roupas comuns.	TRT3::D._Trabalho::t102
 A revista íntima de empregadas é permitida?	Não. É proibida (Lei 13.271/2016; CLT, art. 373-A, VI).	TRT3::D._Trabalho::t102
 O empregador pode monitorar o e-mail do empregado?	O e-mail corporativo, sim, por ser ferramenta de trabalho; o pessoal, não.	TRT3::D._Trabalho::t102
+Qual a responsabilidade das empresas de um grupo econômico?	Solidária pelas obrigações da relação de emprego (CLT, art. 2º, § 2º).	TRT3::D._Trabalho::t103
+A identidade de sócios caracteriza grupo econômico?	Não sozinha; exigem-se interesse integrado, efetiva comunhão de interesses e atuação conjunta (art. 2º, § 3º).	TRT3::D._Trabalho::t103
+O que é grupo econômico por coordenação?	O formado por empresas que mantêm autonomia, sem uma controlar a outra, mas integram o grupo; reconhecido pela Reforma Trabalhista.	TRT3::D._Trabalho::t103
+O que diz a Súmula 129 do TST?	A prestação de serviços a mais de uma empresa do mesmo grupo na mesma jornada não caracteriza mais de um contrato, salvo ajuste em contrário.	TRT3::D._Trabalho::t103
+A mudança na propriedade da empresa afeta os contratos de trabalho?	Não (arts. 10 e 448 da CLT).	TRT3::D._Trabalho::t103
+Quem responde pelas dívidas trabalhistas na sucessão (art. 448-A)?	O sucessor, inclusive pelas obrigações contraídas antes da sucessão.	TRT3::D._Trabalho::t103
+Quando a empresa sucedida responde junto com a sucessora?	Solidariamente, quando comprovada fraude na transferência (art. 448-A, parágrafo único).	TRT3::D._Trabalho::t103
+Cláusula de não responsabilização na venda da empresa vale contra o empregado?	Não; vale só entre as partes, para eventual ação de regresso.	TRT3::D._Trabalho::t103
+Responsabilidade do sócio retirante (art. 10-A)	Subsidiária, pelas obrigações do período em que foi sócio, em ações ajuizadas até 2 anos depois de averbada a modificação do contrato social.	TRT3::D._Trabalho::t103
+Ordem de responsabilização prevista no art. 10-A	Primeiro a empresa devedora, depois os sócios atuais e por último os sócios retirantes.	TRT3::D._Trabalho::t103
+Quem arremata unidade em falência ou recuperação judicial sucede nas dívidas trabalhistas?	Não (Lei 11.101, arts. 60, parágrafo único, e 141, II).	TRT3::D._Trabalho::t103
+O que diz a OJ 411 da SDI-1 do TST?	O sucessor não responde solidariamente por débitos de empresa não adquirida, ainda que do mesmo grupo da sucedida, salvo má-fé ou fraude.	TRT3::D._Trabalho::t103
+Diferença entre responsabilidade solidária e subsidiária	Na solidária, o credor cobra qualquer devedor pelo valor inteiro; na subsidiária, o responsável só paga se o devedor principal não pagar.	TRT3::D._Trabalho::t104
+Responsabilidade das empresas do grupo econômico	Solidária (CLT, art. 2º, § 2º).	TRT3::D._Trabalho::t104
+Responsabilidade da contratante na terceirização (Lei 6.019, art. 5º-A, § 5º)	Subsidiária pelas obrigações trabalhistas do período da prestação de serviços.	TRT3::D._Trabalho::t104
+Condição para o tomador responder subsidiariamente (Súmula 331, IV)	Ter participado da relação processual e constar do título executivo.	TRT3::D._Trabalho::t104
+A terceirização da atividade-fim é lícita?	Sim (Lei 6.019, art. 4º-A; STF, ADPF 324 e RE 958.252).	TRT3::D._Trabalho::t104
+Quando a Administração Pública responde pelas dívidas da terceirizada?	Subsidiariamente pelos encargos trabalhistas, só se comprovada falha na fiscalização do contrato (ADC 16; Súmula 331, V; Lei 14.133, art. 121, § 2º).	TRT3::D._Trabalho::t104
+A contratação irregular por empresa interposta gera vínculo com o órgão público?	Não, por causa da exigência de concurso (Súmula 331, II).	TRT3::D._Trabalho::t104
+Responsabilidade da tomadora no trabalho temporário	Subsidiária pelas obrigações do período (Lei 6.019, art. 10, § 7º); solidária na falência da empresa de trabalho temporário (art. 16).	TRT3::D._Trabalho::t104
+O dono da obra responde pelas dívidas trabalhistas do empreiteiro (OJ 191)?	Não, salvo se for empresa construtora ou incorporadora.	TRT3::D._Trabalho::t104
+Quarentena na terceirização (Lei 6.019, art. 5º-D)	O empregado demitido não pode prestar serviços à antiga empregadora como terceirizado antes de 18 meses da demissão.	TRT3::D._Trabalho::t104
+Responsabilidade do empreiteiro principal na subempreitada (art. 455)	Os empregados do subempreiteiro podem reclamar também contra o empreiteiro principal, que tem ação regressiva.	TRT3::D._Trabalho::t104

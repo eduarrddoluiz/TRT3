@@ -133,8 +133,8 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t100 | Trabalho intermitente | ✔ | ✔ | 10 | 2026-12-28 |
 | t101 | Empregado e empregador | ✔ | ✔ | 11 | 2026-12-28 |
 | t102 | Poderes do empregador | ✔ | ✔ | 11 | 2026-12-28 |
-| t103 | Grupo econômico e sucessão | | | | |
-| t104 | Responsabilidade solidária e subsidiária | | | | |
+| t103 | Grupo econômico e sucessão | ✔ | ✔ | 12 | 2026-12-28 |
+| t104 | Responsabilidade solidária e subsidiária | ✔ | ✔ | 11 | 2026-12-28 |
 | t105 | Contrato individual de trabalho | | | | |
 | t106 | Alterações e jus variandi | | | | |
 | t107 | Suspensão e interrupção | | | | |

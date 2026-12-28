@@ -1,0 +1,126 @@
+{
+ "t": "t103",
+ "m": "Noções de Direito do Trabalho",
+ "a": "Fundamentos e sujeitos",
+ "s": "Grupo econômico e sucessão",
+ "criado": "2026-12-28",
+ "base": "CLT, arts. 2º, §§ 2º e 3º, 10, 10-A, 448 e 448-A; Lei 11.101/2005, arts. 60, parágrafo único, e 141, II; Súmula 129 e OJ 411 da SDI-1 do TST. Conferido com a sua apostila de Direito do Trabalho (Grupo Econômico e Sucessão de Empregadores).",
+ "resumo": "## Visão geral\nDois mecanismos protegem o crédito do empregado quando o **empregador muda ou se ramifica**. No **grupo econômico**, várias empresas respondem **juntas** (solidariamente). Na **sucessão**, quem assume o negócio assume também os **contratos e as dívidas** trabalhistas. A Reforma Trabalhista mudou os dois temas: exigiu **interesse integrado** para o grupo e criou regras para o **sucessor** e o **sócio retirante**.\n\n## 1. Grupo econômico (art. 2º, §§ 2º e 3º)\n- Há grupo quando empresas com personalidade própria estão sob **direção, controle ou administração** de outra (**grupo por subordinação**) ou, mesmo com **autonomia**, **integram grupo econômico** (**grupo por coordenação**, reconhecido desde a Reforma).\n- **Efeito**: todas respondem **solidariamente** pelas obrigações da relação de emprego.\n- **§ 3º**: a **mera identidade de sócios não basta**. É preciso demonstrar **interesse integrado**, **efetiva comunhão de interesses** e **atuação conjunta** das empresas.\n- **Súmula 129 do TST**: trabalhar para mais de uma empresa do mesmo grupo **na mesma jornada** não gera mais de um contrato, **salvo ajuste em contrário** (é a ideia do **empregador único**).\n\n## 2. Sucessão de empregadores (arts. 10, 448 e 448-A)\n- **Art. 10**: a alteração na **estrutura jurídica** da empresa (por exemplo, de limitada para anônima) **não afeta** os direitos adquiridos dos empregados.\n- **Art. 448**: a mudança na **propriedade** ou na estrutura jurídica **não afeta os contratos** de trabalho.\n- **Art. 448-A**: caracterizada a sucessão, as obrigações trabalhistas, **inclusive as contraídas antes**, são de responsabilidade do **sucessor**.\n- **Parágrafo único**: a empresa **sucedida** responde **solidariamente** com a sucessora quando ficar **comprovada fraude** na transferência.\n- Requisitos práticos: transferência de uma **unidade econômico-jurídica** (o negócio ou parte dele) e **continuidade** da atividade.\n- O empregado **não precisa concordar** com a sucessão, e cláusula de não responsabilização entre comprador e vendedor **não vale contra o empregado** (só entre eles, para ação de regresso).\n- **OJ 411 da SDI-1**: o sucessor **não responde** solidariamente por débitos de empresa **não adquirida**, ainda que do mesmo grupo da sucedida, **salvo má-fé ou fraude**.\n- **Falência e recuperação judicial**: quem arremata filial ou unidade produtiva isolada em alienação judicial **não sucede** nas dívidas trabalhistas (Lei 11.101, arts. 60, parágrafo único, e 141, II).\n\n## 3. Sócio retirante (art. 10-A)\n- Responde **subsidiariamente** pelas obrigações do **período em que foi sócio**, nas ações ajuizadas **até 2 anos** depois de **averbada** a modificação do contrato social.\n- **Ordem de preferência**: 1º a **empresa devedora**; 2º os **sócios atuais**; 3º os **sócios retirantes**.\n- Responde **solidariamente** com os demais se ficar comprovada **fraude** na alteração societária.\n\n## Quadro comparativo\n| Figura | Responsabilidade | Requisito-chave |\n|---|---|---|\n| Grupo econômico | Solidária | Interesse integrado, comunhão de interesses e atuação conjunta |\n| Sucessor | Integral, inclusive dívidas antigas | Transferência do negócio |\n| Sucedida | Solidária só com fraude | Fraude comprovada |\n| Sócio retirante | Subsidiária, depois da empresa e dos sócios atuais | Ação em até 2 anos da averbação |\n| Sócio retirante com fraude | Solidária | Fraude comprovada |\n\n## Pontos de memorização\n- Grupo: **solidariedade**; identidade de sócios **sozinha não basta**.\n- Súmula 129: mesmo grupo, mesma jornada = **um contrato** (salvo ajuste).\n- Sucessão: o **sucessor** responde por tudo, inclusive pelo passado (art. 448-A).\n- Sucedida: só **solidária** se houver **fraude**.\n- Sócio retirante: **subsidiário**, ações em até **2 anos** da averbação; ordem empresa, sócios atuais, retirantes.\n\n## Pegadinhas de prova\n> \"A simples identidade de sócios caracteriza o grupo econômico\": **errado** (art. 2º, § 3º).\n> \"No grupo econômico, as empresas respondem subsidiariamente\": **errado**. Respondem **solidariamente**.\n> \"A empresa sucedida sempre responde solidariamente com a sucessora\": **errado**. Só se houver **fraude** (art. 448-A, parágrafo único).\n> \"A cláusula do contrato de compra e venda que isenta o comprador das dívidas trabalhistas vale contra o empregado\": **errado**. Só vale entre as partes.\n> \"O sócio retirante responde solidariamente pelas dívidas de todo o período do contrato de trabalho\": **errado**. Responde **subsidiariamente** e só pelo período em que foi sócio, salvo fraude.\n> \"O empregado que trabalha para duas empresas do mesmo grupo na mesma jornada tem dois contratos\": **errado**, salvo ajuste em contrário (Súmula 129).\n\n## Revisão rápida\nGrupo econômico existe por subordinação ou por coordenação, e as empresas respondem solidariamente; mas a mera identidade de sócios não basta: é preciso interesse integrado, comunhão de interesses e atuação conjunta. Trabalho para empresas do grupo na mesma jornada é um contrato só. Na sucessão, mudar a estrutura ou o dono não afeta os contratos, e o sucessor responde inclusive pelas dívidas antigas; a sucedida só responde solidariamente se houver fraude. Arrematante em falência ou recuperação não sucede. O sócio retirante responde subsidiariamente pelo período em que foi sócio, em ações ajuizadas até 2 anos depois da averbação, depois da empresa e dos sócios atuais.",
+ "mapa": {
+  "n": "Grupo econômico e sucessão",
+  "c": [
+   {
+    "n": "Grupo econômico (art. 2º, § 2º)",
+    "c": [
+     {
+      "n": "Por subordinação ou coordenação"
+     },
+     {
+      "n": "Responsabilidade solidária"
+     },
+     {
+      "n": "§ 3º: identidade de sócios não basta"
+     },
+     {
+      "n": "Súmula 129: um contrato só"
+     }
+    ]
+   },
+   {
+    "n": "Sucessão (arts. 10 e 448)",
+    "c": [
+     {
+      "n": "Mudança não afeta contratos"
+     },
+     {
+      "n": "Sucessor responde por tudo (448-A)"
+     },
+     {
+      "n": "Sucedida: solidária só com fraude"
+     },
+     {
+      "n": "Cláusula de isenção não vale contra o empregado"
+     }
+    ]
+   },
+   {
+    "n": "Exceções",
+    "c": [
+     {
+      "n": "OJ 411: empresa não adquirida"
+     },
+     {
+      "n": "Arrematação em falência ou recuperação"
+     }
+    ]
+   },
+   {
+    "n": "Sócio retirante (art. 10-A)",
+    "c": [
+     {
+      "n": "Subsidiário, pelo período em que foi sócio"
+     },
+     {
+      "n": "Ação em até 2 anos da averbação"
+     },
+     {
+      "n": "Ordem: empresa, atuais, retirantes"
+     },
+     {
+      "n": "Fraude: solidário"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Qual a responsabilidade das empresas de um grupo econômico?",
+   "Solidária pelas obrigações da relação de emprego (CLT, art. 2º, § 2º)."
+  ],
+  [
+   "A identidade de sócios caracteriza grupo econômico?",
+   "Não sozinha; exigem-se interesse integrado, efetiva comunhão de interesses e atuação conjunta (art. 2º, § 3º)."
+  ],
+  [
+   "O que é grupo econômico por coordenação?",
+   "O formado por empresas que mantêm autonomia, sem uma controlar a outra, mas integram o grupo; reconhecido pela Reforma Trabalhista."
+  ],
+  [
+   "O que diz a Súmula 129 do TST?",
+   "A prestação de serviços a mais de uma empresa do mesmo grupo na mesma jornada não caracteriza mais de um contrato, salvo ajuste em contrário."
+  ],
+  [
+   "A mudança na propriedade da empresa afeta os contratos de trabalho?",
+   "Não (arts. 10 e 448 da CLT)."
+  ],
+  [
+   "Quem responde pelas dívidas trabalhistas na sucessão (art. 448-A)?",
+   "O sucessor, inclusive pelas obrigações contraídas antes da sucessão."
+  ],
+  [
+   "Quando a empresa sucedida responde junto com a sucessora?",
+   "Solidariamente, quando comprovada fraude na transferência (art. 448-A, parágrafo único)."
+  ],
+  [
+   "Cláusula de não responsabilização na venda da empresa vale contra o empregado?",
+   "Não; vale só entre as partes, para eventual ação de regresso."
+  ],
+  [
+   "Responsabilidade do sócio retirante (art. 10-A)",
+   "Subsidiária, pelas obrigações do período em que foi sócio, em ações ajuizadas até 2 anos depois de averbada a modificação do contrato social."
+  ],
+  [
+   "Ordem de responsabilização prevista no art. 10-A",
+   "Primeiro a empresa devedora, depois os sócios atuais e por último os sócios retirantes."
+  ],
+  [
+   "Quem arremata unidade em falência ou recuperação judicial sucede nas dívidas trabalhistas?",
+   "Não (Lei 11.101, arts. 60, parágrafo único, e 141, II)."
+  ],
+  [
+   "O que diz a OJ 411 da SDI-1 do TST?",
+   "O sucessor não responde solidariamente por débitos de empresa não adquirida, ainda que do mesmo grupo da sucedida, salvo má-fé ou fraude."
+  ]
+ ]
+}

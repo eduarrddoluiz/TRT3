@@ -1,0 +1,136 @@
+{
+ "t": "t104",
+ "m": "Noções de Direito do Trabalho",
+ "a": "Fundamentos e sujeitos",
+ "s": "Responsabilidade solidária e subsidiária",
+ "criado": "2026-12-28",
+ "base": "CLT, arts. 2º, § 2º, 10-A, 448-A e 455; Lei 6.019/1974, arts. 4º-A, 5º-A, § 5º, 5º-D, 10, § 7º, e 16; Lei 14.133/2021, art. 121, §§ 1º e 2º; Súmula 331 e OJ 191 da SDI-1 do TST; STF, ADPF 324, RE 958.252 e ADC 16.",
+ "resumo": "## Visão geral\nQuando o empregador não paga, a lei chama **outros** para responder. Na responsabilidade **solidária**, o empregado pode cobrar **qualquer um** dos devedores pelo **valor inteiro**. Na **subsidiária**, o segundo devedor só paga **se o principal não pagar** (é um \"plano B\"). A FCC troca uma palavra pela outra: o grupo econômico é **solidário**; o tomador de serviços terceirizados é **subsidiário**.\n\n## 1. Solidária x subsidiária\n- **Solidária**: todos respondem juntos, e o credor escolhe de quem cobrar (benefício de ordem não existe).\n- **Subsidiária**: há **ordem**; primeiro se cobra o devedor principal e, frustrada a cobrança, o responsável subsidiário.\n- A solidariedade **não se presume**: decorre da **lei** ou da **vontade das partes**.\n\n## 2. Casos de responsabilidade solidária\n- **Grupo econômico** (art. 2º, § 2º).\n- **Empresa sucedida**, quando há **fraude** na sucessão (art. 448-A, parágrafo único).\n- **Sócio retirante**, quando há **fraude** na alteração societária (art. 10-A, parágrafo único).\n- **Falência da empresa de trabalho temporário**: a tomadora responde solidariamente pela remuneração, pela indenização e pelas contribuições previdenciárias do período em que o trabalhador esteve sob suas ordens (Lei 6.019, art. 16).\n- **Administração Pública**, pelos **encargos previdenciários**, nos contratos de serviços contínuos com **dedicação exclusiva de mão de obra** (Lei 14.133, art. 121, § 2º).\n\n## 3. Casos de responsabilidade subsidiária\n- **Terceirização**: desde a Lei 13.429/2017 e a Reforma, é lícito terceirizar **qualquer atividade, inclusive a atividade principal** (Lei 6.019, art. 4º-A; STF, ADPF 324 e RE 958.252). A **contratante** responde **subsidiariamente** pelas obrigações trabalhistas do **período da prestação** (art. 5º-A, § 5º).\n- **Súmula 331, IV, do TST**: o tomador responde subsidiariamente pelo inadimplemento, **desde que tenha participado da relação processual** e conste do **título executivo**.\n- **Trabalho temporário**: a tomadora responde **subsidiariamente** pelas obrigações do período do trabalho temporário (Lei 6.019, art. 10, § 7º).\n- **Sócio retirante**, sem fraude (art. 10-A).\n- **Subempreitada**: o subempreiteiro responde pelos contratos que celebrar, mas os empregados podem **reclamar também contra o empreiteiro principal**, que tem ação regressiva (art. 455).\n\n## 4. Administração Pública como tomadora\n- A responsabilidade **não é automática**: a Administração responde **subsidiariamente** pelos encargos **trabalhistas** só se **comprovada falha na fiscalização** do contrato (STF, ADC 16; Súmula 331, V; Lei 14.133, art. 121, § 2º).\n- A regra geral é que a inadimplência do contratado **não transfere** à Administração a responsabilidade pelos encargos (Lei 14.133, art. 121, § 1º).\n- A contratação **irregular** de trabalhador por empresa interposta **não gera vínculo** com a Administração direta, indireta ou fundacional, por causa da exigência de **concurso** (Súmula 331, II; CF, art. 37, II).\n\n## 5. Dono da obra\n- **OJ 191 da SDI-1**: o contrato de empreitada de construção civil **não gera** responsabilidade solidária nem subsidiária do **dono da obra** pelas dívidas do empreiteiro, **salvo** se o dono da obra for **construtora ou incorporadora**.\n\n## 6. Outras regras da terceirização\n- **Quarentena**: o empregado demitido pela contratante **não pode** voltar a prestar serviços a ela, como empregado da terceirizada, antes de **18 meses** da demissão (Lei 6.019, art. 5º-D).\n- Os terceirizados que trabalham nas dependências da contratante têm as mesmas condições de **alimentação** no refeitório, **transporte**, **atendimento médico** e **treinamento** dos empregados da contratante (art. 4º-C).\n\n## Quadro comparativo\n| Situação | Responsabilidade | Fundamento |\n|---|---|---|\n| Grupo econômico | Solidária | CLT, art. 2º, § 2º |\n| Terceirização (privada) | Subsidiária | Lei 6.019, art. 5º-A, § 5º; Súmula 331, IV |\n| Administração tomadora | Subsidiária, só com falha na fiscalização | ADC 16; Lei 14.133, art. 121 |\n| Temporário (regra) | Subsidiária | Lei 6.019, art. 10, § 7º |\n| Falência da ETT | Solidária | Lei 6.019, art. 16 |\n| Dono da obra | Nenhuma, salvo construtora ou incorporadora | OJ 191 |\n| Sócio retirante | Subsidiária; solidária com fraude | CLT, art. 10-A |\n\n## Pontos de memorização\n- **Solidária**: cobra-se de qualquer um. **Subsidiária**: só se o principal não pagar.\n- Grupo econômico: **solidária**. Terceirização: **subsidiária**.\n- Terceirizar a **atividade-fim** é lícito (ADPF 324).\n- Administração: subsidiária **só com culpa na fiscalização**; nunca gera vínculo sem concurso.\n- Temporário: subsidiária; **falência da ETT**: solidária.\n- Dono da obra: **não responde**, salvo construtora ou incorporadora.\n- Quarentena de **18 meses** para ex-empregado voltar como terceirizado.\n\n## Pegadinhas de prova\n> \"A empresa tomadora de serviços terceirizados responde solidariamente pelas verbas trabalhistas\": **errado**. Responde **subsidiariamente**.\n> \"É ilícita a terceirização da atividade-fim\": **errado**. O STF a admitiu (ADPF 324 e RE 958.252).\n> \"A Administração Pública responde automaticamente pelas dívidas trabalhistas da terceirizada inadimplente\": **errado**. Só com **falha comprovada na fiscalização**.\n> \"A contratação irregular por empresa interposta gera vínculo com o órgão público\": **errado** (Súmula 331, II).\n> \"O dono de uma casa em construção responde subsidiariamente pelas dívidas do empreiteiro\": **errado** (OJ 191).\n> \"Na falência da empresa de trabalho temporário, a tomadora responde subsidiariamente\": **errado**. Responde **solidariamente** (Lei 6.019, art. 16).\n\n## Revisão rápida\nSolidária é cobrar qualquer devedor pelo todo; subsidiária é cobrar o segundo só se o primeiro não pagar. São solidários o grupo econômico, a sucedida e o sócio retirante com fraude, a tomadora na falência da empresa de trabalho temporário e a Administração quanto aos encargos previdenciários na dedicação exclusiva de mão de obra. São subsidiários o tomador na terceirização, inclusive da atividade-fim, desde que tenha participado do processo; a tomadora do temporário; o sócio retirante sem fraude; e a Administração, só quando comprovada a falha na fiscalização, sem nunca gerar vínculo sem concurso. O dono da obra não responde, salvo construtora ou incorporadora.",
+ "mapa": {
+  "n": "Responsabilidade solidária e subsidiária",
+  "c": [
+   {
+    "n": "Conceitos",
+    "c": [
+     {
+      "n": "Solidária: cobra qualquer um pelo todo"
+     },
+     {
+      "n": "Subsidiária: só se o principal não pagar"
+     },
+     {
+      "n": "Solidariedade não se presume"
+     }
+    ]
+   },
+   {
+    "n": "Solidária",
+    "c": [
+     {
+      "n": "Grupo econômico"
+     },
+     {
+      "n": "Sucedida e sócio retirante com fraude"
+     },
+     {
+      "n": "Falência da ETT (art. 16)"
+     },
+     {
+      "n": "Administração: encargos previdenciários"
+     }
+    ]
+   },
+   {
+    "n": "Subsidiária",
+    "c": [
+     {
+      "n": "Terceirização (5º-A, § 5º; Súmula 331, IV)"
+     },
+     {
+      "n": "Temporário (10, § 7º)"
+     },
+     {
+      "n": "Sócio retirante sem fraude"
+     },
+     {
+      "n": "Subempreitada (art. 455)"
+     }
+    ]
+   },
+   {
+    "n": "Administração tomadora",
+    "c": [
+     {
+      "n": "Só com falha na fiscalização (ADC 16)"
+     },
+     {
+      "n": "Lei 14.133, art. 121"
+     },
+     {
+      "n": "Sem vínculo sem concurso (Súmula 331, II)"
+     }
+    ]
+   },
+   {
+    "n": "Outras regras",
+    "c": [
+     {
+      "n": "Atividade-fim pode ser terceirizada"
+     },
+     {
+      "n": "Dono da obra não responde (OJ 191)"
+     },
+     {
+      "n": "Quarentena de 18 meses"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Diferença entre responsabilidade solidária e subsidiária",
+   "Na solidária, o credor cobra qualquer devedor pelo valor inteiro; na subsidiária, o responsável só paga se o devedor principal não pagar."
+  ],
+  [
+   "Responsabilidade das empresas do grupo econômico",
+   "Solidária (CLT, art. 2º, § 2º)."
+  ],
+  [
+   "Responsabilidade da contratante na terceirização (Lei 6.019, art. 5º-A, § 5º)",
+   "Subsidiária pelas obrigações trabalhistas do período da prestação de serviços."
+  ],
+  [
+   "Condição para o tomador responder subsidiariamente (Súmula 331, IV)",
+   "Ter participado da relação processual e constar do título executivo."
+  ],
+  [
+   "A terceirização da atividade-fim é lícita?",
+   "Sim (Lei 6.019, art. 4º-A; STF, ADPF 324 e RE 958.252)."
+  ],
+  [
+   "Quando a Administração Pública responde pelas dívidas da terceirizada?",
+   "Subsidiariamente pelos encargos trabalhistas, só se comprovada falha na fiscalização do contrato (ADC 16; Súmula 331, V; Lei 14.133, art. 121, § 2º)."
+  ],
+  [
+   "A contratação irregular por empresa interposta gera vínculo com o órgão público?",
+   "Não, por causa da exigência de concurso (Súmula 331, II)."
+  ],
+  [
+   "Responsabilidade da tomadora no trabalho temporário",
+   "Subsidiária pelas obrigações do período (Lei 6.019, art. 10, § 7º); solidária na falência da empresa de trabalho temporário (art. 16)."
+  ],
+  [
+   "O dono da obra responde pelas dívidas trabalhistas do empreiteiro (OJ 191)?",
+   "Não, salvo se for empresa construtora ou incorporadora."
+  ],
+  [
+   "Quarentena na terceirização (Lei 6.019, art. 5º-D)",
+   "O empregado demitido não pode prestar serviços à antiga empregadora como terceirizado antes de 18 meses da demissão."
+  ],
+  [
+   "Responsabilidade do empreiteiro principal na subempreitada (art. 455)",
+   "Os empregados do subempreiteiro podem reclamar também contra o empreiteiro principal, que tem ação regressiva."
+  ]
+ ]
+}
