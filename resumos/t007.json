@@ -1,0 +1,156 @@
+{
+ "t": "t007",
+ "m": "Língua Portuguesa",
+ "a": "Norma-padrão",
+ "s": "Crase",
+ "criado": "2026-12-28",
+ "base": "Regras da norma-padrão conforme as gramáticas de referência (Bechara, Cegalla) e o padrão de cobrança da FCC. A sua apostila de Português trata de interpretação e não tem capítulo de crase.",
+ "resumo": "## Visão geral\n**Crase** é a fusão de duas vogais **a**: a **preposição a** (pedida por um verbo ou nome) com o **artigo a** (de uma palavra feminina) ou com o **a** inicial de **aquele, aquela, aquilo**. O acento grave (`à`) só marca essa fusão. A FCC cobra quase sempre do mesmo jeito: \"**está correto o emprego do sinal indicativo de crase em**\" ou \"o sinal de crase **deve** ser usado no segmento sublinhado\". A saída é testar sempre as duas metades.\n\n## 1. O teste das duas metades\n1. **Há preposição a?** O termo anterior pede \"a\"? (ir **a**, referir-se **a**, obediência **a**).\n2. **Há artigo a?** A palavra seguinte é feminina e aceita \"a\"?\n- **Truque da troca**: troque a palavra feminina por uma **masculina**. Se aparecer **\"ao\"**, há crase. \"Fui **à** escola\" → \"Fui **ao** colégio\". \"Comprei a casa\" → \"Comprei o carro\" (não há preposição: sem crase).\n- **Truque do \"voltar de\"** para lugares: \"Vou **a** Belo Horizonte, volto **de** Belo Horizonte\" (sem crase); \"Vou **à** Bahia, volto **da** Bahia\" (com crase). Se volta **da**, crase há.\n\n## 2. Casos obrigatórios\n- **Locuções adverbiais, prepositivas e conjuntivas** com núcleo feminino: **às vezes, à noite, à tarde, às pressas, à vontade, à medida que, à custa de, à procura de, à disposição de, à beira de**.\n- **Horas determinadas**: \"às 8 horas\", \"à 1 hora\", \"das 8h às 17h\".\n- **À moda de / à maneira de**, mesmo com a expressão oculta: \"bife **à** milanesa\", \"gol **à** Pelé\".\n- **Aquele, aquela, aquilo** depois de termo que pede \"a\": \"Refiro-me **àquele** processo\".\n- Antes de **a qual / as quais** quando o verbo pede \"a\": \"A lei **à qual** me refiro\".\n\n## 3. Casos proibidos\n- Antes de **palavra masculina**: \"andar **a** cavalo\", \"pagamento **a** prazo\" (cuidado com \"à moda de\" oculta).\n- Antes de **verbo**: \"começou **a** chover\", \"passou **a** ser\".\n- Antes da maioria dos **pronomes**: pessoais, de tratamento (**a** Vossa Excelência), indefinidos (**a** todos, **a** ninguém, **a** qualquer pessoa) e demonstrativos \"esta, essa\" (\"**a** esta altura\").\n- Entre **palavras repetidas**: \"cara **a** cara\", \"gota **a** gota\", \"frente **a** frente\".\n- Com o **a no singular** diante de palavra no **plural**: \"Fez referência **a** normas\" (sem artigo). Com artigo plural, \"**às** normas\".\n- Antes de **numeral** que não indica hora: \"de 1 **a** 5 de março\" (mas \"**à** 1 hora\").\n- Antes de **nomes de cidade** sem determinante: \"Vou **a** Brasília\" (mas \"Vou **à** Brasília **de Juscelino**\", com determinante).\n- Antes de palavra feminina tomada em **sentido genérico**: \"Não dá ouvidos **a** críticas\".\n\n## 4. Casos facultativos\n- Antes de **pronome possessivo feminino** no singular: \"Entreguei o ofício **a** (ou **à**) sua chefe\".\n- Antes de **nome de mulher**: \"Fiz uma pergunta **a** (ou **à**) Mariana\".\n- Depois da preposição **até**: \"Fui **até a** (ou **até à**) porta\".\n\n## 5. Casa, terra e distância\n- **Casa** (o próprio lar), sem determinante: sem crase. \"Voltei **a** casa\". Com determinante: \"Voltei **à** casa **dos meus pais**\".\n- **Terra** (oposto a bordo), sem determinante: sem crase. \"Os marinheiros desceram **a** terra\". Terra natal ou planeta: com crase. \"Voltou **à** terra natal\".\n- **Distância** indeterminada: sem crase. \"Observou **a** distância\". Determinada: com crase. \"Ficou **à** distância **de cem metros**\".\n\n## Quadro comparativo\n| Situação | Crase? | Exemplo |\n|---|---|---|\n| Locução com núcleo feminino | Sim | à medida que, às vezes |\n| Hora determinada | Sim | às 14 horas |\n| Antes de verbo | Não | passou a trabalhar |\n| Antes de masculino | Não | a prazo, a pé |\n| a + plural | Não | a normas |\n| Pronome indefinido | Não | a todos |\n| Possessivo feminino | Facultativa | a/à sua equipe |\n| Depois de \"até\" | Facultativa | até a/à sala |\n\n## Pontos de memorização\n- Crase = **preposição a + artigo a** (ou \"a\" de aquele/aquela/aquilo).\n- Troque por masculino: deu **ao**, tem crase.\n- Lugar: **volto da**, crase há; **volto de**, crase pra quê.\n- **Nunca** antes de verbo, masculino, pronome indefinido ou de tratamento, palavra repetida, \"a\" + plural.\n- **Facultativa**: possessivo feminino, nome de mulher, depois de \"até\".\n\n## Pegadinhas de prova\n> \"O processo foi encaminhado à Vossa Excelência\": **errado**. Não há crase antes de pronome de tratamento.\n> \"Começou à analisar os autos\": **errado**. Não há crase antes de verbo.\n> \"Fez referência às normas e à diretrizes\": **errado** no segundo caso: \"a diretrizes\" (a singular diante de plural) ou \"às diretrizes\".\n> \"Vou à Belo Horizonte amanhã\": **errado**. \"Volto de Belo Horizonte\": sem crase.\n> \"Os prazos vão de 1º à 15 de janeiro\": **errado**. Antes de numeral que não indica hora: \"a 15\".\n> \"Saiu às pressas para a audiência\": **certo**. Locução adverbial com núcleo feminino.\n> \"Entregou o documento àquele servidor\": **certo**. Entregar **a** + **aquele**.\n\n## Revisão rápida\nCrase é a fusão da preposição a com o artigo a, ou com o a inicial de aquele, aquela e aquilo. Teste: o termo anterior pede \"a\" e a palavra seguinte aceita artigo feminino? Troque por masculino; se der \"ao\", use crase. Use sempre em locuções com núcleo feminino (às vezes, à medida que) e em horas determinadas. Nunca antes de verbo, palavra masculina, pronome indefinido ou de tratamento, palavras repetidas e no \"a\" singular antes de plural. É facultativa antes de possessivo feminino, de nome de mulher e depois de \"até\". Casa, terra e distância só levam crase quando vêm determinadas.",
+ "mapa": {
+  "n": "Crase",
+  "c": [
+   {
+    "n": "O que é",
+    "c": [
+     {
+      "n": "Preposição a + artigo a"
+     },
+     {
+      "n": "Ou a + aquele, aquela, aquilo"
+     }
+    ]
+   },
+   {
+    "n": "Testes",
+    "c": [
+     {
+      "n": "Troca por masculino: ao"
+     },
+     {
+      "n": "Lugar: volto da"
+     }
+    ]
+   },
+   {
+    "n": "Obrigatória",
+    "c": [
+     {
+      "n": "Locuções femininas: às vezes, à medida que"
+     },
+     {
+      "n": "Horas: às 8 horas"
+     },
+     {
+      "n": "À moda de (mesmo oculta)"
+     },
+     {
+      "n": "Àquele, àquela, àquilo"
+     }
+    ]
+   },
+   {
+    "n": "Proibida",
+    "c": [
+     {
+      "n": "Antes de verbo"
+     },
+     {
+      "n": "Antes de masculino"
+     },
+     {
+      "n": "Pronome indefinido e de tratamento"
+     },
+     {
+      "n": "Palavras repetidas"
+     },
+     {
+      "n": "a + plural"
+     },
+     {
+      "n": "Cidade sem determinante"
+     }
+    ]
+   },
+   {
+    "n": "Facultativa",
+    "c": [
+     {
+      "n": "Possessivo feminino"
+     },
+     {
+      "n": "Nome de mulher"
+     },
+     {
+      "n": "Depois de até"
+     }
+    ]
+   },
+   {
+    "n": "Casa, terra, distância",
+    "c": [
+     {
+      "n": "Só com determinante"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que é crase?",
+   "A fusão da preposição a com o artigo a (ou com o a inicial de aquele, aquela, aquilo), marcada pelo acento grave."
+  ],
+  [
+   "Qual o truque da troca por masculino?",
+   "Troque a palavra feminina por uma masculina; se aparecer \"ao\", há crase."
+  ],
+  [
+   "Como testar crase antes de nome de lugar?",
+   "Use o verbo voltar: se \"volto da\", há crase; se \"volto de\", não há."
+  ],
+  [
+   "Há crase antes de verbo?",
+   "Não. Ex.: passou a ser, começou a chover."
+  ],
+  [
+   "Há crase antes de pronome de tratamento?",
+   "Não. Ex.: a Vossa Excelência (exceções: senhora, senhorita e dona com determinante)."
+  ],
+  [
+   "Há crase em \"a\" no singular antes de palavra no plural?",
+   "Não. Ex.: refere-se a normas; com artigo plural, às normas."
+  ],
+  [
+   "Crase em horas",
+   "Obrigatória em hora determinada: às 8 horas, à 1 hora, das 8 às 17 horas."
+  ],
+  [
+   "Crase em locuções",
+   "Obrigatória nas locuções com núcleo feminino: às vezes, à noite, à medida que, à custa de, à disposição."
+  ],
+  [
+   "Crase antes de pronome possessivo feminino",
+   "Facultativa: a sua chefe ou à sua chefe."
+  ],
+  [
+   "Crase depois de \"até\"",
+   "Facultativa: até a porta ou até à porta."
+  ],
+  [
+   "Crase com a palavra \"casa\"",
+   "Só quando determinada: voltei a casa (o próprio lar); voltei à casa dos meus pais."
+  ],
+  [
+   "Crase com \"distância\"",
+   "Só quando determinada: à distância de cem metros; sem determinação, a distância."
+  ],
+  [
+   "Crase antes de numeral que não indica hora",
+   "Não há: de 1º a 15 de janeiro."
+  ],
+  [
+   "Crase em \"à moda de\" oculta",
+   "Obrigatória: bife à milanesa, gol à Pelé."
+  ]
+ ]
+}

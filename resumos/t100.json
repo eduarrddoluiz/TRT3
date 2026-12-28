@@ -1,0 +1,138 @@
+{
+ "t": "t100",
+ "m": "Noções de Direito do Trabalho",
+ "a": "Fundamentos e sujeitos",
+ "s": "Trabalho intermitente",
+ "criado": "2026-12-28",
+ "base": "CLT, arts. 443, caput e § 3º, e 452-A, caput e §§ 1º a 9º (redação da Lei 13.467/2017; texto conferido em 28/12/2026).",
+ "resumo": "## Visão geral\nO contrato **intermitente** foi criado pela **Reforma Trabalhista** (Lei 13.467/2017). É um contrato de **emprego**, com subordinação, mas o trabalho **não é contínuo**: alterna períodos de serviço e de **inatividade**, e o empregado só recebe pelo que trabalhou. A FCC cobra os **prazos de convocação e resposta**, a **multa** e as verbas pagas **ao fim de cada período**.\n\n## 1. Conceito (art. 443, § 3º)\n- Prestação de serviços **com subordinação**, **não contínua**, com **alternância** de períodos de prestação de serviços e de inatividade, determinados em **horas, dias ou meses**.\n- Vale para **qualquer tipo de atividade**, do empregado e do empregador, **exceto** para os **aeronautas**, que têm legislação própria.\n- O art. 443, caput, lista o contrato **para prestação de trabalho intermitente** ao lado dos contratos **por prazo determinado e indeterminado**. Diferente dos outros, que podem ser tácitos ou verbais, o intermitente **exige forma escrita** (art. 452-A).\n\n## 2. Requisitos e convocação (art. 452-A)\n- Contrato **escrito**, com o **valor da hora** de trabalho, que **não pode ser inferior** ao valor horário do **salário mínimo** nem ao pago aos demais empregados do estabelecimento na **mesma função** (caput).\n- **Convocação**: o empregador chama por qualquer **meio de comunicação eficaz**, informando a jornada, com pelo menos **3 dias corridos** de antecedência (§ 1º).\n- **Resposta**: o empregado tem **1 dia útil** para responder; o **silêncio** vale como **recusa** (§ 2º).\n- A **recusa não descaracteriza a subordinação** (§ 3º).\n- **Multa**: aceita a oferta, quem descumprir **sem justo motivo** paga à outra parte **50% da remuneração** que seria devida, em **30 dias**, permitida a compensação no mesmo prazo (§ 4º).\n- **Inatividade**: não é **tempo à disposição** do empregador, e o empregado pode prestar serviços a **outros contratantes** (§ 5º).\n\n## 3. Pagamento (art. 452-A, §§ 6º a 8º)\nAo **fim de cada período** de prestação de serviço, o empregado recebe **imediatamente**:\n- remuneração;\n- **férias proporcionais com 1/3**;\n- **13º salário proporcional**;\n- repouso semanal remunerado;\n- adicionais legais.\nO recibo deve **discriminar** cada parcela (§ 7º). O empregador recolhe a **contribuição previdenciária** e deposita o **FGTS** sobre os valores pagos no mês e entrega o comprovante ao empregado (§ 8º).\n\n## 4. Férias (art. 452-A, § 9º)\n- A cada **12 meses**, o empregado adquire direito a usufruir, nos **12 meses seguintes**, **1 mês de férias**, período em que **não pode ser convocado** pelo mesmo empregador.\n- Como o terço e as férias proporcionais já foram pagos ao fim de cada período, o mês de férias é de descanso.\n\n## Quadro comparativo\n| Ponto | Regra |\n|---|---|\n| Forma | Escrita, com valor da hora |\n| Valor da hora | Nunca abaixo do mínimo horário nem dos colegas da mesma função |\n| Convocação | Pelo menos 3 dias corridos antes |\n| Resposta | 1 dia útil; silêncio é recusa |\n| Recusa | Não tira a subordinação |\n| Descumprimento após aceitar | Multa de 50%, em 30 dias |\n| Inatividade | Não é tempo à disposição; pode trabalhar para outros |\n| Exceção | Aeronautas |\n\n## Pontos de memorização\n- **3 dias corridos** para convocar; **1 dia útil** para responder.\n- **Silêncio = recusa**; recusa **não** afasta a subordinação.\n- Multa de **50%**, paga em **30 dias**.\n- Ao fim de cada período: remuneração, **férias + 1/3**, **13º**, **DSR** e **adicionais**, tudo **proporcional e imediato**.\n- **1 mês de férias** a cada 12 meses, sem convocação.\n- Não se aplica aos **aeronautas**.\n\n## Pegadinhas de prova\n> \"O empregado intermitente tem 3 dias úteis para responder à convocação\": **errado**. Tem **1 dia útil**; os 3 dias **corridos** são de antecedência da convocação.\n> \"O silêncio do empregado diante da convocação vale como aceitação\": **errado**. Vale como **recusa**.\n> \"A recusa da convocação descaracteriza a subordinação\": **errado** (§ 3º).\n> \"O período de inatividade é tempo à disposição do empregador\": **errado** (§ 5º).\n> \"As férias e o 13º do intermitente são pagos só no fim do ano\": **errado**. São pagos **ao fim de cada período**, proporcionalmente.\n> \"O trabalho intermitente é permitido em qualquer atividade, sem exceção\": **errado**. Os **aeronautas** estão excluídos.\n\n## Revisão rápida\nO intermitente é empregado subordinado, com trabalho não contínuo que alterna serviço e inatividade, em qualquer atividade menos a dos aeronautas. O contrato é escrito, com valor da hora não inferior ao mínimo horário nem ao dos colegas. A convocação chega com 3 dias corridos de antecedência; o empregado responde em 1 dia útil, e o silêncio é recusa, sem afetar a subordinação. Quem descumpre o que aceitou paga multa de 50% em 30 dias. Na inatividade ele pode trabalhar para outros. Ao fim de cada período recebe remuneração, férias com 1/3, 13º, DSR e adicionais, e a cada 12 meses tem 1 mês de férias sem convocação.",
+ "mapa": {
+  "n": "Trabalho intermitente",
+  "c": [
+   {
+    "n": "Conceito (443, § 3º)",
+    "c": [
+     {
+      "n": "Com subordinação, não contínuo"
+     },
+     {
+      "n": "Alterna serviço e inatividade"
+     },
+     {
+      "n": "Horas, dias ou meses"
+     },
+     {
+      "n": "Exceto aeronautas"
+     }
+    ]
+   },
+   {
+    "n": "Contrato (452-A)",
+    "c": [
+     {
+      "n": "Escrito, com valor da hora"
+     },
+     {
+      "n": "Hora não abaixo do mínimo nem dos colegas"
+     }
+    ]
+   },
+   {
+    "n": "Convocação",
+    "c": [
+     {
+      "n": "3 dias corridos antes"
+     },
+     {
+      "n": "Resposta em 1 dia útil"
+     },
+     {
+      "n": "Silêncio = recusa"
+     },
+     {
+      "n": "Recusa mantém a subordinação"
+     },
+     {
+      "n": "Descumprir após aceitar: multa de 50%"
+     }
+    ]
+   },
+   {
+    "n": "Pagamento ao fim do período",
+    "c": [
+     {
+      "n": "Remuneração"
+     },
+     {
+      "n": "Férias proporcionais + 1/3"
+     },
+     {
+      "n": "13º proporcional"
+     },
+     {
+      "n": "DSR e adicionais"
+     },
+     {
+      "n": "INSS e FGTS do mês"
+     }
+    ]
+   },
+   {
+    "n": "Férias e inatividade",
+    "c": [
+     {
+      "n": "1 mês a cada 12, sem convocação"
+     },
+     {
+      "n": "Inatividade não é tempo à disposição"
+     },
+     {
+      "n": "Pode trabalhar para outros"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Conceito de trabalho intermitente (art. 443, § 3º)",
+   "Prestação de serviços com subordinação, não contínua, com alternância de períodos de serviço e de inatividade, em horas, dias ou meses."
+  ],
+  [
+   "A quem não se aplica o contrato intermitente?",
+   "Aos aeronautas, regidos por legislação própria."
+  ],
+  [
+   "Requisitos formais do contrato intermitente",
+   "Contrato escrito, com o valor da hora, não inferior ao valor horário do salário mínimo nem ao dos demais empregados na mesma função."
+  ],
+  [
+   "Com que antecedência o empregado intermitente deve ser convocado?",
+   "Pelo menos 3 dias corridos (art. 452-A, § 1º)."
+  ],
+  [
+   "Prazo para o intermitente responder à convocação e efeito do silêncio",
+   "1 dia útil; o silêncio presume recusa (§ 2º)."
+  ],
+  [
+   "A recusa da convocação descaracteriza a subordinação?",
+   "Não (§ 3º)."
+  ],
+  [
+   "Multa pelo descumprimento após aceitar a convocação",
+   "50% da remuneração que seria devida, paga em 30 dias, permitida a compensação no mesmo prazo (§ 4º)."
+  ],
+  [
+   "O período de inatividade é tempo à disposição?",
+   "Não; o empregado pode prestar serviços a outros contratantes (§ 5º)."
+  ],
+  [
+   "O que o intermitente recebe ao fim de cada período de trabalho (§ 6º)?",
+   "Remuneração, férias proporcionais com 1/3, 13º proporcional, repouso semanal remunerado e adicionais legais."
+  ],
+  [
+   "Como funcionam as férias do intermitente (§ 9º)?",
+   "A cada 12 meses, tem direito a 1 mês de férias nos 12 meses seguintes, período em que não pode ser convocado pelo mesmo empregador."
+  ]
+ ]
+}

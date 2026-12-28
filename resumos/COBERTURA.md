@@ -12,9 +12,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t004 | Nexos e operadores sequenciais | ✔ | ✔ | 10 | 2026-12-25 |
 | t005 | Coerência e coesão | ✔ | ✔ | 8 | 2026-12-25 |
 | t006 | Significação contextual | ✔ | ✔ | 11 | 2026-12-25 |
-| t007 | Crase | | | | |
-| t008 | Tempos e modos verbais | | | | |
-| t009 | Pronomes (emprego e colocação) | | | | |
+| t007 | Crase | ✔ | ✔ | 14 | 2026-12-28 |
+| t008 | Tempos e modos verbais | ✔ | ✔ | 11 | 2026-12-28 |
+| t009 | Pronomes (emprego e colocação) | ✔ | ✔ | 13 | 2026-12-28 |
 | t010 | Regência | | | | |
 | t011 | Concordância | | | | |
 | t012 | Pontuação | | | | |
@@ -127,12 +127,12 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 
 | Tópico | Assunto | R | M | F | Publicado |
 |---|---|---|---|---|---|
-| t097 | Princípios e fontes | | | | |
-| t098 | Art. 7º da CF | | | | |
-| t099 | Relação de trabalho x relação de emprego | | | | |
-| t100 | Trabalho intermitente | | | | |
-| t101 | Empregado e empregador | | | | |
-| t102 | Poderes do empregador | | | | |
+| t097 | Princípios e fontes | ✔ | ✔ | 16 | 2026-12-28 |
+| t098 | Art. 7º da CF | ✔ | ✔ | 14 | 2026-12-28 |
+| t099 | Relação de trabalho x relação de emprego | ✔ | ✔ | 14 | 2026-12-28 |
+| t100 | Trabalho intermitente | ✔ | ✔ | 10 | 2026-12-28 |
+| t101 | Empregado e empregador | ✔ | ✔ | 11 | 2026-12-28 |
+| t102 | Poderes do empregador | ✔ | ✔ | 11 | 2026-12-28 |
 | t103 | Grupo econômico e sucessão | | | | |
 | t104 | Responsabilidade solidária e subsidiária | | | | |
 | t105 | Contrato individual de trabalho | | | | |

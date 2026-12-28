@@ -1,0 +1,79 @@
+#separator:tab
+#html:false
+#tags column:3
+Diferença entre fontes materiais e formais	Materiais são os fatos sociais que levam à criação da norma; formais são as normas já prontas (heterônomas, do Estado, ou autônomas, das partes).	TRT3::D._Trabalho::t097
+Cite fontes formais autônomas	Convenção coletiva, acordo coletivo e usos e costumes.	TRT3::D._Trabalho::t097
+O que diz o art. 8º da CLT sobre a falta de norma?	Decide-se pela jurisprudência, analogia, equidade, princípios e normas gerais de direito, usos e costumes e direito comparado, sem que o interesse particular prevaleça sobre o público.	TRT3::D._Trabalho::t097
+Qual o papel do direito comum no Direito do Trabalho?	É fonte subsidiária (art. 8º, § 1º).	TRT3::D._Trabalho::t097
+Súmulas do TST podem restringir direitos ou criar obrigações?	Não (art. 8º, § 2º).	TRT3::D._Trabalho::t097
+Princípio que orienta o exame de convenção e acordo coletivo pela Justiça do Trabalho	Intervenção mínima na autonomia da vontade coletiva; examinam-se só os elementos essenciais do negócio jurídico (art. 8º, § 3º).	TRT3::D._Trabalho::t097
+O que prevalece: acordo coletivo ou convenção coletiva?	O acordo coletivo sempre prevalece (art. 620).	TRT3::D._Trabalho::t097
+O que diz o art. 611-A da CLT?	Convenção e acordo coletivo prevalecem sobre a lei em temas como jornada, banco de horas anual, intervalo intrajornada (mínimo de 30 minutos acima de 6 horas), regulamento empresarial e teletrabalho.	TRT3::D._Trabalho::t097
+Quais são os desdobramentos do princípio da proteção?	In dubio pro operario, norma mais favorável e condição mais benéfica.	TRT3::D._Trabalho::t097
+O que diz a Súmula 51, I, do TST?	Cláusulas que revoguem ou alterem vantagens do regulamento só atingem os empregados admitidos após a alteração.	TRT3::D._Trabalho::t097
+Diferença entre renúncia e transação	Renúncia: ato unilateral sobre direito certo. Transação: ato bilateral, com concessões recíprocas, sobre direito duvidoso.	TRT3::D._Trabalho::t097
+Requisitos para alterar o contrato de trabalho (art. 468)	Mútuo consentimento e ausência de prejuízo, direto ou indireto, ao empregado; sem isso, a alteração é nula.	TRT3::D._Trabalho::t097
+O que diz o princípio da primazia da realidade?	Prevalecem os fatos sobre os documentos e o nome dado ao contrato.	TRT3::D._Trabalho::t097
+Princípio da continuidade e Súmula 212 do TST	Presume-se o contrato por prazo indeterminado; negados a prestação de serviço e o despedimento, o ônus de provar o término é do empregador.	TRT3::D._Trabalho::t097
+O aviso-prévio é renunciável pelo empregado?	Não (Súmula 276 do TST), salvo se comprovar que obteve novo emprego.	TRT3::D._Trabalho::t097
+Quem é o empregado hipersuficiente (art. 444, parágrafo único)?	O que tem diploma de nível superior e salário igual ou superior a duas vezes o teto dos benefícios do regime geral; pode negociar individualmente os temas do art. 611-A.	TRT3::D._Trabalho::t097
+O rol do art. 7º da CF é taxativo?	Não. O caput fala em "além de outros que visem à melhoria de sua condição social": é exemplificativo.	TRT3::D._Trabalho::t098
+Qual a indenização na dispensa sem justa causa enquanto não vem a lei complementar do art. 7º, I?	40% do FGTS (ADCT, art. 10, I).	TRT3::D._Trabalho::t098
+O que diz a Súmula Vinculante 4?	Salvo os casos da CF, o salário mínimo não pode ser indexador de base de cálculo de vantagem de servidor ou empregado, nem ser substituído por decisão judicial.	TRT3::D._Trabalho::t098
+O que diz a Súmula Vinculante 6?	Não viola a CF a remuneração inferior ao salário mínimo para as praças que prestam serviço militar inicial.	TRT3::D._Trabalho::t098
+Jornada em turnos ininterruptos de revezamento	6 horas (art. 7º, XIV), salvo negociação coletiva; fixada jornada de até 8 horas por norma coletiva, a 7ª e a 8ª horas não são extras (Súmula 423).	TRT3::D._Trabalho::t098
+Limites do aviso-prévio proporcional	Mínimo de 30 dias, mais 3 dias por ano de serviço, até o total de 90 dias (Lei 12.506/2011); para dispensas desde 13/10/2011 (Súmula 441).	TRT3::D._Trabalho::t098
+A participação nos lucros tem natureza salarial?	Não. É desvinculada da remuneração (art. 7º, XI).	TRT3::D._Trabalho::t098
+Responsabilidade do empregador por acidente de trabalho (art. 7º, XXVIII)	Paga o seguro e indeniza quando agir com dolo ou culpa; em atividades de risco, o STF admite responsabilidade objetiva (Tema 932).	TRT3::D._Trabalho::t098
+Como se conta o prazo quinquenal de prescrição (Súmula 308, I)?	Respeitado o biênio após o fim do contrato, os 5 anos contam-se para trás a partir do ajuizamento da ação.	TRT3::D._Trabalho::t098
+Prazo de prescrição para cobrar FGTS não depositado (Súmula 362)	5 anos, para ciência da lesão a partir de 13/11/2014, observado o limite de 2 anos após o fim do contrato.	TRT3::D._Trabalho::t098
+Proibições do art. 7º, XXX	Diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.	TRT3::D._Trabalho::t098
+Que normas ampliaram os direitos dos domésticos?	A EC 72/2013, regulamentada pela LC 150/2015.	TRT3::D._Trabalho::t098
+A proteção em face da automação (art. 7º, XXVII) tem que eficácia?	Limitada: depende de lei.	TRT3::D._Trabalho::t098
+Licença-paternidade a partir de 2027	10 dias desde 1º/01/2027, 15 em 2028 e 20 em 2029 (o último condicionado a meta fiscal), pela Lei 15.371/2026.	TRT3::D._Trabalho::t098
+Quais são os requisitos da relação de emprego?	Pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação jurídica (CLT, arts. 2º e 3º).	TRT3::D._Trabalho::t099
+Toda relação de trabalho é relação de emprego?	Não. A relação de trabalho é gênero; a de emprego é espécie, que exige os cinco requisitos.	TRT3::D._Trabalho::t099
+Que tipo de subordinação caracteriza o emprego?	A subordinação jurídica (receber ordens sobre o modo de trabalhar), não a econômica nem a técnica; pode ser exercida por meios telemáticos (art. 6º, parágrafo único).	TRT3::D._Trabalho::t099
+A assinatura da CTPS é requisito da relação de emprego?	Não; é consequência do vínculo.	TRT3::D._Trabalho::t099
+O trabalho em domicílio ou a distância pode ser emprego?	Sim, desde que presentes os requisitos (art. 6º da CLT).	TRT3::D._Trabalho::t099
+O autônomo contratado com exclusividade é empregado (art. 442-B)?	Não. Cumpridas as formalidades, a contratação de autônomo, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado, salvo se houver subordinação.	TRT3::D._Trabalho::t099
+O que caracteriza o trabalhador avulso?	Presta serviços a vários tomadores com intermediação obrigatória do OGMO ou do sindicato; não tem vínculo com o tomador, mas tem igualdade de direitos (art. 7º, XXXIV).	TRT3::D._Trabalho::t099
+Prazo do contrato de trabalho temporário (Lei 6.019, art. 10)	Até 180 dias, consecutivos ou não, prorrogável por até 90 dias.	TRT3::D._Trabalho::t099
+Com quem o temporário tem vínculo de emprego?	Com a empresa de trabalho temporário, não com a tomadora.	TRT3::D._Trabalho::t099
+O que é trabalho voluntário (Lei 9.608)?	Atividade não remunerada prestada a entidade pública ou instituição privada sem fins lucrativos, com termo de adesão; o ressarcimento de despesas não gera vínculo.	TRT3::D._Trabalho::t099
+Requisitos do estágio para não gerar vínculo (Lei 11.788, art. 3º)	Matrícula e frequência do estudante, termo de compromisso entre estudante, concedente e instituição de ensino, e compatibilidade entre atividades e curso.	TRT3::D._Trabalho::t099
+Jornada do estágio (Lei 11.788, art. 10)	Até 4 horas diárias e 20 semanais (educação especial e anos finais do fundamental, EJA) ou 6 horas diárias e 30 semanais (superior, educação profissional e médio regular).	TRT3::D._Trabalho::t099
+Duração máxima do estágio na mesma concedente	2 anos, salvo estagiário com deficiência (art. 11).	TRT3::D._Trabalho::t099
+Quem julga as ações oriundas da relação de trabalho?	A Justiça do Trabalho (CF, art. 114, I, desde a EC 45/2004), exceto as de servidores estatutários.	TRT3::D._Trabalho::t099
+Conceito de trabalho intermitente (art. 443, § 3º)	Prestação de serviços com subordinação, não contínua, com alternância de períodos de serviço e de inatividade, em horas, dias ou meses.	TRT3::D._Trabalho::t100
+A quem não se aplica o contrato intermitente?	Aos aeronautas, regidos por legislação própria.	TRT3::D._Trabalho::t100
+Requisitos formais do contrato intermitente	Contrato escrito, com o valor da hora, não inferior ao valor horário do salário mínimo nem ao dos demais empregados na mesma função.	TRT3::D._Trabalho::t100
+Com que antecedência o empregado intermitente deve ser convocado?	Pelo menos 3 dias corridos (art. 452-A, § 1º).	TRT3::D._Trabalho::t100
+Prazo para o intermitente responder à convocação e efeito do silêncio	1 dia útil; o silêncio presume recusa (§ 2º).	TRT3::D._Trabalho::t100
+A recusa da convocação descaracteriza a subordinação?	Não (§ 3º).	TRT3::D._Trabalho::t100
+Multa pelo descumprimento após aceitar a convocação	50% da remuneração que seria devida, paga em 30 dias, permitida a compensação no mesmo prazo (§ 4º).	TRT3::D._Trabalho::t100
+O período de inatividade é tempo à disposição?	Não; o empregado pode prestar serviços a outros contratantes (§ 5º).	TRT3::D._Trabalho::t100
+O que o intermitente recebe ao fim de cada período de trabalho (§ 6º)?	Remuneração, férias proporcionais com 1/3, 13º proporcional, repouso semanal remunerado e adicionais legais.	TRT3::D._Trabalho::t100
+Como funcionam as férias do intermitente (§ 9º)?	A cada 12 meses, tem direito a 1 mês de férias nos 12 meses seguintes, período em que não pode ser convocado pelo mesmo empregador.	TRT3::D._Trabalho::t100
+Conceito de empregador (art. 2º da CLT)	A empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço.	TRT3::D._Trabalho::t101
+Quem se equipara a empregador (art. 2º, § 1º)?	Profissionais liberais, instituições de beneficência, associações recreativas e outras instituições sem fins lucrativos que admitirem empregados.	TRT3::D._Trabalho::t101
+O que é o princípio da alteridade?	O empregador assume os riscos da atividade e não pode repassar prejuízos ao empregado.	TRT3::D._Trabalho::t101
+Conceito de empregado (art. 3º da CLT)	Pessoa física que presta serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário.	TRT3::D._Trabalho::t101
+Conceito de empregado doméstico (LC 150, art. 1º)	Quem presta serviços de forma contínua, subordinada, onerosa e pessoal e de finalidade não lucrativa à pessoa ou à família, no âmbito residencial, por mais de 2 dias por semana.	TRT3::D._Trabalho::t101
+Idade mínima para o trabalho doméstico	18 anos (LC 150, art. 1º, parágrafo único).	TRT3::D._Trabalho::t101
+Conceito de empregado rural (Lei 5.889, art. 2º)	Pessoa física que, em propriedade rural ou prédio rústico, presta serviços não eventuais a empregador rural, sob dependência e mediante salário.	TRT3::D._Trabalho::t101
+Quem é empregador rural (Lei 5.889, art. 3º)?	Pessoa física ou jurídica, proprietária ou não, que explora atividade agroeconômica, em caráter permanente ou temporário.	TRT3::D._Trabalho::t101
+Quando o gerente fica fora do controle de jornada (art. 62, II)?	Quando exerce cargo de gestão e recebe gratificação de função de pelo menos 40% do salário efetivo.	TRT3::D._Trabalho::t101
+Limites do contrato de aprendizagem (art. 428)	Contrato escrito, por prazo determinado de até 2 anos, para maiores de 14 e menores de 24 anos; os limites não se aplicam ao aprendiz com deficiência.	TRT3::D._Trabalho::t101
+A CLT admite distinção entre trabalho manual e intelectual?	Não (art. 3º, parágrafo único).	TRT3::D._Trabalho::t101
+Quais são os poderes do empregador segundo Godinho Delgado?	Diretivo (organizacional), regulamentar, fiscalizatório (de controle) e disciplinar.	TRT3::D._Trabalho::t102
+A criação de quadro de carreira é manifestação de qual poder?	Do poder regulamentar.	TRT3::D._Trabalho::t102
+A exigência de marcação de ponto é manifestação de qual poder?	Do poder fiscalizatório (de controle).	TRT3::D._Trabalho::t102
+Quais penalidades o empregador pode aplicar ao empregado comum?	Advertência, suspensão de até 30 dias e dispensa por justa causa; multa não é admitida.	TRT3::D._Trabalho::t102
+Efeito da suspensão por mais de 30 dias consecutivos (art. 474)	Importa rescisão injusta do contrato de trabalho.	TRT3::D._Trabalho::t102
+Princípios aplicados ao poder disciplinar	Imediatidade (sob pena de perdão tácito), proporcionalidade, non bis in idem e não discriminação.	TRT3::D._Trabalho::t102
+Quando o registro de ponto é obrigatório (art. 74, § 2º)?	Em estabelecimentos com mais de 20 trabalhadores.	TRT3::D._Trabalho::t102
+Como pode ser instituído o ponto por exceção (art. 74, § 4º)?	Por acordo individual escrito, convenção coletiva ou acordo coletivo.	TRT3::D._Trabalho::t102
+Quem define o uniforme e quem o lava (art. 456-A)?	O empregador define o padrão de vestimenta; a higienização é do empregado, salvo se exigir procedimentos ou produtos diferentes dos usados em roupas comuns.	TRT3::D._Trabalho::t102
+A revista íntima de empregadas é permitida?	Não. É proibida (Lei 13.271/2016; CLT, art. 373-A, VI).	TRT3::D._Trabalho::t102
+O empregador pode monitorar o e-mail do empregado?	O e-mail corporativo, sim, por ser ferramenta de trabalho; o pessoal, não.	TRT3::D._Trabalho::t102

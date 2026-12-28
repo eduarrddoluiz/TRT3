@@ -57,3 +57,41 @@ Mandado x mandato	Mandado é ordem judicial; mandato é procuração ou período
 O que é metonímia? Dê exemplo	Troca de um termo por outro com relação de proximidade: 'ler Machado' (a obra de Machado).	TRT3::Português::t006
 Diferença entre antítese e paradoxo	Antítese aproxima ideias opostas; paradoxo as funde numa ideia que parece impossível ('silêncio ensurdecedor').	TRT3::Português::t006
 O que é catacrese?	Metáfora já incorporada ao uso, que supre a falta de nome: pé da mesa, braço da poltrona.	TRT3::Português::t006
+O que é crase?	A fusão da preposição a com o artigo a (ou com o a inicial de aquele, aquela, aquilo), marcada pelo acento grave.	TRT3::Português::t007
+Qual o truque da troca por masculino?	Troque a palavra feminina por uma masculina; se aparecer "ao", há crase.	TRT3::Português::t007
+Como testar crase antes de nome de lugar?	Use o verbo voltar: se "volto da", há crase; se "volto de", não há.	TRT3::Português::t007
+Há crase antes de verbo?	Não. Ex.: passou a ser, começou a chover.	TRT3::Português::t007
+Há crase antes de pronome de tratamento?	Não. Ex.: a Vossa Excelência (exceções: senhora, senhorita e dona com determinante).	TRT3::Português::t007
+Há crase em "a" no singular antes de palavra no plural?	Não. Ex.: refere-se a normas; com artigo plural, às normas.	TRT3::Português::t007
+Crase em horas	Obrigatória em hora determinada: às 8 horas, à 1 hora, das 8 às 17 horas.	TRT3::Português::t007
+Crase em locuções	Obrigatória nas locuções com núcleo feminino: às vezes, à noite, à medida que, à custa de, à disposição.	TRT3::Português::t007
+Crase antes de pronome possessivo feminino	Facultativa: a sua chefe ou à sua chefe.	TRT3::Português::t007
+Crase depois de "até"	Facultativa: até a porta ou até à porta.	TRT3::Português::t007
+Crase com a palavra "casa"	Só quando determinada: voltei a casa (o próprio lar); voltei à casa dos meus pais.	TRT3::Português::t007
+Crase com "distância"	Só quando determinada: à distância de cem metros; sem determinação, a distância.	TRT3::Português::t007
+Crase antes de numeral que não indica hora	Não há: de 1º a 15 de janeiro.	TRT3::Português::t007
+Crase em "à moda de" oculta	Obrigatória: bife à milanesa, gol à Pelé.	TRT3::Português::t007
+Valor do pretérito imperfeito do indicativo	Ação contínua ou habitual no passado (chegava, fazia); também cortesia (queria).	TRT3::Português::t008
+Valor do pretérito mais-que-perfeito	Ação passada anterior a outra também passada (fizera = tinha feito).	TRT3::Português::t008
+Valores do futuro do pretérito	Fato posterior a um momento passado, hipótese condicionada, polidez ou incerteza (o réu teria fugido).	TRT3::Português::t008
+Correlação com "se" + futuro do subjuntivo	Futuro do presente: se ele chegar, terminará.	TRT3::Português::t008
+Correlação com "se" + pretérito imperfeito do subjuntivo	Futuro do pretérito: se ele chegasse, terminaria.	TRT3::Português::t008
+Que tempo usar depois de "caso"?	Presente do subjuntivo (caso seja) ou pretérito imperfeito do subjuntivo (caso fosse); nunca o futuro do subjuntivo (caso for).	TRT3::Português::t008
+Futuro do subjuntivo de ver e de vir	Ver: quando eu vir. Vir: quando eu vier.	TRT3::Português::t008
+Futuro do subjuntivo de manter, intervir e pôr	Mantiver, intervier, puser.	TRT3::Português::t008
+Como fica o verbo na voz passiva analítica?	Verbo ser no mesmo tempo e modo do verbo da ativa, mais o particípio: assinou → foi assinada; assinará → será assinada.	TRT3::Português::t008
+O que é presente histórico?	Uso do presente para narrar fato passado, dando vivacidade ao relato.	TRT3::Português::t008
+Correlação com "pedi que" e "peço que"	Pedi que viesse (imperfeito do subjuntivo); peço que venha (presente do subjuntivo).	TRT3::Português::t008
+Quando usar o/a e quando usar lhe?	O/a substituem o objeto direto; lhe substitui o objeto indireto de pessoa (com a preposição a).	TRT3::Português::t009
+Como fica o pronome o depois de verbo terminado em r, s ou z?	Vira lo/la e a consoante cai: fazer + o = fazê-lo; fiz + o = fi-lo.	TRT3::Português::t009
+Como fica o pronome o depois de verbo terminado em som nasal?	Vira no/na: enviaram-no, põe-na.	TRT3::Português::t009
+Quais palavras atraem o pronome para antes do verbo (próclise)?	Palavras negativas, pronomes relativos e indefinidos, advérbios sem vírgula, conjunções subordinativas e frases exclamativas ou optativas.	TRT3::Português::t009
+Pode-se iniciar frase com pronome oblíquo átono?	Não, na norma-padrão. Usa-se a ênclise: Disseram-me.	TRT3::Português::t009
+Quando se usa a mesóclise?	Com verbo no futuro do presente ou do pretérito, sem palavra atrativa: entregar-lhe-ei, far-se-ia.	TRT3::Português::t009
+Particípio aceita ênclise?	Não: tinha-lhe dito, nunca tinha dito-lhe.	TRT3::Português::t009
+Regras do pronome cujo	Indica posse, concorda com a coisa possuída e não admite artigo depois (cujo processo, nunca cujo o processo).	TRT3::Português::t009
+Quando usar onde?	Só para lugar físico; para tempo ou situação, use em que.	TRT3::Português::t009
+Onde fica a preposição pedida pelo verbo da oração relativa?	Antes do relativo: o cargo a que aspiro; o direito de que dispõe.	TRT3::Português::t009
+Concordância com pronome de tratamento	Verbo e possessivo na 3ª pessoa: Vossa Excelência decidiu sobre o seu pedido.	TRT3::Português::t009
+Diferença entre Vossa Excelência e Sua Excelência	Vossa: para falar com a autoridade. Sua: para falar sobre ela.	TRT3::Português::t009
+"Para mim fazer" ou "para eu fazer"?	Para eu fazer: o pronome é sujeito do infinitivo.	TRT3::Português::t009

@@ -1,0 +1,154 @@
+{
+ "t": "t099",
+ "m": "Noções de Direito do Trabalho",
+ "a": "Fundamentos e sujeitos",
+ "s": "Relação de trabalho x relação de emprego",
+ "criado": "2026-12-28",
+ "base": "CLT, arts. 2º, 3º, 6º e 442-B; CF/1988, arts. 7º, XXXIV, e 114, I; Lei 6.019/1974, art. 10 (temporário); Lei 9.608/1998 (voluntário); Lei 11.788/2008, arts. 3º, 10, 11 e 13 (estágio). Conferido com a sua apostila de Direito do Trabalho (Da Relação de Trabalho e de Emprego).",
+ "resumo": "## Visão geral\n**Relação de trabalho** é o **gênero**: qualquer contratação de trabalho humano. **Relação de emprego** é a **espécie** que reúne os cinco requisitos da CLT. Toda relação de emprego é de trabalho, mas **nem toda relação de trabalho é de emprego**. A FCC dá um caso e pergunta se há vínculo: basta faltar **um** requisito para não haver emprego.\n\n## 1. Os cinco requisitos (CLT, arts. 2º e 3º)\nMemorize como **SHOPP**: **S**ubordinação, **H**abitualidade (não eventualidade), **O**nerosidade, **P**essoalidade e **P**essoa física.\n- **Pessoa física**: empregado é sempre pessoa natural. Pessoa jurídica pode ser contratada, mas não é empregada (salvo fraude, a chamada \"pejotização\").\n- **Pessoalidade**: o contrato é *intuitu personae*; o empregado **não pode mandar outro** em seu lugar.\n- **Não eventualidade (habitualidade)**: o trabalho se liga à **atividade normal** da empresa e se repete; não é um bico ocasional.\n- **Onerosidade**: há **salário** como contraprestação. Trabalho gratuito, por solidariedade, não forma vínculo.\n- **Subordinação jurídica**: o empregado recebe **ordens** sobre o modo de trabalhar. Não é dependência econômica nem técnica. A subordinação pode ser exercida por **meios telemáticos** (art. 6º, parágrafo único).\n- O local não importa: não se distingue o trabalho no estabelecimento, **no domicílio** ou **a distância**, desde que haja os requisitos (art. 6º).\n- A **CTPS** assinada **não** é requisito; é **consequência** do vínculo.\n\n## 2. Relações de trabalho que não são emprego\n- **Autônomo**: trabalha por conta própria, **sem subordinação**, assumindo o risco. A contratação de autônomo, cumpridas as formalidades, **com ou sem exclusividade, de forma contínua ou não**, afasta a qualidade de empregado (art. 442-B). Se houver subordinação, vale a primazia da realidade.\n- **Eventual**: presta serviço esporádico, ligado a evento certo, sem fixação a uma empresa (o eletricista chamado para um conserto).\n- **Avulso**: presta serviço a vários tomadores **com intermediação** obrigatória do **OGMO** (portuários) ou do **sindicato**. Não há vínculo com o tomador, mas a CF garante **igualdade de direitos** com o trabalhador com vínculo permanente (art. 7º, XXXIV).\n- **Temporário** (Lei 6.019): contratado por **empresa de trabalho temporário** e colocado à disposição de uma tomadora para **substituição transitória** de pessoal permanente ou **demanda complementar** de serviços. O vínculo é com a empresa de trabalho temporário; o prazo é de até **180 dias**, consecutivos ou não, **prorrogável por até 90 dias** (art. 10).\n- **Voluntário** (Lei 9.608): atividade **não remunerada** prestada a **entidade pública** ou a **instituição privada sem fins lucrativos**, com **termo de adesão**; pode haver **ressarcimento de despesas**, que não descaracteriza o voluntariado.\n- **Estagiário** (Lei 11.788): não cria vínculo se cumpridos os requisitos (art. 3º): **matrícula** e frequência, **termo de compromisso** entre estudante, parte concedente e instituição de ensino, e **compatibilidade** entre as atividades e o curso. Jornada de até **4 horas diárias e 20 semanais** (educação especial e anos finais do fundamental, na modalidade de jovens e adultos) ou **6 horas diárias e 30 semanais** (superior, educação profissional e médio regular). Duração máxima de **2 anos** na mesma parte concedente, **salvo** estagiário com deficiência. **Recesso de 30 dias** a cada ano de estágio, remunerado se houver bolsa. Descumpridos os requisitos, forma-se **vínculo de emprego**.\n\n## 3. Competência\n- Desde a **EC 45/2004**, a Justiça do Trabalho julga as ações oriundas da **relação de trabalho**, e não só da relação de emprego (CF, art. 114, I). O STF excluiu as causas de **servidores estatutários**.\n\n## Quadro comparativo\n| Figura | Falta qual requisito | Vínculo de emprego? |\n|---|---|---|\n| Autônomo | Subordinação | Não |\n| Eventual | Não eventualidade | Não |\n| Voluntário | Onerosidade | Não |\n| Avulso | Fixação a um tomador (há intermediação) | Não, mas tem igualdade de direitos |\n| Temporário | Vínculo é com a empresa de trabalho temporário | Sim, com a ETT |\n| Estagiário | Exclusão legal, se cumpridos os requisitos | Não; sim, se houver fraude |\n\n## Pontos de memorização\n- Requisitos: **pessoa física, pessoalidade, não eventualidade, onerosidade, subordinação**.\n- Subordinação é **jurídica**, não econômica; pode ser **telemática**.\n- CTPS é **consequência**, não requisito.\n- Autônomo, **mesmo exclusivo e contínuo**, não é empregado (art. 442-B), salvo se subordinado.\n- Temporário: **180 + 90 dias**. Estágio: **4 ou 6 horas**, até **2 anos**, recesso de **30 dias**.\n\n## Pegadinhas de prova\n> \"A dependência econômica é o traço que define a relação de emprego\": **errado**. É a **subordinação jurídica**.\n> \"Não há relação de emprego no trabalho realizado em casa\": **errado**. Presentes os requisitos, há vínculo (art. 6º).\n> \"O autônomo contratado com exclusividade é empregado\": **errado**. A exclusividade, sozinha, não gera vínculo (art. 442-B).\n> \"O voluntário que recebe ressarcimento de despesas passa a ser empregado\": **errado** (Lei 9.608).\n> \"O contrato de estágio pode durar até 3 anos na mesma empresa\": **errado**. Até **2 anos**, salvo pessoa com deficiência.\n> \"O avulso tem vínculo de emprego com o tomador de serviços\": **errado**. Mas tem **igualdade de direitos** (art. 7º, XXXIV).\n\n## Revisão rápida\nRelação de trabalho é gênero; relação de emprego é a espécie com pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação jurídica, em qualquer local, inclusive a distância. Faltando um requisito, não há emprego: autônomo (sem subordinação, ainda que exclusivo), eventual, voluntário (sem salário), avulso (com intermediação do OGMO ou sindicato, mas com igualdade de direitos) e estagiário regular. O temporário é empregado da empresa de trabalho temporário, por até 180 dias mais 90. A Justiça do Trabalho julga as relações de trabalho em geral, menos as de servidores estatutários.",
+ "mapa": {
+  "n": "Relação de trabalho x relação de emprego",
+  "c": [
+   {
+    "n": "Gênero e espécie",
+    "c": [
+     {
+      "n": "Trabalho: toda contratação de trabalho humano"
+     },
+     {
+      "n": "Emprego: espécie com os 5 requisitos"
+     }
+    ]
+   },
+   {
+    "n": "Requisitos (SHOPP)",
+    "c": [
+     {
+      "n": "Subordinação jurídica"
+     },
+     {
+      "n": "Habitualidade (não eventual)"
+     },
+     {
+      "n": "Onerosidade"
+     },
+     {
+      "n": "Pessoalidade"
+     },
+     {
+      "n": "Pessoa física"
+     }
+    ]
+   },
+   {
+    "n": "Sem vínculo",
+    "c": [
+     {
+      "n": "Autônomo (art. 442-B)"
+     },
+     {
+      "n": "Eventual"
+     },
+     {
+      "n": "Voluntário (Lei 9.608)"
+     },
+     {
+      "n": "Avulso: OGMO ou sindicato"
+     },
+     {
+      "n": "Estagiário regular (Lei 11.788)"
+     }
+    ]
+   },
+   {
+    "n": "Temporário (Lei 6.019)",
+    "c": [
+     {
+      "n": "Vínculo com a ETT"
+     },
+     {
+      "n": "Substituição ou demanda complementar"
+     },
+     {
+      "n": "180 dias + 90"
+     }
+    ]
+   },
+   {
+    "n": "Estágio",
+    "c": [
+     {
+      "n": "Matrícula, termo, compatibilidade"
+     },
+     {
+      "n": "4h/20h ou 6h/30h"
+     },
+     {
+      "n": "Até 2 anos (salvo PcD)"
+     },
+     {
+      "n": "Recesso de 30 dias"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quais são os requisitos da relação de emprego?",
+   "Pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação jurídica (CLT, arts. 2º e 3º)."
+  ],
+  [
+   "Toda relação de trabalho é relação de emprego?",
+   "Não. A relação de trabalho é gênero; a de emprego é espécie, que exige os cinco requisitos."
+  ],
+  [
+   "Que tipo de subordinação caracteriza o emprego?",
+   "A subordinação jurídica (receber ordens sobre o modo de trabalhar), não a econômica nem a técnica; pode ser exercida por meios telemáticos (art. 6º, parágrafo único)."
+  ],
+  [
+   "A assinatura da CTPS é requisito da relação de emprego?",
+   "Não; é consequência do vínculo."
+  ],
+  [
+   "O trabalho em domicílio ou a distância pode ser emprego?",
+   "Sim, desde que presentes os requisitos (art. 6º da CLT)."
+  ],
+  [
+   "O autônomo contratado com exclusividade é empregado (art. 442-B)?",
+   "Não. Cumpridas as formalidades, a contratação de autônomo, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado, salvo se houver subordinação."
+  ],
+  [
+   "O que caracteriza o trabalhador avulso?",
+   "Presta serviços a vários tomadores com intermediação obrigatória do OGMO ou do sindicato; não tem vínculo com o tomador, mas tem igualdade de direitos (art. 7º, XXXIV)."
+  ],
+  [
+   "Prazo do contrato de trabalho temporário (Lei 6.019, art. 10)",
+   "Até 180 dias, consecutivos ou não, prorrogável por até 90 dias."
+  ],
+  [
+   "Com quem o temporário tem vínculo de emprego?",
+   "Com a empresa de trabalho temporário, não com a tomadora."
+  ],
+  [
+   "O que é trabalho voluntário (Lei 9.608)?",
+   "Atividade não remunerada prestada a entidade pública ou instituição privada sem fins lucrativos, com termo de adesão; o ressarcimento de despesas não gera vínculo."
+  ],
+  [
+   "Requisitos do estágio para não gerar vínculo (Lei 11.788, art. 3º)",
+   "Matrícula e frequência do estudante, termo de compromisso entre estudante, concedente e instituição de ensino, e compatibilidade entre atividades e curso."
+  ],
+  [
+   "Jornada do estágio (Lei 11.788, art. 10)",
+   "Até 4 horas diárias e 20 semanais (educação especial e anos finais do fundamental, EJA) ou 6 horas diárias e 30 semanais (superior, educação profissional e médio regular)."
+  ],
+  [
+   "Duração máxima do estágio na mesma concedente",
+   "2 anos, salvo estagiário com deficiência (art. 11)."
+  ],
+  [
+   "Quem julga as ações oriundas da relação de trabalho?",
+   "A Justiça do Trabalho (CF, art. 114, I, desde a EC 45/2004), exceto as de servidores estatutários."
+  ]
+ ]
+}
