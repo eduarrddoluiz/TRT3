@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4705 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 29/12/2026 (lote 128) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4730 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 705 | 238 | 275 | 192 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 701 | 242 | 251 | 208 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 694 | 230 | 264 | 200 | 78 de 78 |
+| Noções de Direito Constitucional | 22 | 22 | 702 | 233 | 267 | 202 | 78 de 78 |
 | Noções de Direito Administrativo | 23 | 23 | 700 | 231 | 254 | 215 | 86 de 86 |
-| Legislação | 13 | 13 | 693 | 225 | 260 | 208 | 55 de 55 |
+| Legislação | 13 | 13 | 702 | 228 | 263 | 211 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 694 | 208 | 274 | 212 | 84 de 84 |
-| **Total** | **172** | **172** | **4705** | **1516** | **1805** | **1384** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 702 | 211 | 276 | 215 | 84 de 84 |
+| **Total** | **172** | **172** | **4730** | **1525** | **1813** | **1392** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -80,7 +80,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t039 | Constituição e direitos fundamentais | Conceito de Constituição | 18 | 8 | 7 | 3 | 2 de 2 | Completo |
 | t040 | Constituição e direitos fundamentais | Aplicabilidade e interpretação | 23 | 5 | 9 | 9 | 2 de 2 | Completo |
-| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 33 | 19 | 9 | 5 | 4 de 4 | Completo |
+| t041 | Constituição e direitos fundamentais | Princípios fundamentais | 35 | 20 | 10 | 5 | 4 de 4 | Completo |
 | t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 54 | 17 | 22 | 15 | 6 de 6 | Completo |
 | t043 | Constituição e direitos fundamentais | Direitos sociais | 35 | 13 | 14 | 8 | 4 de 4 | Completo |
 | t044 | Constituição e direitos fundamentais | Nacionalidade | 30 | 10 | 12 | 8 | 4 de 4 | Completo |
@@ -94,11 +94,11 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 15 | 6 | 7 | 2 | 2 de 2 | Completo |
 | t053 | Poderes e Justiça do Trabalho | Processo legislativo | 46 | 12 | 18 | 16 | 5 de 5 | Completo |
 | t054 | Poderes e Justiça do Trabalho | Presidente e Vice-Presidente | 38 | 7 | 17 | 14 | 4 de 4 | Completo |
-| t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 38 | 13 | 13 | 12 | 4 de 4 | Completo |
-| t056 | Poderes e Justiça do Trabalho | STF | 38 | 12 | 12 | 14 | 4 de 4 | Completo |
-| t057 | Poderes e Justiça do Trabalho | CNJ | 20 | 6 | 7 | 7 | 2 de 2 | Completo |
+| t055 | Poderes e Justiça do Trabalho | Judiciário (disposições gerais) | 39 | 14 | 13 | 12 | 4 de 4 | Completo |
+| t056 | Poderes e Justiça do Trabalho | STF | 39 | 12 | 13 | 14 | 4 de 4 | Completo |
+| t057 | Poderes e Justiça do Trabalho | CNJ | 23 | 7 | 8 | 8 | 2 de 2 | Completo |
 | t058 | Poderes e Justiça do Trabalho | STJ | 32 | 13 | 11 | 8 | 3 de 3 | Completo |
-| t059 | Poderes e Justiça do Trabalho | Tribunais e Juízes do Trabalho | 27 | 11 | 12 | 4 | 4 de 4 | Completo |
+| t059 | Poderes e Justiça do Trabalho | Tribunais e Juízes do Trabalho | 28 | 11 | 12 | 5 | 4 de 4 | Completo |
 | t060 | Poderes e Justiça do Trabalho | CSJT | 11 | 3 | 5 | 3 | 2 de 2 | Completo |
 
 ### Noções de Direito Administrativo
@@ -136,14 +136,14 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t084 | Regime jurídico | Lei 8.112/1990, Bloco 1: disposições preliminares | 20 | 13 | 3 | 4 | 1 de 1 | Completo |
 | t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 84 | 31 | 30 | 23 | 6 de 6 | Completo |
 | t086 | Regime jurídico | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 41 | 12 | 16 | 13 | 3 de 3 | Completo |
-| t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 66 | 20 | 29 | 17 | 5 de 5 | Completo |
-| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 43 | 15 | 16 | 12 | 3 de 3 | Completo |
-| t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 46 | 12 | 19 | 15 | 4 de 4 | Completo |
+| t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 67 | 21 | 29 | 17 | 5 de 5 | Completo |
+| t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 45 | 16 | 16 | 13 | 3 de 3 | Completo |
+| t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 48 | 12 | 20 | 16 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 17 | 6 | 8 | 3 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 45 | 10 | 22 | 13 | 4 de 4 | Completo |
-| t092 | Regime jurídico | Lei 9.784/1999 | 103 | 30 | 37 | 36 | 7 de 7 | Completo |
+| t092 | Regime jurídico | Lei 9.784/1999 | 106 | 31 | 38 | 37 | 7 de 7 | Completo |
 | t093 | Regime jurídico | Lei 8.429/1992 | 61 | 16 | 21 | 24 | 5 de 5 | Completo |
-| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 85 | 31 | 26 | 28 | 7 de 7 | Completo |
+| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 86 | 31 | 27 | 28 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 61 | 23 | 23 | 15 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 21 | 6 | 10 | 5 | 4 de 4 | Completo |
 
@@ -198,10 +198,10 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t137 | Estrutura e competência | Justiça do Trabalho | 31 | 9 | 15 | 7 | 3 de 3 | Completo |
 | t138 | Estrutura e competência | Varas, TRTs e TST | 16 | 7 | 6 | 3 | 3 de 3 | Completo |
-| t139 | Estrutura e competência | Serviços auxiliares | 25 | 12 | 6 | 7 | 3 de 3 | Completo |
+| t139 | Estrutura e competência | Serviços auxiliares | 27 | 13 | 6 | 8 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 14 | 2 | 9 | 3 | 2 de 2 | Completo |
 | t141 | Estrutura e competência | Ministério Público do Trabalho | 19 | 6 | 8 | 5 | 2 de 2 | Completo |
-| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 22 | 8 | 7 | 7 | 2 de 2 | Completo |
+| t142 | Estrutura e competência | Princípios e aplicação subsidiária do CPC | 24 | 9 | 7 | 8 | 2 de 2 | Completo |
 | t143 | Atos, partes e conhecimento | Prescrição e prescrição intercorrente | 14 | 4 | 7 | 3 | 2 de 2 | Completo |
 | t144 | Atos, partes e conhecimento | Atos, termos e prazos | 24 | 13 | 7 | 4 | 3 de 3 | Completo |
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 18 | 6 | 7 | 5 | 2 de 2 | Completo |
@@ -212,7 +212,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t150 | Atos, partes e conhecimento | Audiências | 26 | 9 | 10 | 7 | 3 de 3 | Completo |
 | t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 28 | 5 | 14 | 9 | 3 de 3 | Completo |
 | t152 | Atos, partes e conhecimento | Provas | 27 | 10 | 11 | 6 | 3 de 3 | Completo |
-| t153 | Atos, partes e conhecimento | Dissídios individuais | 26 | 9 | 8 | 9 | 3 de 3 | Completo |
+| t153 | Atos, partes e conhecimento | Dissídios individuais | 29 | 10 | 9 | 10 | 3 de 3 | Completo |
 | t154 | Atos, partes e conhecimento | Ritos ordinário e sumaríssimo | 22 | 4 | 8 | 10 | 2 de 2 | Completo |
 | t155 | Atos, partes e conhecimento | Desconsideração da personalidade jurídica | 13 | 3 | 4 | 6 | 1 de 1 | Completo |
 | t156 | Atos, partes e conhecimento | Sentença e coisa julgada | 27 | 8 | 11 | 8 | 3 de 3 | Completo |
@@ -224,7 +224,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t162 | Liquidação, execução e recursos | Garantias da execução | 12 | 3 | 4 | 5 | 2 de 2 | Completo |
 | t163 | Liquidação, execução e recursos | Mandado e penhora | 16 | 5 | 5 | 6 | 2 de 2 | Completo |
 | t164 | Liquidação, execução e recursos | Embargos e impugnação | 23 | 6 | 9 | 8 | 3 de 3 | Completo |
-| t165 | Liquidação, execução e recursos | Praça, leilão e arrematação | 17 | 4 | 7 | 6 | 3 de 3 | Completo |
+| t165 | Liquidação, execução e recursos | Praça, leilão e arrematação | 18 | 4 | 8 | 6 | 3 de 3 | Completo |
 | t166 | Liquidação, execução e recursos | Recursos | 38 | 8 | 16 | 14 | 5 de 5 | Completo |
 | t167 | Liquidação, execução e recursos | PJe | 13 | 3 | 5 | 5 | 2 de 2 | Completo |
 | t168 | Liquidação, execução e recursos | Reforma Trabalhista no processo | 28 | 7 | 10 | 11 | 3 de 3 | Completo |
@@ -372,7 +372,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t041 | Fundamentos (art. 1º) | 16 | 9 | 5 | 2 | Com questão | CF-005, CF-006, CF3-005 |
 | t041 | Separação dos Poderes (art. 2º) | 10 | 6 | 2 | 2 | Com questão | CF3-006, CF8-003, CF10-001 |
 | t041 | Objetivos fundamentais (art. 3º) | 11 | 5 | 4 | 2 | Com questão | CF-006, CF7-003, CF10-002 |
-| t041 | Princípios das relações internacionais (art. 4º) | 10 | 5 | 3 | 2 | Com questão | CF3-007, CF5-003, CF6-005 |
+| t041 | Princípios das relações internacionais (art. 4º) | 12 | 6 | 4 | 2 | Com questão | CF3-007, CF5-003, CF6-005 |
 | t042 | Igualdade, legalidade e liberdades (art. 5º) | 12 | 5 | 5 | 2 | Com questão | CF-008, CF6-006, CF6-007 |
 | t042 | Inviolabilidades (domicílio, sigilo, intimidade) | 17 | 2 | 8 | 7 | Com questão | CF-007, CF3-008, CF3-011 |
 | t042 | Propriedade e desapropriação | 11 | 4 | 5 | 2 | Com questão | CF3-009, CF8-004, CF10-003 |
@@ -427,19 +427,19 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t055 | Garantias e vedações da magistratura | 12 | 5 | 4 | 3 | Com questão | CF2-012, CF2-013, CF9-009 |
 | t055 | Estatuto da Magistratura e ingresso na carreira (art. 93) | 11 | 3 | 5 | 3 | Com questão | CF2-012, CF5-025, CF6-026 |
 | t055 | Quinto constitucional e autonomia do Judiciário | 11 | 2 | 4 | 5 | Com questão | CF7-013, CF8-022, CF10-019 |
-| t055 | Órgãos do Judiciário (art. 92) e precatórios | 9 | 4 | 1 | 4 | Com questão | CF2-012, CF4-004, CF5-025 |
+| t055 | Órgãos do Judiciário (art. 92) e precatórios | 10 | 5 | 1 | 4 | Com questão | CF2-012, CF4-004, CF5-025 |
 | t056 | Composição do STF | 11 | 7 | 2 | 2 | Com questão | CF4-006, CF9-014, CF10-020 |
-| t056 | Competência originária do STF | 9 | 1 | 3 | 5 | Com questão | CF3-033, CF8-024, CF10-021 |
+| t056 | Competência originária do STF | 10 | 1 | 4 | 5 | Com questão | CF3-033, CF8-024, CF10-021 |
 | t056 | Recurso extraordinário e repercussão geral | 10 | 1 | 3 | 6 | Com questão | CF6-028, CF6-029, CF8-023 |
 | t056 | Súmula vinculante | 10 | 3 | 4 | 3 | Com questão | CF3-034, CF5-027, CF10-022 |
-| t057 | Composição do CNJ | 9 | 4 | 3 | 2 | Com questão | CF2-011, CF4-007, CF7-014 |
-| t057 | Competências do CNJ | 9 | 1 | 3 | 5 | Com questão | CF4-008, CF5-028, CF6-030 |
+| t057 | Composição do CNJ | 11 | 5 | 3 | 3 | Com questão | CF2-011, CF4-007, CF7-014 |
+| t057 | Competências do CNJ | 11 | 1 | 4 | 6 | Com questão | CF4-008, CF5-028, CF6-030 |
 | t058 | Composição do STJ | 10 | 5 | 3 | 2 | Com questão | CF4-009, CF8-026, CF10-023 |
 | t058 | Competências do STJ (recurso especial) | 11 | 2 | 5 | 4 | Com questão | CF3-035, CF4-010, CF5-029 |
 | t058 | Órgãos junto ao STJ (CJF, ENFAM) | 10 | 5 | 3 | 2 | Com questão | CF6-032, CF8-027, CF10-024 |
-| t059 | TST: composição e competência | 8 | 4 | 2 | 2 | Com questão | CF7-016, CF8-028, CF10-025 |
-| t059 | TRTs: composição | 11 | 3 | 6 | 2 | Com questão | CF2-008, CF3-037, CF5-030 |
-| t059 | Competência da Justiça do Trabalho (art. 114) | 11 | 3 | 5 | 3 | Com questão | CF6-034, CF7-016, CF8-028 |
+| t059 | TST: composição e competência | 9 | 4 | 2 | 3 | Com questão | CF7-016, CF8-028, CF10-025 |
+| t059 | TRTs: composição | 12 | 3 | 6 | 3 | Com questão | CF2-008, CF3-037, CF5-030 |
+| t059 | Competência da Justiça do Trabalho (art. 114) | 12 | 3 | 5 | 4 | Com questão | CF6-034, CF7-016, CF8-028 |
 | t059 | Juízes do Trabalho e Varas | 10 | 5 | 3 | 2 | Com questão | CF2-008, CF3-036, CF5-030 |
 | t060 | Composição e funcionamento do CSJT | 10 | 3 | 4 | 3 | Com questão | CF2-010, CF4-011, CF5-032 |
 | t060 | Competência do CSJT (supervisão administrativa, orçamentária, financeira, patrimonial) | 8 | 2 | 3 | 3 | Com questão | CF2-010, CF4-011, CF5-032 |
@@ -553,24 +553,24 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t087 | Licenças | 18 | 5 | 7 | 6 | Com questão | LEG2-004, LEG3-011, LEG3-012 |
 | t087 | Afastamentos e concessões | 18 | 4 | 9 | 5 | Com questão | LEG2-001, LEG2-003, LEG5-010 |
 | t087 | Tempo de serviço | 14 | 6 | 6 | 2 | Com questão | LEG3-013, LEG7-005, LEG8-005 |
-| t087 | Direito de petição | 14 | 4 | 7 | 3 | Com questão | LEG2-005, LEG8-006, LEG10-003 |
+| t087 | Direito de petição | 15 | 5 | 7 | 3 | Com questão | LEG2-005, LEG8-006, LEG10-003 |
 | t088 | Deveres | 13 | 4 | 6 | 3 | Com questão | LEG2-006, LEG3-015, LEG5-012 |
-| t088 | Proibições | 19 | 7 | 7 | 5 | Com questão | LEG2-007, LEG3-014, LEG5-011 |
+| t088 | Proibições | 21 | 8 | 7 | 6 | Com questão | LEG2-007, LEG3-014, LEG5-011 |
 | t088 | Acumulação | 16 | 5 | 5 | 6 | Com questão | LEG2-007, LEG5-014, LEG6-010 |
-| t089 | Responsabilidades civil, penal e administrativa | 27 | 6 | 12 | 9 | Com questão | LEG2-008, LEG2-009, LEG3-016 |
-| t089 | Penalidades e prescrição | 24 | 5 | 11 | 8 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
-| t089 | Sindicância e afastamento preventivo | 14 | 3 | 4 | 7 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
+| t089 | Responsabilidades civil, penal e administrativa | 28 | 6 | 13 | 9 | Com questão | LEG2-008, LEG2-009, LEG3-016 |
+| t089 | Penalidades e prescrição | 26 | 5 | 12 | 9 | Com questão | LEG2-009, LEG3-017, LEG3-018 |
+| t089 | Sindicância e afastamento preventivo | 16 | 3 | 5 | 8 | Com questão | LEG2-010, LEG8-008, LEG10-004 |
 | t089 | PAD: comissão, fases e julgamento | 17 | 5 | 7 | 5 | Com questão | LEG3-017, LEG3-018, LEG12-009 |
 | t090 | Benefícios do plano de seguridade do servidor | 15 | 6 | 6 | 3 | Com questão | LEG3-020, LEG3-021, LEG4-003 |
 | t091 | Sindicância e afastamento preventivo | 13 | 5 | 7 | 1 | Com questão | LEG2-012, LEG5-020, LEG5-022 |
 | t091 | Comissão de inquérito e fases do PAD | 25 | 3 | 12 | 10 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
 | t091 | Defesa, relatório e julgamento | 17 | 3 | 10 | 4 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
 | t091 | Revisão do processo | 15 | 2 | 6 | 7 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
-| t092 | Princípios e critérios do processo (art. 2º) | 17 | 5 | 6 | 6 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
-| t092 | Direitos e deveres do administrado | 15 | 7 | 4 | 4 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
-| t092 | Início, legitimados, competência, impedimento e suspeição | 21 | 6 | 6 | 9 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
+| t092 | Princípios e critérios do processo (art. 2º) | 18 | 5 | 6 | 7 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
+| t092 | Direitos e deveres do administrado | 16 | 8 | 4 | 4 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
+| t092 | Início, legitimados, competência, impedimento e suspeição | 23 | 6 | 7 | 10 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
 | t092 | Forma, tempo, lugar, comunicação e prazos | 39 | 9 | 13 | 17 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
-| t092 | Instrução, decisão e motivação | 42 | 4 | 17 | 21 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
+| t092 | Instrução, decisão e motivação | 45 | 5 | 18 | 22 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
 | t092 | Anulação, revogação, convalidação e decadência | 17 | 5 | 6 | 6 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
 | t092 | Recurso administrativo e revisão | 27 | 5 | 9 | 13 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
 | t093 | Atos que importam enriquecimento ilícito (art. 9º) | 16 | 5 | 5 | 6 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
@@ -578,12 +578,12 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t093 | Atos contra os princípios (art. 11) | 16 | 5 | 6 | 5 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
 | t093 | Sanções (art. 12) e dolo | 44 | 10 | 16 | 18 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
 | t093 | Processo, prescrição, acordo e sujeitos | 19 | 3 | 7 | 9 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
-| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 67 | 26 | 20 | 21 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
+| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 68 | 26 | 21 | 21 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
 | t094 | Princípios (art. 6º) | 18 | 8 | 6 | 4 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
-| t094 | Bases legais do tratamento (arts. 7º e 11) | 25 | 4 | 11 | 10 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
+| t094 | Bases legais do tratamento (arts. 7º e 11) | 26 | 4 | 12 | 10 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
 | t094 | Direitos do titular (art. 18) | 18 | 6 | 7 | 5 | Com questão | LEG2-018, LEG4-005, LEG5-027 |
-| t094 | Agentes de tratamento e encarregado | 32 | 14 | 9 | 9 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
-| t094 | Crianças e adolescentes; poder público | 14 | 2 | 6 | 6 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
+| t094 | Agentes de tratamento e encarregado | 33 | 14 | 10 | 9 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
+| t094 | Crianças e adolescentes; poder público | 15 | 2 | 7 | 6 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
 | t094 | ANPD, sanções e incidentes de segurança | 16 | 5 | 5 | 6 | Com questão | LEG4-006, LEG8-015, LEG10-013 |
 | t095 | Conceito de pessoa com deficiência e avaliação | 14 | 8 | 3 | 3 | Com questão | LEG2-019, LEG4-007, LEG7-011 |
 | t095 | Igualdade, não discriminação e capacidade civil | 30 | 9 | 13 | 8 | Com questão | LEG2-020, LEG4-009, LEG5-029 |
@@ -714,7 +714,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t138 | Varas do Trabalho (jurisdição e competência) | 8 | 3 | 3 | 2 | Com questão | DPT-005, DPT3-001, DPT5-004 |
 | t138 | TRTs (composição, competência) | 7 | 2 | 2 | 3 | Com questão | DPT-005, DPT5-005, DPT7-002 |
 | t138 | TST (composição, órgãos e competência) | 8 | 3 | 3 | 2 | Com questão | DPT-003, DPT-005, DPT3-028 |
-| t139 | Secretarias das Varas e diretor de secretaria (arts. 710 a 712) | 8 | 3 | 2 | 3 | Com questão | DPT3-002, DPT3-003, DPT5-007 |
+| t139 | Secretarias das Varas e diretor de secretaria (arts. 710 a 712) | 10 | 4 | 2 | 4 | Com questão | DPT3-002, DPT3-003, DPT5-007 |
 | t139 | Distribuidores (arts. 713 a 715) | 9 | 5 | 2 | 2 | Com questão | DPT4-001, DPT6-005, DPT7-003 |
 | t139 | Oficiais de justiça e avaliadores (art. 721) | 11 | 5 | 2 | 4 | Com questão | DPT3-004, DPT7-003, DPT8-003 |
 | t140 | Nomeação, perito único e assistentes técnicos | 10 | 1 | 7 | 2 | Com questão | DPT3-005, DPT3-006, DPT4-003 |
@@ -722,7 +722,7 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t141 | Organização do MPT (LC 75/1993) | 18 | 6 | 7 | 5 | Com questão | DPT-010, DPT2-053, CF2-020 |
 | t141 | Atribuições do MPT (art. 83 da LC 75; ação civil pública; inquérito civil) | 11 | 2 | 6 | 3 | Com questão | DPT2-053, DPT5-010, DPT6-008 |
 | t142 | Princípios do processo do trabalho (oralidade, conciliação, celeridade, irrecorribilidade) | 10 | 2 | 5 | 3 | Com questão | DPT5-011, DPT6-011, DPT10-002 |
-| t142 | Aplicação subsidiária do CPC (art. 769 da CLT e art. 15 do CPC; IN 39) | 10 | 5 | 1 | 4 | Com questão | DPT-008, DPT-009, DPT5-011 |
+| t142 | Aplicação subsidiária do CPC (art. 769 da CLT e art. 15 do CPC; IN 39) | 12 | 6 | 1 | 5 | Com questão | DPT-008, DPT-009, DPT5-011 |
 | t143 | Prescrição (bienal, quinquenal) e decadência no processo | 13 | 3 | 7 | 3 | Com questão | DPT3-007, DPT3-008, DPT3-009 |
 | t143 | Prescrição intercorrente (art. 11-A) | 10 | 3 | 5 | 2 | Com questão | DPT3-008, DPT4-004, DPT5-013 |
 | t144 | Atos processuais: publicidade, horário, forma | 11 | 7 | 3 | 1 | Com questão | DPT2-004, DPT4-005, DPT5-014 |
@@ -748,8 +748,8 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t152 | Ônus da prova (art. 818) | 9 | 3 | 4 | 2 | Com questão | DPT2-024, DPT5-029, DPT9-007 |
 | t152 | Prova testemunhal (art. 821 e ss.) | 12 | 5 | 6 | 1 | Com questão | DPT2-025, DPT2-026, DPT4-017 |
 | t152 | Prova documental, pericial e depoimento pessoal | 10 | 3 | 3 | 4 | Com questão | DPT2-026, DPT6-031, DPT6-032 |
-| t153 | Reclamação escrita e verbal (art. 840) | 11 | 4 | 4 | 3 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
-| t153 | Requisitos da petição inicial e notificação | 8 | 2 | 3 | 3 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
+| t153 | Reclamação escrita e verbal (art. 840) | 13 | 5 | 5 | 3 | Com questão | DPT2-007, DPT6-034, DPT7-009 |
+| t153 | Requisitos da petição inicial e notificação | 11 | 3 | 4 | 4 | Com questão | DPT2-007, DPT7-009, DPT10-005 |
 | t153 | Legitimidade para ajuizar (art. 839) e substituição processual | 10 | 4 | 1 | 5 | Com questão | DT5-009, DPT6-035, DPT10-006 |
 | t154 | Procedimento sumaríssimo (arts. 852-A a 852-I) | 18 | 3 | 6 | 9 | Com questão | DPT2-027, DPT2-028, DPT2-029 |
 | t154 | Procedimento ordinário e sumário (Lei 5.584) | 9 | 2 | 3 | 4 | Com questão | DPT2-027, DPT2-030, DPT5-032 |
@@ -775,8 +775,8 @@ Gerado em 29/12/2026 (lote 127) por `ferramentas/cobertura.py`, a partir de `edi
 | t164 | Impugnação à sentença de liquidação | 10 | 2 | 2 | 6 | Com questão | DPT4-040, DPT5-044, DPT10-010 |
 | t164 | Embargos de terceiro (CPC, arts. 674 a 681) | 8 | 4 | 2 | 2 | Com questão | DPT7-016, DPT8-016, DPT9-017 |
 | t165 | Praça e leilão (art. 888) | 10 | 3 | 5 | 2 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
-| t165 | Arrematação, lance e adjudicação; remição | 12 | 4 | 5 | 3 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
-| t165 | Custas na execução (art. 789-A) | 7 | 1 | 3 | 3 | Com questão | DPT4-042, DPT6-055, DPT11-025 |
+| t165 | Arrematação, lance e adjudicação; remição | 13 | 4 | 6 | 3 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
+| t165 | Custas na execução (art. 789-A) | 8 | 1 | 4 | 3 | Com questão | DPT4-042, DPT6-055, DPT11-025 |
 | t166 | Recurso ordinário e regras gerais (efeito devolutivo, prazo de 8 dias) | 22 | 8 | 5 | 9 | Com questão | DPT-012, DPT2-034, DPT2-037 |
 | t166 | Recurso de revista (art. 896; transcendência) | 10 | 1 | 3 | 6 | Com questão | DPT-012, DPT2-031, DPT2-035 |
 | t166 | Agravo de petição e agravo de instrumento (art. 897) | 11 | 1 | 6 | 4 | Com questão | DPT-012, DPT2-033, DPT2-036 |
