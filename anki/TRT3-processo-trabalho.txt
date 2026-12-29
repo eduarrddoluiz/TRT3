@@ -196,3 +196,25 @@ O que diz a Súmula 338 do TST sobre controle de jornada?	Empregador obrigado ao
 De quem é o ônus de provar o término do contrato (Súmula 212)?	Do empregador, quando negados a prestação de serviço e o despedimento.	TRT3::P._Trabalho::t152
 Quem pode declarar autêntica a cópia de documento (art. 830)?	O próprio advogado, sob sua responsabilidade pessoal.	TRT3::P._Trabalho::t152
 A perícia de insalubridade ou periculosidade é obrigatória?	Sim, quando arguida em juízo (art. 195, § 2º); o pagamento espontâneo do adicional de periculosidade a dispensa (Súmula 453).	TRT3::P._Trabalho::t152
+Requisitos da petição inicial escrita (art. 840, § 1º)	Designação do juízo, qualificação das partes, breve exposição dos fatos, pedido certo, determinado e com indicação de valor, data e assinatura.	TRT3::P._Trabalho::t153
+O que acontece com o pedido sem indicação de valor (art. 840, § 3º)?	É julgado extinto sem resolução do mérito.	TRT3::P._Trabalho::t153
+Como tramita a reclamação verbal?	É distribuída antes de reduzida a termo (art. 786); o reclamante deve comparecer em 5 dias para reduzi-la a termo, sob pena de perempção (art. 731).	TRT3::P._Trabalho::t153
+Prazo para emendar a petição inicial (Súmula 263)	15 dias após intimação; só depois disso cabe o indeferimento.	TRT3::P._Trabalho::t153
+Requisitos da reclamação plúrima (art. 842)	Identidade de matéria e empregados da mesma empresa ou estabelecimento.	TRT3::P._Trabalho::t153
+Quais exceções suspendem o processo do trabalho (art. 799)?	As de suspeição e de incompetência.	TRT3::P._Trabalho::t153
+Hipóteses de suspeição do juiz (art. 801)	Inimizade pessoal, amizade íntima, parentesco até o 3º grau civil por consanguinidade ou afinidade e interesse particular na causa.	TRT3::P._Trabalho::t153
+Quando se alega compensação no processo do trabalho?	Só como matéria de defesa, na contestação (art. 767; Súmula 48).	TRT3::P._Trabalho::t153
+Prazo para o inquérito de apuração de falta grave (art. 853)	30 dias contados da suspensão do empregado; prazo decadencial (Súmula 403 do STF).	TRT3::P._Trabalho::t153
+O dirigente sindical pode ser dispensado por justa causa sem inquérito?	Não; é necessário o inquérito para apuração de falta grave (Súmula 379 do TST).	TRT3::P._Trabalho::t153
+Efeito do inquérito que não reconhece falta grave (art. 855)	O empregado é reintegrado e o empregador paga os salários do período de suspensão.	TRT3::P._Trabalho::t153
+Valor das causas no rito sumário (alçada)	Até 2 salários mínimos (Lei 5.584, art. 2º, § 3º).	TRT3::P._Trabalho::t154
+Cabe recurso no rito sumário?	Não, salvo se a sentença versar sobre matéria constitucional (§ 4º).	TRT3::P._Trabalho::t154
+Valor das causas no rito sumaríssimo (art. 852-A)	Até 40 salários mínimos vigentes na data do ajuizamento.	TRT3::P._Trabalho::t154
+Quem está excluído do rito sumaríssimo?	A Administração Pública direta, autárquica e fundacional (art. 852-A, parágrafo único).	TRT3::P._Trabalho::t154
+Cabe citação por edital no sumaríssimo?	Não; o autor deve indicar corretamente o nome e o endereço do reclamado (art. 852-B, II).	TRT3::P._Trabalho::t154
+Consequência de pedido sem valor ou endereço incorreto no sumaríssimo (art. 852-B, § 1º)	Arquivamento da reclamação e condenação em custas sobre o valor da causa.	TRT3::P._Trabalho::t154
+Prazo para apreciação da reclamação no sumaríssimo	Até 15 dias do ajuizamento (art. 852-B, III).	TRT3::P._Trabalho::t154
+Número de testemunhas no sumaríssimo e quando são intimadas	Até 2 por parte; só são intimadas se, comprovadamente convidadas, faltarem (art. 852-H, §§ 2º e 3º).	TRT3::P._Trabalho::t154
+A sentença do sumaríssimo exige relatório?	Não; o relatório é dispensado (art. 852-I).	TRT3::P._Trabalho::t154
+Hipóteses de recurso de revista no sumaríssimo (art. 896, § 9º)	Contrariedade a súmula de jurisprudência uniforme do TST, a súmula vinculante do STF ou violação direta da Constituição.	TRT3::P._Trabalho::t154
+Particularidades do recurso ordinário no sumaríssimo (art. 895, § 1º)	Relator libera em 10 dias, sem revisor; parecer oral do MP; acórdão pode ser só a certidão de julgamento quando confirma a sentença.	TRT3::P._Trabalho::t154

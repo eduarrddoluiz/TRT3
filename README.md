@@ -43,8 +43,8 @@ Desde 24/12/2026, a aba **Resumos** do app de estudo traz, para cada tópico do 
 | Administrativo | 23 | 14 | 9 | 129 |
 | Legislação | 13 | 5 | 8 | 86 |
 | D. Trabalho | 40 | 8 | 32 | 99 |
-| P. Trabalho | 36 | 16 | 20 | 195 |
-| **Total** | **172** | **63** | **109** | **759** |
+| P. Trabalho | 36 | 18 | 18 | 217 |
+| **Total** | **172** | **65** | **107** | **781** |
 <!-- resumos:fim -->
 
 ## Questões (`questoes/`)

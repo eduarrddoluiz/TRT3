@@ -188,8 +188,8 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t150 | Audiências | ✔ | ✔ | 11 | 2026-12-29 |
 | t151 | Notificação, arquivamento, revelia e confissão | ✔ | ✔ | 11 | 2026-12-29 |
 | t152 | Provas | ✔ | ✔ | 11 | 2026-12-29 |
-| t153 | Dissídios individuais | | | | |
-| t154 | Ritos ordinário e sumaríssimo | | | | |
+| t153 | Dissídios individuais | ✔ | ✔ | 11 | 2026-12-29 |
+| t154 | Ritos ordinário e sumaríssimo | ✔ | ✔ | 11 | 2026-12-29 |
 | t155 | Desconsideração da personalidade jurídica | | | | |
 | t156 | Sentença e coisa julgada | | | | |
 | t157 | Homologação de acordo extrajudicial | | | | |
