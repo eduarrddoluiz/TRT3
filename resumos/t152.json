@@ -1,0 +1,125 @@
+{
+ "t": "t152",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Provas",
+ "criado": "2026-12-29",
+ "base": "CLT, arts. 195, § 2º, 818, 819, 820, 821, 822, 825, 828, 829, 830, 852-H e 852-D; Súmulas 6, VIII, 212, 338, 357 e 453 do TST.",
+ "resumo": "## Visão geral\nNo processo do trabalho, quem alega um fato precisa prová-lo, mas a CLT tem regras próprias sobre **ônus**, **testemunhas** e **documentos**. A FCC cobra os **números de testemunhas** por rito, a **distribuição do ônus** depois da Reforma (art. 818), as testemunhas que **não prestam compromisso** e as súmulas sobre **cartão de ponto** e **término do contrato**.\n\n## 1. Ônus da prova (art. 818)\n- **Reclamante**: fato **constitutivo** do seu direito (por exemplo, que fez horas extras).\n- **Reclamado**: fato **impeditivo, modificativo ou extintivo** do direito do reclamante (por exemplo, que pagou as horas).\n- **Distribuição dinâmica** (§ 1º): o juiz pode **atribuir o ônus de modo diverso**, por **decisão fundamentada**, quando for **impossível ou muito difícil** cumprir o encargo, ou quando a outra parte tiver **mais facilidade** de obter a prova. Deve dar à parte a **oportunidade** de se desincumbir (§ 2º, a decisão vem antes da instrução e, a requerimento, adia a audiência).\n- A distribuição dinâmica **não pode** gerar situação em que a prova seja **impossível ou muito difícil** para a parte que a recebe (§ 3º).\n- **Súmulas que invertem o ônus**:\n  - **Súmula 212**: negados a prestação de serviço e o despedimento, cabe ao **empregador** provar o **término do contrato** (princípio da continuidade);\n  - **Súmula 338, I**: o empregador obrigado a registrar a jornada (a súmula fala em mais de 10 empregados; desde 2019 a CLT exige o ponto a partir de **mais de 20**, art. 74, § 2º) que **não apresenta os cartões de ponto** sem justificativa gera **presunção relativa** de veracidade da jornada alegada pelo empregado; **III**: cartões com **horários invariáveis** (\"britânicos\") são **inválidos** e invertem o ônus;\n  - **Súmula 6, VIII**: na **equiparação salarial**, é do **empregador** o ônus do fato impeditivo, modificativo ou extintivo.\n\n## 2. Testemunhas\n- **Número máximo por parte**:\n  - **rito ordinário**: **3** (art. 821);\n  - **inquérito para apuração de falta grave**: **6** (art. 821);\n  - **rito sumaríssimo**: **2** (art. 852-H, § 2º).\n- **Comparecimento**: as testemunhas vão **independentemente de intimação** (art. 825); as que faltarem são **intimadas** de ofício ou a requerimento e, se não comparecerem, podem ser **conduzidas coercitivamente** (parágrafo único). No **sumaríssimo**, só são intimadas as que, **comprovadamente convidadas**, deixarem de ir (art. 852-H, § 3º).\n- **Sem desconto**: a testemunha **não pode sofrer desconto** pelas faltas ao serviço para depor (art. 822).\n- **Sem compromisso** (art. 829): **parente até o 3º grau civil**, **amigo íntimo** ou **inimigo** de qualquer das partes; o depoimento vale como **simples informação**.\n- **Súmula 357**: **não** torna suspeita a testemunha o simples fato de estar **litigando** ou de **ter litigado contra o mesmo empregador**.\n- **Falso testemunho**: a testemunha presta compromisso e responde por falso testemunho; o art. 793-D (Reforma) prevê multa para quem **intencionalmente** alterar a verdade ou omitir fatos essenciais.\n\n## 3. Depoimento pessoal e interrogatório\n- O juiz pode, de ofício, **interrogar** os litigantes (art. 848). O depoimento das partes e testemunhas que **não souberem português** é feito por **intérprete** nomeado pelo juiz (art. 819).\n- As partes e testemunhas são inquiridas **pelo juiz**, podendo ser **reinquiridas**, por seu intermédio, a requerimento das partes, seus representantes ou advogados (art. 820).\n\n## 4. Documentos e perícia\n- **Cópias**: o documento oferecido como prova pode ser **cópia declarada autêntica pelo próprio advogado**, sob sua responsabilidade pessoal (art. 830).\n- **Perícia de insalubridade e periculosidade** é **obrigatória** quando arguida em juízo (art. 195, § 2º). **Súmula 453**: o **pagamento espontâneo** do adicional de periculosidade, ainda que proporcional, **dispensa a perícia**, pois torna o fato incontroverso.\n- No **sumaríssimo**, a perícia só ocorre quando a prova do fato a exigir ou for **legalmente imposta**, com prazo para as partes se manifestarem sobre o laudo em **5 dias** (art. 852-H, § 4º e § 6º).\n- O juiz tem **ampla liberdade** na direção do processo, podendo **limitar ou excluir** provas excessivas, impertinentes ou protelatórias (art. 852-D, no sumaríssimo, e regra geral do CPC aplicada subsidiariamente).\n\n## Quadro comparativo\n| Rito | Testemunhas por parte | Intimação |\n|---|---|---|\n| Ordinário | 3 | Comparecem sem intimação; faltosas são intimadas |\n| Sumaríssimo | 2 | Só se provado o convite |\n| Inquérito de falta grave | 6 | Regra do ordinário |\n\n## Pontos de memorização\n- Reclamante: fato **constitutivo**; reclamado: **impeditivo, modificativo, extintivo**.\n- Distribuição dinâmica: **decisão fundamentada**, antes da instrução.\n- Testemunhas: **3 / 2 / 6** (ordinário, sumaríssimo, inquérito).\n- Sem compromisso: **parente até 3º grau, amigo íntimo, inimigo**.\n- Litigar contra o mesmo empregador **não** torna a testemunha suspeita (Súmula 357).\n- Ponto obrigatório acima de **20** trabalhadores; cartão não juntado ou **britânico** inverte o ônus (Súmula 338).\n- Insalubridade e periculosidade: **perícia obrigatória**, salvo pagamento espontâneo (Súmula 453).\n\n## Pegadinhas de prova\n> \"No rito sumaríssimo, cada parte pode levar até 3 testemunhas\": **errado**. São **2**.\n> \"A testemunha que move ação contra o mesmo empregador é suspeita\": **errado** (Súmula 357).\n> \"O amigo íntimo do reclamante presta compromisso normalmente\": **errado**. Depõe como **informante** (art. 829).\n> \"Cartões de ponto com horários de entrada e saída sempre iguais fazem prova plena da jornada\": **errado**. São **inválidos** (Súmula 338, III).\n> \"A testemunha pode ter o dia descontado do salário por faltar ao trabalho para depor\": **errado** (art. 822).\n> \"O juiz pode inverter o ônus da prova sem fundamentação\": **errado**. A decisão deve ser **fundamentada** (art. 818, § 1º).\n\n## Revisão rápida\nO reclamante prova o fato constitutivo e o reclamado o impeditivo, modificativo ou extintivo; o juiz pode distribuir o ônus de forma dinâmica, por decisão fundamentada e antes da instrução. Súmulas invertem o ônus: término do contrato é com o empregador (212), cartão de ponto não juntado ou britânico gera presunção a favor do empregado (338). Cada parte leva 3 testemunhas no ordinário, 2 no sumaríssimo e 6 no inquérito; elas vão sem intimação e não sofrem desconto. Parente até 3º grau, amigo íntimo e inimigo depõem sem compromisso; litigar contra o mesmo empregador não torna suspeito. O advogado pode autenticar cópias, e a perícia de insalubridade e periculosidade é obrigatória, salvo pagamento espontâneo do adicional.",
+ "mapa": {
+  "n": "Provas no processo do trabalho",
+  "c": [
+   {
+    "n": "Ônus (art. 818)",
+    "c": [
+     {
+      "n": "Reclamante: fato constitutivo"
+     },
+     {
+      "n": "Reclamado: impeditivo, modificativo, extintivo"
+     },
+     {
+      "n": "Distribuição dinâmica fundamentada"
+     }
+    ]
+   },
+   {
+    "n": "Súmulas de ônus",
+    "c": [
+     {
+      "n": "212: término do contrato"
+     },
+     {
+      "n": "338: cartão de ponto não juntado"
+     },
+     {
+      "n": "338, III: horário britânico inválido"
+     },
+     {
+      "n": "6, VIII: equiparação"
+     }
+    ]
+   },
+   {
+    "n": "Testemunhas",
+    "c": [
+     {
+      "n": "Ordinário 3; sumaríssimo 2; inquérito 6"
+     },
+     {
+      "n": "Vão sem intimação"
+     },
+     {
+      "n": "Sem desconto no salário"
+     },
+     {
+      "n": "Informante: parente, amigo íntimo, inimigo"
+     },
+     {
+      "n": "Súmula 357: litigar não torna suspeito"
+     }
+    ]
+   },
+   {
+    "n": "Documentos e perícia",
+    "c": [
+     {
+      "n": "Advogado autentica cópias (830)"
+     },
+     {
+      "n": "Perícia obrigatória: insalubridade e periculosidade"
+     },
+     {
+      "n": "Súmula 453: pagamento espontâneo dispensa"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Distribuição do ônus da prova no art. 818 da CLT",
+   "Ao reclamante, o fato constitutivo do seu direito; ao reclamado, os fatos impeditivos, modificativos ou extintivos."
+  ],
+  [
+   "Quando o juiz pode distribuir o ônus de modo diverso (art. 818, § 1º)?",
+   "Por decisão fundamentada, quando for impossível ou excessivamente difícil cumprir o encargo, ou houver maior facilidade de obter a prova pela parte contrária."
+  ],
+  [
+   "Número de testemunhas por parte em cada rito",
+   "Ordinário: 3; sumaríssimo: 2; inquérito para apuração de falta grave: 6."
+  ],
+  [
+   "Quem depõe sem compromisso, como informante (art. 829)?",
+   "Parente até o 3º grau civil, amigo íntimo ou inimigo de qualquer das partes."
+  ],
+  [
+   "Testemunha que litiga contra o mesmo empregador é suspeita (Súmula 357)?",
+   "Não."
+  ],
+  [
+   "A testemunha pode sofrer desconto por faltar ao serviço para depor?",
+   "Não (art. 822)."
+  ],
+  [
+   "Testemunhas no sumaríssimo: quando são intimadas (art. 852-H, § 3º)?",
+   "Só quando, comprovadamente convidadas, deixarem de comparecer."
+  ],
+  [
+   "O que diz a Súmula 338 do TST sobre controle de jornada?",
+   "Empregador obrigado ao registro de jornada que não junta os cartões sem justificativa gera presunção relativa da jornada alegada; cartões com horários invariáveis são inválidos e invertem o ônus."
+  ],
+  [
+   "De quem é o ônus de provar o término do contrato (Súmula 212)?",
+   "Do empregador, quando negados a prestação de serviço e o despedimento."
+  ],
+  [
+   "Quem pode declarar autêntica a cópia de documento (art. 830)?",
+   "O próprio advogado, sob sua responsabilidade pessoal."
+  ],
+  [
+   "A perícia de insalubridade ou periculosidade é obrigatória?",
+   "Sim, quando arguida em juízo (art. 195, § 2º); o pagamento espontâneo do adicional de periculosidade a dispensa (Súmula 453)."
+  ]
+ ]
+}

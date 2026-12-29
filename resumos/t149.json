@@ -1,0 +1,127 @@
+{
+ "t": "t149",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Conflitos de competência",
+ "criado": "2026-12-29",
+ "base": "CLT, arts. 651, 800 e 803 a 811; CF/1988, arts. 102, I, o, 105, I, d, e 114, V; CPC, art. 66; Súmula 420 do TST; Súmula 180 do STJ. Estrutura dos órgãos conferida com a sua apostila de Processo do Trabalho (Organização da Justiça do Trabalho).",
+ "resumo": "## Visão geral\nHá **conflito de competência** quando dois ou mais juízes se declaram **competentes** para a mesma causa (**positivo**) ou **incompetentes** (**negativo**), ou divergem sobre reunir ou separar processos (CPC, art. 66). A pergunta da prova é sempre a mesma: **quem julga o conflito**. A resposta depende de os juízes estarem ou não **vinculados ao mesmo tribunal** e de serem ou não do **mesmo ramo** da Justiça.\n\n## 1. Quem pode suscitar (CLT, art. 805)\n- Os **juízes e tribunais** do Trabalho.\n- O **Ministério Público do Trabalho** (procurador-geral e procuradores regionais).\n- A **parte interessada** ou seu representante.\n- A parte que **já opôs exceção de incompetência** na causa **não pode** suscitar o conflito (art. 806).\n\n## 2. Quem julga\n- **TRT**: conflitos entre **Varas do Trabalho da mesma região**, ou entre Vara e **juiz de direito investido de jurisdição trabalhista** da mesma região (CLT, art. 808, a; Súmula 180 do STJ).\n- **TST**: conflitos entre **TRTs**, ou entre Varas (ou juízes investidos) **sujeitos a TRTs diferentes** (CLT, art. 808, b).\n- **STJ**: conflitos entre **tribunais** de ramos diferentes (por exemplo, **TRT e Tribunal de Justiça**), entre tribunal e juízes a ele **não vinculados**, e entre juízes vinculados a **tribunais diversos** (por exemplo, **Vara do Trabalho e vara cível estadual**) (CF, art. 105, I, d).\n- **STF**: conflitos entre o **STJ e quaisquer tribunais**, entre **tribunais superiores** (por exemplo, **TST e STJ**) ou entre um tribunal superior e **qualquer outro tribunal** (por exemplo, **TST e Tribunal de Justiça**) (CF, art. 102, I, o).\n- A CF dá à Justiça do Trabalho a competência para os conflitos entre **órgãos com jurisdição trabalhista**, ressalvado o art. 102, I, o (art. 114, V).\n\n## 3. Não é conflito\n- **Súmula 420 do TST**: **não há** conflito entre um **TRT** e uma **Vara do Trabalho a ele vinculada**, porque existe **hierarquia**: vale a decisão do tribunal.\n- Também não há conflito entre juízes quando um deles já **sentenciou** com trânsito em julgado.\n\n## 4. Competência territorial e exceção\n- **Regra** (art. 651): a ação é proposta no **local da prestação dos serviços**, ainda que o empregado tenha sido contratado em outro lugar ou no estrangeiro.\n- **Agente ou viajante comercial** (§ 1º): Vara da localidade da **agência ou filial** a que o empregado esteja subordinado; na falta, a do seu **domicílio** ou a mais próxima.\n- **Empregador que atua fora do lugar do contrato** (§ 3º): o empregado escolhe entre o foro da **celebração do contrato** e o da **prestação dos serviços**.\n- **Exceção de incompetência territorial** (art. 800): apresentada em **5 dias** contados da notificação, **antes da audiência**, em peça que sinalize a existência da exceção. Ela **suspende** o processo e a audiência até a decisão; o reclamante e os litisconsortes têm **5 dias** para se manifestar.\n\n## Quadro comparativo\n| Conflito entre | Quem julga |\n|---|---|\n| Varas do Trabalho da mesma região | TRT |\n| Varas de regiões diferentes | TST |\n| TRTs | TST |\n| Vara do Trabalho e vara estadual comum | STJ |\n| TRT e Tribunal de Justiça | STJ |\n| TST e STJ, ou TST e Tribunal de Justiça | STF |\n| TRT e Vara a ele vinculada | Não há conflito (Súmula 420) |\n\n## Pontos de memorização\n- Mesma região: **TRT**. Regiões diferentes ou TRTs: **TST**.\n- Justiça do Trabalho com Justiça comum (sem tribunal superior envolvido): **STJ**.\n- Envolveu **tribunal superior**: **STF**.\n- TRT x Vara vinculada: **não há conflito**.\n- Quem já opôs **exceção de incompetência** não suscita conflito.\n- Exceção territorial: **5 dias**, antes da audiência, **suspende** o processo.\n\n## Pegadinhas de prova\n> \"O conflito entre Varas do Trabalho de Belo Horizonte e de Contagem é julgado pelo TST\": **errado**. Ambas são da 3ª Região: julga o **TRT3**.\n> \"O conflito entre Vara do Trabalho e vara cível da Justiça Estadual é julgado pelo TST\": **errado**. É o **STJ**.\n> \"O conflito entre TST e STJ é julgado pelo STJ\": **errado**. É o **STF**.\n> \"Há conflito de competência entre o TRT e uma Vara a ele vinculada\": **errado** (Súmula 420).\n> \"A parte que opôs exceção de incompetência pode, depois, suscitar conflito de competência\": **errado** (art. 806).\n> \"A competência territorial trabalhista é, em regra, a do domicílio do reclamante\": **errado**. É a do **local da prestação dos serviços**.\n\n## Revisão rápida\nConflito é positivo (dois se dizem competentes) ou negativo (dois se dizem incompetentes). Suscitam os juízes, o MPT e a parte, salvo a que já opôs exceção de incompetência. Julga o TRT entre Varas da mesma região; o TST entre TRTs ou entre Varas de regiões diferentes; o STJ entre a Justiça do Trabalho e a Justiça comum quando não há tribunal superior envolvido; o STF quando há tribunal superior. Entre TRT e Vara vinculada não há conflito. A ação é proposta no local da prestação dos serviços, e a exceção de incompetência territorial vem em 5 dias, antes da audiência, e suspende o processo.",
+ "mapa": {
+  "n": "Conflitos de competência",
+  "c": [
+   {
+    "n": "Conceito",
+    "c": [
+     {
+      "n": "Positivo: dois competentes"
+     },
+     {
+      "n": "Negativo: dois incompetentes"
+     },
+     {
+      "n": "Reunião ou separação de processos"
+     }
+    ]
+   },
+   {
+    "n": "Quem suscita",
+    "c": [
+     {
+      "n": "Juízes e tribunais"
+     },
+     {
+      "n": "MPT"
+     },
+     {
+      "n": "Parte (não se já opôs exceção)"
+     }
+    ]
+   },
+   {
+    "n": "Quem julga",
+    "c": [
+     {
+      "n": "TRT: Varas da mesma região"
+     },
+     {
+      "n": "TST: TRTs ou regiões diferentes"
+     },
+     {
+      "n": "STJ: JT x Justiça comum"
+     },
+     {
+      "n": "STF: envolve tribunal superior"
+     }
+    ]
+   },
+   {
+    "n": "Não é conflito",
+    "c": [
+     {
+      "n": "TRT x Vara vinculada (Súmula 420)"
+     }
+    ]
+   },
+   {
+    "n": "Territorial",
+    "c": [
+     {
+      "n": "Local da prestação (art. 651)"
+     },
+     {
+      "n": "Viajante: filial ou domicílio"
+     },
+     {
+      "n": "Exceção: 5 dias, suspende"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quando há conflito de competência (CPC, art. 66)?",
+   "Quando dois ou mais juízes se declaram competentes (positivo), incompetentes (negativo) ou divergem sobre reunião ou separação de processos."
+  ],
+  [
+   "Quem pode suscitar conflito de competência na Justiça do Trabalho (art. 805)?",
+   "Os juízes e tribunais do Trabalho, o Ministério Público do Trabalho e a parte interessada."
+  ],
+  [
+   "A parte que opôs exceção de incompetência pode suscitar conflito?",
+   "Não (CLT, art. 806)."
+  ],
+  [
+   "Quem julga conflito entre Varas do Trabalho da mesma região?",
+   "O TRT daquela região (art. 808, a)."
+  ],
+  [
+   "Quem julga conflito entre Varas do Trabalho de regiões diferentes?",
+   "O TST (art. 808, b)."
+  ],
+  [
+   "Quem julga conflito entre Vara do Trabalho e vara cível da Justiça Estadual?",
+   "O STJ (CF, art. 105, I, d)."
+  ],
+  [
+   "Quem julga conflito entre TST e STJ?",
+   "O STF (CF, art. 102, I, o)."
+  ],
+  [
+   "Há conflito entre TRT e Vara do Trabalho a ele vinculada?",
+   "Não, por causa da hierarquia (Súmula 420 do TST)."
+  ],
+  [
+   "Regra de competência territorial trabalhista (art. 651)",
+   "Local da prestação dos serviços, ainda que o empregado tenha sido contratado em outro local ou no estrangeiro."
+  ],
+  [
+   "Competência territorial do viajante comercial (art. 651, § 1º)",
+   "Vara da agência ou filial a que estiver subordinado; na falta, a do seu domicílio ou a mais próxima."
+  ],
+  [
+   "Prazo e efeito da exceção de incompetência territorial (art. 800)",
+   "5 dias da notificação, antes da audiência; suspende o processo até a decisão."
+  ]
+ ]
+}

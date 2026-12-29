@@ -96,3 +96,37 @@ O que decidiu o STF no Tema 532 sobre delegação do poder de polícia?	A lei po
 Licença e autorização de polícia: vinculada ou discricionária?	Licença é vinculada; autorização é discricionária.	TRT3::Administrativo::t066
 Prazo de prescrição da ação punitiva federal no poder de polícia	5 anos da prática do ato ou, se permanente ou continuada, do dia em que cessou (Lei 9.873, art. 1º).	TRT3::Administrativo::t066
 Poder de polícia ou disciplinar: multa a um restaurante por falta de higiene?	Poder de polícia, pois o restaurante é particular sem vínculo especial com a Administração.	TRT3::Administrativo::t066
+Quais são as espécies de abuso de poder?	Excesso de poder (o agente ultrapassa a competência) e desvio de finalidade ou de poder (o agente competente busca fim diverso do previsto em lei).	TRT3::Administrativo::t067
+Excesso de poder vicia qual elemento do ato?	A competência.	TRT3::Administrativo::t067
+Desvio de finalidade vicia qual elemento do ato?	A finalidade.	TRT3::Administrativo::t067
+Há desvio de finalidade quando o agente busca outro interesse público?	Sim, se o fim for diverso do previsto em lei para aquele ato.	TRT3::Administrativo::t067
+Remover servidor como forma de punição é qual vício?	Desvio de finalidade.	TRT3::Administrativo::t067
+A omissão pode caracterizar abuso de poder?	Sim, quando o agente deixa de agir quando a lei o obriga ou demora sem justificativa.	TRT3::Administrativo::t067
+Prazo para a Administração decidir após a instrução (Lei 9.784, art. 49)	Até 30 dias, prorrogável por igual período, motivadamente.	TRT3::Administrativo::t067
+O ato praticado com desvio de finalidade pode ser convalidado?	Não.	TRT3::Administrativo::t067
+Requisito subjetivo dos crimes de abuso de autoridade (Lei 13.869, art. 1º, § 1º)	Finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou mero capricho ou satisfação pessoal.	TRT3::Administrativo::t067
+Divergência na interpretação da lei configura abuso de autoridade?	Não, por si só (Lei 13.869, art. 1º, § 2º).	TRT3::Administrativo::t067
+Remédios contra o abuso de poder	Mandado de segurança, ação popular e direito de petição, além da responsabilização do agente.	TRT3::Administrativo::t067
+Conceito de cargo público (Lei 8.112, art. 3º)	Conjunto de atribuições e responsabilidades previstas na estrutura organizacional que devem ser cometidas a um servidor; criado por lei, com denominação própria e vencimento pago pelos cofres públicos.	TRT3::Administrativo::t068
+Diferença entre cargo e emprego público	Cargo: vínculo estatutário. Emprego: vínculo contratual regido pela CLT. Ambos exigem concurso.	TRT3::Administrativo::t068
+Quem pode exercer função de confiança (art. 37, V)?	Exclusivamente servidores ocupantes de cargo efetivo.	TRT3::Administrativo::t068
+Quem pode ocupar cargo em comissão (art. 37, V)?	Qualquer pessoa, de livre nomeação, respeitados os casos, condições e percentuais mínimos de servidores de carreira previstos em lei.	TRT3::Administrativo::t068
+Para que se destinam cargos em comissão e funções de confiança?	Apenas às atribuições de direção, chefia e assessoramento.	TRT3::Administrativo::t068
+Como se criam e se extinguem cargos públicos?	Por lei (art. 48, X); o cargo vago pode ser extinto por decreto do Presidente (art. 84, VI, b).	TRT3::Administrativo::t068
+Estrangeiros podem ocupar cargos públicos?	Sim, na forma da lei (art. 37, I).	TRT3::Administrativo::t068
+O que exerce o contratado temporário do art. 37, IX?	Uma função pública, sem cargo nem emprego, para necessidade temporária de excepcional interesse público (Lei 8.745).	TRT3::Administrativo::t068
+Quem são os particulares em colaboração?	Pessoas que exercem função pública sem vínculo profissional, como jurados, mesários, conscritos, concessionários e tabeliães.	TRT3::Administrativo::t068
+Quem tem iniciativa para criar cargos na Administração direta e autárquica federal?	O Presidente da República (art. 61, § 1º, II, a).	TRT3::Administrativo::t068
+Conceito de ato administrativo (Hely Lopes Meirelles)	Manifestação unilateral de vontade da Administração que, agindo nessa qualidade, tem por fim imediato adquirir, resguardar, transferir, modificar, extinguir e declarar direitos, ou impor obrigações.	TRT3::Administrativo::t069
+Diferença entre ato da Administração e ato administrativo	Ato da Administração é o gênero (inclui atos privados, materiais e políticos); ato administrativo é a espécie, sob regime de direito público.	TRT3::Administrativo::t069
+O que é fato administrativo?	Acontecimento ou atividade material que produz efeitos na Administração, sem declaração de vontade (por exemplo, uma demolição).	TRT3::Administrativo::t069
+O silêncio administrativo é ato?	Em regra não; só produz efeito quando a lei o prevê.	TRT3::Administrativo::t069
+Diferença entre perfeição, validade e eficácia	Perfeição: completou o ciclo de formação. Validade: está conforme a lei. Eficácia: está apto a produzir efeitos.	TRT3::Administrativo::t069
+Um ato inválido pode ser eficaz?	Sim, produz efeitos até ser anulado, por causa da presunção de legitimidade.	TRT3::Administrativo::t069
+O que é ato complexo?	O que resulta da fusão de vontades de dois ou mais órgãos diferentes num único ato, como a aposentadoria registrada pelo tribunal de contas.	TRT3::Administrativo::t069
+O que é ato composto?	O produzido pela vontade de um órgão, cuja eficácia depende de ato acessório de outro (visto, aprovação, homologação).	TRT3::Administrativo::t069
+Prazo do tribunal de contas para julgar a legalidade da aposentadoria (STF, Tema 445)	5 anos, contados da chegada do processo ao tribunal.	TRT3::Administrativo::t069
+Quais as espécies de atos administrativos segundo Hely?	Normativos, ordinatórios, negociais, enunciativos e punitivos.	TRT3::Administrativo::t069
+Certidões e pareceres são que espécie de ato?	Enunciativos.	TRT3::Administrativo::t069
+Licença e autorização são que espécie de ato?	Negociais.	TRT3::Administrativo::t069
+Forma dos atos no processo administrativo (Lei 9.784, art. 22)	Não dependem de forma determinada salvo exigência legal; devem ser escritos, em vernáculo, com data, local e assinatura da autoridade.	TRT3::Administrativo::t069

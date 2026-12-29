@@ -1,0 +1,138 @@
+{
+ "t": "t067",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Uso e abuso do poder",
+ "criado": "2026-12-29",
+ "base": "Lei 4.717/1965, art. 2º, parágrafo único, a e e; Lei 13.869/2019, art. 1º, §§ 1º e 2º; Lei 9.784/1999, arts. 48 e 49; CF/1988, art. 5º, XXXIV, a, LXIX e LXXIII. Conceitos conforme a doutrina usual (Hely Lopes Meirelles).",
+ "resumo": "## Visão geral\nO poder administrativo existe para servir ao **interesse público**. **Usar** o poder é exercê-lo **nos limites da lei** e para o **fim** que ela prevê. **Abusar** do poder é ultrapassar esses limites. A FCC cobra as **duas espécies** de abuso, **excesso de poder** e **desvio de finalidade**, e casos em que a banca descreve a conduta e pede o nome do vício. A **omissão** também pode ser abuso.\n\n## 1. Uso do poder\n- É **poder-dever**: o agente **tem de agir** quando a lei manda, e só **na medida** do necessário.\n- O uso normal respeita **competência**, **forma**, **motivo**, **objeto** e **finalidade** previstos em lei.\n\n## 2. Abuso de poder: espécies\n- **Excesso de poder**: o agente **ultrapassa a sua competência**, faz **mais do que a lei permite**. É vício de **competência**. Exemplo: o chefe de seção aplica suspensão que só o diretor poderia aplicar; o fiscal, competente para multar, interdita o estabelecimento sem previsão legal.\n- **Desvio de poder (desvio de finalidade)**: o agente é **competente**, mas usa o poder para **fim diferente** do previsto em lei, seja um fim **privado** (perseguir ou favorecer alguém), seja outro fim **público** não previsto para aquele ato. É vício de **finalidade**. Exemplo: remover um servidor para puni-lo; desapropriar o imóvel de um adversário político. A Lei 4.717 define: há desvio quando o agente pratica o ato visando a **fim diverso** daquele previsto, explícita ou implicitamente, na regra de competência (art. 2º, parágrafo único, e).\n- **Abuso por omissão**: o agente **deixa de agir** quando deveria, ou demora sem justificativa. A Lei 9.784 impõe o **dever de decidir** (art. 48) e fixa **30 dias**, prorrogáveis por igual período, para a decisão após a instrução (art. 49). O **silêncio** não é ato, salvo quando a lei lhe dá efeito.\n\n## 3. Consequências\n- O ato praticado com abuso é **ilegal** e deve ser **anulado** pela própria Administração (autotutela) ou pelo Judiciário.\n- O excesso de poder pode, em certos casos, ser **convalidado** (vício de competência não exclusiva); o **desvio de finalidade não** se convalida.\n- **Meios de controle**: **mandado de segurança** contra ilegalidade ou abuso de poder (CF, art. 5º, LXIX), **ação popular** (LXXIII), **direito de petição** contra ilegalidade ou abuso de poder (XXXIV, a), além da responsabilização disciplinar, civil e penal do agente.\n\n## 4. Lei de Abuso de Autoridade (Lei 13.869/2019)\n- Define **crimes** de abuso de autoridade cometidos por agente público, servidor ou não, que, no exercício das funções ou a pretexto de exercê-las, abuse do poder.\n- **Dolo específico** (art. 1º, § 1º): só há crime se o agente agir com a finalidade de **prejudicar outrem**, **beneficiar a si ou a terceiro**, ou por **mero capricho ou satisfação pessoal**.\n- **Divergência na interpretação** da lei ou na **avaliação de fatos e provas**, por si só, **não** configura abuso de autoridade (§ 2º).\n- A lei antiga (Lei 4.898/1965) foi revogada.\n\n## Quadro comparativo\n| | Excesso de poder | Desvio de finalidade |\n|---|---|---|\n| Elemento viciado | Competência | Finalidade |\n| O agente é competente? | Não (vai além) | Sim |\n| O que faz | Mais do que a lei permite | Usa o poder para outro fim |\n| Convalidação | Possível, se a competência não for exclusiva | Nunca |\n| Exemplo | Subordinado aplica pena do superior | Remoção para punir |\n\n## Pontos de memorização\n- Abuso = **excesso de poder** (competência) ou **desvio de finalidade** (finalidade).\n- Desvio também quando o fim é **público**, mas **diverso** do previsto em lei.\n- **Omissão** injustificada também é abuso; dever de decidir em **30 dias** (Lei 9.784, art. 49).\n- Ato com abuso é **nulo**; desvio de finalidade **não se convalida**.\n- Abuso de autoridade (crime) exige **dolo específico**; divergência de interpretação **não** é crime.\n\n## Pegadinhas de prova\n> \"Há desvio de finalidade quando o agente atua fora de sua competência\": **errado**. Isso é **excesso de poder**.\n> \"Só há desvio de finalidade quando o agente busca interesse privado\": **errado**. Também quando busca **outro fim público** não previsto para aquele ato.\n> \"A omissão da Administração nunca caracteriza abuso de poder\": **errado**.\n> \"O ato praticado com desvio de finalidade pode ser convalidado\": **errado**.\n> \"A mera divergência na interpretação da lei pelo agente configura crime de abuso de autoridade\": **errado** (Lei 13.869, art. 1º, § 2º).\n> \"O mandado de segurança não cabe contra abuso de poder, só contra ilegalidade\": **errado** (CF, art. 5º, LXIX).\n\n## Revisão rápida\nUsar o poder é agir nos limites da lei e para o fim previsto; o poder é um dever. Abusar é ir além: no excesso de poder, o agente ultrapassa a competência; no desvio de finalidade, ele é competente mas busca outro fim, privado ou público não previsto, como remover servidor para punir. A omissão injustificada também é abuso, e a Lei 9.784 dá 30 dias para decidir. O ato com abuso é nulo; o desvio não se convalida. Controlam-se esses atos por mandado de segurança, ação popular e direito de petição. A Lei 13.869 pune o abuso de autoridade só com dolo específico, e divergência de interpretação não é crime.",
+ "mapa": {
+  "n": "Uso e abuso do poder",
+  "c": [
+   {
+    "n": "Uso",
+    "c": [
+     {
+      "n": "Poder-dever"
+     },
+     {
+      "n": "Nos limites da lei e para o fim previsto"
+     }
+    ]
+   },
+   {
+    "n": "Excesso de poder",
+    "c": [
+     {
+      "n": "Vício de competência"
+     },
+     {
+      "n": "Vai além do permitido"
+     },
+     {
+      "n": "Pode convalidar se não exclusiva"
+     }
+    ]
+   },
+   {
+    "n": "Desvio de finalidade",
+    "c": [
+     {
+      "n": "Vício de finalidade"
+     },
+     {
+      "n": "Agente competente, fim diverso"
+     },
+     {
+      "n": "Fim privado ou outro fim público"
+     },
+     {
+      "n": "Não se convalida"
+     }
+    ]
+   },
+   {
+    "n": "Omissão",
+    "c": [
+     {
+      "n": "Dever de decidir (art. 48)"
+     },
+     {
+      "n": "30 dias, prorrogáveis (art. 49)"
+     }
+    ]
+   },
+   {
+    "n": "Controle",
+    "c": [
+     {
+      "n": "Mandado de segurança"
+     },
+     {
+      "n": "Ação popular"
+     },
+     {
+      "n": "Direito de petição"
+     }
+    ]
+   },
+   {
+    "n": "Lei 13.869/2019",
+    "c": [
+     {
+      "n": "Crime exige dolo específico"
+     },
+     {
+      "n": "Divergência de interpretação não é crime"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quais são as espécies de abuso de poder?",
+   "Excesso de poder (o agente ultrapassa a competência) e desvio de finalidade ou de poder (o agente competente busca fim diverso do previsto em lei)."
+  ],
+  [
+   "Excesso de poder vicia qual elemento do ato?",
+   "A competência."
+  ],
+  [
+   "Desvio de finalidade vicia qual elemento do ato?",
+   "A finalidade."
+  ],
+  [
+   "Há desvio de finalidade quando o agente busca outro interesse público?",
+   "Sim, se o fim for diverso do previsto em lei para aquele ato."
+  ],
+  [
+   "Remover servidor como forma de punição é qual vício?",
+   "Desvio de finalidade."
+  ],
+  [
+   "A omissão pode caracterizar abuso de poder?",
+   "Sim, quando o agente deixa de agir quando a lei o obriga ou demora sem justificativa."
+  ],
+  [
+   "Prazo para a Administração decidir após a instrução (Lei 9.784, art. 49)",
+   "Até 30 dias, prorrogável por igual período, motivadamente."
+  ],
+  [
+   "O ato praticado com desvio de finalidade pode ser convalidado?",
+   "Não."
+  ],
+  [
+   "Requisito subjetivo dos crimes de abuso de autoridade (Lei 13.869, art. 1º, § 1º)",
+   "Finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou mero capricho ou satisfação pessoal."
+  ],
+  [
+   "Divergência na interpretação da lei configura abuso de autoridade?",
+   "Não, por si só (Lei 13.869, art. 1º, § 2º)."
+  ],
+  [
+   "Remédios contra o abuso de poder",
+   "Mandado de segurança, ação popular e direito de petição, além da responsabilização do agente."
+  ]
+ ]
+}

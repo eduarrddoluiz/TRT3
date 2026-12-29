@@ -1,0 +1,128 @@
+{
+ "t": "t150",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Audiências",
+ "criado": "2026-12-29",
+ "base": "CLT, arts. 813 a 817, 843, 845 a 852 e 852-C; OJ 245 da SDI-1 do TST; Súmula 377 do TST.",
+ "resumo": "## Visão geral\nO processo do trabalho é **oral e concentrado**: quase tudo acontece **na audiência**, com as partes presentes. A FCC cobra os **horários e limites** (art. 813), a **tolerância de 15 minutos** do juiz, a **ordem dos atos** (conciliação, defesa, instrução, razões finais, nova conciliação, sentença) e quem pode representar as partes.\n\n## 1. Regras gerais (arts. 813 a 817)\n- Audiências **públicas**, na **sede** do juízo, em **dias úteis** previamente fixados, entre **8 e 18 horas**, **não podendo passar de 5 horas seguidas**, salvo matéria **urgente** (art. 813).\n- Em casos **especiais**, pode haver audiência em **outro local**, com edital afixado com **24 horas** de antecedência (§ 1º); se necessário, pode haver **sessões extraordinárias**, também com aviso de **24 horas** (§ 2º).\n- **Atraso do juiz**: se, **até 15 minutos** após a hora marcada, o juiz não tiver comparecido, os presentes **podem retirar-se**, e o fato consta do livro de audiências (art. 815, parágrafo único).\n- **Atraso das partes**: **não há** tolerância para as partes (OJ 245 da SDI-1).\n- O juiz mantém a **ordem** e pode mandar retirar quem a perturbar (art. 816).\n\n## 2. Presença e representação (art. 843)\n- **Reclamante e reclamado** devem estar **presentes**, independentemente do comparecimento de seus advogados.\n- O **empregador** pode ser substituído pelo **gerente** ou por **preposto** que tenha **conhecimento dos fatos**; as declarações do preposto **obrigam** o empregador (§ 1º).\n- O preposto **não precisa ser empregado** da reclamada (§ 3º, desde a Reforma). A Súmula 377 do TST, que exigia preposto empregado, ficou superada nesse ponto.\n- Se o **empregado** não puder comparecer por **doença ou outro motivo poderoso** comprovado, pode fazer-se representar por **outro empregado da mesma profissão** ou pelo **sindicato** (§ 2º), só para **evitar o arquivamento**.\n- As partes comparecem **com suas testemunhas**, independentemente de intimação (art. 845).\n\n## 3. A ordem da audiência\n1. **Primeira proposta de conciliação**: aberta a audiência, o juiz propõe o acordo (art. 846). Havendo acordo, lavra-se termo com prazo e condições de cumprimento.\n2. **Defesa**: não havendo acordo, o reclamado tem **20 minutos** para apresentar defesa oral, depois da leitura da reclamação, se as partes não a dispensarem (art. 847). Pode apresentar **defesa escrita** pelo **PJe** até a audiência (parágrafo único).\n3. **Instrução**: interrogatório das partes, testemunhas, peritos e técnicos (art. 848).\n4. **Razões finais**: **10 minutos** para cada parte (art. 850).\n5. **Segunda proposta de conciliação**: renovada antes da sentença (art. 850).\n6. **Sentença**.\n- A audiência é **contínua**; se não puder terminar no mesmo dia, o juiz marca a continuação para a **primeira desimpedida** (art. 849).\n- As **duas** tentativas de conciliação são **obrigatórias** no rito ordinário; a falta da segunda pode gerar nulidade.\n- No **sumaríssimo**, a audiência é **única** (art. 852-C), e o juiz pode propor a conciliação **em qualquer fase**.\n\n## Quadro comparativo\n| Ato | Tempo ou regra |\n|---|---|\n| Horário | 8h às 18h, até 5 horas seguidas |\n| Tolerância do juiz | 15 minutos |\n| Tolerância das partes | Nenhuma |\n| Defesa oral | 20 minutos |\n| Razões finais | 10 minutos para cada parte |\n| Conciliação | Duas propostas obrigatórias (abertura e após razões finais) |\n| Aviso de audiência fora da sede | 24 horas |\n\n## Pontos de memorização\n- **8 às 18 horas**, máximo de **5 horas seguidas**.\n- Juiz: **15 minutos** de tolerância; partes: **nenhuma**.\n- Defesa oral: **20 minutos**; razões finais: **10 minutos**.\n- **Duas** tentativas de conciliação: na **abertura** e depois das **razões finais**.\n- Preposto: **conhece os fatos**; **não precisa ser empregado**.\n- Empregado doente: representado por **colega da mesma profissão** ou **sindicato**, só para evitar arquivamento.\n\n## Pegadinhas de prova\n> \"As audiências podem durar até 8 horas seguidas\": **errado**. Até **5 horas**, salvo urgência.\n> \"As partes têm tolerância de 15 minutos de atraso\": **errado**. A tolerância é do **juiz** (OJ 245).\n> \"O preposto deve ser empregado da reclamada\": **errado** desde a Reforma (art. 843, § 3º).\n> \"As razões finais têm prazo de 20 minutos\": **errado**. São **10 minutos**; os 20 são da defesa.\n> \"A conciliação só é tentada no início da audiência\": **errado**. Há uma segunda tentativa depois das razões finais.\n> \"O colega que representa o empregado doente pode confessar e fazer acordo\": **errado**. A representação serve **só para evitar o arquivamento**.\n\n## Revisão rápida\nAudiências são públicas, em dias úteis, das 8 às 18 horas, por até 5 horas seguidas. O juiz tem 15 minutos de tolerância; as partes, nenhuma. Reclamante e reclamado comparecem pessoalmente, com testemunhas; o empregador pode mandar preposto que conheça os fatos, mesmo não empregado; o empregado doente pode ser representado por colega ou sindicato só para evitar o arquivamento. A ordem é: conciliação, defesa oral de 20 minutos (ou escrita pelo PJe), instrução, razões finais de 10 minutos, nova conciliação e sentença. No sumaríssimo a audiência é única.",
+ "mapa": {
+  "n": "Audiências trabalhistas",
+  "c": [
+   {
+    "n": "Regras gerais",
+    "c": [
+     {
+      "n": "Públicas, dias úteis"
+     },
+     {
+      "n": "8h às 18h, até 5 horas"
+     },
+     {
+      "n": "Juiz: 15 minutos de tolerância"
+     },
+     {
+      "n": "Partes: sem tolerância"
+     }
+    ]
+   },
+   {
+    "n": "Presença",
+    "c": [
+     {
+      "n": "Partes, independentemente de advogado"
+     },
+     {
+      "n": "Preposto que conheça os fatos"
+     },
+     {
+      "n": "Preposto não precisa ser empregado"
+     },
+     {
+      "n": "Empregado doente: colega ou sindicato"
+     }
+    ]
+   },
+   {
+    "n": "Ordem",
+    "c": [
+     {
+      "n": "1ª conciliação"
+     },
+     {
+      "n": "Defesa: 20 minutos ou PJe"
+     },
+     {
+      "n": "Instrução"
+     },
+     {
+      "n": "Razões finais: 10 minutos"
+     },
+     {
+      "n": "2ª conciliação"
+     },
+     {
+      "n": "Sentença"
+     }
+    ]
+   },
+   {
+    "n": "Sumaríssimo",
+    "c": [
+     {
+      "n": "Audiência única"
+     },
+     {
+      "n": "Conciliação em qualquer fase"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Horário e duração das audiências trabalhistas (art. 813)",
+   "Em dias úteis, entre 8 e 18 horas, sem passar de 5 horas seguidas, salvo matéria urgente."
+  ],
+  [
+   "Tolerância de atraso do juiz (art. 815)",
+   "15 minutos; depois disso, os presentes podem retirar-se, registrando-se o fato."
+  ],
+  [
+   "As partes têm tolerância de atraso?",
+   "Não (OJ 245 da SDI-1 do TST)."
+  ],
+  [
+   "Quem pode substituir o empregador na audiência (art. 843, § 1º)?",
+   "O gerente ou preposto que tenha conhecimento dos fatos; suas declarações obrigam o empregador."
+  ],
+  [
+   "O preposto precisa ser empregado da reclamada?",
+   "Não, desde a Reforma Trabalhista (art. 843, § 3º)."
+  ],
+  [
+   "Como o empregado doente pode evitar o arquivamento (art. 843, § 2º)?",
+   "Fazendo-se representar por outro empregado da mesma profissão ou pelo sindicato."
+  ],
+  [
+   "Tempo de defesa oral (art. 847)",
+   "20 minutos, após a leitura da reclamação, se não dispensada; pode haver defesa escrita pelo PJe até a audiência."
+  ],
+  [
+   "Tempo de razões finais (art. 850)",
+   "10 minutos para cada parte."
+  ],
+  [
+   "Quando o juiz deve propor a conciliação no rito ordinário?",
+   "Na abertura da audiência (art. 846) e depois das razões finais, antes da sentença (art. 850)."
+  ],
+  [
+   "O que acontece se a audiência não terminar no mesmo dia (art. 849)?",
+   "O juiz marca a continuação para a primeira data desimpedida."
+  ],
+  [
+   "Como é a audiência no rito sumaríssimo?",
+   "Única (art. 852-C), com conciliação possível em qualquer fase."
+  ]
+ ]
+}

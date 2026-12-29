@@ -152,3 +152,47 @@ Critérios para fixar os honorários (art. 791-A, § 2º)	Grau de zelo, lugar da
 Procedência parcial: como ficam os honorários?	Sucumbência recíproca, vedada a compensação (art. 791-A, § 3º).	TRT3::P._Trabalho::t148
 Beneficiário da justiça gratuita vencido: o que acontece com os honorários de sucumbência?	Ficam sob condição suspensiva por 2 anos após o trânsito e se extinguem se o credor não provar que a pobreza acabou; o STF (ADI 5.766) proibiu descontá-los de créditos obtidos em juízo.	TRT3::P._Trabalho::t148
 Há honorários de sucumbência na reconvenção?	Sim (art. 791-A, § 5º).	TRT3::P._Trabalho::t148
+Quando há conflito de competência (CPC, art. 66)?	Quando dois ou mais juízes se declaram competentes (positivo), incompetentes (negativo) ou divergem sobre reunião ou separação de processos.	TRT3::P._Trabalho::t149
+Quem pode suscitar conflito de competência na Justiça do Trabalho (art. 805)?	Os juízes e tribunais do Trabalho, o Ministério Público do Trabalho e a parte interessada.	TRT3::P._Trabalho::t149
+A parte que opôs exceção de incompetência pode suscitar conflito?	Não (CLT, art. 806).	TRT3::P._Trabalho::t149
+Quem julga conflito entre Varas do Trabalho da mesma região?	O TRT daquela região (art. 808, a).	TRT3::P._Trabalho::t149
+Quem julga conflito entre Varas do Trabalho de regiões diferentes?	O TST (art. 808, b).	TRT3::P._Trabalho::t149
+Quem julga conflito entre Vara do Trabalho e vara cível da Justiça Estadual?	O STJ (CF, art. 105, I, d).	TRT3::P._Trabalho::t149
+Quem julga conflito entre TST e STJ?	O STF (CF, art. 102, I, o).	TRT3::P._Trabalho::t149
+Há conflito entre TRT e Vara do Trabalho a ele vinculada?	Não, por causa da hierarquia (Súmula 420 do TST).	TRT3::P._Trabalho::t149
+Regra de competência territorial trabalhista (art. 651)	Local da prestação dos serviços, ainda que o empregado tenha sido contratado em outro local ou no estrangeiro.	TRT3::P._Trabalho::t149
+Competência territorial do viajante comercial (art. 651, § 1º)	Vara da agência ou filial a que estiver subordinado; na falta, a do seu domicílio ou a mais próxima.	TRT3::P._Trabalho::t149
+Prazo e efeito da exceção de incompetência territorial (art. 800)	5 dias da notificação, antes da audiência; suspende o processo até a decisão.	TRT3::P._Trabalho::t149
+Horário e duração das audiências trabalhistas (art. 813)	Em dias úteis, entre 8 e 18 horas, sem passar de 5 horas seguidas, salvo matéria urgente.	TRT3::P._Trabalho::t150
+Tolerância de atraso do juiz (art. 815)	15 minutos; depois disso, os presentes podem retirar-se, registrando-se o fato.	TRT3::P._Trabalho::t150
+As partes têm tolerância de atraso?	Não (OJ 245 da SDI-1 do TST).	TRT3::P._Trabalho::t150
+Quem pode substituir o empregador na audiência (art. 843, § 1º)?	O gerente ou preposto que tenha conhecimento dos fatos; suas declarações obrigam o empregador.	TRT3::P._Trabalho::t150
+O preposto precisa ser empregado da reclamada?	Não, desde a Reforma Trabalhista (art. 843, § 3º).	TRT3::P._Trabalho::t150
+Como o empregado doente pode evitar o arquivamento (art. 843, § 2º)?	Fazendo-se representar por outro empregado da mesma profissão ou pelo sindicato.	TRT3::P._Trabalho::t150
+Tempo de defesa oral (art. 847)	20 minutos, após a leitura da reclamação, se não dispensada; pode haver defesa escrita pelo PJe até a audiência.	TRT3::P._Trabalho::t150
+Tempo de razões finais (art. 850)	10 minutos para cada parte.	TRT3::P._Trabalho::t150
+Quando o juiz deve propor a conciliação no rito ordinário?	Na abertura da audiência (art. 846) e depois das razões finais, antes da sentença (art. 850).	TRT3::P._Trabalho::t150
+O que acontece se a audiência não terminar no mesmo dia (art. 849)?	O juiz marca a continuação para a primeira data desimpedida.	TRT3::P._Trabalho::t150
+Como é a audiência no rito sumaríssimo?	Única (art. 852-C), com conciliação possível em qualquer fase.	TRT3::P._Trabalho::t150
+Prazo para enviar a notificação ao reclamado e prazo mínimo até a audiência (art. 841)	A secretaria envia em 48 horas; a audiência é a primeira desimpedida depois de 5 dias.	TRT3::P._Trabalho::t151
+Quando se presume recebida a notificação postal (Súmula 16 do TST)?	48 horas depois da postagem; o não recebimento é ônus de prova do destinatário.	TRT3::P._Trabalho::t151
+O reclamante pode desistir da ação depois da contestação?	Só com o consentimento do reclamado (art. 841, § 3º).	TRT3::P._Trabalho::t151
+Efeito da ausência do reclamante na audiência (art. 844)	Arquivamento da reclamação.	TRT3::P._Trabalho::t151
+O reclamante beneficiário da justiça gratuita que falta paga custas?	Sim, salvo se comprovar em 15 dias motivo legalmente justificável (art. 844, § 2º).	TRT3::P._Trabalho::t151
+O que é perempção trabalhista (arts. 731 e 732)?	Perda, por 6 meses, do direito de reclamar, para quem der causa a 2 arquivamentos seguidos (ou não reduzir a termo, em 5 dias, a reclamação verbal).	TRT3::P._Trabalho::t151
+Efeito da ausência do reclamado (art. 844)	Revelia e confissão quanto à matéria de fato.	TRT3::P._Trabalho::t151
+Ausente o reclamado, mas presente o advogado: o que ocorre (art. 844, § 5º)?	Aceitam-se a contestação e os documentos apresentados.	TRT3::P._Trabalho::t151
+Quando a revelia não produz efeitos (art. 844, § 4º)?	Se outro reclamado contestar, se o direito for indisponível, se faltar instrumento indispensável à prova ou se as alegações forem inverossímeis ou contrárias à prova dos autos.	TRT3::P._Trabalho::t151
+Requisito do atestado médico para afastar a revelia (Súmula 122)	Declarar expressamente a impossibilidade de locomoção do empregador ou do preposto no dia da audiência.	TRT3::P._Trabalho::t151
+Quando se aplica a confissão ficta (Súmula 74, I)?	À parte expressamente intimada, com a cominação, que não comparece à audiência em prosseguimento para depor.	TRT3::P._Trabalho::t151
+Distribuição do ônus da prova no art. 818 da CLT	Ao reclamante, o fato constitutivo do seu direito; ao reclamado, os fatos impeditivos, modificativos ou extintivos.	TRT3::P._Trabalho::t152
+Quando o juiz pode distribuir o ônus de modo diverso (art. 818, § 1º)?	Por decisão fundamentada, quando for impossível ou excessivamente difícil cumprir o encargo, ou houver maior facilidade de obter a prova pela parte contrária.	TRT3::P._Trabalho::t152
+Número de testemunhas por parte em cada rito	Ordinário: 3; sumaríssimo: 2; inquérito para apuração de falta grave: 6.	TRT3::P._Trabalho::t152
+Quem depõe sem compromisso, como informante (art. 829)?	Parente até o 3º grau civil, amigo íntimo ou inimigo de qualquer das partes.	TRT3::P._Trabalho::t152
+Testemunha que litiga contra o mesmo empregador é suspeita (Súmula 357)?	Não.	TRT3::P._Trabalho::t152
+A testemunha pode sofrer desconto por faltar ao serviço para depor?	Não (art. 822).	TRT3::P._Trabalho::t152
+Testemunhas no sumaríssimo: quando são intimadas (art. 852-H, § 3º)?	Só quando, comprovadamente convidadas, deixarem de comparecer.	TRT3::P._Trabalho::t152
+O que diz a Súmula 338 do TST sobre controle de jornada?	Empregador obrigado ao registro de jornada que não junta os cartões sem justificativa gera presunção relativa da jornada alegada; cartões com horários invariáveis são inválidos e invertem o ônus.	TRT3::P._Trabalho::t152
+De quem é o ônus de provar o término do contrato (Súmula 212)?	Do empregador, quando negados a prestação de serviço e o despedimento.	TRT3::P._Trabalho::t152
+Quem pode declarar autêntica a cópia de documento (art. 830)?	O próprio advogado, sob sua responsabilidade pessoal.	TRT3::P._Trabalho::t152
+A perícia de insalubridade ou periculosidade é obrigatória?	Sim, quando arguida em juízo (art. 195, § 2º); o pagamento espontâneo do adicional de periculosidade a dispensa (Súmula 453).	TRT3::P._Trabalho::t152

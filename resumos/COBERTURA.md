@@ -87,9 +87,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t064 | Autarquias, fundações, empresas públicas e sociedades de economia mista | ✔ | ✔ | 17 | 2026-12-26 |
 | t065 | Poderes hierárquico e disciplinar | ✔ | ✔ | 13 | 2026-12-26 |
 | t066 | Poderes regulamentar e de polícia | ✔ | ✔ | 14 | 2026-12-26 |
-| t067 | Uso e abuso do poder | | | | |
-| t068 | Cargo, emprego e função | | | | |
-| t069 | Ato administrativo: conceito | | | | |
+| t067 | Uso e abuso do poder | ✔ | ✔ | 11 | 2026-12-29 |
+| t068 | Cargo, emprego e função | ✔ | ✔ | 10 | 2026-12-29 |
+| t069 | Ato administrativo: conceito | ✔ | ✔ | 13 | 2026-12-29 |
 | t070 | Ato administrativo: requisitos | | | | |
 | t071 | Ato administrativo: atributos | | | | |
 | t072 | Anulação, revogação e convalidação | | | | |
@@ -184,10 +184,10 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t146 | Custas | ✔ | ✔ | 11 | 2026-12-24 |
 | t147 | Partes, procuradores e jus postulandi | ✔ | ✔ | 11 | 2026-12-24 |
 | t148 | Assistência judiciária e honorários | ✔ | ✔ | 11 | 2026-12-24 |
-| t149 | Conflitos de competência | | | | |
-| t150 | Audiências | | | | |
-| t151 | Notificação, arquivamento, revelia e confissão | | | | |
-| t152 | Provas | | | | |
+| t149 | Conflitos de competência | ✔ | ✔ | 11 | 2026-12-29 |
+| t150 | Audiências | ✔ | ✔ | 11 | 2026-12-29 |
+| t151 | Notificação, arquivamento, revelia e confissão | ✔ | ✔ | 11 | 2026-12-29 |
+| t152 | Provas | ✔ | ✔ | 11 | 2026-12-29 |
 | t153 | Dissídios individuais | | | | |
 | t154 | Ritos ordinário e sumaríssimo | | | | |
 | t155 | Desconsideração da personalidade jurídica | | | | |

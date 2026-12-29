@@ -1,0 +1,139 @@
+{
+ "t": "t151",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Notificação, arquivamento, revelia e confissão",
+ "criado": "2026-12-29",
+ "base": "CLT, arts. 731, 732, 841 e 844, §§ 1º a 5º; Súmulas 16, 74 e 122 do TST; STF, ADI 5766 (o art. 844, § 2º, foi mantido).",
+ "resumo": "## Visão geral\nEste tópico gira em torno de uma pergunta: **quem faltou à primeira audiência?** Se faltou o **reclamante**, a ação é **arquivada**. Se faltou o **reclamado**, ele é **revel** e sofre **confissão** quanto aos fatos. A Reforma Trabalhista trouxe três regras muito cobradas: **custas** para o reclamante faltoso, ainda que beneficiário da justiça gratuita, a **aceitação da contestação** se o advogado do reclamado estiver presente e as **exceções** aos efeitos da revelia.\n\n## 1. Notificação (art. 841)\n- Recebida a reclamação, a secretaria, em **48 horas**, envia a **segunda via** da petição ao reclamado, notificando-o para a audiência, que será a **primeira desimpedida depois de 5 dias**.\n- A notificação é feita, em regra, por **via postal** (registrado), sem exigência de entrega pessoal. **Súmula 16 do TST**: presume-se recebida **48 horas** depois da postagem; o não recebimento ou a entrega após esse prazo é ônus de prova do **destinatário**.\n- Se o reclamado criar embaraço ou não for encontrado, faz-se a notificação por **edital** (§ 1º).\n- **Desistência** (§ 3º): depois de oferecida a **contestação**, ainda que eletronicamente, o reclamante **não pode desistir** da ação **sem o consentimento** do reclamado.\n\n## 2. Ausência do reclamante: arquivamento\n- O não comparecimento do reclamante à audiência leva ao **arquivamento** da reclamação (art. 844, caput).\n- **Custas** (§ 2º): o reclamante ausente paga as **custas**, **ainda que beneficiário da justiça gratuita**, **salvo** se comprovar, em **15 dias**, que a ausência teve **motivo legalmente justificável**. O STF manteve essa regra (ADI 5766).\n- O pagamento dessas custas é **condição para propor nova demanda** (§ 3º).\n- **Perempção** (arts. 731 e 732): quem der causa a **2 arquivamentos seguidos** fica **6 meses** sem poder reclamar perante a Justiça do Trabalho. A mesma pena alcança quem fez reclamação verbal e não compareceu em **5 dias** para reduzi-la a termo.\n\n## 3. Ausência do reclamado: revelia e confissão\n- O não comparecimento do reclamado importa **revelia** e **confissão quanto à matéria de fato** (art. 844, caput).\n- **Advogado presente** (§ 5º): ainda que ausente o reclamado, presente o advogado, serão **aceitos a contestação e os documentos**.\n- **Atestado médico** (Súmula 122): para afastar a revelia, o atestado deve declarar **expressamente** a **impossibilidade de locomoção** do empregador ou do preposto no dia da audiência.\n- **Motivo relevante** (§ 1º): o juiz pode **suspender** o julgamento e designar nova audiência.\n\n## 4. Quando a revelia não produz efeitos (art. 844, § 4º)\n- Havendo **pluralidade de reclamados**, **algum deles contestar** a ação.\n- O litígio versar sobre **direitos indisponíveis**.\n- A petição inicial não estiver acompanhada de **instrumento** que a lei considere **indispensável** à prova do ato.\n- As alegações de fato do reclamante forem **inverossímeis** ou estiverem em **contradição com prova** dos autos.\n\n## 5. Confissão ficta da parte\n- **Súmula 74, I, do TST**: aplica-se a **confissão** à parte que, **expressamente intimada** com a cominação de confessar, **não comparece** à audiência **em prosseguimento** na qual deveria depor.\n- A confissão ficta gera **presunção relativa**: pode ser afastada por **prova já existente** nos autos (Súmula 74, II); não se admite produzir prova **depois** dela (o indeferimento dessa prova não é cerceamento de defesa).\n\n## Quadro comparativo\n| Quem faltou | Efeito | Detalhe |\n|---|---|---|\n| Reclamante | Arquivamento | Custas, mesmo com justiça gratuita, salvo motivo provado em 15 dias |\n| Reclamante, 2 vezes seguidas | Perempção | 6 meses sem reclamar |\n| Reclamado | Revelia e confissão de fato | Advogado presente: contestação aceita |\n| Reclamado com atestado | Afasta a revelia | Atestado declara impossibilidade de locomoção |\n| Parte intimada para depor | Confissão ficta | Presunção relativa (Súmula 74) |\n\n## Pontos de memorização\n- Notificação: **48 horas** para enviar; audiência depois de **5 dias**; presunção de recebimento em **48 horas** da postagem.\n- Desistência após a contestação: só com **consentimento do reclamado**.\n- Reclamante ausente: **arquivamento** e **custas** (salvo motivo provado em **15 dias**).\n- **2 arquivamentos seguidos**: **6 meses** de perempção.\n- Reclamado ausente: **revelia + confissão**; advogado presente salva a **contestação**.\n- Revelia sem efeito: **outro réu contestou, direito indisponível, documento indispensável, fato inverossímil**.\n\n## Pegadinhas de prova\n> \"O reclamante beneficiário da justiça gratuita que falta à audiência fica isento das custas\": **errado**. Paga, salvo motivo justificável provado em 15 dias (art. 844, § 2º).\n> \"A ausência do reclamado, com advogado presente, impede o recebimento da contestação\": **errado** (art. 844, § 5º).\n> \"A ausência do reclamante à audiência inicial gera confissão\": **errado**. Gera **arquivamento**.\n> \"Dar causa a um arquivamento já impede nova ação por 6 meses\": **errado**. São **2 arquivamentos seguidos**.\n> \"Qualquer atestado médico afasta a revelia\": **errado**. Precisa declarar a **impossibilidade de locomoção** (Súmula 122).\n> \"Havendo vários reclamados, a revelia de um sempre produz confissão contra ele, ainda que outro conteste\": **errado**. Se algum contestar, a revelia não produz efeitos quanto aos fatos comuns (art. 844, § 4º, I).\n\n## Revisão rápida\nA secretaria envia a notificação em 48 horas, para audiência depois de 5 dias, e presume-se o recebimento 48 horas após a postagem. Depois da contestação, o reclamante só desiste com a concordância do reclamado. Se o reclamante falta, a ação é arquivada e ele paga as custas, mesmo com justiça gratuita, salvo motivo provado em 15 dias; dois arquivamentos seguidos geram 6 meses de perempção. Se o reclamado falta, é revel e confesso quanto aos fatos, mas a contestação é aceita se o advogado estiver presente, e a revelia não produz efeitos se outro réu contestar, se o direito for indisponível, se faltar documento indispensável ou se os fatos forem inverossímeis. Atestado só serve se declarar a impossibilidade de locomoção.",
+ "mapa": {
+  "n": "Notificação, arquivamento, revelia e confissão",
+  "c": [
+   {
+    "n": "Notificação (841)",
+    "c": [
+     {
+      "n": "48 horas para enviar"
+     },
+     {
+      "n": "Audiência após 5 dias"
+     },
+     {
+      "n": "Súmula 16: recebida em 48 horas"
+     },
+     {
+      "n": "Edital se não encontrado"
+     },
+     {
+      "n": "Desistência após contestação: consentimento"
+     }
+    ]
+   },
+   {
+    "n": "Reclamante ausente",
+    "c": [
+     {
+      "n": "Arquivamento"
+     },
+     {
+      "n": "Custas mesmo com gratuidade"
+     },
+     {
+      "n": "Salvo motivo provado em 15 dias"
+     },
+     {
+      "n": "2 arquivamentos: 6 meses (732)"
+     }
+    ]
+   },
+   {
+    "n": "Reclamado ausente",
+    "c": [
+     {
+      "n": "Revelia e confissão de fato"
+     },
+     {
+      "n": "Advogado presente: contestação aceita"
+     },
+     {
+      "n": "Atestado: impossibilidade de locomoção"
+     }
+    ]
+   },
+   {
+    "n": "Revelia sem efeito (§ 4º)",
+    "c": [
+     {
+      "n": "Outro réu contestou"
+     },
+     {
+      "n": "Direito indisponível"
+     },
+     {
+      "n": "Falta documento indispensável"
+     },
+     {
+      "n": "Fato inverossímil ou contrário à prova"
+     }
+    ]
+   },
+   {
+    "n": "Confissão ficta",
+    "c": [
+     {
+      "n": "Intimada com cominação e ausente"
+     },
+     {
+      "n": "Presunção relativa (Súmula 74)"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Prazo para enviar a notificação ao reclamado e prazo mínimo até a audiência (art. 841)",
+   "A secretaria envia em 48 horas; a audiência é a primeira desimpedida depois de 5 dias."
+  ],
+  [
+   "Quando se presume recebida a notificação postal (Súmula 16 do TST)?",
+   "48 horas depois da postagem; o não recebimento é ônus de prova do destinatário."
+  ],
+  [
+   "O reclamante pode desistir da ação depois da contestação?",
+   "Só com o consentimento do reclamado (art. 841, § 3º)."
+  ],
+  [
+   "Efeito da ausência do reclamante na audiência (art. 844)",
+   "Arquivamento da reclamação."
+  ],
+  [
+   "O reclamante beneficiário da justiça gratuita que falta paga custas?",
+   "Sim, salvo se comprovar em 15 dias motivo legalmente justificável (art. 844, § 2º)."
+  ],
+  [
+   "O que é perempção trabalhista (arts. 731 e 732)?",
+   "Perda, por 6 meses, do direito de reclamar, para quem der causa a 2 arquivamentos seguidos (ou não reduzir a termo, em 5 dias, a reclamação verbal)."
+  ],
+  [
+   "Efeito da ausência do reclamado (art. 844)",
+   "Revelia e confissão quanto à matéria de fato."
+  ],
+  [
+   "Ausente o reclamado, mas presente o advogado: o que ocorre (art. 844, § 5º)?",
+   "Aceitam-se a contestação e os documentos apresentados."
+  ],
+  [
+   "Quando a revelia não produz efeitos (art. 844, § 4º)?",
+   "Se outro reclamado contestar, se o direito for indisponível, se faltar instrumento indispensável à prova ou se as alegações forem inverossímeis ou contrárias à prova dos autos."
+  ],
+  [
+   "Requisito do atestado médico para afastar a revelia (Súmula 122)",
+   "Declarar expressamente a impossibilidade de locomoção do empregador ou do preposto no dia da audiência."
+  ],
+  [
+   "Quando se aplica a confissão ficta (Súmula 74, I)?",
+   "À parte expressamente intimada, com a cominação, que não comparece à audiência em prosseguimento para depor."
+  ]
+ ]
+}
