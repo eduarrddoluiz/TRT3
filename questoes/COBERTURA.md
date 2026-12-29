@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4630 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 29/12/2026 (lote 125) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (4655 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -9,13 +9,13 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | Matéria | Tópicos | Completos | Questões | Fáceis | Médias | Difíceis | Subitens com questão |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 687 | 232 | 269 | 186 | 41 de 41 |
-| Noções de Informática | 24 | 24 | 684 | 236 | 246 | 202 | 74 de 74 |
+| Noções de Informática | 24 | 24 | 693 | 239 | 249 | 205 | 74 de 74 |
 | Noções de Direito Constitucional | 22 | 22 | 686 | 227 | 261 | 198 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 684 | 225 | 248 | 211 | 86 de 86 |
-| Legislação | 13 | 13 | 685 | 222 | 258 | 205 | 55 de 55 |
+| Noções de Direito Administrativo | 23 | 23 | 692 | 228 | 251 | 213 | 86 de 86 |
+| Legislação | 13 | 13 | 693 | 225 | 260 | 208 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
 | Noções de Direito Processual do Trabalho | 36 | 36 | 686 | 205 | 272 | 209 | 84 de 84 |
-| **Total** | **172** | **172** | **4630** | **1489** | **1781** | **1360** | **522 de 522** |
+| **Total** | **172** | **172** | **4655** | **1498** | **1789** | **1368** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -49,28 +49,28 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t015 | Sistemas e arquivos | LibreOffice: arquivos/pastas e configurações | 16 | 7 | 6 | 3 | 2 de 2 | Completo |
+| t015 | Sistemas e arquivos | LibreOffice: arquivos/pastas e configurações | 17 | 8 | 6 | 3 | 2 de 2 | Completo |
 | t016 | Sistemas e arquivos | Windows 10: arquivos e pastas | 36 | 19 | 9 | 8 | 4 de 4 | Completo |
 | t017 | Sistemas e arquivos | Windows 10: configurações e permissões | 27 | 5 | 14 | 8 | 3 de 3 | Completo |
 | t018 | Word 2016 | Estrutura e modelos | 25 | 15 | 5 | 5 | 3 de 3 | Completo |
-| t019 | Word 2016 | Edição e formatação | 48 | 18 | 16 | 14 | 5 de 5 | Completo |
+| t019 | Word 2016 | Edição e formatação | 49 | 19 | 16 | 14 | 5 de 5 | Completo |
 | t020 | Word 2016 | Marcadores, tabelas e colunas | 27 | 10 | 10 | 7 | 3 de 3 | Completo |
-| t021 | Word 2016 | Configuração de página e impressão | 29 | 12 | 10 | 7 | 3 de 3 | Completo |
+| t021 | Word 2016 | Configuração de página e impressão | 30 | 12 | 10 | 8 | 3 de 3 | Completo |
 | t022 | Word 2016 | Quebras, numeração, legendas e índices | 32 | 10 | 9 | 13 | 3 de 3 | Completo |
 | t023 | Word 2016 | Objetos, campos e caixas de texto | 29 | 7 | 14 | 8 | 3 de 3 | Completo |
 | t024 | Word 2016 | Desenhos, régua, atalhos e menus | 30 | 17 | 7 | 6 | 3 de 3 | Completo |
 | t025 | Word 2016 | Mala direta e proteção | 23 | 4 | 13 | 6 | 2 de 2 | Completo |
-| t026 | Excel 2016 | Estrutura de planilhas | 28 | 8 | 10 | 10 | 3 de 3 | Completo |
-| t027 | Excel 2016 | Tabelas e gráficos | 20 | 5 | 8 | 7 | 2 de 2 | Completo |
+| t026 | Excel 2016 | Estrutura de planilhas | 29 | 8 | 10 | 11 | 3 de 3 | Completo |
+| t027 | Excel 2016 | Tabelas e gráficos | 21 | 5 | 8 | 8 | 2 de 2 | Completo |
 | t028 | Excel 2016 | Fórmulas, funções e macros | 40 | 11 | 11 | 18 | 4 de 4 | Completo |
 | t029 | Excel 2016 | Impressão e objetos | 28 | 5 | 11 | 12 | 3 de 3 | Completo |
-| t030 | Excel 2016 | Numeração e dados externos | 19 | 4 | 7 | 8 | 2 de 2 | Completo |
+| t030 | Excel 2016 | Numeração e dados externos | 20 | 4 | 8 | 8 | 2 de 2 | Completo |
 | t031 | Excel 2016 | Classificação, atalhos e menus | 24 | 6 | 9 | 9 | 2 de 2 | Completo |
-| t032 | Outros (prioridade Média) | PowerPoint 2016: estrutura, modelos, edição e formatação | 16 | 6 | 6 | 4 | 2 de 2 | Completo |
+| t032 | Outros (prioridade Média) | PowerPoint 2016: estrutura, modelos, edição e formatação | 17 | 6 | 7 | 4 | 2 de 2 | Completo |
 | t033 | Outros (prioridade Média) | PowerPoint 2016: objetos, animações e transições | 24 | 8 | 12 | 4 | 3 de 3 | Completo |
 | t034 | Outros (prioridade Média) | PowerPoint 2016: apresentação, impressão e atalhos | 24 | 9 | 12 | 3 | 3 de 3 | Completo |
-| t035 | Outros (prioridade Média) | Outlook 2016 | 26 | 9 | 8 | 9 | 3 de 3 | Completo |
-| t036 | Outros (prioridade Média) | Chrome 103+ | 27 | 13 | 8 | 6 | 4 de 4 | Completo |
+| t035 | Outros (prioridade Média) | Outlook 2016 | 27 | 10 | 8 | 9 | 3 de 3 | Completo |
+| t036 | Outros (prioridade Média) | Chrome 103+ | 28 | 13 | 9 | 6 | 4 de 4 | Completo |
 | t037 | Outros (prioridade Média) | Segurança: vírus, trojans, malware e worms | 32 | 10 | 13 | 9 | 4 de 4 | Completo |
 | t038 | Outros (prioridade Média) | Segurança: spyware, phishing, pharming, ransomware e spam | 54 | 18 | 18 | 18 | 5 de 5 | Completo |
 
@@ -105,13 +105,13 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t061 | Princípios e organização | Princípios básicos | 37 | 18 | 13 | 6 | 4 de 4 | Completo |
+| t061 | Princípios e organização | Princípios básicos | 38 | 18 | 14 | 6 | 4 de 4 | Completo |
 | t062 | Princípios e organização | Administração direta e indireta | 19 | 8 | 5 | 6 | 3 de 3 | Completo |
-| t063 | Princípios e organização | Centralização e descentralização | 19 | 8 | 7 | 4 | 3 de 3 | Completo |
+| t063 | Princípios e organização | Centralização e descentralização | 21 | 9 | 8 | 4 | 3 de 3 | Completo |
 | t064 | Princípios e organização | Autarquias, fundações, empresas públicas e sociedades de economia mista | 36 | 13 | 15 | 8 | 4 de 4 | Completo |
-| t065 | Poderes, atos e agentes | Poderes hierárquico e disciplinar | 23 | 6 | 11 | 6 | 2 de 2 | Completo |
-| t066 | Poderes, atos e agentes | Poderes regulamentar e de polícia | 25 | 8 | 6 | 11 | 2 de 2 | Completo |
-| t067 | Poderes, atos e agentes | Uso e abuso do poder | 18 | 6 | 7 | 5 | 3 de 3 | Completo |
+| t065 | Poderes, atos e agentes | Poderes hierárquico e disciplinar | 25 | 7 | 12 | 6 | 2 de 2 | Completo |
+| t066 | Poderes, atos e agentes | Poderes regulamentar e de polícia | 27 | 9 | 6 | 12 | 2 de 2 | Completo |
+| t067 | Poderes, atos e agentes | Uso e abuso do poder | 19 | 6 | 7 | 6 | 3 de 3 | Completo |
 | t068 | Poderes, atos e agentes | Cargo, emprego e função | 24 | 8 | 7 | 9 | 3 de 3 | Completo |
 | t069 | Poderes, atos e agentes | Ato administrativo: conceito | 16 | 4 | 7 | 5 | 2 de 2 | Completo |
 | t070 | Poderes, atos e agentes | Ato administrativo: requisitos | 35 | 12 | 15 | 8 | 5 de 5 | Completo |
@@ -134,16 +134,16 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | t084 | Regime jurídico | Lei 8.112/1990, Bloco 1: disposições preliminares | 20 | 13 | 3 | 4 | 1 de 1 | Completo |
-| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 83 | 31 | 30 | 22 | 6 de 6 | Completo |
+| t085 | Regime jurídico | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 84 | 31 | 30 | 23 | 6 de 6 | Completo |
 | t086 | Regime jurídico | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 41 | 12 | 16 | 13 | 3 de 3 | Completo |
 | t087 | Regime jurídico | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 66 | 20 | 29 | 17 | 5 de 5 | Completo |
 | t088 | Regime jurídico | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 43 | 15 | 16 | 12 | 3 de 3 | Completo |
 | t089 | Regime jurídico | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 46 | 12 | 19 | 15 | 4 de 4 | Completo |
 | t090 | Regime jurídico | Lei 8.112/1990, Bloco 7: seguridade social do servidor | 17 | 6 | 8 | 3 | 1 de 1 | Completo |
 | t091 | Regime jurídico | Processo administrativo disciplinar (PAD) | 45 | 10 | 22 | 13 | 4 de 4 | Completo |
-| t092 | Regime jurídico | Lei 9.784/1999 | 101 | 29 | 37 | 35 | 7 de 7 | Completo |
-| t093 | Regime jurídico | Lei 8.429/1992 | 59 | 15 | 20 | 24 | 5 de 5 | Completo |
-| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 82 | 30 | 25 | 27 | 7 de 7 | Completo |
+| t092 | Regime jurídico | Lei 9.784/1999 | 103 | 30 | 37 | 36 | 7 de 7 | Completo |
+| t093 | Regime jurídico | Lei 8.429/1992 | 61 | 16 | 21 | 24 | 5 de 5 | Completo |
+| t094 | Normas institucionais | LGPD (Lei 13.709/2018) | 85 | 31 | 26 | 28 | 7 de 7 | Completo |
 | t095 | Normas institucionais | Lei Brasileira de Inclusão (Lei 13.146/2015) | 61 | 23 | 23 | 15 | 5 de 5 | Completo |
 | t096 | Normas institucionais | Regimento Interno e Código de Ética do TRT3 | 21 | 6 | 10 | 5 | 4 de 4 | Completo |
 
@@ -286,8 +286,8 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t015 | LibreOffice: arquivos e pastas (abrir, salvar, formatos) | 14 | 6 | 5 | 3 | Com questão | INF-001, INF-002, INF3-001 |
-| t015 | LibreOffice: configurações (Ferramentas > Opções) | 11 | 4 | 4 | 3 | Com questão | INF-002, INF3-002, INF7-001 |
+| t015 | LibreOffice: arquivos e pastas (abrir, salvar, formatos) | 15 | 7 | 5 | 3 | Com questão | INF-001, INF-002, INF3-001 |
+| t015 | LibreOffice: configurações (Ferramentas > Opções) | 12 | 5 | 4 | 3 | Com questão | INF-002, INF3-002, INF7-001 |
 | t016 | Explorador de Arquivos: copiar, mover, renomear | 20 | 8 | 6 | 6 | Com questão | INF-003, INF-004, INF-005 |
 | t016 | Lixeira e exclusão | 13 | 7 | 4 | 2 | Com questão | INF-004, INF-006, INF5-002 |
 | t016 | Atalhos de teclado do Windows | 16 | 8 | 4 | 4 | Com questão | INF-003, INF-005, INF-006 |
@@ -298,7 +298,7 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t018 | Criar, abrir e salvar documentos; formatos | 12 | 9 | 1 | 2 | Com questão | INF3-003, INF6-007, INF7-004 |
 | t018 | Modelos de documento | 11 | 6 | 2 | 3 | Com questão | INF3-003, INF3-004, INF6-007 |
 | t018 | Estrutura da janela (faixa de opções, guias) | 11 | 6 | 3 | 2 | Com questão | INF4-001, INF5-004, INF6-008 |
-| t019 | Formatação de fonte | 10 | 5 | 2 | 3 | Com questão | INF6-009, INF6-010, INF10-003 |
+| t019 | Formatação de fonte | 11 | 6 | 2 | 3 | Com questão | INF6-009, INF6-010, INF10-003 |
 | t019 | Formatação de parágrafo (recuo, espaçamento, alinhamento) | 12 | 4 | 2 | 6 | Com questão | INF3-006, INF7-006, INF10-004 |
 | t019 | Estilos e Pincel de Formatação | 11 | 3 | 4 | 4 | Com questão | INF3-005, INF5-005, INF10-005 |
 | t019 | Cabeçalho e rodapé | 11 | 3 | 5 | 3 | Com questão | INF7-005, INF8-005, INF10-006 |
@@ -306,7 +306,7 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t020 | Marcadores e numeração de listas | 12 | 5 | 5 | 2 | Com questão | INF7-007, INF8-007, INF10-008 |
 | t020 | Tabelas | 12 | 5 | 5 | 2 | Com questão | INF3-008, INF3-009, INF4-002 |
 | t020 | Texto em colunas | 12 | 2 | 5 | 5 | Com questão | INF4-002, INF6-011, INF10-009 |
-| t021 | Configuração de página (margens, orientação, tamanho) | 10 | 6 | 1 | 3 | Com questão | INF3-010, INF3-011, INF5-007 |
+| t021 | Configuração de página (margens, orientação, tamanho) | 11 | 6 | 1 | 4 | Com questão | INF3-010, INF3-011, INF5-007 |
 | t021 | Impressão | 12 | 4 | 4 | 4 | Com questão | INF6-014, INF8-008, INF10-010 |
 | t021 | Ortografia e gramática; revisão | 11 | 5 | 4 | 2 | Com questão | INF7-008, INF8-009, INF10-011 |
 | t022 | Quebras de página e de seção | 13 | 5 | 3 | 5 | Com questão | INF3-012, INF5-008, INF9-002 |
@@ -320,10 +320,10 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t024 | Atalhos e menus do Word | 11 | 5 | 4 | 2 | Com questão | INF4-005, INF5-010, INF6-019 |
 | t025 | Mala direta | 11 | 3 | 6 | 2 | Com questão | INF3-019, INF6-021, INF6-022 |
 | t025 | Proteção de documentos (senha, restringir edição) | 12 | 1 | 7 | 4 | Com questão | INF3-020, INF4-006, INF5-011 |
-| t026 | Células, linhas, colunas e referências | 22 | 4 | 9 | 9 | Com questão | INF3-021, INF4-007, INF5-012 |
-| t026 | Pastas de trabalho e planilhas | 14 | 5 | 4 | 5 | Com questão | INF3-021, INF3-022, INF4-007 |
+| t026 | Células, linhas, colunas e referências | 23 | 4 | 9 | 10 | Com questão | INF3-021, INF4-007, INF5-012 |
+| t026 | Pastas de trabalho e planilhas | 15 | 5 | 4 | 6 | Com questão | INF3-021, INF3-022, INF4-007 |
 | t026 | Formatação de células e tipos de dados | 12 | 2 | 5 | 5 | Com questão | INF7-014, INF8-014, INF10-014 |
-| t027 | Gráficos | 11 | 4 | 4 | 3 | Com questão | INF3-023, INF4-008, INF5-013 |
+| t027 | Gráficos | 12 | 4 | 4 | 4 | Com questão | INF3-023, INF4-008, INF5-013 |
 | t027 | Tabelas e tabela dinâmica | 12 | 1 | 5 | 6 | Com questão | INF3-024, INF6-025, INF7-015 |
 | t028 | Fórmulas e operadores | 28 | 7 | 7 | 14 | Com questão | INF2-001, INF2-002, INF3-025 |
 | t028 | Funções (SOMA, MÉDIA, SE, PROCV, CONT.SE...) | 21 | 3 | 4 | 14 | Com questão | INF2-001, INF2-002, INF3-026 |
@@ -333,10 +333,10 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t029 | Inserção de objetos e campos | 12 | 2 | 4 | 6 | Com questão | INF6-029, INF7-016, INF10-017 |
 | t029 | Controle de quebras de página | 11 | 1 | 2 | 8 | Com questão | INF7-016, INF8-018, INF10-018 |
 | t030 | Numeração de páginas na planilha | 11 | 2 | 5 | 4 | Com questão | INF3-030, INF4-010, INF5-017 |
-| t030 | Obtenção de dados externos | 10 | 2 | 3 | 5 | Com questão | INF3-031, INF6-031, INF8-019 |
+| t030 | Obtenção de dados externos | 11 | 2 | 4 | 5 | Com questão | INF3-031, INF6-031, INF8-019 |
 | t031 | Classificação e filtro de dados | 14 | 4 | 4 | 6 | Com questão | INF3-032, INF4-011, INF7-017 |
 | t031 | Atalhos e menus do Excel | 11 | 1 | 6 | 4 | Com questão | INF3-033, INF4-011, INF5-018 |
-| t032 | Criação e estrutura de apresentações; modelos | 15 | 5 | 6 | 4 | Com questão | INF3-034, INF4-012, INF4-013 |
+| t032 | Criação e estrutura de apresentações; modelos | 16 | 5 | 7 | 4 | Com questão | INF3-034, INF4-012, INF4-013 |
 | t032 | Edição e formatação de slides | 11 | 3 | 5 | 3 | Com questão | INF3-034, INF4-012, INF5-019 |
 | t033 | Animações | 12 | 2 | 7 | 3 | Com questão | INF3-035, INF4-014, INF5-020 |
 | t033 | Transições | 11 | 5 | 4 | 2 | Com questão | INF3-035, INF4-015, INF5-020 |
@@ -344,13 +344,13 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t034 | Apresentar (modo de apresentação, F5) | 18 | 8 | 8 | 2 | Com questão | INF3-036, INF3-037, INF4-016 |
 | t034 | Impressão de apresentações (folhetos, anotações) | 12 | 1 | 8 | 3 | Com questão | INF4-016, INF6-040, INF7-020 |
 | t034 | Atalhos e menus do PowerPoint | 12 | 8 | 3 | 1 | Com questão | INF3-036, INF5-021, INF6-039 |
-| t035 | Envio de e-mail (Para, Cc, Cco, anexos) | 13 | 5 | 5 | 3 | Com questão | INF2-005, INF4-017, INF5-022 |
+| t035 | Envio de e-mail (Para, Cc, Cco, anexos) | 14 | 6 | 5 | 3 | Com questão | INF2-005, INF4-017, INF5-022 |
 | t035 | Pastas, regras e organização | 10 | 3 | 3 | 4 | Com questão | INF4-017, INF4-018, INF6-042 |
 | t035 | Calendário, reuniões, contatos e tarefas | 11 | 3 | 4 | 4 | Com questão | INF6-041, INF8-024, INF10-019 |
-| t036 | Abas, janelas e navegação anônima | 15 | 8 | 3 | 4 | Com questão | INF2-006, INF4-019, INF6-043 |
-| t036 | Histórico, downloads, favoritos | 13 | 5 | 5 | 3 | Com questão | INF2-006, INF4-020, INF5-023 |
+| t036 | Abas, janelas e navegação anônima | 16 | 8 | 4 | 4 | Com questão | INF2-006, INF4-019, INF6-043 |
+| t036 | Histórico, downloads, favoritos | 14 | 5 | 6 | 3 | Com questão | INF2-006, INF4-020, INF5-023 |
 | t036 | Atalhos do Chrome | 16 | 10 | 3 | 3 | Com questão | INF4-019, INF5-023, INF6-043 |
-| t036 | Segurança e privacidade no navegador (cookies, cadeado, https) | 13 | 4 | 5 | 4 | Com questão | INF2-006, INF4-020, INF7-022 |
+| t036 | Segurança e privacidade no navegador (cookies, cadeado, https) | 14 | 4 | 6 | 4 | Com questão | INF2-006, INF4-020, INF7-022 |
 | t037 | Vírus | 13 | 2 | 6 | 5 | Com questão | INF2-007, INF6-046, INF7-023 |
 | t037 | Cavalo de Troia (trojan) | 11 | 6 | 3 | 2 | Com questão | INF4-021, INF7-023, INF10-020 |
 | t037 | Worm | 12 | 3 | 7 | 2 | Com questão | INF2-007, INF4-022, INF5-024 |
@@ -450,24 +450,24 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 |---|---|---:|---:|---:|---:|---|---|
 | t061 | Princípios expressos (LIMPE) | 12 | 5 | 5 | 2 | Com questão | ADM-001, ADM-002, ADM3-001 |
 | t061 | Supremacia e indisponibilidade do interesse público | 12 | 8 | 1 | 3 | Com questão | ADM5-002, ADM6-002, ADM10-001 |
-| t061 | Autotutela, segurança jurídica e motivação | 11 | 3 | 6 | 2 | Com questão | ADM-003, ADM5-002, ADM7-001 |
+| t061 | Autotutela, segurança jurídica e motivação | 12 | 3 | 7 | 2 | Com questão | ADM-003, ADM5-002, ADM7-001 |
 | t061 | Razoabilidade, proporcionalidade, continuidade e especialidade | 14 | 5 | 7 | 2 | Com questão | ADM-003, ADM5-001, ADM7-001 |
 | t062 | Administração direta (órgãos, desconcentração) | 19 | 8 | 5 | 6 | Com questão | ADM-004, ADM3-003, ADM3-004 |
 | t062 | Administração indireta (entidades) | 16 | 7 | 3 | 6 | Com questão | ADM-004, ADM3-004, ADM5-003 |
 | t062 | Controle/tutela e vinculação ministerial | 11 | 3 | 3 | 5 | Com questão | ADM3-004, ADM8-002, ADM10-002 |
-| t063 | Centralização x descentralização | 15 | 4 | 7 | 4 | Com questão | ADM-006, ADM3-006, ADM5-004 |
-| t063 | Descentralização por outorga e por delegação | 11 | 3 | 5 | 3 | Com questão | ADM-006, ADM3-006, ADM7-002 |
-| t063 | Desconcentração | 11 | 6 | 2 | 3 | Com questão | ADM-005, ADM5-004, ADM6-005 |
+| t063 | Centralização x descentralização | 16 | 4 | 8 | 4 | Com questão | ADM-006, ADM3-006, ADM5-004 |
+| t063 | Descentralização por outorga e por delegação | 12 | 3 | 6 | 3 | Com questão | ADM-006, ADM3-006, ADM7-002 |
+| t063 | Desconcentração | 12 | 7 | 2 | 3 | Com questão | ADM-005, ADM5-004, ADM6-005 |
 | t064 | Autarquias | 12 | 4 | 6 | 2 | Com questão | ADM-007, ADM-008, ADM5-005 |
 | t064 | Fundações públicas | 11 | 1 | 6 | 4 | Com questão | ADM-008, ADM5-005, ADM6-007 |
 | t064 | Empresas públicas | 11 | 4 | 4 | 3 | Com questão | ADM-008, ADM3-005, ADM5-005 |
 | t064 | Sociedades de economia mista | 12 | 4 | 6 | 2 | Com questão | ADM-008, ADM-009, ADM2-025 |
-| t065 | Poder hierárquico (delegação, avocação, revisão) | 13 | 2 | 7 | 4 | Com questão | ADM-010, ADM3-007, ADM3-008 |
+| t065 | Poder hierárquico (delegação, avocação, revisão) | 15 | 3 | 8 | 4 | Com questão | ADM-010, ADM3-007, ADM3-008 |
 | t065 | Poder disciplinar | 11 | 4 | 5 | 2 | Com questão | ADM-011, ADM6-008, ADM8-004 |
 | t066 | Poder regulamentar (decretos, regulamentos) | 11 | 3 | 3 | 5 | Com questão | ADM-013, ADM3-009, ADM5-008 |
-| t066 | Poder de polícia (conceito, atributos, ciclo) | 14 | 5 | 3 | 6 | Com questão | ADM-012, ADM2-021, ADM3-010 |
+| t066 | Poder de polícia (conceito, atributos, ciclo) | 16 | 6 | 3 | 7 | Com questão | ADM-012, ADM2-021, ADM3-010 |
 | t067 | Excesso de poder | 10 | 5 | 4 | 1 | Com questão | ADM3-011, ADM5-010, ADM6-011 |
-| t067 | Desvio de poder (finalidade) | 10 | 3 | 5 | 2 | Com questão | ADM2-022, ADM3-011, ADM5-010 |
+| t067 | Desvio de poder (finalidade) | 11 | 3 | 5 | 3 | Com questão | ADM2-022, ADM3-011, ADM5-010 |
 | t067 | Omissão e uso regular do poder | 11 | 2 | 5 | 4 | Com questão | ADM2-022, ADM3-011, ADM3-012 |
 | t068 | Cargo público | 10 | 2 | 4 | 4 | Com questão | ADM2-028, ADM5-011, ADM6-012 |
 | t068 | Emprego público | 11 | 4 | 2 | 5 | Com questão | ADM6-013, ADM7-007, ADM10-003 |
@@ -545,7 +545,7 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t085 | Readaptação, reversão, aproveitamento, reintegração e recondução | 20 | 2 | 11 | 7 | Com questão | LEG-007, LEG2-015, LEG3-005 |
 | t085 | Vacância | 17 | 6 | 7 | 4 | Com questão | LEG-004, LEG-007, LEG3-005 |
 | t085 | Remoção e redistribuição | 20 | 9 | 7 | 4 | Com questão | LEG3-006, LEG5-005, LEG5-006 |
-| t085 | Substituição | 14 | 4 | 5 | 5 | Com questão | LEG7-003, LEG8-002, LEG10-002 |
+| t085 | Substituição | 15 | 4 | 5 | 6 | Com questão | LEG7-003, LEG8-002, LEG10-002 |
 | t086 | Vencimento e remuneração | 23 | 7 | 7 | 9 | Com questão | LEG-008, LEG-009, LEG-011 |
 | t086 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 16 | 5 | 6 | 5 | Com questão | LEG-009, LEG-010, LEG3-010 |
 | t086 | Gratificações e adicionais | 16 | 5 | 8 | 3 | Com questão | LEG-009, LEG-011, LEG3-007 |
@@ -566,23 +566,23 @@ Gerado em 29/12/2026 (lote 124) por `ferramentas/cobertura.py`, a partir de `edi
 | t091 | Comissão de inquérito e fases do PAD | 25 | 3 | 12 | 10 | Com questão | LEG2-011, LEG2-012, LEG5-020 |
 | t091 | Defesa, relatório e julgamento | 17 | 3 | 10 | 4 | Com questão | LEG2-012, LEG2-013, LEG5-020 |
 | t091 | Revisão do processo | 15 | 2 | 6 | 7 | Com questão | LEG5-021, LEG10-005, LEG12-011 |
-| t092 | Princípios e critérios do processo (art. 2º) | 16 | 4 | 6 | 6 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
-| t092 | Direitos e deveres do administrado | 14 | 6 | 4 | 4 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
+| t092 | Princípios e critérios do processo (art. 2º) | 17 | 5 | 6 | 6 | Com questão | LEG3-023, LEG3-025, LEG10-006 |
+| t092 | Direitos e deveres do administrado | 15 | 7 | 4 | 4 | Com questão | LEG3-022, LEG3-023, LEG10-006 |
 | t092 | Início, legitimados, competência, impedimento e suspeição | 21 | 6 | 6 | 9 | Com questão | LEG6-018, LEG6-019, LEG10-008 |
-| t092 | Forma, tempo, lugar, comunicação e prazos | 37 | 8 | 13 | 16 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
-| t092 | Instrução, decisão e motivação | 41 | 4 | 17 | 20 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
+| t092 | Forma, tempo, lugar, comunicação e prazos | 39 | 9 | 13 | 17 | Com questão | LEG3-023, LEG3-025, LEG8-011 |
+| t092 | Instrução, decisão e motivação | 42 | 4 | 17 | 21 | Com questão | LEG3-023, LEG3-024, LEG6-017 |
 | t092 | Anulação, revogação, convalidação e decadência | 17 | 5 | 6 | 6 | Com questão | LEG3-024, LEG8-011, LEG10-009 |
 | t092 | Recurso administrativo e revisão | 27 | 5 | 9 | 13 | Com questão | LEG5-023, LEG5-024, LEG6-019 |
-| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 15 | 5 | 4 | 6 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
+| t093 | Atos que importam enriquecimento ilícito (art. 9º) | 16 | 5 | 5 | 6 | Com questão | LEG7-008, LEG8-012, LEG9-007 |
 | t093 | Atos que causam lesão ao erário (art. 10) | 16 | 2 | 6 | 8 | Com questão | LEG5-025, LEG8-013, LEG10-010 |
-| t093 | Atos contra os princípios (art. 11) | 15 | 4 | 6 | 5 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
-| t093 | Sanções (art. 12) e dolo | 43 | 10 | 15 | 18 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
+| t093 | Atos contra os princípios (art. 11) | 16 | 5 | 6 | 5 | Com questão | LEG7-009, LEG8-014, LEG10-011 |
+| t093 | Sanções (art. 12) e dolo | 44 | 10 | 16 | 18 | Com questão | LEG3-026, LEG5-025, LEG5-026 |
 | t093 | Processo, prescrição, acordo e sujeitos | 19 | 3 | 7 | 9 | Com questão | LEG5-026, LEG6-020, LEG8-014 |
-| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 65 | 26 | 19 | 20 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
-| t094 | Princípios (art. 6º) | 16 | 7 | 5 | 4 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
+| t094 | Conceitos (dado pessoal, sensível, anonimizado, titular) | 67 | 26 | 20 | 21 | Com questão | LEG2-016, LEG2-017, LEG4-005 |
+| t094 | Princípios (art. 6º) | 18 | 8 | 6 | 4 | Com questão | LEG4-005, LEG5-027, LEG5-028 |
 | t094 | Bases legais do tratamento (arts. 7º e 11) | 25 | 4 | 11 | 10 | Com questão | LEG5-027, LEG6-023, LEG7-010 |
 | t094 | Direitos do titular (art. 18) | 18 | 6 | 7 | 5 | Com questão | LEG2-018, LEG4-005, LEG5-027 |
-| t094 | Agentes de tratamento e encarregado | 30 | 14 | 8 | 8 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
+| t094 | Agentes de tratamento e encarregado | 32 | 14 | 9 | 9 | Com questão | LEG2-016, LEG4-006, LEG6-023 |
 | t094 | Crianças e adolescentes; poder público | 14 | 2 | 6 | 6 | Com questão | LEG5-028, LEG7-010, LEG10-012 |
 | t094 | ANPD, sanções e incidentes de segurança | 16 | 5 | 5 | 6 | Com questão | LEG4-006, LEG8-015, LEG10-013 |
 | t095 | Conceito de pessoa com deficiência e avaliação | 14 | 8 | 3 | 3 | Com questão | LEG2-019, LEG4-007, LEG7-011 |
