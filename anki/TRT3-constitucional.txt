@@ -89,3 +89,35 @@ Estabilidade do dirigente sindical (art. 8º, VIII)	Desde o registro da candidat
 De quem é exigível a contribuição confederativa?	Só dos filiados ao sindicato (Súmula Vinculante 40).	TRT3::Constitucional::t043
 Quem decide sobre a oportunidade da greve (art. 9º)?	Os trabalhadores; a lei define os serviços essenciais e o atendimento das necessidades inadiáveis.	TRT3::Constitucional::t043
 Quando a CF assegura representante dos empregados na empresa (art. 11)?	Nas empresas com mais de 200 empregados, com a eleição de um representante.	TRT3::Constitucional::t043
+Nascido no Brasil de pais estrangeiros é brasileiro nato?	Sim, salvo se os pais estiverem a serviço de seu país (art. 12, I, a).	TRT3::Constitucional::t044
+Nascido no exterior de pai ou mãe brasileiros: quando é nato?	Se qualquer deles estiver a serviço do Brasil, ou se for registrado em repartição brasileira, ou se vier residir no Brasil e optar, após a maioridade, pela nacionalidade.	TRT3::Constitucional::t044
+Requisitos da naturalização para originários de países de língua portuguesa	Residência por 1 ano ininterrupto e idoneidade moral (art. 12, II, a).	TRT3::Constitucional::t044
+Requisitos da naturalização extraordinária (art. 12, II, b)	Residência no Brasil há mais de 15 anos ininterruptos, sem condenação penal, e requerimento.	TRT3::Constitucional::t044
+Cargos privativos de brasileiro nato (art. 12, § 3º)	Presidente e Vice, Presidente da Câmara, Presidente do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa.	TRT3::Constitucional::t044
+Quem pode estabelecer distinções entre natos e naturalizados?	Só a Constituição (art. 12, § 2º).	TRT3::Constitucional::t044
+Hipóteses de perda da nacionalidade após a EC 131/2023	Cancelamento judicial da naturalização por fraude ou atentado à ordem constitucional, e pedido expresso, salvo se gerar apatridia.	TRT3::Constitucional::t044
+Adquirir outra nacionalidade faz perder a brasileira?	Não automaticamente; a EC 131/2023 extinguiu essa hipótese.	TRT3::Constitucional::t044
+Situação do português com residência permanente no Brasil (art. 12, § 1º)	Havendo reciprocidade, tem os direitos de brasileiro, salvo os casos da Constituição.	TRT3::Constitucional::t044
+Quando o brasileiro naturalizado pode ser extraditado? (art. 5º, LI)	Por crime comum praticado antes da naturalização ou por envolvimento comprovado em tráfico de drogas.	TRT3::Constitucional::t044
+Símbolos da República (art. 13, § 1º)	Bandeira, hino, armas e selo nacionais.	TRT3::Constitucional::t044
+Para quem o voto é facultativo? (art. 14, § 1º, II)	Analfabetos, maiores de 70 anos e maiores de 16 e menores de 18 anos.	TRT3::Constitucional::t045
+Quem não pode alistar-se como eleitor? (art. 14, § 2º)	Os estrangeiros e, durante o serviço militar obrigatório, os conscritos.	TRT3::Constitucional::t045
+Condições de elegibilidade (art. 14, § 3º)	Nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, domicílio eleitoral na circunscrição, filiação partidária e idade mínima.	TRT3::Constitucional::t045
+Idade mínima para Presidente, Vice e Senador	35 anos.	TRT3::Constitucional::t045
+Idade mínima para Governador e Vice	30 anos.	TRT3::Constitucional::t045
+Idade mínima para Deputado, Prefeito, Vice-Prefeito e juiz de paz	21 anos.	TRT3::Constitucional::t045
+Idade mínima para Vereador	18 anos.	TRT3::Constitucional::t045
+Quem é absolutamente inelegível? (art. 14, § 4º)	Os inalistáveis e os analfabetos.	TRT3::Constitucional::t045
+Inelegibilidade por parentesco (art. 14, § 7º)	No território do titular, cônjuge e parentes até o 2º grau ou por adoção dos chefes do Executivo e de quem os substituiu nos 6 meses anteriores, salvo se já titulares e candidatos à reeleição.	TRT3::Constitucional::t045
+Hipóteses de perda ou suspensão dos direitos políticos (art. 15)	Cancelamento da naturalização, incapacidade civil absoluta, condenação criminal transitada em julgado, recusa de obrigação a todos imposta e improbidade administrativa; a cassação é vedada.	TRT3::Constitucional::t045
+Princípio da anterioridade eleitoral (art. 16)	A lei que altera o processo eleitoral vigora na publicação, mas não se aplica à eleição que ocorra até 1 ano da data de sua vigência.	TRT3::Constitucional::t045
+Quem compõe a organização político-administrativa do Brasil? (art. 18)	União, Estados, Distrito Federal e Municípios, todos autônomos.	TRT3::Constitucional::t046
+Território Federal é ente federativo?	Não; integra a União (art. 18, § 2º).	TRT3::Constitucional::t046
+Quem é soberano na federação brasileira?	A República Federativa do Brasil; os entes têm apenas autonomia.	TRT3::Constitucional::t046
+Instrumento para criar, transformar em Estado ou reintegrar Território	Lei complementar (art. 18, § 2º).	TRT3::Constitucional::t046
+Requisitos para incorporação, subdivisão ou desmembramento de Estados (art. 18, § 3º)	Plebiscito da população diretamente interessada e lei complementar do Congresso Nacional.	TRT3::Constitucional::t046
+Requisitos para criação, incorporação, fusão e desmembramento de Municípios (art. 18, § 4º)	Lei estadual, no período fixado em lei complementar federal, após Estudos de Viabilidade Municipal e plebiscito das populações envolvidas.	TRT3::Constitucional::t046
+Até quando a EC 57/2008 convalidou a criação de Municípios? (ADCT, art. 96)	Os criados até 31/12/2006.	TRT3::Constitucional::t046
+Vedações do art. 19 aos entes federativos	Estabelecer ou subvencionar cultos (salvo colaboração de interesse público), recusar fé a documentos públicos e criar distinções entre brasileiros ou preferências entre si.	TRT3::Constitucional::t046
+A forma federativa pode ser abolida por emenda constitucional?	Não; é cláusula pétrea (art. 60, § 4º, I).	TRT3::Constitucional::t046
+Capital Federal (art. 18, § 1º)	Brasília.	TRT3::Constitucional::t046

@@ -1,0 +1,132 @@
+{
+ "t": "t046",
+ "m": "Noções de Direito Constitucional",
+ "a": "Organização do Estado e Administração Pública",
+ "s": "Organização político-administrativa",
+ "criado": "2026-12-30",
+ "base": "CF/1988, arts. 1º, 18 e 19, e art. 60, § 4º, I; ADCT, art. 96 (EC 57/2008).",
+ "resumo": "## Visão geral\nO Brasil é uma **federação**: o poder político se reparte entre entes **autônomos**, sem hierarquia entre eles. A organização político-administrativa compreende a **União**, os **Estados**, o **Distrito Federal** e os **Municípios**, **todos autônomos** (art. 18). **Territórios** não são entes federativos: integram a União. A forma federativa é **cláusula pétrea** (art. 60, § 4º, I), e a federação é **indissolúvel** (art. 1º).\n\n## 1. Entes federativos e autonomia\n- **Entes**: União, Estados, DF e Municípios. **Território** não é ente.\n- **Autonomia** é diferente de **soberania**. Soberana é a **República Federativa do Brasil**; os entes têm só autonomia.\n- A autonomia se apoia em quatro capacidades: **auto-organização** (constituição ou lei orgânica própria), **autogoverno** (eleger seus representantes), **autoadministração** (prestar seus serviços) e **autolegislação** (fazer suas leis).\n- **Capital Federal**: **Brasília** (§ 1º).\n\n## 2. Territórios Federais (art. 18, § 2º)\n- **Integram a União**.\n- Sua **criação**, **transformação em Estado** ou **reintegração** ao Estado de origem são reguladas em **lei complementar**.\n- Hoje **não existe** nenhum Território Federal.\n\n## 3. Estados (art. 18, § 3º)\n- Podem **incorporar-se** entre si, **subdividir-se** ou **desmembrar-se** para se anexarem a outros ou formarem novos Estados ou Territórios.\n- Requisitos: aprovação da **população diretamente interessada**, por **plebiscito**, e do **Congresso Nacional**, por **lei complementar**.\n\n## 4. Municípios (art. 18, § 4º)\n- **Criação, incorporação, fusão e desmembramento** se fazem por **lei estadual**.\n- Requisitos, nesta ordem:\n  - período fixado em **lei complementar federal**;\n  - **Estudos de Viabilidade Municipal**, apresentados e publicados na forma da lei;\n  - **consulta prévia**, por **plebiscito**, às populações dos Municípios envolvidos.\n- Como a lei complementar federal ainda não foi editada, novos Municípios não podem ser criados validamente. A EC 57/2008 convalidou os criados até **31/12/2006** (ADCT, art. 96).\n\n## 5. Vedações aos entes (art. 19)\nÉ vedado à União, aos Estados, ao DF e aos Municípios:\n- **I)** **estabelecer cultos religiosos ou igrejas**, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de **dependência ou aliança**, ressalvada a **colaboração de interesse público**, na forma da lei (Estado **laico**);\n- **II)** **recusar fé** aos documentos públicos;\n- **III)** **criar distinções** entre brasileiros ou **preferências** entre si.\n\n## Quadro comparativo\n| Alteração | Instrumento | Consulta à população |\n|---|---|---|\n| Estados (incorporação, subdivisão, desmembramento) | Lei complementar do Congresso Nacional | Plebiscito da população diretamente interessada |\n| Municípios (criação, incorporação, fusão, desmembramento) | Lei estadual, no período da LC federal, após estudos de viabilidade | Plebiscito das populações dos Municípios envolvidos |\n| Territórios (criação, transformação, reintegração) | Lei complementar | Conforme a lei complementar |\n\n## Pontos de memorização\n- Entes: **União, Estados, DF e Municípios**, todos **autônomos**.\n- **Território** integra a União; não é ente.\n- Soberania é da **República Federativa do Brasil**.\n- Estados: **plebiscito + lei complementar federal**.\n- Municípios: **lei estadual**, período da **LC federal**, **estudos de viabilidade** e **plebiscito**.\n- Art. 19: não pode ter **religião oficial**, **recusar fé** a documento público nem **criar distinções** entre brasileiros.\n\n## Pegadinhas de prova\n> \"Os Territórios Federais são entes da federação\": **errado**. Integram a **União**.\n> \"A União é soberana e os Estados são autônomos\": **errado**. A União também é só **autônoma**; soberana é a **República Federativa do Brasil**.\n> \"A criação de Municípios depende de lei complementar estadual\": **errado**. É **lei estadual** (ordinária), no período fixado em **lei complementar federal**.\n> \"O desmembramento de Estado exige referendo\": **errado**. Exige **plebiscito** e **lei complementar** do Congresso.\n> \"O Estado brasileiro não pode colaborar com entidades religiosas em nenhuma hipótese\": **errado**. Admite-se a **colaboração de interesse público**, na forma da lei.\n\n## Revisão rápida\nA organização político-administrativa do Brasil reúne União, Estados, DF e Municípios, todos autônomos e sem hierarquia, com Brasília como Capital Federal. Territórios integram a União e dependem de lei complementar. Estados se alteram por plebiscito da população interessada e lei complementar do Congresso; Municípios, por lei estadual dentro do período fixado em lei complementar federal, depois de estudos de viabilidade e plebiscito. O art. 19 proíbe os entes de adotar ou subvencionar cultos, ressalvada a colaboração de interesse público, de recusar fé a documentos públicos e de criar distinções entre brasileiros ou preferências entre si.",
+ "mapa": {
+  "n": "Organização político-administrativa",
+  "c": [
+   {
+    "n": "Entes autônomos",
+    "c": [
+     {
+      "n": "União, Estados, DF, Municípios"
+     },
+     {
+      "n": "Sem hierarquia"
+     },
+     {
+      "n": "Soberania: República Federativa"
+     },
+     {
+      "n": "Auto-organização, autogoverno, autoadministração, autolegislação"
+     }
+    ]
+   },
+   {
+    "n": "Territórios",
+    "c": [
+     {
+      "n": "Integram a União"
+     },
+     {
+      "n": "Lei complementar"
+     },
+     {
+      "n": "Nenhum hoje"
+     }
+    ]
+   },
+   {
+    "n": "Estados",
+    "c": [
+     {
+      "n": "Incorporar, subdividir, desmembrar"
+     },
+     {
+      "n": "Plebiscito"
+     },
+     {
+      "n": "Lei complementar federal"
+     }
+    ]
+   },
+   {
+    "n": "Municípios",
+    "c": [
+     {
+      "n": "Lei estadual"
+     },
+     {
+      "n": "Período da LC federal"
+     },
+     {
+      "n": "Estudos de viabilidade"
+     },
+     {
+      "n": "Plebiscito"
+     }
+    ]
+   },
+   {
+    "n": "Vedações (art. 19)",
+    "c": [
+     {
+      "n": "Estado laico"
+     },
+     {
+      "n": "Não recusar fé a documentos"
+     },
+     {
+      "n": "Sem distinções entre brasileiros"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quem compõe a organização político-administrativa do Brasil? (art. 18)",
+   "União, Estados, Distrito Federal e Municípios, todos autônomos."
+  ],
+  [
+   "Território Federal é ente federativo?",
+   "Não; integra a União (art. 18, § 2º)."
+  ],
+  [
+   "Quem é soberano na federação brasileira?",
+   "A República Federativa do Brasil; os entes têm apenas autonomia."
+  ],
+  [
+   "Instrumento para criar, transformar em Estado ou reintegrar Território",
+   "Lei complementar (art. 18, § 2º)."
+  ],
+  [
+   "Requisitos para incorporação, subdivisão ou desmembramento de Estados (art. 18, § 3º)",
+   "Plebiscito da população diretamente interessada e lei complementar do Congresso Nacional."
+  ],
+  [
+   "Requisitos para criação, incorporação, fusão e desmembramento de Municípios (art. 18, § 4º)",
+   "Lei estadual, no período fixado em lei complementar federal, após Estudos de Viabilidade Municipal e plebiscito das populações envolvidas."
+  ],
+  [
+   "Até quando a EC 57/2008 convalidou a criação de Municípios? (ADCT, art. 96)",
+   "Os criados até 31/12/2006."
+  ],
+  [
+   "Vedações do art. 19 aos entes federativos",
+   "Estabelecer ou subvencionar cultos (salvo colaboração de interesse público), recusar fé a documentos públicos e criar distinções entre brasileiros ou preferências entre si."
+  ],
+  [
+   "A forma federativa pode ser abolida por emenda constitucional?",
+   "Não; é cláusula pétrea (art. 60, § 4º, I)."
+  ],
+  [
+   "Capital Federal (art. 18, § 1º)",
+   "Brasília."
+  ]
+ ]
+}

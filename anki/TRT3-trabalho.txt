@@ -100,3 +100,66 @@ Responsabilidade da tomadora no trabalho temporário	Subsidiária pelas obrigaç
 O dono da obra responde pelas dívidas trabalhistas do empreiteiro (OJ 191)?	Não, salvo se for empresa construtora ou incorporadora.	TRT3::D._Trabalho::t104
 Quarentena na terceirização (Lei 6.019, art. 5º-D)	O empregado demitido não pode prestar serviços à antiga empregadora como terceirizado antes de 18 meses da demissão.	TRT3::D._Trabalho::t104
 Responsabilidade do empreiteiro principal na subempreitada (art. 455)	Os empregados do subempreiteiro podem reclamar também contra o empreiteiro principal, que tem ação regressiva.	TRT3::D._Trabalho::t104
+Formas do contrato individual de trabalho (arts. 442 e 443)	Tácito ou expresso, verbal ou escrito, por prazo determinado, indeterminado ou para trabalho intermitente.	TRT3::D._Trabalho::t105
+Hipóteses do contrato por prazo determinado (art. 443, § 2º)	Serviço cuja natureza ou transitoriedade justifique o prazo, atividades empresariais transitórias e contrato de experiência.	TRT3::D._Trabalho::t105
+Prazos máximos do contrato a termo e da experiência (art. 445)	2 anos para o contrato por prazo determinado e 90 dias para o de experiência.	TRT3::D._Trabalho::t105
+Quantas prorrogações admite o contrato a prazo?	Uma; prorrogado mais de uma vez, passa a vigorar sem prazo (art. 451). A experiência também, dentro de 90 dias (Súmula 188).	TRT3::D._Trabalho::t105
+Novo contrato a prazo com o mesmo empregado em menos de 6 meses (art. 452)	Presume-se por prazo indeterminado, salvo se o anterior terminou pela execução de serviços especializados ou por certos acontecimentos.	TRT3::D._Trabalho::t105
+Empregador rompe antecipadamente o contrato a prazo sem justa causa (art. 479)	Paga indenização de metade da remuneração a que o empregado teria direito até o termo.	TRT3::D._Trabalho::t105
+Empregado rompe antecipadamente o contrato a prazo (art. 480)	Indeniza os prejuízos do empregador, até o valor que o empregado receberia nas mesmas condições.	TRT3::D._Trabalho::t105
+Efeito da cláusula assecuratória do direito recíproco de rescisão (art. 481)	Exercido o direito, aplicam-se as regras do contrato por prazo indeterminado, inclusive o aviso-prévio.	TRT3::D._Trabalho::t105
+Tempo máximo de experiência prévia que o empregador pode exigir (art. 442-A)	6 meses no mesmo tipo de atividade.	TRT3::D._Trabalho::t105
+Diferença entre trabalho ilícito e trabalho proibido	Ilícito (atividade criminosa) gera contrato nulo sem efeitos (OJ 199); proibido gera efeitos até a nulidade, com pagamento pelo trabalho feito.	TRT3::D._Trabalho::t105
+Requisitos do empregado hipersuficiente (art. 444, parágrafo único)	Diploma de nível superior e salário mensal igual ou superior a 2 vezes o teto dos benefícios do RGPS.	TRT3::D._Trabalho::t105
+Requisitos da alteração lícita do contrato (art. 468)	Mútuo consentimento e ausência de prejuízo direto ou indireto ao empregado, cumulativamente, sob pena de nulidade.	TRT3::D._Trabalho::t106
+A reversão ao cargo efetivo de quem deixa a função de confiança é alteração ilícita?	Não (art. 468, § 1º); com ou sem justo motivo, a gratificação não se mantém nem se incorpora (§ 2º).	TRT3::D._Trabalho::t106
+Transferido do turno noturno para o diurno, o empregado mantém o adicional noturno?	Não; perde o direito ao adicional (Súmula 265).	TRT3::D._Trabalho::t106
+Mudança do teletrabalho para o presencial (art. 75-C, § 2º)	Por determinação do empregador, com prazo de transição mínimo de 15 dias e aditivo contratual.	TRT3::D._Trabalho::t106
+O que é transferência para o art. 469?	A mudança de local de trabalho que acarreta necessariamente a mudança de domicílio do empregado.	TRT3::D._Trabalho::t106
+Quando a transferência sem anuência é lícita?	Para cargo de confiança ou contrato com cláusula de transferência, havendo real necessidade de serviço, e na extinção do estabelecimento.	TRT3::D._Trabalho::t106
+Transferência de cargo de confiança sem comprovação da necessidade (Súmula 43)	Presume-se abusiva.	TRT3::D._Trabalho::t106
+Adicional de transferência (art. 469, § 3º)	No mínimo 25% do salário, enquanto durar a transferência provisória.	TRT3::D._Trabalho::t106
+O adicional de transferência é devido ao ocupante de cargo de confiança? (OJ 113)	Sim, se a transferência for provisória; não é devido na definitiva.	TRT3::D._Trabalho::t106
+Quem paga as despesas da transferência? (art. 470)	O empregador.	TRT3::D._Trabalho::t106
+Redução do salário do empregado é possível?	Só por convenção ou acordo coletivo (CF, art. 7º, VI).	TRT3::D._Trabalho::t106
+Diferença entre interrupção e suspensão do contrato	Interrupção: salário pago e tempo computado. Suspensão: sem salário e, em regra, sem contagem do tempo.	TRT3::D._Trabalho::t107
+Faltas pelo falecimento de cônjuge, ascendente, descendente ou irmão (art. 473, I)	Até 2 dias consecutivos, sem prejuízo do salário.	TRT3::D._Trabalho::t107
+Faltas por casamento (art. 473, II)	Até 3 dias consecutivos.	TRT3::D._Trabalho::t107
+Falta para doação voluntária de sangue (art. 473, IV)	1 dia a cada 12 meses de trabalho.	TRT3::D._Trabalho::t107
+Afastamento por doença: quando é interrupção e quando é suspensão?	Os 15 primeiros dias, pagos pelo empregador, são interrupção; do 16º dia em diante, com benefício do INSS, é suspensão.	TRT3::D._Trabalho::t107
+Limite da suspensão disciplinar (art. 474)	30 dias consecutivos; acima disso, importa rescisão injusta do contrato.	TRT3::D._Trabalho::t107
+Suspensão para qualificação profissional (art. 476-A)	De 2 a 5 meses, prevista em convenção ou acordo coletivo e com aquiescência formal do empregado.	TRT3::D._Trabalho::t107
+Efeito da greve sobre o contrato (Lei 7.783, art. 7º)	Suspende o contrato; as relações do período são regidas por acordo, convenção, laudo arbitral ou decisão da Justiça do Trabalho.	TRT3::D._Trabalho::t107
+Empregado eleito diretor (Súmula 269)	Tem o contrato suspenso e o tempo não computado, salvo se permanecer a subordinação jurídica.	TRT3::D._Trabalho::t107
+O que há de especial no serviço militar e no acidente do trabalho?	Não há salário, mas o tempo conta para indenização e estabilidade (art. 4º, § 1º) e o FGTS continua a ser depositado.	TRT3::D._Trabalho::t107
+Licença-paternidade a partir de 1º/01/2027	10 dias, pela Lei 15.371/2026 (hoje são 5 dias).	TRT3::D._Trabalho::t107
+O rol de justas causas é exemplificativo ou taxativo?	Taxativo: a falta precisa estar prevista em lei (art. 482 e dispositivos esparsos).	TRT3::D._Trabalho::t108
+Diferença entre indisciplina e insubordinação (art. 482, h)	Indisciplina é descumprir ordens gerais; insubordinação é descumprir ordem pessoal e direta do superior.	TRT3::D._Trabalho::t108
+Condenação criminal como justa causa (art. 482, d)	Exige trânsito em julgado e que não tenha havido suspensão da execução da pena.	TRT3::D._Trabalho::t108
+Quando se presume o abandono de emprego? (Súmula 32)	Quando o empregado não retorna ao serviço em 30 dias após a cessação do benefício previdenciário nem justifica a ausência.	TRT3::D._Trabalho::t108
+Justa causa incluída pela Reforma de 2017 (art. 482, m)	Perda da habilitação ou dos requisitos legais para a profissão, em decorrência de conduta dolosa do empregado.	TRT3::D._Trabalho::t108
+Recusa injustificada ao uso de EPI (art. 158, parágrafo único)	Constitui ato faltoso do empregado.	TRT3::D._Trabalho::t108
+Requisitos para aplicar a justa causa	Tipicidade, gravidade e proporcionalidade, imediatidade (sob pena de perdão tácito), non bis in idem e nexo causal.	TRT3::D._Trabalho::t108
+Verbas devidas na dispensa por justa causa	Saldo de salário e férias vencidas acrescidas de 1/3.	TRT3::D._Trabalho::t108
+O dispensado por justa causa recebe férias proporcionais e 13º proporcional?	Não (Súmula 171 e Lei 4.090, art. 3º).	TRT3::D._Trabalho::t108
+Como o TST trata o alcoolismo crônico?	Como doença, que pede tratamento, e não como justa causa por embriaguez habitual.	TRT3::D._Trabalho::t108
+De quem é o ônus de provar a justa causa?	Do empregador.	TRT3::D._Trabalho::t108
+O que é a despedida indireta?	A rescisão do contrato por falta grave do empregador (art. 483), com as verbas da dispensa sem justa causa.	TRT3::D._Trabalho::t109
+Hipóteses do art. 483 em que o empregado pode continuar trabalhando enquanto pede a rescisão	Alíneas d (descumprimento do contrato) e g (redução do trabalho por peça ou tarefa), conforme o § 3º.	TRT3::D._Trabalho::t109
+Morte do empregador constituído em empresa individual (art. 483, § 2º)	Faculta ao empregado rescindir o contrato.	TRT3::D._Trabalho::t109
+Pagamento dos salários atrasados em audiência afasta a mora? (Súmula 13)	Não.	TRT3::D._Trabalho::t109
+Mora contumaz (DL 368/1968)	Atraso ou sonegação de salários por período igual ou superior a 3 meses.	TRT3::D._Trabalho::t109
+Proteção constitucional contra despedida arbitrária (CF, art. 7º, I)	Lei complementar com indenização compensatória; até ela, multa de 40% do FGTS (ADCT, art. 10, I).	TRT3::D._Trabalho::t109
+Despedida arbitrária para o membro da CIPA (art. 165)	A que não se funda em motivo disciplinar, técnico, econômico ou financeiro.	TRT3::D._Trabalho::t109
+Opções do empregado na dispensa discriminatória (Lei 9.029, art. 4º)	Reintegração com ressarcimento do período ou percepção em dobro da remuneração do afastamento.	TRT3::D._Trabalho::t109
+Dispensa de portador de HIV ou doença grave estigmatizante (Súmula 443)	Presume-se discriminatória, com direito à reintegração.	TRT3::D._Trabalho::t109
+A dispensa coletiva precisa de autorização sindical? (art. 477-A e Tema 638 do STF)	Não precisa de autorização, mas a dispensa em massa exige intervenção sindical prévia (diálogo).	TRT3::D._Trabalho::t109
+Efeito do PDV previsto em norma coletiva (art. 477-B)	Quitação plena e irrevogável dos direitos da relação de emprego, salvo disposição em contrário.	TRT3::D._Trabalho::t109
+O que é a culpa recíproca? (art. 484)	Faltas graves cometidas por empregado e empregador que levam juntas ao fim do contrato; a indenização é reduzida pela metade.	TRT3::D._Trabalho::t110
+Verbas reduzidas à metade na culpa recíproca (Súmula 14)	Aviso-prévio, 13º salário e férias proporcionais.	TRT3::D._Trabalho::t110
+Multa do FGTS na culpa recíproca	20% (Lei 8.036, art. 18, § 2º).	TRT3::D._Trabalho::t110
+Na culpa recíproca, o empregado saca o FGTS e recebe seguro-desemprego?	Saca o FGTS (art. 20, I), mas não recebe seguro-desemprego.	TRT3::D._Trabalho::t110
+Verbas pela metade no acordo do art. 484-A	Aviso-prévio, se indenizado, e a multa do FGTS (20%); as demais são integrais.	TRT3::D._Trabalho::t110
+Saque do FGTS e seguro-desemprego no acordo do art. 484-A	Saque de até 80% dos depósitos e sem seguro-desemprego.	TRT3::D._Trabalho::t110
+Efeito da força maior que extingue a empresa (art. 502)	A indenização devida ao empregado é paga pela metade.	TRT3::D._Trabalho::t110
+Quem paga a indenização no factum principis? (art. 486)	O governo (municipal, estadual ou federal) responsável pelo ato ou lei que paralisou o trabalho.	TRT3::D._Trabalho::t110

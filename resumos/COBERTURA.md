@@ -59,9 +59,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t041 | Princípios fundamentais | ✔ | ✔ | 15 | 2026-12-26 |
 | t042 | Direitos individuais e coletivos | ✔ | ✔ | 21 | 2026-12-26 |
 | t043 | Direitos sociais | ✔ | ✔ | 19 | 2026-12-26 |
-| t044 | Nacionalidade | | | | |
-| t045 | Direitos políticos | | | | |
-| t046 | Organização político-administrativa | | | | |
+| t044 | Nacionalidade | ✔ | ✔ | 11 | 2026-12-30 |
+| t045 | Direitos políticos | ✔ | ✔ | 11 | 2026-12-30 |
+| t046 | Organização político-administrativa | ✔ | ✔ | 10 | 2026-12-30 |
 | t047 | União, Estados, Municípios, DF e Territórios | | | | |
 | t048 | Administração Pública (disposições gerais) | | | | |
 | t049 | Servidores públicos | | | | |
@@ -135,12 +135,12 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t102 | Poderes do empregador | ✔ | ✔ | 11 | 2026-12-28 |
 | t103 | Grupo econômico e sucessão | ✔ | ✔ | 12 | 2026-12-28 |
 | t104 | Responsabilidade solidária e subsidiária | ✔ | ✔ | 11 | 2026-12-28 |
-| t105 | Contrato individual de trabalho | | | | |
-| t106 | Alterações e jus variandi | | | | |
-| t107 | Suspensão e interrupção | | | | |
-| t108 | Justas causas | | | | |
-| t109 | Despedida indireta, arbitrária e coletiva | | | | |
-| t110 | Culpa recíproca | | | | |
+| t105 | Contrato individual de trabalho | ✔ | ✔ | 11 | 2026-12-30 |
+| t106 | Alterações e jus variandi | ✔ | ✔ | 11 | 2026-12-30 |
+| t107 | Suspensão e interrupção | ✔ | ✔ | 11 | 2026-12-30 |
+| t108 | Justas causas | ✔ | ✔ | 11 | 2026-12-30 |
+| t109 | Despedida indireta, arbitrária e coletiva | ✔ | ✔ | 11 | 2026-12-30 |
+| t110 | Culpa recíproca | ✔ | ✔ | 8 | 2026-12-30 |
 | t111 | Aviso-prévio | | | | |
 | t112 | Estabilidades e garantias provisórias | | | | |
 | t113 | Jornada e horas in itinere | | | | |

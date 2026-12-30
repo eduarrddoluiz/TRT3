@@ -1,0 +1,133 @@
+{
+ "t": "t106",
+ "m": "Noções de Direito do Trabalho",
+ "a": "Contrato e extinção",
+ "s": "Alterações e jus variandi",
+ "criado": "2026-12-30",
+ "base": "CLT, arts. 75-C, 450, 468, 469, 470 e 483, d; CF/1988, art. 7º, VI; Súmulas 29, 43, 51, 265 e 372 do TST; OJ 113 da SDI-1. Conferido com a apostila de Direito do Trabalho (princípio da condição mais benéfica e art. 468).",
+ "resumo": "## Visão geral\nA regra de ouro é o **art. 468**: o contrato só pode ser alterado por **mútuo consentimento** e, ainda assim, **sem prejuízo** direto ou indireto ao empregado, sob pena de **nulidade**. Os dois requisitos são **cumulativos**. Ao lado dela existe o **jus variandi**, o poder do empregador de fazer **pequenos ajustes unilaterais** no modo de executar o trabalho, dentro do razoável. Quando o empregador passa do limite, o empregado pode resistir (**jus resistentiae**) e até pedir a **rescisão indireta** (art. 483, d).\n\n## 1. Alteração lícita (art. 468)\n- Precisa de **mútuo consentimento** e **ausência de prejuízo**. Faltou um, a cláusula é **nula**, ainda que o empregado tenha assinado.\n- Alteração **bilateral e benéfica**: válida.\n- **Condição mais benéfica**: cláusulas do regulamento que **revoguem ou alterem** vantagens só atingem os admitidos **depois** da mudança (Súmula 51, I).\n- **Redução salarial**: só por **convenção ou acordo coletivo** (CF, art. 7º, VI).\n\n## 2. Reversão do cargo de confiança (art. 468, §§ 1º e 2º)\n- Mandar o empregado de volta ao **cargo efetivo**, deixando a função de confiança, **não é alteração unilateral ilícita**.\n- A reversão, **com ou sem justo motivo**, não garante a manutenção da **gratificação**, que **não se incorpora**, qualquer que seja o tempo na função (§ 2º, incluído pela Reforma de 2017). A antiga regra dos 10 anos da Súmula 372, I, não vale para reversões regidas pela lei nova.\n- **Substituição**: o empregado chamado a ocupar, **em comissão, interinamente ou em substituição** eventual ou temporária, cargo diverso tem garantidos a contagem do tempo e a **volta ao cargo anterior** (art. 450).\n\n## 3. Jus variandi: exemplos aceitos\n- Mudar o **horário** dentro do mesmo turno, por necessidade do serviço.\n- Passar do **noturno para o diurno**: o empregado **perde o adicional noturno** (Súmula 265).\n- **Teletrabalho para presencial**, por determinação do empregador, com **transição mínima de 15 dias** e aditivo contratual (art. 75-C, § 2º). O inverso (presencial para teletrabalho) exige **mútuo acordo** (§ 1º).\n\n## 4. Transferência (arts. 469 e 470)\n- **Regra**: o empregador **não pode transferir sem anuência** do empregado para localidade diversa da do contrato.\n- **Só é transferência** a que acarreta **mudança de domicílio**.\n- **Sem anuência, é lícita**: para **cargos de confiança** e contratos com **condição implícita ou explícita** de transferência, desde que haja **real necessidade de serviço** (§ 1º); sem prova dessa necessidade, a transferência **presume-se abusiva** (Súmula 43). Também é lícita quando ocorre a **extinção do estabelecimento** (§ 2º).\n- **Provisória**, por necessidade de serviço (§ 3º): o empregado recebe **adicional de, no mínimo, 25%** do salário **enquanto durar** a situação.\n- O adicional é devido em **toda transferência provisória**, **mesmo** para cargo de confiança ou com previsão contratual; não é devido na **definitiva** (OJ 113).\n- **Despesas** da transferência: por conta do **empregador** (art. 470).\n- Transferido para local **mais distante** da residência: direito ao **suplemento salarial** pelo aumento da despesa de transporte (Súmula 29).\n\n## Quadro comparativo\n| Situação | Precisa de anuência? | Consequência |\n|---|---|---|\n| Alteração do contrato em geral | Sim, e sem prejuízo | Nula se faltar um requisito |\n| Reversão de cargo de confiança | Não | Perde a gratificação, sem incorporação |\n| Noturno para diurno | Não | Perde o adicional noturno |\n| Teletrabalho para presencial | Não | Transição de 15 dias |\n| Presencial para teletrabalho | Sim | Aditivo contratual |\n| Transferência com mudança de domicílio | Sim, salvo exceções do art. 469 | Provisória: adicional de 25% |\n\n## Pontos de memorização\n- Art. 468: **mútuo consentimento + sem prejuízo**, os dois juntos.\n- Reversão do cargo de confiança: lícita, **sem incorporar** a gratificação.\n- Transferência só existe se **mudar o domicílio**.\n- Cargo de confiança e cláusula de transferência: lícita **com real necessidade** (Súmula 43).\n- Provisória: **25%** enquanto durar, até para cargo de confiança (OJ 113).\n- Despesas: **do empregador**.\n\n## Pegadinhas de prova\n> \"Com a concordância do empregado, qualquer alteração contratual é válida\": **errado**. Também não pode haver **prejuízo** (art. 468).\n> \"Após 10 anos na função de confiança, a gratificação incorpora-se ao salário\": **errado** pela regra atual (art. 468, § 2º).\n> \"Transferir o empregado para outro bairro da mesma cidade, sem mudar o domicílio, exige anuência\": **errado**. Não é transferência para o art. 469.\n> \"O adicional de transferência não é devido ao ocupante de cargo de confiança\": **errado**. É devido se a transferência for **provisória** (OJ 113).\n> \"A volta do teletrabalho ao presencial depende de acordo do empregado\": **errado**. Basta a **determinação do empregador**, com 15 dias de transição.\n\n## Revisão rápida\nO art. 468 exige consentimento mútuo e ausência de prejuízo para mudar o contrato; faltando um, a cláusula é nula. O empregador tem o jus variandi para ajustes pequenos, como mudar o turno (perdendo o adicional noturno) ou chamar o empregado do teletrabalho de volta, com 15 dias de transição. A reversão do cargo de confiança é lícita e a gratificação não se incorpora. Transferência é só a que muda o domicílio; exige anuência, salvo cargo de confiança ou cláusula contratual com real necessidade, ou extinção do estabelecimento. Na transferência provisória, o adicional mínimo é de 25%, e as despesas ficam com o empregador.",
+ "mapa": {
+  "n": "Alterações do contrato",
+  "c": [
+   {
+    "n": "Art. 468",
+    "c": [
+     {
+      "n": "Mútuo consentimento"
+     },
+     {
+      "n": "Sem prejuízo"
+     },
+     {
+      "n": "Faltou um: nulidade"
+     }
+    ]
+   },
+   {
+    "n": "Cargo de confiança",
+    "c": [
+     {
+      "n": "Reversão lícita"
+     },
+     {
+      "n": "Gratificação não se incorpora"
+     },
+     {
+      "n": "Substituto volta ao cargo anterior"
+     }
+    ]
+   },
+   {
+    "n": "Jus variandi",
+    "c": [
+     {
+      "n": "Noturno para diurno: perde adicional"
+     },
+     {
+      "n": "Teletrabalho para presencial: 15 dias"
+     },
+     {
+      "n": "Excesso: rescisão indireta"
+     }
+    ]
+   },
+   {
+    "n": "Transferência",
+    "c": [
+     {
+      "n": "Só se mudar o domicílio"
+     },
+     {
+      "n": "Regra: anuência"
+     },
+     {
+      "n": "Exceções: confiança, cláusula, extinção"
+     },
+     {
+      "n": "Real necessidade (Súmula 43)"
+     }
+    ]
+   },
+   {
+    "n": "Adicional e despesas",
+    "c": [
+     {
+      "n": "Provisória: 25% enquanto durar"
+     },
+     {
+      "n": "Devido até ao cargo de confiança"
+     },
+     {
+      "n": "Despesas do empregador"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Requisitos da alteração lícita do contrato (art. 468)",
+   "Mútuo consentimento e ausência de prejuízo direto ou indireto ao empregado, cumulativamente, sob pena de nulidade."
+  ],
+  [
+   "A reversão ao cargo efetivo de quem deixa a função de confiança é alteração ilícita?",
+   "Não (art. 468, § 1º); com ou sem justo motivo, a gratificação não se mantém nem se incorpora (§ 2º)."
+  ],
+  [
+   "Transferido do turno noturno para o diurno, o empregado mantém o adicional noturno?",
+   "Não; perde o direito ao adicional (Súmula 265)."
+  ],
+  [
+   "Mudança do teletrabalho para o presencial (art. 75-C, § 2º)",
+   "Por determinação do empregador, com prazo de transição mínimo de 15 dias e aditivo contratual."
+  ],
+  [
+   "O que é transferência para o art. 469?",
+   "A mudança de local de trabalho que acarreta necessariamente a mudança de domicílio do empregado."
+  ],
+  [
+   "Quando a transferência sem anuência é lícita?",
+   "Para cargo de confiança ou contrato com cláusula de transferência, havendo real necessidade de serviço, e na extinção do estabelecimento."
+  ],
+  [
+   "Transferência de cargo de confiança sem comprovação da necessidade (Súmula 43)",
+   "Presume-se abusiva."
+  ],
+  [
+   "Adicional de transferência (art. 469, § 3º)",
+   "No mínimo 25% do salário, enquanto durar a transferência provisória."
+  ],
+  [
+   "O adicional de transferência é devido ao ocupante de cargo de confiança? (OJ 113)",
+   "Sim, se a transferência for provisória; não é devido na definitiva."
+  ],
+  [
+   "Quem paga as despesas da transferência? (art. 470)",
+   "O empregador."
+  ],
+  [
+   "Redução do salário do empregado é possível?",
+   "Só por convenção ou acordo coletivo (CF, art. 7º, VI)."
+  ]
+ ]
+}
