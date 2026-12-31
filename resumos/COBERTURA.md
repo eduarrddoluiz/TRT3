@@ -99,7 +99,7 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t076 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | gêmeo de t086 | | | |
 | t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | gêmeo de t087 | | | |
 | t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | gêmeo de t088 | | | |
-| t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
+| t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | gêmeo de t089 | | | |
 | t080 | Lei 14.133/2021 (licitações e contratos) | | | | |
 | t081 | Responsabilidade extracontratual do Estado | | | | |
 | t082 | Lei 9.784/1999 (processo administrativo federal) | | | | |
@@ -114,9 +114,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t086 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | ✔ | ✔ | 18 | 2026-12-24 |
 | t087 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | ✔ | ✔ | 20 | 2026-12-24 |
 | t088 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | ✔ | ✔ | 15 | 2026-12-24 |
-| t089 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | | | | |
-| t090 | Lei 8.112/1990, Bloco 7: seguridade social do servidor | | | | |
-| t091 | Processo administrativo disciplinar (PAD) | | | | |
+| t089 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | ✔ | ✔ | 12 | 2026-12-31 |
+| t090 | Lei 8.112/1990, Bloco 7: seguridade social do servidor | ✔ | ✔ | 11 | 2026-12-31 |
+| t091 | Processo administrativo disciplinar (PAD) | ✔ | ✔ | 12 | 2026-12-31 |
 | t092 | Lei 9.784/1999 | | | | |
 | t093 | Lei 8.429/1992 | | | | |
 | t094 | LGPD (Lei 13.709/2018) | | | | |
@@ -190,10 +190,10 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t152 | Provas | ✔ | ✔ | 11 | 2026-12-29 |
 | t153 | Dissídios individuais | ✔ | ✔ | 11 | 2026-12-29 |
 | t154 | Ritos ordinário e sumaríssimo | ✔ | ✔ | 11 | 2026-12-29 |
-| t155 | Desconsideração da personalidade jurídica | | | | |
-| t156 | Sentença e coisa julgada | | | | |
-| t157 | Homologação de acordo extrajudicial | | | | |
-| t158 | Liquidação | | | | |
+| t155 | Desconsideração da personalidade jurídica | ✔ | ✔ | 11 | 2026-12-31 |
+| t156 | Sentença e coisa julgada | ✔ | ✔ | 11 | 2026-12-31 |
+| t157 | Homologação de acordo extrajudicial | ✔ | ✔ | 9 | 2026-12-31 |
+| t158 | Liquidação | ✔ | ✔ | 8 | 2026-12-31 |
 | t159 | Execução provisória e definitiva | | | | |
 | t160 | Execução contra a Fazenda e massa falida | | | | |
 | t161 | Citação e depósito | | | | |

@@ -1,0 +1,125 @@
+{
+ "t": "t155",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Desconsideração da personalidade jurídica",
+ "criado": "2026-12-31",
+ "base": "CLT, arts. 10-A, 855-A e 893, § 1º; CPC/2015, arts. 133 a 137 e 795; Código Civil, art. 50; CDC, art. 28, § 5º.",
+ "resumo": "## Visão geral\nA **desconsideração da personalidade jurídica** permite alcançar o **patrimônio dos sócios** (ou, na inversa, o da empresa) para pagar uma dívida da pessoa jurídica. Desde a Reforma de 2017, a CLT manda aplicar ao processo do trabalho o **incidente de desconsideração (IDPJ)** do CPC, arts. 133 a 137 (art. 855-A). A FCC cobra quando o incidente **suspende** o processo, qual **recurso** cabe em cada fase e a ordem de responsabilidade do **sócio retirante**.\n\n## 1. Teorias\n- **Teoria maior** (Código Civil, art. 50): exige **abuso da personalidade**, por **desvio de finalidade** ou **confusão patrimonial**.\n- **Teoria menor** (CDC, art. 28, § 5º): basta que a personalidade seja **obstáculo** ao pagamento do credor. A Justiça do Trabalho costuma aplicá-la, pela natureza **alimentar** do crédito trabalhista.\n- **Desconsideração inversa**: atinge bens da **empresa** por dívida do **sócio** (CPC, art. 133, § 2º).\n\n## 2. O incidente (CPC, arts. 133 a 137, e CLT, art. 855-A)\n- **Quem pede**: a **parte** ou o **Ministério Público**, quando lhe couber intervir (art. 133).\n- **Cabimento**: em **todas as fases** do processo de conhecimento, no **cumprimento de sentença** e na **execução** (art. 134).\n- **Pedido na petição inicial**: dispensa a instauração do incidente; o sócio é **citado** desde logo como réu (art. 134, § 2º).\n- **Instaurado em separado**: **suspende o processo** (CLT, art. 855-A, § 2º; CPC, art. 134, § 3º), **sem prejuízo** de **tutela de urgência** de natureza **cautelar**.\n- **Defesa**: o sócio ou a empresa é **citado** para se manifestar e requerer provas em **15 dias** (CPC, art. 135).\n- **Decisão**: **interlocutória** (CPC, art. 136). Acolhido o pedido, a alienação ou oneração de bens feita **em fraude** é **ineficaz** em relação ao credor (art. 137).\n\n## 3. Recursos (CLT, art. 855-A, § 1º)\n- **Fase de conhecimento**: **não cabe recurso de imediato**, nos termos do art. 893, § 1º; a decisão é discutida no recurso contra a sentença.\n- **Fase de execução**: cabe **agravo de petição**, **independentemente de garantia do juízo**.\n- **Incidente instaurado originariamente no tribunal**, decidido pelo **relator**: cabe **agravo interno**.\n\n## 4. Sócio retirante (CLT, art. 10-A)\n- Responde **subsidiariamente** pelas obrigações do **período em que foi sócio**.\n- Só em ações ajuizadas **até 2 anos** depois de **averbada** a modificação do contrato social.\n- **Ordem de preferência**: 1º a **empresa devedora**; 2º os **sócios atuais**; 3º os **sócios retirantes**.\n- Havendo **fraude** na alteração societária, a responsabilidade do retirante é **solidária** (parágrafo único).\n\n## Quadro comparativo\n| Fase | Recurso contra a decisão do incidente |\n|---|---|\n| Conhecimento | Nenhum de imediato (art. 893, § 1º) |\n| Execução | Agravo de petição, sem garantia do juízo |\n| Originário no tribunal, decidido pelo relator | Agravo interno |\n\n## Pontos de memorização\n- CLT manda aplicar o **IDPJ do CPC** (art. 855-A).\n- Cabe em **qualquer fase**, inclusive na **execução**.\n- Instaurado em separado: **suspende o processo**; tutela **cautelar** continua possível.\n- Defesa em **15 dias**.\n- Conhecimento: **sem recurso imediato**; execução: **agravo de petição sem garantia**; tribunal: **agravo interno**.\n- Retirante: **subsidiário**, **2 anos**, depois da empresa e dos sócios atuais; **solidário** se houver fraude.\n\n## Pegadinhas de prova\n> \"Na execução, o agravo de petição contra a decisão do incidente exige garantia do juízo\": **errado**. É **independentemente** de garantia.\n> \"Na fase de conhecimento, cabe recurso ordinário imediato contra a decisão do incidente\": **errado**. Não cabe recurso de imediato.\n> \"O sócio retirante responde antes dos sócios atuais\": **errado**. Responde **depois** deles.\n> \"O sócio retirante responde por ações ajuizadas até 5 anos após sua saída\": **errado**. São **2 anos** da averbação.\n> \"Pedida a desconsideração na petição inicial, instaura-se o incidente e suspende-se o processo\": **errado**. Não há incidente; o sócio é **citado** como réu.\n\n## Revisão rápida\nA desconsideração alcança os bens dos sócios por dívida da empresa (ou o contrário, na inversa) e, no processo do trabalho, segue o incidente do CPC. Ele cabe em qualquer fase, suspende o processo quando instaurado em separado (salvo tutela cautelar) e dá ao sócio 15 dias para se defender; se pedido na inicial, o sócio já é citado como réu. Contra a decisão não cabe recurso imediato no conhecimento; na execução cabe agravo de petição sem garantia do juízo; no tribunal, agravo interno. O sócio retirante responde de forma subsidiária, só pelo seu período, em ações propostas até 2 anos após a averbação, depois da empresa e dos sócios atuais, e solidariamente se houve fraude.",
+ "mapa": {
+  "n": "Desconsideração da personalidade jurídica",
+  "c": [
+   {
+    "n": "Teorias",
+    "c": [
+     {
+      "n": "Maior: desvio ou confusão (CC 50)"
+     },
+     {
+      "n": "Menor: obstáculo ao crédito (CDC 28)"
+     },
+     {
+      "n": "Inversa: bens da empresa"
+     }
+    ]
+   },
+   {
+    "n": "Incidente (855-A)",
+    "c": [
+     {
+      "n": "Parte ou MP"
+     },
+     {
+      "n": "Qualquer fase"
+     },
+     {
+      "n": "Suspende o processo"
+     },
+     {
+      "n": "Defesa em 15 dias"
+     },
+     {
+      "n": "Na inicial: sem incidente"
+     }
+    ]
+   },
+   {
+    "n": "Recursos",
+    "c": [
+     {
+      "n": "Conhecimento: nenhum imediato"
+     },
+     {
+      "n": "Execução: agravo de petição"
+     },
+     {
+      "n": "Tribunal: agravo interno"
+     }
+    ]
+   },
+   {
+    "n": "Sócio retirante (10-A)",
+    "c": [
+     {
+      "n": "Subsidiário"
+     },
+     {
+      "n": "Até 2 anos da averbação"
+     },
+     {
+      "n": "Empresa, sócios atuais, retirantes"
+     },
+     {
+      "n": "Fraude: solidário"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Qual procedimento a CLT manda aplicar à desconsideração da personalidade jurídica? (art. 855-A)",
+   "O incidente dos arts. 133 a 137 do CPC."
+  ],
+  [
+   "Em que fases cabe o incidente de desconsideração? (CPC, art. 134)",
+   "Em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução."
+  ],
+  [
+   "Efeito da instauração do incidente (CLT, art. 855-A, § 2º)",
+   "Suspende o processo, sem prejuízo da concessão de tutela de urgência cautelar."
+  ],
+  [
+   "Desconsideração requerida na petição inicial (CPC, art. 134, § 2º)",
+   "Dispensa o incidente; o sócio ou a pessoa jurídica é citado desde logo."
+  ],
+  [
+   "Prazo de defesa do sócio no incidente (CPC, art. 135)",
+   "15 dias para manifestar-se e requerer provas."
+  ],
+  [
+   "Recurso contra a decisão do incidente na fase de conhecimento",
+   "Não cabe recurso de imediato (CLT, art. 855-A, § 1º, I, e art. 893, § 1º)."
+  ],
+  [
+   "Recurso contra a decisão do incidente na fase de execução",
+   "Agravo de petição, independentemente de garantia do juízo (art. 855-A, § 1º, II)."
+  ],
+  [
+   "Recurso contra a decisão do relator em incidente instaurado no tribunal",
+   "Agravo interno (art. 855-A, § 1º, III)."
+  ],
+  [
+   "Responsabilidade do sócio retirante (art. 10-A)",
+   "Subsidiária, pelo período em que foi sócio, em ações ajuizadas até 2 anos depois de averbada a modificação do contrato."
+  ],
+  [
+   "Ordem de preferência na cobrança (art. 10-A)",
+   "Empresa devedora, depois sócios atuais, depois sócios retirantes."
+  ],
+  [
+   "Diferença entre teoria maior e teoria menor da desconsideração",
+   "Maior exige abuso (desvio de finalidade ou confusão patrimonial); menor basta o obstáculo ao pagamento do credor."
+  ]
+ ]
+}

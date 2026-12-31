@@ -1,0 +1,122 @@
+{
+ "t": "t157",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Homologação de acordo extrajudicial",
+ "criado": "2026-12-31",
+ "base": "CLT, arts. 477, §§ 6º e 8º, 652, f, e 855-B a 855-E (Reforma de 2017); Súmula 418 do TST.",
+ "resumo": "## Visão geral\nA Reforma de 2017 criou um **processo de jurisdição voluntária** para que empregado e empregador levem à Justiça do Trabalho um **acordo feito fora do processo** e peçam sua **homologação** (arts. 855-B a 855-E). Não há réu: as partes apresentam **petição conjunta**, cada uma com **seu advogado**. O juiz tem **15 dias** para analisar e **não é obrigado** a homologar. A FCC cobra a proibição de **advogado comum**, o prazo de **15 dias** e a **suspensão da prescrição**.\n\n## 1. Competência e iniciativa\n- Compete à **Vara do Trabalho** decidir quanto à homologação de acordo extrajudicial em matéria de sua competência (art. 652, f).\n- O processo começa por **petição conjunta** das partes (art. 855-B).\n- **Advogado obrigatório** para as duas partes.\n- As partes **não podem** ser representadas por **advogado comum** (§ 1º).\n- O trabalhador pode ser assistido pelo **advogado do sindicato** da sua categoria (§ 2º).\n\n## 2. Verbas rescisórias (art. 855-C)\n- O pedido de homologação **não prejudica** o prazo de **10 dias** para o pagamento das verbas rescisórias (art. 477, § 6º).\n- Também **não afasta** a **multa** do art. 477, § 8º, se o pagamento atrasar.\n\n## 3. Análise pelo juiz (art. 855-D)\n- No prazo de **15 dias** a contar da **distribuição**, o juiz **analisa** o acordo, **designa audiência** se entender necessário e **profere sentença**.\n- A homologação é **faculdade** do juiz: não há direito líquido e certo a ela, e por isso **não cabe mandado de segurança** contra a recusa (Súmula 418).\n- A decisão que **nega** a homologação é **sentença**, e contra ela cabe **recurso ordinário**.\n\n## 4. Prescrição (art. 855-E)\n- A petição **suspende** o prazo prescricional da ação quanto aos **direitos nela especificados**.\n- O prazo **volta a correr** no **dia útil seguinte** ao **trânsito em julgado** da decisão que **negar** a homologação.\n\n## Quadro comparativo\n| Ponto | Regra |\n|---|---|\n| Natureza | Jurisdição voluntária |\n| Petição | Conjunta |\n| Advogados | Obrigatórios e distintos; trabalhador pode usar o do sindicato |\n| Prazo do juiz | 15 dias da distribuição |\n| Audiência | Só se o juiz entender necessária |\n| Homologar é obrigatório? | Não (Súmula 418) |\n| Prescrição | Suspensa quanto aos direitos especificados |\n| Verbas rescisórias | Prazo de 10 dias e multa do art. 477 continuam valendo |\n\n## Pontos de memorização\n- **Petição conjunta**, **advogados diferentes**.\n- Advogado do **sindicato** pode assistir o trabalhador.\n- Juiz: **15 dias** para analisar; audiência **facultativa**.\n- Homologação é **faculdade** do juiz; sem mandado de segurança.\n- Prescrição **suspensa**; volta no **dia útil seguinte** ao trânsito da decisão que nega.\n- Prazo e multa do **art. 477** continuam.\n\n## Pegadinhas de prova\n> \"As partes podem ser representadas pelo mesmo advogado no acordo extrajudicial\": **errado** (art. 855-B, § 1º).\n> \"No acordo extrajudicial, o empregado pode atuar sem advogado, pelo jus postulandi\": **errado**. A representação por advogado é **obrigatória**.\n> \"O juiz é obrigado a homologar o acordo que cumpra os requisitos formais\": **errado**. É **faculdade** (Súmula 418).\n> \"A petição de homologação interrompe a prescrição\": **errado**. Ela **suspende** o prazo.\n> \"Pedida a homologação, o prazo para pagar as verbas rescisórias fica suspenso\": **errado** (art. 855-C).\n> \"O juiz deve sempre designar audiência\": **errado**. Só se entender **necessário**.\n\n## Revisão rápida\nO acordo extrajudicial é levado à Vara do Trabalho por petição conjunta, e cada parte precisa de advogado próprio, podendo o trabalhador ser assistido pelo advogado do sindicato. O pedido não muda o prazo de 10 dias nem a multa do art. 477. O juiz tem 15 dias da distribuição para analisar, pode marcar audiência se achar necessário e decide por sentença; homologar é faculdade dele, sem direito a mandado de segurança. A petição suspende a prescrição quanto aos direitos especificados, e o prazo volta a correr no dia útil seguinte ao trânsito em julgado da decisão que negar a homologação.",
+ "mapa": {
+  "n": "Homologação de acordo extrajudicial",
+  "c": [
+   {
+    "n": "Início",
+    "c": [
+     {
+      "n": "Vara do Trabalho (652, f)"
+     },
+     {
+      "n": "Petição conjunta"
+     },
+     {
+      "n": "Jurisdição voluntária"
+     }
+    ]
+   },
+   {
+    "n": "Advogados",
+    "c": [
+     {
+      "n": "Obrigatórios"
+     },
+     {
+      "n": "Nunca o mesmo"
+     },
+     {
+      "n": "Sindicato pode assistir o trabalhador"
+     }
+    ]
+   },
+   {
+    "n": "Juiz",
+    "c": [
+     {
+      "n": "15 dias da distribuição"
+     },
+     {
+      "n": "Audiência se necessária"
+     },
+     {
+      "n": "Faculdade: Súmula 418"
+     },
+     {
+      "n": "Negou: recurso ordinário"
+     }
+    ]
+   },
+   {
+    "n": "Prescrição",
+    "c": [
+     {
+      "n": "Suspensa"
+     },
+     {
+      "n": "Só direitos especificados"
+     },
+     {
+      "n": "Volta no dia útil seguinte ao trânsito"
+     }
+    ]
+   },
+   {
+    "n": "Art. 477",
+    "c": [
+     {
+      "n": "Prazo de 10 dias mantido"
+     },
+     {
+      "n": "Multa mantida"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Como se inicia o processo de homologação de acordo extrajudicial? (art. 855-B)",
+   "Por petição conjunta, com representação obrigatória por advogado."
+  ],
+  [
+   "As partes podem ter o mesmo advogado no acordo extrajudicial? (art. 855-B, § 1º)",
+   "Não."
+  ],
+  [
+   "Quem pode assistir o trabalhador no acordo extrajudicial? (art. 855-B, § 2º)",
+   "O advogado do sindicato de sua categoria."
+  ],
+  [
+   "O pedido de homologação afeta o prazo e a multa das verbas rescisórias? (art. 855-C)",
+   "Não; continuam o prazo de 10 dias do art. 477, § 6º, e a multa do § 8º."
+  ],
+  [
+   "Prazo do juiz para analisar o acordo extrajudicial (art. 855-D)",
+   "15 dias a contar da distribuição, podendo designar audiência se entender necessário."
+  ],
+  [
+   "O juiz é obrigado a homologar o acordo? (Súmula 418)",
+   "Não; a homologação é faculdade do juiz, sem direito líquido e certo tutelável por mandado de segurança."
+  ],
+  [
+   "Efeito da petição de homologação sobre a prescrição (art. 855-E)",
+   "Suspende o prazo prescricional quanto aos direitos nela especificados."
+  ],
+  [
+   "Quando o prazo prescricional volta a correr se a homologação for negada? (art. 855-E, parágrafo único)",
+   "No dia útil seguinte ao trânsito em julgado da decisão que negar a homologação."
+  ],
+  [
+   "Órgão competente para homologar o acordo extrajudicial (art. 652, f)",
+   "A Vara do Trabalho."
+  ]
+ ]
+}

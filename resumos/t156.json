@@ -1,0 +1,147 @@
+{
+ "t": "t156",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Atos, partes e conhecimento",
+ "s": "Sentença e coisa julgada",
+ "criado": "2026-12-31",
+ "base": "CLT, arts. 831, 832, 834, 836, 852 e 852-I; CPC/2015, arts. 489, 502 a 504 e 975; Súmulas 197 e 259 do TST.",
+ "resumo": "## Visão geral\nA **sentença** trabalhista é proferida **depois de rejeitada a proposta de conciliação** (art. 831) e deve conter **relatório, fundamentação e dispositivo**, salvo no sumaríssimo, que **dispensa o relatório**. Quando não cabe mais recurso, a decisão de mérito ganha a autoridade da **coisa julgada**, que só pode ser desfeita por **ação rescisória**. O **termo de conciliação** vale como **decisão irrecorrível** para as partes.\n\n## 1. Conciliação e sentença (arts. 831 e 832)\n- A decisão vem **após** a rejeição da proposta de conciliação pelas partes (art. 831).\n- O **termo de conciliação** vale como **decisão irrecorrível**, **salvo** para a **Previdência Social** quanto às contribuições devidas (parágrafo único).\n- Só por **ação rescisória** se ataca o termo de conciliação (Súmula 259).\n- **Requisitos da decisão** (art. 832): nome das partes, **resumo do pedido e da defesa**, apreciação das provas, **fundamentos** e **conclusão**.\n- Se procedente, a decisão fixa o **prazo e as condições** de cumprimento (§ 1º) e menciona sempre as **custas** (§ 2º).\n- Deve indicar a **natureza jurídica** das parcelas, para o cálculo da **contribuição previdenciária** (§ 3º).\n- No **sumaríssimo**, a sentença traz os elementos de convicção e um resumo dos fatos relevantes, **dispensado o relatório** (art. 852-I).\n\n## 2. Publicação e intimação (arts. 834 e 852)\n- A publicação das decisões e a notificação das partes se fazem, em regra, **na própria audiência** em que forem proferidas (art. 834).\n- O **revel** é notificado na forma do art. 841, § 1º (art. 852).\n- Intimada a parte para a audiência de julgamento, se ela **não comparecer**, o prazo recursal **conta-se da data da audiência** (Súmula 197).\n\n## 3. Custas (art. 789)\n- **2%** sobre o valor da condenação, do acordo ou da causa, com **mínimo de R$ 10,64** e **máximo de 4 vezes o teto** dos benefícios do RGPS.\n- No acordo, as custas cabem **em partes iguais** aos litigantes, salvo ajuste diferente (§ 3º).\n\n## 4. Coisa julgada (CPC, arts. 502 a 504)\n- **Coisa julgada material**: autoridade que torna **imutável e indiscutível** a decisão de **mérito** não mais sujeita a recurso (art. 502).\n- **Coisa julgada formal**: imutabilidade **dentro do mesmo processo**, também nas decisões sem resolução de mérito.\n- **Limites**: a decisão tem força de lei nos limites da **questão principal** decidida (art. 503).\n- **Não fazem** coisa julgada os **motivos** e a **verdade dos fatos** estabelecida como fundamento (art. 504).\n\n## 5. Ação rescisória (art. 836)\n- Admitida na forma do **CPC**, sujeita a **depósito prévio de 20%** do valor da causa, **salvo** prova de **miserabilidade** do autor.\n- Prazo: **2 anos** do trânsito em julgado da última decisão (CPC, art. 975).\n- É de competência **originária** dos **tribunais** (TRT ou TST), nunca da Vara.\n\n## Quadro comparativo\n| | Sentença comum | Sentença no sumaríssimo | Termo de conciliação |\n|---|---|---|---|\n| Relatório | Exigido | Dispensado | Não se aplica |\n| Recurso | Recurso ordinário | Recurso ordinário | Irrecorrível para as partes |\n| Como desfazer após o trânsito | Ação rescisória | Ação rescisória | Ação rescisória (Súmula 259) |\n\n## Pontos de memorização\n- Sentença **após** a tentativa final de conciliação.\n- Termo de conciliação: **irrecorrível**, salvo para a **Previdência**.\n- Requisitos: partes, **resumo** do pedido e defesa, provas, fundamentos, conclusão.\n- Custas: **2%**, mínimo **R$ 10,64**, máximo **4 tetos do RGPS**.\n- Coisa julgada **material** = mérito; **formal** = mesmo processo.\n- Rescisória: **20%** de depósito, **2 anos**, no **tribunal**.\n\n## Pegadinhas de prova\n> \"Contra o termo de conciliação cabe recurso ordinário\": **errado**. É irrecorrível; só a **ação rescisória** o desfaz.\n> \"A sentença no sumaríssimo deve ter relatório completo\": **errado** (art. 852-I).\n> \"Os motivos da sentença fazem coisa julgada\": **errado** (CPC, art. 504).\n> \"A ação rescisória na Justiça do Trabalho exige depósito de 5%\": **errado**. São **20%**.\n> \"A parte intimada que falta à audiência de julgamento tem prazo recursal contado da intimação posterior\": **errado**. Conta-se da **data da audiência** (Súmula 197).\n\n## Revisão rápida\nA sentença trabalhista vem após a rejeição da conciliação e deve trazer partes, resumo do pedido e da defesa, provas, fundamentos e conclusão, além de prazo de cumprimento, custas e natureza das parcelas; no sumaríssimo, o relatório é dispensado. O termo de conciliação é irrecorrível para as partes, salvo para a Previdência, e só se desfaz por ação rescisória. A publicação ocorre em regra na própria audiência, e quem falta à audiência de julgamento para a qual foi intimado tem o prazo contado dali. Transitada em julgado, a decisão de mérito faz coisa julgada material, cujos motivos não se tornam imutáveis, e pode ser rescindida em 2 anos, com depósito de 20%, no tribunal.",
+ "mapa": {
+  "n": "Sentença e coisa julgada",
+  "c": [
+   {
+    "n": "Conciliação",
+    "c": [
+     {
+      "n": "Sentença após rejeição"
+     },
+     {
+      "n": "Termo: irrecorrível"
+     },
+     {
+      "n": "Salvo Previdência"
+     },
+     {
+      "n": "Ataque: rescisória"
+     }
+    ]
+   },
+   {
+    "n": "Requisitos (832)",
+    "c": [
+     {
+      "n": "Partes, resumo, provas"
+     },
+     {
+      "n": "Fundamentos e conclusão"
+     },
+     {
+      "n": "Prazo, custas, natureza das parcelas"
+     },
+     {
+      "n": "Sumaríssimo: sem relatório"
+     }
+    ]
+   },
+   {
+    "n": "Intimação",
+    "c": [
+     {
+      "n": "Na própria audiência"
+     },
+     {
+      "n": "Ausente intimado: Súmula 197"
+     }
+    ]
+   },
+   {
+    "n": "Custas",
+    "c": [
+     {
+      "n": "2%"
+     },
+     {
+      "n": "Mínimo R$ 10,64"
+     },
+     {
+      "n": "Máximo 4 tetos do RGPS"
+     }
+    ]
+   },
+   {
+    "n": "Coisa julgada",
+    "c": [
+     {
+      "n": "Material: mérito"
+     },
+     {
+      "n": "Formal: mesmo processo"
+     },
+     {
+      "n": "Motivos não fazem"
+     }
+    ]
+   },
+   {
+    "n": "Rescisória (836)",
+    "c": [
+     {
+      "n": "Depósito de 20%"
+     },
+     {
+      "n": "2 anos"
+     },
+     {
+      "n": "Competência do tribunal"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quando é proferida a decisão no processo do trabalho? (art. 831)",
+   "Depois de rejeitada pelas partes a proposta de conciliação."
+  ],
+  [
+   "Natureza do termo de conciliação (art. 831, parágrafo único)",
+   "Vale como decisão irrecorrível, salvo para a Previdência Social quanto às contribuições."
+  ],
+  [
+   "Como se ataca o termo de conciliação? (Súmula 259)",
+   "Somente por ação rescisória."
+  ],
+  [
+   "Requisitos da decisão trabalhista (art. 832)",
+   "Nome das partes, resumo do pedido e da defesa, apreciação das provas, fundamentos e conclusão."
+  ],
+  [
+   "O que a sentença deve indicar para fins previdenciários? (art. 832, § 3º)",
+   "A natureza jurídica das parcelas da condenação ou do acordo."
+  ],
+  [
+   "Início do prazo recursal da parte intimada que não comparece à audiência de julgamento (Súmula 197)",
+   "A data da audiência em que a sentença foi publicada."
+  ],
+  [
+   "Custas no processo de conhecimento (art. 789)",
+   "2%, com mínimo de R$ 10,64 e máximo de 4 vezes o teto dos benefícios do RGPS."
+  ],
+  [
+   "O que é coisa julgada material? (CPC, art. 502)",
+   "A autoridade que torna imutável e indiscutível a decisão de mérito não mais sujeita a recurso."
+  ],
+  [
+   "O que não faz coisa julgada? (CPC, art. 504)",
+   "Os motivos e a verdade dos fatos estabelecida como fundamento da sentença."
+  ],
+  [
+   "Depósito prévio da ação rescisória trabalhista (art. 836)",
+   "20% do valor da causa, salvo prova de miserabilidade do autor."
+  ],
+  [
+   "Prazo da ação rescisória (CPC, art. 975)",
+   "2 anos do trânsito em julgado da última decisão."
+  ]
+ ]
+}

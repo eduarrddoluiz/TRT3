@@ -1,0 +1,121 @@
+{
+ "t": "t158",
+ "m": "Noções de Direito Processual do Trabalho",
+ "a": "Liquidação, execução e recursos",
+ "s": "Liquidação",
+ "criado": "2026-12-31",
+ "base": "CLT, arts. 879 e 884, § 3º; CPC/2015, arts. 509 a 512; STF, ADC 58 e ADC 59; Súmula 211 do TST.",
+ "resumo": "## Visão geral\nA **liquidação** transforma uma condenação **ilíquida** (que diz o que é devido, mas não quanto) em um **valor certo**, para que a execução possa começar. A CLT prevê três modalidades: **por cálculo**, **por arbitramento** e **por artigos** (art. 879), esta última chamada no CPC de liquidação **pelo procedimento comum**. Na liquidação **não se pode modificar nem inovar** a sentença. A FCC cobra o **prazo comum de 8 dias** para impugnar os cálculos e o momento de **discutir a sentença de liquidação** (nos embargos).\n\n## 1. Modalidades (art. 879; CPC, arts. 509 a 511)\n- **Por cálculo**: quando basta fazer contas a partir dos dados do processo. É a mais comum na Justiça do Trabalho.\n- **Por arbitramento**: quando é preciso a avaliação de um **perito**, ou quando a sentença ou as partes assim determinarem.\n- **Por artigos** (procedimento comum): quando é necessário **provar fato novo** para chegar ao valor.\n- A liquidação abrange também o cálculo das **contribuições previdenciárias** devidas (§ 1º-A).\n\n## 2. Limites (art. 879, § 1º)\n- **Não se pode modificar ou inovar** a sentença liquidanda, **nem discutir matéria** da causa principal.\n- Juros e correção monetária incluem-se na liquidação **ainda que omissos** o pedido inicial ou a condenação (Súmula 211).\n\n## 3. Procedimento\n- As partes são **previamente intimadas** para apresentar o cálculo, inclusive da contribuição previdenciária (§ 1º-B).\n- Elaborada a conta, o juiz abre às partes **prazo comum de 8 dias** para **impugnação fundamentada**, com indicação dos **itens e valores** discordantes, **sob pena de preclusão** (§ 2º).\n- A **União** é intimada para se manifestar sobre as contribuições previdenciárias em **10 dias**, sob pena de **preclusão** (§ 3º).\n- Em cálculos **complexos**, o juiz pode nomear **perito** e fixar seus honorários (§ 6º).\n- A decisão que fixa o valor é a **sentença de liquidação**; ela **não** é impugnável de imediato. Só se discute nos **embargos à execução** (executado) ou na **impugnação** do exequente, no **mesmo prazo**, depois de **garantido o juízo** (art. 884, § 3º).\n\n## 4. Correção monetária e juros\n- O § 7º do art. 879 mandava corrigir pela **TR**, mas o **STF** afastou esse índice (ADC 58 e 59).\n- Pela decisão do STF, aplicam-se o **IPCA-E** na fase **pré-judicial** e a **taxa SELIC** a partir do **ajuizamento** da ação. Leis posteriores sobre juros e correção podem mudar esse cálculo, e o TST ajustou os índices depois da Lei 14.905/2024.\n\n## Quadro comparativo\n| Modalidade | Quando usar | Exemplo |\n|---|---|---|\n| Por cálculo | Só contas com dados do processo | Horas extras com cartões de ponto nos autos |\n| Por arbitramento | Exige avaliação técnica de perito | Valor de utilidade fornecida in natura |\n| Por artigos (procedimento comum) | Exige provar fato novo | Apurar dias trabalhados que não constam dos autos |\n\n## Pontos de memorização\n- Três modalidades: **cálculo, arbitramento, artigos**.\n- **Não se inova** a sentença na liquidação.\n- Impugnação dos cálculos: **8 dias comuns**, fundamentada, **sob pena de preclusão**.\n- União: **10 dias** para as contribuições previdenciárias.\n- Sentença de liquidação: discutida só nos **embargos**, após **garantia do juízo**.\n- TR afastada pelo STF: **IPCA-E** antes da ação e **SELIC** depois.\n\n## Pegadinhas de prova\n> \"Na liquidação, o juiz pode corrigir erro de julgamento da sentença\": **errado**. É proibido **modificar ou inovar** (art. 879, § 1º).\n> \"O prazo para impugnar os cálculos é de 10 dias para cada parte, sucessivamente\": **errado**. É **comum de 8 dias**.\n> \"Contra a sentença de liquidação cabe agravo de petição imediato\": **errado**. Ela é discutida nos **embargos à execução**, após garantido o juízo (art. 884, § 3º).\n> \"Se a sentença não falou em juros, eles não entram na liquidação\": **errado** (Súmula 211).\n> \"A correção dos créditos trabalhistas segue a TR\": **errado**. O STF afastou a TR (ADC 58).\n\n## Revisão rápida\nA liquidação fixa o valor de uma condenação ilíquida, por cálculo, por arbitramento ou por artigos, sem modificar a sentença; juros e correção entram mesmo se a sentença não os mencionar. As partes apresentam os cálculos e têm prazo comum de 8 dias para impugnação fundamentada, sob pena de preclusão, e a União tem 10 dias para se manifestar sobre as contribuições previdenciárias. A sentença de liquidação só é discutida nos embargos à execução ou na impugnação do exequente, depois de garantido o juízo. A TR deixou de valer: pelo STF, corrige-se pelo IPCA-E antes da ação e pela SELIC depois do ajuizamento.",
+ "mapa": {
+  "n": "Liquidação",
+  "c": [
+   {
+    "n": "Modalidades",
+    "c": [
+     {
+      "n": "Cálculo"
+     },
+     {
+      "n": "Arbitramento: perito"
+     },
+     {
+      "n": "Artigos: fato novo"
+     }
+    ]
+   },
+   {
+    "n": "Limites",
+    "c": [
+     {
+      "n": "Não inovar a sentença"
+     },
+     {
+      "n": "Juros e correção mesmo se omissos"
+     },
+     {
+      "n": "Inclui contribuição previdenciária"
+     }
+    ]
+   },
+   {
+    "n": "Procedimento",
+    "c": [
+     {
+      "n": "Partes intimadas para cálculos"
+     },
+     {
+      "n": "Impugnação: 8 dias comuns"
+     },
+     {
+      "n": "União: 10 dias"
+     },
+     {
+      "n": "Perito em casos complexos"
+     }
+    ]
+   },
+   {
+    "n": "Sentença de liquidação",
+    "c": [
+     {
+      "n": "Sem recurso imediato"
+     },
+     {
+      "n": "Discussão nos embargos"
+     },
+     {
+      "n": "Após garantia do juízo"
+     }
+    ]
+   },
+   {
+    "n": "Atualização",
+    "c": [
+     {
+      "n": "TR afastada (ADC 58)"
+     },
+     {
+      "n": "IPCA-E antes da ação"
+     },
+     {
+      "n": "SELIC após ajuizamento"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Modalidades de liquidação na CLT (art. 879)",
+   "Por cálculo, por arbitramento e por artigos (no CPC, pelo procedimento comum)."
+  ],
+  [
+   "Quando se usa a liquidação por artigos?",
+   "Quando é necessário alegar e provar fato novo para determinar o valor da condenação."
+  ],
+  [
+   "O que é vedado na liquidação? (art. 879, § 1º)",
+   "Modificar ou inovar a sentença liquidanda e discutir matéria da causa principal."
+  ],
+  [
+   "Juros e correção entram na liquidação se a sentença for omissa? (Súmula 211)",
+   "Sim, incluem-se ainda que omissos o pedido inicial ou a condenação."
+  ],
+  [
+   "Prazo para impugnar a conta de liquidação (art. 879, § 2º)",
+   "Prazo comum de 8 dias, com impugnação fundamentada e indicação dos itens e valores, sob pena de preclusão."
+  ],
+  [
+   "Prazo da União para se manifestar sobre a liquidação (art. 879, § 3º)",
+   "10 dias, sob pena de preclusão, quanto às contribuições previdenciárias."
+  ],
+  [
+   "Quando se pode impugnar a sentença de liquidação? (art. 884, § 3º)",
+   "Somente nos embargos à penhora (embargos à execução), cabendo ao exequente igual direito no mesmo prazo."
+  ],
+  [
+   "O que o STF decidiu sobre a TR na correção dos créditos trabalhistas (ADC 58)?",
+   "Afastou a TR; aplica-se o IPCA-E na fase pré-judicial e a SELIC a partir do ajuizamento."
+  ]
+ ]
+}

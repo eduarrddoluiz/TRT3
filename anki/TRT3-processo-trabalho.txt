@@ -218,3 +218,42 @@ Número de testemunhas no sumaríssimo e quando são intimadas	Até 2 por parte;
 A sentença do sumaríssimo exige relatório?	Não; o relatório é dispensado (art. 852-I).	TRT3::P._Trabalho::t154
 Hipóteses de recurso de revista no sumaríssimo (art. 896, § 9º)	Contrariedade a súmula de jurisprudência uniforme do TST, a súmula vinculante do STF ou violação direta da Constituição.	TRT3::P._Trabalho::t154
 Particularidades do recurso ordinário no sumaríssimo (art. 895, § 1º)	Relator libera em 10 dias, sem revisor; parecer oral do MP; acórdão pode ser só a certidão de julgamento quando confirma a sentença.	TRT3::P._Trabalho::t154
+Qual procedimento a CLT manda aplicar à desconsideração da personalidade jurídica? (art. 855-A)	O incidente dos arts. 133 a 137 do CPC.	TRT3::P._Trabalho::t155
+Em que fases cabe o incidente de desconsideração? (CPC, art. 134)	Em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução.	TRT3::P._Trabalho::t155
+Efeito da instauração do incidente (CLT, art. 855-A, § 2º)	Suspende o processo, sem prejuízo da concessão de tutela de urgência cautelar.	TRT3::P._Trabalho::t155
+Desconsideração requerida na petição inicial (CPC, art. 134, § 2º)	Dispensa o incidente; o sócio ou a pessoa jurídica é citado desde logo.	TRT3::P._Trabalho::t155
+Prazo de defesa do sócio no incidente (CPC, art. 135)	15 dias para manifestar-se e requerer provas.	TRT3::P._Trabalho::t155
+Recurso contra a decisão do incidente na fase de conhecimento	Não cabe recurso de imediato (CLT, art. 855-A, § 1º, I, e art. 893, § 1º).	TRT3::P._Trabalho::t155
+Recurso contra a decisão do incidente na fase de execução	Agravo de petição, independentemente de garantia do juízo (art. 855-A, § 1º, II).	TRT3::P._Trabalho::t155
+Recurso contra a decisão do relator em incidente instaurado no tribunal	Agravo interno (art. 855-A, § 1º, III).	TRT3::P._Trabalho::t155
+Responsabilidade do sócio retirante (art. 10-A)	Subsidiária, pelo período em que foi sócio, em ações ajuizadas até 2 anos depois de averbada a modificação do contrato.	TRT3::P._Trabalho::t155
+Ordem de preferência na cobrança (art. 10-A)	Empresa devedora, depois sócios atuais, depois sócios retirantes.	TRT3::P._Trabalho::t155
+Diferença entre teoria maior e teoria menor da desconsideração	Maior exige abuso (desvio de finalidade ou confusão patrimonial); menor basta o obstáculo ao pagamento do credor.	TRT3::P._Trabalho::t155
+Quando é proferida a decisão no processo do trabalho? (art. 831)	Depois de rejeitada pelas partes a proposta de conciliação.	TRT3::P._Trabalho::t156
+Natureza do termo de conciliação (art. 831, parágrafo único)	Vale como decisão irrecorrível, salvo para a Previdência Social quanto às contribuições.	TRT3::P._Trabalho::t156
+Como se ataca o termo de conciliação? (Súmula 259)	Somente por ação rescisória.	TRT3::P._Trabalho::t156
+Requisitos da decisão trabalhista (art. 832)	Nome das partes, resumo do pedido e da defesa, apreciação das provas, fundamentos e conclusão.	TRT3::P._Trabalho::t156
+O que a sentença deve indicar para fins previdenciários? (art. 832, § 3º)	A natureza jurídica das parcelas da condenação ou do acordo.	TRT3::P._Trabalho::t156
+Início do prazo recursal da parte intimada que não comparece à audiência de julgamento (Súmula 197)	A data da audiência em que a sentença foi publicada.	TRT3::P._Trabalho::t156
+Custas no processo de conhecimento (art. 789)	2%, com mínimo de R$ 10,64 e máximo de 4 vezes o teto dos benefícios do RGPS.	TRT3::P._Trabalho::t156
+O que é coisa julgada material? (CPC, art. 502)	A autoridade que torna imutável e indiscutível a decisão de mérito não mais sujeita a recurso.	TRT3::P._Trabalho::t156
+O que não faz coisa julgada? (CPC, art. 504)	Os motivos e a verdade dos fatos estabelecida como fundamento da sentença.	TRT3::P._Trabalho::t156
+Depósito prévio da ação rescisória trabalhista (art. 836)	20% do valor da causa, salvo prova de miserabilidade do autor.	TRT3::P._Trabalho::t156
+Prazo da ação rescisória (CPC, art. 975)	2 anos do trânsito em julgado da última decisão.	TRT3::P._Trabalho::t156
+Como se inicia o processo de homologação de acordo extrajudicial? (art. 855-B)	Por petição conjunta, com representação obrigatória por advogado.	TRT3::P._Trabalho::t157
+As partes podem ter o mesmo advogado no acordo extrajudicial? (art. 855-B, § 1º)	Não.	TRT3::P._Trabalho::t157
+Quem pode assistir o trabalhador no acordo extrajudicial? (art. 855-B, § 2º)	O advogado do sindicato de sua categoria.	TRT3::P._Trabalho::t157
+O pedido de homologação afeta o prazo e a multa das verbas rescisórias? (art. 855-C)	Não; continuam o prazo de 10 dias do art. 477, § 6º, e a multa do § 8º.	TRT3::P._Trabalho::t157
+Prazo do juiz para analisar o acordo extrajudicial (art. 855-D)	15 dias a contar da distribuição, podendo designar audiência se entender necessário.	TRT3::P._Trabalho::t157
+O juiz é obrigado a homologar o acordo? (Súmula 418)	Não; a homologação é faculdade do juiz, sem direito líquido e certo tutelável por mandado de segurança.	TRT3::P._Trabalho::t157
+Efeito da petição de homologação sobre a prescrição (art. 855-E)	Suspende o prazo prescricional quanto aos direitos nela especificados.	TRT3::P._Trabalho::t157
+Quando o prazo prescricional volta a correr se a homologação for negada? (art. 855-E, parágrafo único)	No dia útil seguinte ao trânsito em julgado da decisão que negar a homologação.	TRT3::P._Trabalho::t157
+Órgão competente para homologar o acordo extrajudicial (art. 652, f)	A Vara do Trabalho.	TRT3::P._Trabalho::t157
+Modalidades de liquidação na CLT (art. 879)	Por cálculo, por arbitramento e por artigos (no CPC, pelo procedimento comum).	TRT3::P._Trabalho::t158
+Quando se usa a liquidação por artigos?	Quando é necessário alegar e provar fato novo para determinar o valor da condenação.	TRT3::P._Trabalho::t158
+O que é vedado na liquidação? (art. 879, § 1º)	Modificar ou inovar a sentença liquidanda e discutir matéria da causa principal.	TRT3::P._Trabalho::t158
+Juros e correção entram na liquidação se a sentença for omissa? (Súmula 211)	Sim, incluem-se ainda que omissos o pedido inicial ou a condenação.	TRT3::P._Trabalho::t158
+Prazo para impugnar a conta de liquidação (art. 879, § 2º)	Prazo comum de 8 dias, com impugnação fundamentada e indicação dos itens e valores, sob pena de preclusão.	TRT3::P._Trabalho::t158
+Prazo da União para se manifestar sobre a liquidação (art. 879, § 3º)	10 dias, sob pena de preclusão, quanto às contribuições previdenciárias.	TRT3::P._Trabalho::t158
+Quando se pode impugnar a sentença de liquidação? (art. 884, § 3º)	Somente nos embargos à penhora (embargos à execução), cabendo ao exequente igual direito no mesmo prazo.	TRT3::P._Trabalho::t158
+O que o STF decidiu sobre a TR na correção dos créditos trabalhistas (ADC 58)?	Afastou a TR; aplica-se o IPCA-E na fase pré-judicial e a SELIC a partir do ajuizamento.	TRT3::P._Trabalho::t158

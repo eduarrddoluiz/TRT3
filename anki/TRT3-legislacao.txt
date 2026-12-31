@@ -87,3 +87,38 @@ A acumulação lícita depende de quê (art. 118, § 2º)?	Da comprovação de c
 É possível acumular vencimento de cargo efetivo com proventos de aposentadoria?	Só se os cargos forem acumuláveis na atividade (art. 118, § 3º).	TRT3::Legislação::t088
 O servidor pode exercer dois cargos em comissão (art. 119)?	Não, salvo a interinidade do art. 9º, parágrafo único.	TRT3::Legislação::t088
 Prazo para optar quando é detectada acumulação ilegal (art. 133)	10 dias; a opção até o último dia do prazo de defesa configura boa-fé.	TRT3::Legislação::t088
+Quando a absolvição criminal afasta a responsabilidade administrativa do servidor? (art. 126)	Quando nega a existência do fato ou a sua autoria.	TRT3::Legislação::t089
+Penalidades disciplinares da Lei 8.112 (art. 127)	Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada.	TRT3::Legislação::t089
+Prazo máximo da suspensão (art. 130)	90 dias.	TRT3::Legislação::t089
+Penalidade para quem recusa, sem justificativa, inspeção médica determinada (art. 130, § 1º)	Suspensão de até 15 dias, cessando os efeitos quando cumprida a determinação.	TRT3::Legislação::t089
+Conversão da suspensão em multa (art. 130, § 2º)	Por conveniência do serviço, multa de 50% por dia de vencimento ou remuneração, permanecendo o servidor em serviço.	TRT3::Legislação::t089
+Prazos para cancelamento dos registros de advertência e suspensão (art. 131)	3 e 5 anos de efetivo exercício, respectivamente, sem nova infração; o cancelamento não retroage.	TRT3::Legislação::t089
+Abandono de cargo x inassiduidade habitual	Abandono: ausência intencional por mais de 30 dias consecutivos. Inassiduidade: 60 dias de falta interpolados em 12 meses.	TRT3::Legislação::t089
+Hipóteses do art. 132 que geram indisponibilidade de bens e ressarcimento (art. 136)	IV (improbidade), VIII (aplicação irregular de dinheiro público), X (lesão aos cofres e dilapidação do patrimônio) e XI (corrupção).	TRT3::Legislação::t089
+Quem aplica advertência e suspensão de até 30 dias? (art. 141, III)	O chefe da repartição e outras autoridades na forma dos regimentos ou regulamentos.	TRT3::Legislação::t089
+Prazos de prescrição da ação disciplinar (art. 142)	5 anos para demissão, cassação e destituição de cargo em comissão; 2 anos para suspensão; 180 dias para advertência.	TRT3::Legislação::t089
+Efeito da abertura de sindicância ou PAD sobre a prescrição (art. 142, § 3º, e Súmula 635 do STJ)	Interrompe; o prazo volta a correr por inteiro após 140 dias da instauração.	TRT3::Legislação::t089
+Situação do art. 137, parágrafo único (proibição perpétua de retorno)	Declarado inconstitucional pelo STF (ADI 2.975).	TRT3::Legislação::t089
+Benefícios devidos aos dependentes do servidor (art. 185, II)	Pensão vitalícia e temporária, auxílio-funeral, auxílio-reclusão e assistência à saúde.	TRT3::Legislação::t090
+Valor do auxílio-natalidade (art. 196)	O menor vencimento do serviço público, inclusive para natimorto; em parto múltiplo, acréscimo de 50% por nascituro.	TRT3::Legislação::t090
+Valor e prazo do auxílio-funeral (art. 226)	Um mês da remuneração ou provento, pago em 48 horas a quem custeou o funeral.	TRT3::Legislação::t090
+Valores do auxílio-reclusão (art. 229)	2/3 da remuneração na prisão em flagrante ou preventiva; metade durante pena definitiva que não determine a perda do cargo.	TRT3::Legislação::t090
+Licença para tratamento de saúde com dispensa de perícia oficial (art. 204)	A inferior a 15 dias no período de um ano, na forma do regulamento.	TRT3::Legislação::t090
+Quando a licença para tratamento de saúde exige junta médica oficial? (art. 203, § 4º)	Quando exceder 120 dias no período de 12 meses.	TRT3::Legislação::t090
+Licença à gestante na Lei 8.112 (art. 207)	120 dias consecutivos, sem prejuízo da remuneração.	TRT3::Legislação::t090
+Licença-paternidade na Lei 8.112 (art. 208)	5 dias consecutivos.	TRT3::Legislação::t090
+Descanso para amamentação (art. 209)	1 hora por dia, divisível em dois períodos de meia hora, até o filho completar 6 meses.	TRT3::Legislação::t090
+O que decidiu o STF sobre a licença-adotante (Tema 782)?	Não pode ser inferior à licença-gestante nem variar conforme a idade da criança adotada.	TRT3::Legislação::t090
+Acidente no trajeto entre a residência e o trabalho (art. 212, parágrafo único)	Equipara-se ao acidente em serviço.	TRT3::Legislação::t090
+Possíveis resultados da sindicância (art. 145)	Arquivamento, aplicação de advertência ou suspensão de até 30 dias, ou instauração de PAD.	TRT3::Legislação::t091
+Prazo da sindicância (art. 145, parágrafo único)	30 dias, prorrogáveis por igual período.	TRT3::Legislação::t091
+Quando o PAD é obrigatório? (art. 146)	Quando a pena possível for suspensão por mais de 30 dias, demissão, cassação de aposentadoria ou disponibilidade, ou destituição de cargo em comissão.	TRT3::Legislação::t091
+Afastamento preventivo (art. 147)	Até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo.	TRT3::Legislação::t091
+Composição da comissão do PAD (art. 149)	3 servidores estáveis; o presidente com cargo superior ou de mesmo nível, ou escolaridade igual ou superior à do indiciado.	TRT3::Legislação::t091
+Fases do PAD (art. 151)	Instauração, inquérito administrativo (instrução, defesa e relatório) e julgamento.	TRT3::Legislação::t091
+Prazo de conclusão do PAD (art. 152)	60 dias da publicação do ato que constitui a comissão, prorrogáveis por igual prazo.	TRT3::Legislação::t091
+Prazos de defesa escrita (arts. 161 e 163)	10 dias para um indiciado, 20 dias comuns para dois ou mais, 15 dias da última publicação no caso de edital.	TRT3::Legislação::t091
+Prazo de julgamento do PAD (art. 167)	20 dias contados do recebimento do processo.	TRT3::Legislação::t091
+A autoridade pode decidir contra o relatório da comissão? (art. 168)	Sim, quando o relatório for contrário às provas dos autos, podendo agravar, abrandar ou isentar, motivadamente.	TRT3::Legislação::t091
+A falta de advogado no PAD gera nulidade? (SV 5)	Não ofende a Constituição.	TRT3::Legislação::t091
+A revisão do PAD pode agravar a penalidade? (art. 182, parágrafo único)	Não.	TRT3::Legislação::t091
