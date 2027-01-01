@@ -95,3 +95,37 @@ Onde fica a preposição pedida pelo verbo da oração relativa?	Antes do relati
 Concordância com pronome de tratamento	Verbo e possessivo na 3ª pessoa: Vossa Excelência decidiu sobre o seu pedido.	TRT3::Português::t009
 Diferença entre Vossa Excelência e Sua Excelência	Vossa: para falar com a autoridade. Sua: para falar sobre ela.	TRT3::Português::t009
 "Para mim fazer" ou "para eu fazer"?	Para eu fazer: o pronome é sujeito do infinitivo.	TRT3::Português::t009
+Regência de assistir no sentido de ver	Transitivo indireto, com a preposição a: assisti ao filme. Não aceita lhe.	TRT3::Português::t010
+Regência de assistir no sentido de ajudar	Transitivo direto: o médico assistiu o paciente.	TRT3::Português::t010
+Regência de aspirar no sentido de desejar	Transitivo indireto, com a: aspira ao cargo.	TRT3::Português::t010
+Regência de visar no sentido de pretender	Transitivo indireto, com a (visa ao bem comum); a norma moderna aceita também o direto.	TRT3::Português::t010
+Como se usa preferir na norma-padrão?	Preferir algo a algo, sem mais, antes ou do que: prefiro café a chá.	TRT3::Português::t010
+Regência de implicar no sentido de acarretar	Transitivo direto: a medida implica custos (sem em).	TRT3::Português::t010
+Regência de obedecer	Transitivo indireto, com a: obedecer às normas.	TRT3::Português::t010
+Quando esquecer pede a preposição de?	Quando é pronominal: esqueci-me do prazo. Sem pronome, é direto: esqueci o prazo.	TRT3::Português::t010
+Regência de pagar e perdoar	Coisa como objeto direto e pessoa como objeto indireto: paguei a conta ao fornecedor.	TRT3::Português::t010
+Forma correta: o cargo que aspiro ou o cargo a que aspiro?	O cargo a que aspiro, pois aspirar (desejar) pede a.	TRT3::Português::t010
+Regência de proceder no sentido de realizar	Transitivo indireto, com a: procedeu-se à leitura da ata.	TRT3::Português::t010
+Simpatizar é pronominal?	Não: simpatizo com ele (e não simpatizo-me).	TRT3::Português::t010
+Concordância do verbo haver no sentido de existir	Fica no singular, inclusive o auxiliar: havia muitos processos; deve haver soluções.	TRT3::Português::t011
+Concordância do verbo fazer indicando tempo decorrido	Singular: faz dez anos.	TRT3::Português::t011
+Diferença entre vendem-se casas e precisa-se de técnicos	No primeiro, se é apassivador (VTD) e o verbo concorda com o sujeito; no segundo, indetermina o sujeito (VTI) e o verbo fica no singular.	TRT3::Português::t011
+Concordância com sujeito composto posposto ao verbo	Plural ou concordância com o núcleo mais próximo.	TRT3::Português::t011
+Concordância com mais de um	Verbo no singular: mais de um candidato desistiu.	TRT3::Português::t011
+Concordância com a maioria de + substantivo plural	Singular ou plural: a maioria dos candidatos faltou (ou faltaram).	TRT3::Português::t011
+Concordância do verbo ser com horas	Concorda com o numeral: são dez horas; é uma hora; é meio-dia.	TRT3::Português::t011
+Anexo varia?	Sim, concorda com o substantivo: seguem anexas as certidões.	TRT3::Português::t011
+Quando meio varia?	Como numeral (meia hora); como advérbio, não varia (meio cansada).	TRT3::Português::t011
+Quando bastante varia?	Como adjetivo (bastantes provas); como advérbio, não varia (estudaram bastante).	TRT3::Português::t011
+É proibido entrada ou é proibida entrada?	Sem artigo, é proibido entrada; com artigo, é proibida a entrada.	TRT3::Português::t011
+A palavra menos varia?	Não: menos pessoas, menos dinheiro.	TRT3::Português::t011
+Pode haver vírgula entre sujeito e verbo?	Não, salvo se houver um termo intercalado entre duas vírgulas.	TRT3::Português::t012
+Diferença de pontuação entre oração adjetiva explicativa e restritiva	A explicativa vem entre vírgulas e se refere ao grupo todo; a restritiva vem sem vírgula e limita o grupo.	TRT3::Português::t012
+A vírgula depois de adjunto adverbial curto deslocado é obrigatória?	Não, é facultativa: Ontem(,) saiu o edital.	TRT3::Português::t012
+Para que serve a vírgula em Eu prefiro Direito; ela, Português?	Marca a omissão do verbo (zeugma).	TRT3::Português::t012
+Quando se usa vírgula antes de e?	Com sujeitos diferentes, com valor adversativo e no polissíndeto.	TRT3::Português::t012
+Como pontuar conjunção adversativa ou conclusiva deslocada?	Entre vírgulas: O prazo, porém, acabou.	TRT3::Português::t012
+Usos do ponto e vírgula	Separar orações coordenadas longas ou com vírgulas internas, itens de enumeração e conjunção deslocada.	TRT3::Português::t012
+Usos dos dois-pontos	Anunciar citação, enumeração, explicação ou consequência.	TRT3::Português::t012
+O vocativo é separado por vírgula?	Sim, sempre: Senhor juiz, peço a palavra.	TRT3::Português::t012
+Que outros sinais podem substituir as vírgulas numa intercalação?	Travessões e parênteses.	TRT3::Português::t012

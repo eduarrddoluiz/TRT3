@@ -15,9 +15,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t007 | Crase | ✔ | ✔ | 14 | 2026-12-28 |
 | t008 | Tempos e modos verbais | ✔ | ✔ | 11 | 2026-12-28 |
 | t009 | Pronomes (emprego e colocação) | ✔ | ✔ | 13 | 2026-12-28 |
-| t010 | Regência | | | | |
-| t011 | Concordância | | | | |
-| t012 | Pontuação | | | | |
+| t010 | Regência | ✔ | ✔ | 12 | 2027-01-01 |
+| t011 | Concordância | ✔ | ✔ | 12 | 2027-01-01 |
+| t012 | Pontuação | ✔ | ✔ | 10 | 2027-01-01 |
 | t013 | Variação linguística | | | | |
 | t014 | Norma linguística | | | | |
 
@@ -31,9 +31,9 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t018 | Estrutura e modelos | ✔ | ✔ | 12 | 2026-12-25 |
 | t019 | Edição e formatação | ✔ | ✔ | 12 | 2026-12-25 |
 | t020 | Marcadores, tabelas e colunas | ✔ | ✔ | 10 | 2026-12-25 |
-| t021 | Configuração de página e impressão | | | | |
-| t022 | Quebras, numeração, legendas e índices | | | | |
-| t023 | Objetos, campos e caixas de texto | | | | |
+| t021 | Configuração de página e impressão | ✔ | ✔ | 10 | 2027-01-01 |
+| t022 | Quebras, numeração, legendas e índices | ✔ | ✔ | 11 | 2027-01-01 |
+| t023 | Objetos, campos e caixas de texto | ✔ | ✔ | 11 | 2027-01-01 |
 | t024 | Desenhos, régua, atalhos e menus | | | | |
 | t025 | Mala direta e proteção | | | | |
 | t026 | Estrutura de planilhas | | | | |

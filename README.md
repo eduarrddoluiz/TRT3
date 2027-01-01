@@ -37,14 +37,14 @@ Desde 24/12/2026, a aba **Resumos** do app de estudo traz, para cada tópico do 
 <!-- resumos:inicio -->
 | Matéria | Tópicos | Com material | Faltam | Cartões |
 |---|---|---|---|---|
-| Português | 14 | 9 | 5 | 94 |
-| Informática | 24 | 6 | 18 | 68 |
+| Português | 14 | 12 | 2 | 128 |
+| Informática | 24 | 9 | 15 | 100 |
 | Constitucional | 22 | 8 | 14 | 120 |
 | Administrativo | 23 | 15 | 8 | 129 |
 | Legislação | 13 | 8 | 5 | 121 |
 | D. Trabalho | 40 | 14 | 26 | 162 |
 | P. Trabalho | 36 | 22 | 14 | 256 |
-| **Total** | **172** | **82** | **90** | **950** |
+| **Total** | **172** | **88** | **84** | **1016** |
 <!-- resumos:fim -->
 
 ## Questões (`questoes/`)

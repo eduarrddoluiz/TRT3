@@ -69,3 +69,35 @@ Quais guias contextuais aparecem com a tabela selecionada?	Design e Layout da ta
 Para que serve 'Repetir linhas de cabeçalho'?	Repetir a primeira linha da tabela no topo de cada página em que ela continua.	TRT3::Informática::t020
 Onde ficam as colunas de texto no Word 2016?	Na guia Layout, grupo Configurar Página, botão Colunas.	TRT3::Informática::t020
 Atalho de quebra de coluna e de quebra de página	Coluna: Ctrl+Shift+Enter. Página: Ctrl+Enter.	TRT3::Informática::t020
+Guia e grupo das margens, orientação e tamanho do papel no Word 2016	Guia Layout, grupo Configurar Página.	TRT3::Informática::t021
+O que é a medianiz?	Espaço de margem adicional reservado para a encadernação do documento.	TRT3::Informática::t021
+Como ter uma página em paisagem no meio de um documento em retrato?	Criar uma seção para ela, por exemplo com Configurar Página > Aplicar a: deste ponto em diante, ou com quebras de seção.	TRT3::Informática::t021
+Opções do campo Aplicar a, na caixa Configurar Página	Documento inteiro, deste ponto em diante ou esta seção.	TRT3::Informática::t021
+Onde ficam marca d'água, cor da página e bordas de página no Word 2016?	Guia Design, grupo Plano de Fundo da Página.	TRT3::Informática::t021
+Atalho para abrir a impressão no Word	Ctrl+P (Arquivo > Imprimir).	TRT3::Informática::t021
+Como imprimir as páginas 1, 3 e de 5 a 12?	Digitar 1,3,5-12 no campo Páginas.	TRT3::Informática::t021
+Diferença entre impressão agrupada e desagrupada	Agrupada imprime cada cópia completa em sequência (1,2,3 1,2,3); desagrupada repete cada página (1,1 2,2 3,3).	TRT3::Informática::t021
+Recurso que numera as linhas na margem do documento	Layout > Configurar Página > Números de Linha.	TRT3::Informática::t021
+Onde se vê a visualização da impressão no Word 2016?	No próprio Arquivo > Imprimir, ao lado das configurações.	TRT3::Informática::t021
+Atalho da quebra de página no Word	Ctrl+Enter.	TRT3::Informática::t022
+Atalho da quebra de coluna no Word	Ctrl+Shift+Enter.	TRT3::Informática::t022
+Atalho da quebra de linha manual, sem novo parágrafo	Shift+Enter.	TRT3::Informática::t022
+Tipos de quebra de seção (Layout > Quebras)	Próxima Página, Contínua, Página Par e Página Ímpar.	TRT3::Informática::t022
+Onde começa a nova seção na quebra contínua?	Na mesma página.	TRT3::Informática::t022
+Para que serve dividir o documento em seções?	Para usar orientação, margens, colunas, cabeçalhos, rodapés e numeração diferentes em partes do documento.	TRT3::Informática::t022
+Base do sumário automático no Word	Os estilos de título (Título 1, Título 2...).	TRT3::Informática::t022
+Como atualizar o sumário?	Referências > Atualizar Sumário, ou F9 com o sumário selecionado.	TRT3::Informática::t022
+Onde se insere legenda em figura ou tabela?	Referências > Legendas > Inserir Legenda.	TRT3::Informática::t022
+Atalho para marcar entrada de índice remissivo	Alt+Shift+X.	TRT3::Informática::t022
+Atalhos de nota de rodapé e nota de fim	Ctrl+Alt+F (rodapé) e Ctrl+Alt+D (fim).	TRT3::Informática::t022
+Grupo da guia Inserir com caixa de texto, WordArt, letra capitular e objeto	Grupo Texto.	TRT3::Informática::t023
+Para que serve o SmartArt?	Inserir diagramas prontos, como organogramas, ciclos e processos.	TRT3::Informática::t023
+O que é o Instantâneo, no grupo Ilustrações?	Uma captura de tela de uma janela aberta ou de parte da tela.	TRT3::Informática::t023
+O que acontece ao vincular duas caixas de texto?	O texto que não cabe na primeira continua automaticamente na segunda.	TRT3::Informática::t023
+Efeito de Vincular ao arquivo ao inserir um objeto	As alterações feitas no arquivo original passam a aparecer no documento.	TRT3::Informática::t023
+Tecla que atualiza um campo selecionado	F9.	TRT3::Informática::t023
+Diferença entre Shift+F9 e Alt+F9	Shift+F9 alterna código e resultado do campo selecionado; Alt+F9 faz isso com todos os campos.	TRT3::Informática::t023
+Atalho que desvincula um campo, tornando-o texto comum	Ctrl+Shift+F9.	TRT3::Informática::t023
+Atalho que insere chaves de campo vazias	Ctrl+F9.	TRT3::Informática::t023
+Disposição padrão de uma imagem inserida no Word	Alinhado com o Texto.	TRT3::Informática::t023
+Atalho para inserir equação no Word	Alt+=.	TRT3::Informática::t023

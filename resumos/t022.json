@@ -1,0 +1,128 @@
+{
+ "t": "t022",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Quebras, numeração, legendas e índices",
+ "criado": "2027-01-01",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016). Conferido em 01/01/2027 com a apostila de Informática (Gran) do Drive do Eduardo (quebra de página com Ctrl+Enter, número de página, estilos de título como base do índice automático). Demais comandos e atalhos pelo funcionamento do Word 2016 em português.",
+ "resumo": "## Visão geral\nDocumentos longos precisam de **estrutura**: quebras para controlar onde cada parte começa, **números de página**, **legendas** em figuras e tabelas e **índices** gerados automaticamente. O segredo do **sumário automático** são os **estilos de título** (Título 1, Título 2...). A FCC cobra os **tipos de quebra**, os **atalhos** e a guia **Referências**.\n\n## 1. Quebras (Layout > Quebras)\n- **Quebras de página**:\n  - **Página** (**Ctrl+Enter**): o texto seguinte vai para a próxima página.\n  - **Coluna** (**Ctrl+Shift+Enter**): o texto seguinte vai para a próxima coluna.\n  - **Quebra automática de texto**: separa o texto ao redor de objetos, como legendas de imagens.\n- **Quebras de seção**:\n  - **Próxima Página**: a nova seção começa na página seguinte.\n  - **Contínua**: a nova seção começa **na mesma página**.\n  - **Página Par** e **Página Ímpar**: a nova seção começa na próxima página par ou ímpar.\n- A **seção** permite ter, no mesmo documento, **orientação, margens, colunas, cabeçalhos e numeração diferentes**.\n- **Quebra de linha** manual, sem criar parágrafo novo: **Shift+Enter**.\n- Para ver as quebras, use o botão **Mostrar Tudo** (¶), na guia **Página Inicial**, grupo Parágrafo.\n\n## 2. Numeração de páginas (Inserir > Cabeçalho e Rodapé)\n- **Número de Página**: início da página, fim da página, margens ou posição atual.\n- **Formatar Números de Página**: formato (1, 2, 3; i, ii, iii; a, b, c) e **Iniciar em** um número escolhido.\n- No cabeçalho ou rodapé: **Primeira Página Diferente**, **Páginas Pares e Ímpares Diferentes** e **Vincular ao Anterior** (desmarcar permite cabeçalho diferente em cada seção).\n- Campos úteis: **PAGE** (página atual) e **NUMPAGES** (total), como em \"Página 3 de 10\".\n\n## 3. Legendas (Referências > Legendas)\n- **Inserir Legenda**: rótulo e número automáticos, como **Figura 1**, **Tabela 2**, **Equação 3**.\n- **Inserir Índice de Ilustrações**: lista das figuras ou tabelas legendadas, com página.\n- **Referência Cruzada**: texto que aponta para uma legenda, título ou nota (\"ver Figura 2\") e se atualiza.\n\n## 4. Índices (Referências)\n- **Sumário**: gerado a partir dos **estilos de título**. Se o texto mudar, use **Atualizar Sumário** (ou **F9** sobre ele), só os números de página ou o sumário inteiro.\n- **Índice remissivo** (grupo Índice): marcam-se as palavras com **Marcar Entrada** (**Alt+Shift+X**) e depois **Inserir Índice**, que lista os termos em ordem alfabética com as páginas.\n- **Notas**: **nota de rodapé** (**Ctrl+Alt+F**), no pé da página, e **nota de fim** (**Ctrl+Alt+D**), no fim do documento ou da seção.\n\n## Quadro comparativo\n| Recurso | Onde fica | Atalho |\n|---|---|---|\n| Quebra de página | Layout > Quebras ou Inserir > Páginas | Ctrl+Enter |\n| Quebra de coluna | Layout > Quebras | Ctrl+Shift+Enter |\n| Quebra de linha | Teclado | Shift+Enter |\n| Quebra de seção | Layout > Quebras | Sem atalho padrão |\n| Sumário | Referências > Sumário | F9 atualiza |\n| Legenda | Referências > Legendas | Sem atalho padrão |\n| Marcar entrada de índice remissivo | Referências > Índice | Alt+Shift+X |\n| Nota de rodapé e nota de fim | Referências > Notas de Rodapé | Ctrl+Alt+F e Ctrl+Alt+D |\n\n## Pontos de memorização\n- **Ctrl+Enter** = página; **Ctrl+Shift+Enter** = coluna; **Shift+Enter** = linha.\n- Seção **contínua** começa na **mesma página**.\n- Seção serve para **orientação, margens, cabeçalho e numeração diferentes**.\n- Sumário automático depende dos **estilos de título**.\n- Legendas, sumário, índice remissivo e notas: guia **Referências**.\n- **Vincular ao Anterior** desmarcado separa o cabeçalho de cada seção.\n\n## Pegadinhas de prova\n> \"A quebra de seção contínua leva o texto para a próxima página\": **errado**. A nova seção começa na **mesma página**.\n> \"O sumário automático funciona com qualquer texto em negrito\": **errado**. Depende dos **estilos de título**.\n> \"Shift+Enter insere uma quebra de página\": **errado**. Insere **quebra de linha**; página é **Ctrl+Enter**.\n> \"A inserção de legenda fica na guia Inserir\": **errado**. Fica em **Referências > Legendas**.\n> \"A nota de fim aparece no pé de cada página\": **errado**. Isso é a **nota de rodapé**; a de fim vai para o **fim do documento ou da seção**.\n\n## Revisão rápida\nNa guia Layout, Quebras oferece quebras de página (Ctrl+Enter), de coluna (Ctrl+Shift+Enter) e quebra automática de texto, e quebras de seção próxima página, contínua, página par e ímpar; a seção permite orientação, margens, colunas, cabeçalhos e numeração diferentes. O número de página fica em Inserir > Cabeçalho e Rodapé, com formato e início configuráveis, e Vincular ao Anterior controla o cabeçalho de cada seção. Na guia Referências ficam o sumário (baseado nos estilos de título e atualizado com F9), as legendas e o índice de ilustrações, a referência cruzada, o índice remissivo (Marcar Entrada, Alt+Shift+X) e as notas de rodapé (Ctrl+Alt+F) e de fim (Ctrl+Alt+D).",
+ "mapa": {
+  "n": "Quebras, numeração, legendas e índices",
+  "c": [
+   {
+    "n": "Quebras de página",
+    "c": [
+     {
+      "n": "Página: Ctrl+Enter"
+     },
+     {
+      "n": "Coluna: Ctrl+Shift+Enter"
+     },
+     {
+      "n": "Linha: Shift+Enter"
+     }
+    ]
+   },
+   {
+    "n": "Quebras de seção",
+    "c": [
+     {
+      "n": "Próxima página"
+     },
+     {
+      "n": "Contínua: mesma página"
+     },
+     {
+      "n": "Página par e ímpar"
+     },
+     {
+      "n": "Formatação diferente por seção"
+     }
+    ]
+   },
+   {
+    "n": "Número de página",
+    "c": [
+     {
+      "n": "Inserir > Cabeçalho e Rodapé"
+     },
+     {
+      "n": "Formato e Iniciar em"
+     },
+     {
+      "n": "Primeira página diferente"
+     },
+     {
+      "n": "Vincular ao Anterior"
+     }
+    ]
+   },
+   {
+    "n": "Referências",
+    "c": [
+     {
+      "n": "Sumário: estilos de título, F9"
+     },
+     {
+      "n": "Legendas e índice de ilustrações"
+     },
+     {
+      "n": "Referência cruzada"
+     },
+     {
+      "n": "Índice remissivo: Alt+Shift+X"
+     },
+     {
+      "n": "Notas: Ctrl+Alt+F e Ctrl+Alt+D"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Atalho da quebra de página no Word",
+   "Ctrl+Enter."
+  ],
+  [
+   "Atalho da quebra de coluna no Word",
+   "Ctrl+Shift+Enter."
+  ],
+  [
+   "Atalho da quebra de linha manual, sem novo parágrafo",
+   "Shift+Enter."
+  ],
+  [
+   "Tipos de quebra de seção (Layout > Quebras)",
+   "Próxima Página, Contínua, Página Par e Página Ímpar."
+  ],
+  [
+   "Onde começa a nova seção na quebra contínua?",
+   "Na mesma página."
+  ],
+  [
+   "Para que serve dividir o documento em seções?",
+   "Para usar orientação, margens, colunas, cabeçalhos, rodapés e numeração diferentes em partes do documento."
+  ],
+  [
+   "Base do sumário automático no Word",
+   "Os estilos de título (Título 1, Título 2...)."
+  ],
+  [
+   "Como atualizar o sumário?",
+   "Referências > Atualizar Sumário, ou F9 com o sumário selecionado."
+  ],
+  [
+   "Onde se insere legenda em figura ou tabela?",
+   "Referências > Legendas > Inserir Legenda."
+  ],
+  [
+   "Atalho para marcar entrada de índice remissivo",
+   "Alt+Shift+X."
+  ],
+  [
+   "Atalhos de nota de rodapé e nota de fim",
+   "Ctrl+Alt+F (rodapé) e Ctrl+Alt+D (fim)."
+  ]
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "t": "t023",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Objetos, campos e caixas de texto",
+ "criado": "2027-01-01",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016). Conferido em 01/01/2027 com a apostila de Informática (Gran) do Drive do Eduardo (guia Inserir, grupos Ilustrações, Texto e Símbolos: caixa de texto, Partes Rápidas, WordArt, capitular, linha de assinatura, data e hora, objeto, equação com Alt+=). Teclas de campo e opções de layout pelo funcionamento do Word 2016 em português.",
+ "resumo": "## Visão geral\nTudo o que se **traz para dentro** do texto fica na guia **Inserir**: imagens, formas, gráficos, caixas de texto, WordArt, objetos de outros programas e **campos**. **Campo** é um código que o Word calcula e pode **atualizar**, como o número da página ou a data. A FCC cobra os **grupos da guia Inserir**, as **teclas de função** dos campos e as **opções de disposição do texto** em volta das imagens.\n\n## 1. Guia Inserir: grupos principais\n- **Páginas**: Folha de Rosto, Página em Branco, Quebra de Página.\n- **Tabelas**: Tabela.\n- **Ilustrações**: **Imagens** (do computador), **Imagens Online**, **Formas**, **SmartArt** (diagramas prontos), **Gráfico** e **Instantâneo** (captura de tela).\n- **Cabeçalho e Rodapé**: Cabeçalho, Rodapé, Número de Página.\n- **Texto**: **Caixa de Texto**, **Partes Rápidas**, **WordArt**, **Letra Capitular**, **Linha de Assinatura**, **Data e Hora** e **Objeto**.\n- **Símbolos**: **Equação** (**Alt+=**) e **Símbolo**.\n\n## 2. Grupo Texto em detalhe\n- **Caixa de Texto**: área separada para destacar um trecho, como uma citação; pode ser movida livremente. Duas caixas podem ser **vinculadas** (**Criar Vínculo**), e o texto passa de uma para a outra.\n- **Partes Rápidas**: insere **AutoTexto**, **propriedades do documento** (autor, título) e **Campo**.\n- **WordArt**: texto decorativo, dentro de uma caixa de texto.\n- **Letra Capitular**: letra inicial grande do parágrafo, **Capitular** (dentro do texto) ou **Na Margem**.\n- **Linha de Assinatura**: linha que indica quem deve assinar; a assinatura digital exige identificação digital.\n- **Data e Hora**: insere a data ou a hora atual; com **Atualizar automaticamente**, ela vira um campo e muda a cada abertura.\n- **Objeto**: insere outro arquivo ou conteúdo (planilha do Excel, outro documento). Opções: **Criar Novo** ou **Criar do Arquivo**, este com **Vincular ao arquivo** (mudanças no original aparecem no Word) e **Exibir como ícone**. **Texto do Arquivo** insere o conteúdo de outro documento no ponto do cursor.\n\n## 3. Campos\n- Exemplos: **PAGE** (página atual), **NUMPAGES** (total de páginas), **DATE** (data), **TOC** (sumário), **MERGEFIELD** (mala direta).\n- **F9**: **atualiza** o campo selecionado.\n- **Shift+F9**: alterna entre o **código** e o **resultado** do campo selecionado.\n- **Alt+F9**: alterna entre código e resultado de **todos** os campos.\n- **Ctrl+F9**: insere um par de **chaves de campo** vazio para digitar o código.\n- **Ctrl+Shift+F9**: **desvincula** o campo, que vira texto comum.\n- **F11** e **Shift+F11**: vão para o **próximo** e o **anterior** campo.\n\n## 4. Disposição do texto em volta de objetos (Opções de Layout)\n- **Alinhado com o Texto**: o objeto se comporta como uma letra na linha (padrão das **imagens**).\n- **Quadrado**: o texto contorna um retângulo em volta do objeto.\n- **Comprimido** e **Através**: o texto acompanha o contorno da figura.\n- **Superior e Inferior**: o texto fica só acima e abaixo do objeto.\n- **Atrás do Texto** e **Na Frente do Texto**: o objeto fica sob ou sobre o texto, sem afastá-lo.\n- Ao selecionar uma imagem, surge a guia contextual **Formatar** (Ferramentas de Imagem); numa forma ou caixa de texto, **Formatar** de Ferramentas de Desenho.\n\n## Quadro comparativo\n| Tecla | Ação no campo |\n|---|---|\n| F9 | Atualiza o campo selecionado |\n| Shift+F9 | Mostra código ou resultado do campo selecionado |\n| Alt+F9 | Mostra código ou resultado de todos os campos |\n| Ctrl+F9 | Insere chaves de campo vazias |\n| Ctrl+Shift+F9 | Desvincula o campo (vira texto) |\n| F11 | Vai ao próximo campo |\n\n## Pontos de memorização\n- Trazer algo para o texto: guia **Inserir**.\n- **SmartArt** = diagrama; **Instantâneo** = captura de tela.\n- **Caixa de texto**, **WordArt**, **capitular**, **Partes Rápidas**, **Objeto**: grupo **Texto**.\n- **Equação**: **Alt+=**.\n- Campo: **F9** atualiza, **Alt+F9** mostra todos os códigos, **Ctrl+Shift+F9** desvincula.\n- Imagem inserida vem **Alinhada com o Texto**.\n\n## Pegadinhas de prova\n> \"O recurso Letra Capitular fica na guia Página Inicial\": **errado**. Fica em **Inserir > Texto**.\n> \"Alt+F9 atualiza todos os campos do documento\": **errado**. Alterna a exibição entre **códigos e resultados**; quem atualiza é o **F9**.\n> \"Um objeto inserido com Vincular ao arquivo não muda se o original for alterado\": **errado**. O vínculo **reflete** as alterações.\n> \"Na disposição Atrás do Texto, o texto contorna a imagem\": **errado**. O texto passa **por cima**, sem contornar.\n> \"SmartArt insere capturas de tela no documento\": **errado**. Isso é o **Instantâneo**; SmartArt cria **diagramas**.\n\n## Revisão rápida\nA guia Inserir reúne o que entra no texto: páginas, tabelas, ilustrações (imagens, formas, SmartArt, gráfico, instantâneo), cabeçalho e rodapé, o grupo Texto (caixa de texto, Partes Rápidas, WordArt, capitular, linha de assinatura, data e hora, objeto) e os símbolos, com a equação em Alt+=. Campos são códigos que o Word calcula, como PAGE e DATE: F9 atualiza, Shift+F9 e Alt+F9 alternam código e resultado (de um ou de todos), Ctrl+F9 cria as chaves e Ctrl+Shift+F9 desvincula. Nas opções de layout, a imagem entra alinhada com o texto e pode ser posta em quadrado, comprimida, através, superior e inferior, atrás ou na frente do texto.",
+ "mapa": {
+  "n": "Objetos, campos e caixas de texto",
+  "c": [
+   {
+    "n": "Inserir > Ilustrações",
+    "c": [
+     {
+      "n": "Imagens e Imagens Online"
+     },
+     {
+      "n": "Formas"
+     },
+     {
+      "n": "SmartArt: diagramas"
+     },
+     {
+      "n": "Gráfico"
+     },
+     {
+      "n": "Instantâneo: captura de tela"
+     }
+    ]
+   },
+   {
+    "n": "Inserir > Texto",
+    "c": [
+     {
+      "n": "Caixa de Texto: vincular"
+     },
+     {
+      "n": "Partes Rápidas: AutoTexto, campo"
+     },
+     {
+      "n": "WordArt"
+     },
+     {
+      "n": "Letra Capitular"
+     },
+     {
+      "n": "Objeto: vincular ao arquivo"
+     }
+    ]
+   },
+   {
+    "n": "Campos",
+    "c": [
+     {
+      "n": "F9 atualiza"
+     },
+     {
+      "n": "Shift+F9: um campo"
+     },
+     {
+      "n": "Alt+F9: todos"
+     },
+     {
+      "n": "Ctrl+F9: chaves"
+     },
+     {
+      "n": "Ctrl+Shift+F9: desvincula"
+     }
+    ]
+   },
+   {
+    "n": "Disposição do texto",
+    "c": [
+     {
+      "n": "Alinhado (padrão)"
+     },
+     {
+      "n": "Quadrado, comprimido, através"
+     },
+     {
+      "n": "Superior e inferior"
+     },
+     {
+      "n": "Atrás ou na frente"
+     }
+    ]
+   },
+   {
+    "n": "Símbolos",
+    "c": [
+     {
+      "n": "Equação: Alt+="
+     },
+     {
+      "n": "Símbolo"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Grupo da guia Inserir com caixa de texto, WordArt, letra capitular e objeto",
+   "Grupo Texto."
+  ],
+  [
+   "Para que serve o SmartArt?",
+   "Inserir diagramas prontos, como organogramas, ciclos e processos."
+  ],
+  [
+   "O que é o Instantâneo, no grupo Ilustrações?",
+   "Uma captura de tela de uma janela aberta ou de parte da tela."
+  ],
+  [
+   "O que acontece ao vincular duas caixas de texto?",
+   "O texto que não cabe na primeira continua automaticamente na segunda."
+  ],
+  [
+   "Efeito de Vincular ao arquivo ao inserir um objeto",
+   "As alterações feitas no arquivo original passam a aparecer no documento."
+  ],
+  [
+   "Tecla que atualiza um campo selecionado",
+   "F9."
+  ],
+  [
+   "Diferença entre Shift+F9 e Alt+F9",
+   "Shift+F9 alterna código e resultado do campo selecionado; Alt+F9 faz isso com todos os campos."
+  ],
+  [
+   "Atalho que desvincula um campo, tornando-o texto comum",
+   "Ctrl+Shift+F9."
+  ],
+  [
+   "Atalho que insere chaves de campo vazias",
+   "Ctrl+F9."
+  ],
+  [
+   "Disposição padrão de uma imagem inserida no Word",
+   "Alinhado com o Texto."
+  ],
+  [
+   "Atalho para inserir equação no Word",
+   "Alt+=."
+  ]
+ ]
+}

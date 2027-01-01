@@ -1,0 +1,132 @@
+{
+ "t": "t012",
+ "m": "Língua Portuguesa",
+ "a": "Norma-padrão",
+ "s": "Pontuação",
+ "criado": "2027-01-01",
+ "base": "Norma-padrão pelas gramáticas de referência (Bechara, Cunha e Cintra). A apostila de Português do Drive do Eduardo, nas páginas lidas, trata só de interpretação.",
+ "resumo": "## Visão geral\nA pontuação organiza a frase e muda o **sentido**. A FCC cobra principalmente a **vírgula**: onde ela é **proibida** (entre sujeito e verbo, entre verbo e complemento), onde é **obrigatória** (aposto, vocativo, intercalações) e onde é **facultativa** (adjunto adverbial curto deslocado). Outro clássico é a diferença entre a oração adjetiva **explicativa** (com vírgula) e a **restritiva** (sem vírgula), e o **ponto e vírgula** e os **dois-pontos** como substitutos da vírgula.\n\n## 1. Vírgula proibida\n- Entre **sujeito e verbo**: \"Os servidores do tribunal participaram do curso\", sem vírgula depois de \"tribunal\".\n- Entre **verbo e complementos** (objeto direto e indireto): \"O juiz entregou a sentença\", sem vírgula depois de \"entregou\".\n- Entre **nome e complemento nominal** ou **adjunto adnominal**: \"A análise dos autos\", sem vírgula depois de \"análise\".\n- **Atenção**: um termo **intercalado entre duas vírgulas** pode ficar entre sujeito e verbo. \"Os servidores, **no entanto**, participaram.\"\n\n## 2. Vírgula obrigatória\n- **Aposto explicativo**: \"Belo Horizonte, **capital de Minas**, sedia o TRT3.\"\n- **Vocativo**: \"**Senhor juiz**, peço a palavra.\"\n- **Expressões explicativas**: isto é, ou seja, por exemplo, aliás. \"Há dois ritos, **ou seja**, duas formas.\"\n- **Conjunções deslocadas** no meio da oração: \"O prazo, **porém**, acabou\"; \"Ele estudou; passou, **portanto**.\"\n- **Elipse do verbo** (zeugma): \"Eu prefiro Direito; ela**,** Português.\"\n- **Orações adjetivas explicativas**: \"Os servidores, **que estudaram**, foram aprovados\" (todos estudaram).\n- **Orações coordenadas assindéticas**: \"Chegou, sentou, começou a prova.\"\n- **Local e data**: \"Belo Horizonte, 1º de janeiro de 2027.\"\n\n## 3. Vírgula facultativa ou recomendada\n- **Adjunto adverbial deslocado**: se **curto**, facultativa (\"Ontem**(,)** saiu o edital\"); se **longo**, recomendada (\"Depois de muitos meses de espera, saiu o edital\").\n- **Oração subordinada adverbial anteposta**: recomendada. \"**Quando o edital sair**, começaremos.\"\n- **Antes de \"e\"**: em regra, **não** se usa, mas é usada quando os **sujeitos são diferentes** (\"O juiz saiu, e o servidor ficou\"), quando o \"e\" tem valor **adversativo** (\"Estudou muito, e não passou\") ou no **polissíndeto** (\"e corria, e gritava, e chorava\").\n- **Antes de \"mas\"**: em regra, **com vírgula**. \"Estudou, mas não passou.\"\n\n## 4. Explicativa x restritiva\n- **Restritiva** (sem vírgula): **restringe** o grupo. \"Os servidores **que estudaram** foram aprovados\" (só os que estudaram).\n- **Explicativa** (com vírgulas): **explica** uma característica do grupo todo. \"Os servidores, **que estudaram**, foram aprovados\" (todos estudaram).\n- Pôr ou tirar as vírgulas **muda o sentido**: é uma das perguntas mais comuns da FCC.\n\n## 5. Outros sinais\n- **Ponto e vírgula**: separa orações coordenadas **longas** ou que já têm **vírgulas internas**; separa **itens de enumeração**, como incisos de lei; pode substituir a vírgula antes de conjunção **deslocada** (\"Estudou muito; não passou, porém\").\n- **Dois-pontos**: anunciam **citação**, **enumeração**, **explicação** ou **consequência**. \"Só faltava uma coisa: o edital.\"\n- **Travessão e parênteses**: isolam **intercalações**, como as vírgulas; o travessão também marca a **fala** no diálogo.\n- **Aspas**: citação direta, palavra estrangeira, gíria ou sentido **irônico**.\n- **Reticências**: interrupção do pensamento, hesitação ou supressão de trecho (entre colchetes ou parênteses, numa citação).\n\n## Quadro comparativo\n| Situação | Vírgula |\n|---|---|\n| Entre sujeito e verbo | Proibida |\n| Entre verbo e objeto | Proibida |\n| Aposto explicativo e vocativo | Obrigatória |\n| Oração adjetiva explicativa | Obrigatória |\n| Oração adjetiva restritiva | Não se usa |\n| Adjunto adverbial curto deslocado | Facultativa |\n| Adjunto adverbial longo deslocado | Recomendada |\n| Antes de \"e\" com sujeitos diferentes | Aceita |\n\n## Pontos de memorização\n- **Nunca** vírgula **sozinha** entre sujeito e verbo ou verbo e complemento.\n- Aposto, vocativo, expressões explicativas e conjunções deslocadas: **entre vírgulas**.\n- Adjetiva **explicativa** com vírgula; **restritiva** sem.\n- Adjunto adverbial **curto** deslocado: vírgula **facultativa**.\n- Vírgula no lugar do **verbo omitido** (zeugma).\n- Ponto e vírgula: orações **longas**, com **vírgulas internas**, ou **enumerações**.\n\n## Pegadinhas de prova\n> \"A retirada das vírgulas em 'Os candidatos, que estudaram, passaram' mantém o sentido\": **errado**. A oração passa de **explicativa** a **restritiva**.\n> \"O servidor responsável pelo setor, entregou o relatório\": **errado**. Há vírgula entre **sujeito e verbo**.\n> \"É obrigatória a vírgula depois de 'Ontem' em 'Ontem saiu o resultado'\": **errado**. Adjunto curto: vírgula **facultativa**.\n> \"Nunca se usa vírgula antes de 'e'\": **errado**. Usa-se com **sujeitos diferentes**, valor **adversativo** ou polissíndeto.\n> \"Em 'Eu estudo Direito; ele, Português', a vírgula é incorreta\": **errado**. Ela marca a **omissão do verbo**.\n\n## Revisão rápida\nA vírgula nunca separa sozinha o sujeito do verbo nem o verbo do complemento, embora um termo intercalado entre duas vírgulas possa ficar entre eles. É obrigatória para isolar aposto explicativo, vocativo, expressões explicativas, conjunções deslocadas, orações adjetivas explicativas e orações coordenadas sem conectivo, e para marcar a omissão do verbo. O adjunto adverbial curto deslocado aceita ou não a vírgula; o longo e a oração adverbial anteposta a recomendam. Tirar as vírgulas de uma oração adjetiva muda o sentido, pois ela passa de explicativa a restritiva. O ponto e vírgula separa orações longas ou com vírgulas internas e enumerações, e os dois-pontos anunciam citação, enumeração, explicação ou consequência.",
+ "mapa": {
+  "n": "Pontuação",
+  "c": [
+   {
+    "n": "Vírgula proibida",
+    "c": [
+     {
+      "n": "Sujeito e verbo"
+     },
+     {
+      "n": "Verbo e complemento"
+     },
+     {
+      "n": "Nome e complemento"
+     }
+    ]
+   },
+   {
+    "n": "Vírgula obrigatória",
+    "c": [
+     {
+      "n": "Aposto e vocativo"
+     },
+     {
+      "n": "Isto é, ou seja"
+     },
+     {
+      "n": "Conjunção deslocada"
+     },
+     {
+      "n": "Zeugma"
+     },
+     {
+      "n": "Adjetiva explicativa"
+     }
+    ]
+   },
+   {
+    "n": "Facultativa",
+    "c": [
+     {
+      "n": "Adjunto curto deslocado"
+     },
+     {
+      "n": "Antes de e: sujeitos diferentes"
+     }
+    ]
+   },
+   {
+    "n": "Explicativa x restritiva",
+    "c": [
+     {
+      "n": "Com vírgula: todos"
+     },
+     {
+      "n": "Sem vírgula: só alguns"
+     },
+     {
+      "n": "Muda o sentido"
+     }
+    ]
+   },
+   {
+    "n": "Outros sinais",
+    "c": [
+     {
+      "n": "Ponto e vírgula: orações longas, incisos"
+     },
+     {
+      "n": "Dois-pontos: citação, enumeração, explicação"
+     },
+     {
+      "n": "Travessão e parênteses: intercalação"
+     },
+     {
+      "n": "Aspas e reticências"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Pode haver vírgula entre sujeito e verbo?",
+   "Não, salvo se houver um termo intercalado entre duas vírgulas."
+  ],
+  [
+   "Diferença de pontuação entre oração adjetiva explicativa e restritiva",
+   "A explicativa vem entre vírgulas e se refere ao grupo todo; a restritiva vem sem vírgula e limita o grupo."
+  ],
+  [
+   "A vírgula depois de adjunto adverbial curto deslocado é obrigatória?",
+   "Não, é facultativa: Ontem(,) saiu o edital."
+  ],
+  [
+   "Para que serve a vírgula em Eu prefiro Direito; ela, Português?",
+   "Marca a omissão do verbo (zeugma)."
+  ],
+  [
+   "Quando se usa vírgula antes de e?",
+   "Com sujeitos diferentes, com valor adversativo e no polissíndeto."
+  ],
+  [
+   "Como pontuar conjunção adversativa ou conclusiva deslocada?",
+   "Entre vírgulas: O prazo, porém, acabou."
+  ],
+  [
+   "Usos do ponto e vírgula",
+   "Separar orações coordenadas longas ou com vírgulas internas, itens de enumeração e conjunção deslocada."
+  ],
+  [
+   "Usos dos dois-pontos",
+   "Anunciar citação, enumeração, explicação ou consequência."
+  ],
+  [
+   "O vocativo é separado por vírgula?",
+   "Sim, sempre: Senhor juiz, peço a palavra."
+  ],
+  [
+   "Que outros sinais podem substituir as vírgulas numa intercalação?",
+   "Travessões e parênteses."
+  ]
+ ]
+}

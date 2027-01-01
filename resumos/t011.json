@@ -1,0 +1,146 @@
+{
+ "t": "t011",
+ "m": "Língua Portuguesa",
+ "a": "Norma-padrão",
+ "s": "Concordância",
+ "criado": "2027-01-01",
+ "base": "Norma-padrão pelas gramáticas de referência (Bechara, Cunha e Cintra). A apostila de Português do Drive do Eduardo, nas páginas lidas, trata só de interpretação.",
+ "resumo": "## Visão geral\n**Concordância** é o ajuste de forma entre palavras que se relacionam. Na **verbal**, o verbo concorda com o **sujeito** em número e pessoa. Na **nominal**, artigos, adjetivos, pronomes e numerais concordam com o **substantivo** em gênero e número. A FCC adora o **sujeito posposto** (\"Faltam dois itens\"), os verbos **impessoais** (haver, fazer), a voz **passiva sintética** (\"Vendem-se casas\") e palavras como **meio, anexo, bastante e menos**.\n\n## 1. Regra geral e sujeito composto\n- O verbo concorda com o **núcleo do sujeito**, mesmo **depois** do verbo. \"**Faltam** dois documentos\"; \"**Chegaram** as certidões\".\n- **Sujeito composto antes** do verbo: **plural**. \"O juiz e o servidor **saíram**.\"\n- **Sujeito composto depois** do verbo: **plural** ou concordância com o **mais próximo**. \"**Saiu** (ou **saíram**) o juiz e o servidor.\"\n- **Pessoas diferentes**: prevalece a **1ª**, depois a **2ª**. \"Eu e você **iremos**.\"\n- Núcleos **sinônimos** ou em **gradação**: o singular é aceito. \"Um minuto, uma hora, um dia **passa** rápido.\"\n\n## 2. Casos especiais de sujeito\n- **Coletivo** no singular: verbo no **singular**. \"A equipe **chegou**.\"\n- **A maioria de, grande parte de + plural**: singular ou plural. \"A maioria dos candidatos **faltou** (ou **faltaram**).\"\n- **Porcentagem**: concorda com o **numeral** ou com o **especificador**. \"30% do público **aprovou**\" ou \"**aprovaram**\"; \"1% dos servidores **faltou**\".\n- **Mais de um**: verbo no **singular**. \"Mais de um candidato **desistiu**.\"\n- **Um dos que**: de preferência no **plural**. \"Ele é um dos que mais **estudam**.\"\n- **Que** (relativo): concorda com o **antecedente**. \"Fui **eu** que **assinei**.\"\n- **Quem**: 3ª pessoa do singular ou concordância com o antecedente. \"Fui eu quem **assinou**\" (ou **assinei**).\n- **Nome próprio plural com artigo**: plural. \"**Os** Estados Unidos **são**...\"; sem artigo, singular: \"Minas Gerais **é**...\".\n\n## 3. Verbos impessoais e pronome \"se\"\n- **Haver** no sentido de **existir** ou de **tempo decorrido**: **sempre no singular**, inclusive o auxiliar. \"**Havia** muitos processos\"; \"**Deve haver** soluções\"; \"**Há** dois anos\".\n- **Existir**, **ocorrer** e **acontecer** são **pessoais**: \"**Existem** muitos processos.\"\n- **Fazer** indicando tempo ou fenômeno: **singular**. \"**Faz** dez anos\"; \"**Fez** dias frios.\"\n- **Voz passiva sintética** (VTD + **se**): o verbo concorda com o sujeito. \"**Vendem-se** casas\"; \"**Publicaram-se** os editais.\"\n- **Índice de indeterminação do sujeito** (VTI, VI ou de ligação + **se**): verbo no **singular**. \"**Precisa-se** de servidores\"; \"**Trata-se** de casos graves.\"\n\n## 4. Verbo ser\n- Horas, datas e distâncias: concorda com o **numeral**. \"**São** dez horas\"; \"**É** uma hora\"; \"**É** meio-dia\".\n- Com **tudo, isso, aquilo** e o predicativo no plural: de preferência **plural**. \"Tudo **são** flores.\"\n- **Pronome pessoal** prevalece. \"O responsável **sou** eu.\"\n- Quantidade com **muito, pouco, suficiente**: **singular**. \"Dez reais **é** pouco.\"\n\n## 5. Concordância nominal\n- **Adjetivo depois de vários substantivos**: concorda com o **mais próximo** ou vai ao **plural**. \"Sala e gabinete **reformado** (ou **reformados**).\"\n- **Adjetivo antes**: concorda com o **mais próximo**. \"**Reformada** sala e gabinete.\"\n- **Variáveis**, concordam com o nome: **anexo**, **incluso**, **obrigado**, **mesmo**, **próprio**, **quite**. \"Seguem **anexas** as certidões\"; \"ela disse **obrigada**\"; \"elas **mesmas**\".\n- **Invariáveis**: **menos** (\"**menos** pessoas\"), **alerta**, **pseudo**.\n- **Meio**: como **advérbio** (um pouco) não varia, \"ela está **meio** cansada\"; como **numeral** (metade) varia, \"**meia** hora\".\n- **Bastante**: como **adjetivo** (suficiente, muitos) varia, \"**bastantes** provas\"; como **advérbio** não varia, \"estudaram **bastante**\".\n- **É proibido, é necessário, é bom**: sem artigo, invariável, \"É **proibido** entrada\"; com artigo, concorda, \"É **proibida** a entrada\".\n- **Só**: como \"sozinho\" varia, \"eles ficaram **sós**\"; como \"somente\" não varia, \"**só** eles vieram\".\n\n## Quadro comparativo\n| Construção | Concordância | Exemplo |\n|---|---|---|\n| Haver (existir) | Singular | Houve problemas |\n| Existir | Com o sujeito | Existiram problemas |\n| VTD + se (passiva) | Com o sujeito | Alugam-se salas |\n| VTI + se (indeterminação) | Singular | Precisa-se de técnicos |\n| Fazer (tempo) | Singular | Faz três meses |\n| Mais de um | Singular | Mais de um servidor faltou |\n\n## Pontos de memorização\n- Sujeito **depois** do verbo continua mandando: \"**Faltam** provas\".\n- **Haver** (existir) e **fazer** (tempo): **singular**, inclusive com auxiliar.\n- **VTD + se**: concorda; **VTI + se**: singular.\n- **Anexo, incluso, obrigado, mesmo, quite**: **variam**.\n- **Menos** e **alerta**: **não variam**.\n- **Meio** advérbio e **bastante** advérbio: **não variam**.\n\n## Pegadinhas de prova\n> \"Haviam muitos candidatos na sala\": **errado**. \"**Havia** muitos candidatos.\"\n> \"Devem haver outras soluções\": **errado**. \"**Deve** haver\", pois o auxiliar acompanha o impessoal.\n> \"Aluga-se salas comerciais\": **errado**. \"**Alugam-se** salas\", voz passiva sintética.\n> \"Precisam-se de auxiliares\": **errado**. \"**Precisa-se** de auxiliares\", índice de indeterminação.\n> \"Seguem anexo as certidões\": **errado**. \"Seguem **anexas**.\"\n> \"Ela ficou meia preocupada\": **errado**. \"**Meio** preocupada\", advérbio.\n> \"Fazem cinco anos que ele passou\": **errado**. \"**Faz** cinco anos.\"\n\n## Revisão rápida\nO verbo concorda com o núcleo do sujeito, esteja antes ou depois dele; com sujeito composto posposto, aceita plural ou concordância com o mais próximo. Haver no sentido de existir e fazer indicando tempo são impessoais e ficam no singular, até quando acompanhados de auxiliar, enquanto existir concorda normalmente. Com verbo transitivo direto, o \"se\" é apassivador e o verbo concorda com o sujeito (\"vendem-se casas\"); com transitivo indireto, o \"se\" indetermina o sujeito e o verbo fica no singular (\"precisa-se de técnicos\"). Na concordância nominal, anexo, incluso, obrigado, mesmo e quite variam; menos e alerta não variam; meio e bastante variam como numeral e adjetivo e ficam invariáveis como advérbio.",
+ "mapa": {
+  "n": "Concordância",
+  "c": [
+   {
+    "n": "Verbal: regra",
+    "c": [
+     {
+      "n": "Verbo concorda com o sujeito"
+     },
+     {
+      "n": "Sujeito posposto também"
+     },
+     {
+      "n": "Composto depois: plural ou próximo"
+     },
+     {
+      "n": "Eu e você: 1ª pessoa"
+     }
+    ]
+   },
+   {
+    "n": "Sujeitos especiais",
+    "c": [
+     {
+      "n": "Coletivo: singular"
+     },
+     {
+      "n": "A maioria de: singular ou plural"
+     },
+     {
+      "n": "Mais de um: singular"
+     },
+     {
+      "n": "Um dos que: plural"
+     }
+    ]
+   },
+   {
+    "n": "Impessoais e se",
+    "c": [
+     {
+      "n": "Haver (existir): singular"
+     },
+     {
+      "n": "Fazer (tempo): singular"
+     },
+     {
+      "n": "VTD + se: concorda"
+     },
+     {
+      "n": "VTI + se: singular"
+     }
+    ]
+   },
+   {
+    "n": "Verbo ser",
+    "c": [
+     {
+      "n": "São dez horas"
+     },
+     {
+      "n": "Tudo são flores"
+     },
+     {
+      "n": "Dez reais é pouco"
+     }
+    ]
+   },
+   {
+    "n": "Nominal",
+    "c": [
+     {
+      "n": "Variam: anexo, incluso, obrigado, mesmo, quite"
+     },
+     {
+      "n": "Não variam: menos, alerta"
+     },
+     {
+      "n": "Meio e bastante: depende"
+     },
+     {
+      "n": "É proibido x é proibida a"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Concordância do verbo haver no sentido de existir",
+   "Fica no singular, inclusive o auxiliar: havia muitos processos; deve haver soluções."
+  ],
+  [
+   "Concordância do verbo fazer indicando tempo decorrido",
+   "Singular: faz dez anos."
+  ],
+  [
+   "Diferença entre vendem-se casas e precisa-se de técnicos",
+   "No primeiro, se é apassivador (VTD) e o verbo concorda com o sujeito; no segundo, indetermina o sujeito (VTI) e o verbo fica no singular."
+  ],
+  [
+   "Concordância com sujeito composto posposto ao verbo",
+   "Plural ou concordância com o núcleo mais próximo."
+  ],
+  [
+   "Concordância com mais de um",
+   "Verbo no singular: mais de um candidato desistiu."
+  ],
+  [
+   "Concordância com a maioria de + substantivo plural",
+   "Singular ou plural: a maioria dos candidatos faltou (ou faltaram)."
+  ],
+  [
+   "Concordância do verbo ser com horas",
+   "Concorda com o numeral: são dez horas; é uma hora; é meio-dia."
+  ],
+  [
+   "Anexo varia?",
+   "Sim, concorda com o substantivo: seguem anexas as certidões."
+  ],
+  [
+   "Quando meio varia?",
+   "Como numeral (meia hora); como advérbio, não varia (meio cansada)."
+  ],
+  [
+   "Quando bastante varia?",
+   "Como adjetivo (bastantes provas); como advérbio, não varia (estudaram bastante)."
+  ],
+  [
+   "É proibido entrada ou é proibida entrada?",
+   "Sem artigo, é proibido entrada; com artigo, é proibida a entrada."
+  ],
+  [
+   "A palavra menos varia?",
+   "Não: menos pessoas, menos dinheiro."
+  ]
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "t": "t021",
+ "m": "Noções de Informática",
+ "a": "Word 2016",
+ "s": "Configuração de página e impressão",
+ "criado": "2027-01-01",
+ "base": "Anexo II do Edital 01/2022 do TRT3 (Word 2016). Conferido em 01/01/2027 com a apostila de Informática (Gran) do Drive do Eduardo (guia Layout, grupo Configurar Página, opção Imprimir do menu Arquivo). Demais comandos e atalhos pelo funcionamento do Word 2016 em português.",
+ "resumo": "## Visão geral\nA **configuração da página** define o \"papel\" do documento: **margens**, **orientação**, **tamanho** e **colunas**. Esses comandos ficam na guia **Layout**, grupo **Configurar Página**. A **impressão** fica no menu **Arquivo > Imprimir** (**Ctrl+P**), que mostra ao lado a **visualização** de como a página sairá. A FCC cobra **onde fica** cada comando e como indicar **páginas específicas** para imprimir.\n\n## 1. Guia Layout > Configurar Página\n- **Margens**: predefinidas (Normal, Estreita, Moderada, Larga, Espelhada) ou **Margens Personalizadas**.\n- **Orientação**: **Retrato** (em pé) ou **Paisagem** (deitada).\n- **Tamanho**: tamanho do papel, como **A4** (21 x 29,7 cm), **Carta** e **Ofício**.\n- **Colunas**: divide o texto em duas, três ou mais colunas, como em jornal.\n- **Quebras**: quebras de página, de coluna e de seção (ver o tópico de quebras).\n- **Números de Linha**: numera as linhas na margem (contínuo, reiniciar a cada página ou seção).\n- **Hifenização**: separa sílabas no fim da linha, **automática** ou **manual**.\n\n## 2. Caixa de diálogo Configurar Página\n- Aberta pelo **iniciador** (a setinha no canto do grupo) ou por **Margens Personalizadas**.\n- **Guia Margens**: superior, inferior, esquerda, direita, **medianiz** (espaço extra para encadernação) e posição da medianiz; orientação; **Várias páginas** (Normal, **Margens espelho**, **2 páginas por folha**, **Livro**).\n- **Guia Papel**: tamanho e origem do papel (bandeja).\n- **Guia Layout**: início da seção, cabeçalhos e rodapés diferentes (**primeira página diferente**, **pares e ímpares diferentes**) e **alinhamento vertical** do texto na página.\n- Campo **Aplicar a**: **documento inteiro**, **deste ponto em diante** ou **esta seção**. É assim que se tem uma página em **paisagem** no meio de um documento em **retrato**: o Word cria uma **seção** nova.\n\n## 3. Guia Design > Plano de Fundo da Página\n- **Marca d'Água**: texto ou imagem clara atrás do conteúdo (por exemplo, \"CONFIDENCIAL\").\n- **Cor da Página**: cor de fundo.\n- **Bordas de Página**: moldura em volta da página.\n\n## 4. Impressão (Arquivo > Imprimir, Ctrl+P)\n- **Cópias** e **impressora**; **Propriedades da Impressora**.\n- **Configurações**:\n  - **Imprimir Todas as Páginas**, **Imprimir Seleção**, **Imprimir Página Atual** ou **Impressão Personalizada**.\n  - **Páginas**: números e intervalos separados por **vírgula**, com **hífen** para intervalo, como **1,3,5-12**. Em documento com seções, usa-se **p** (página) e **s** (seção), como **p2s3**.\n  - **Imprimir em Um Lado** ou **Frente e Verso** (automático, se a impressora permitir, ou **manual**).\n  - **Agrupado** (1,2,3 1,2,3) ou **Desagrupado** (1,1 2,2 3,3).\n  - Orientação, tamanho do papel e margens.\n  - **Páginas por folha**: várias páginas reduzidas numa folha.\n- Ao lado, a **visualização da impressão**, com zoom e navegação entre páginas.\n\n## Quadro comparativo\n| Quero... | Onde fica |\n|---|---|\n| Mudar margens, orientação, tamanho, colunas | Layout > Configurar Página |\n| Pôr uma página em paisagem no meio do documento | Configurar Página > Aplicar a: deste ponto em diante (cria seção) |\n| Margem extra para encadernar | Configurar Página > Margens > Medianiz |\n| Inserir marca d'água ou bordas de página | Design > Plano de Fundo da Página |\n| Imprimir só algumas páginas | Arquivo > Imprimir > Páginas (ex.: 1,3,5-12) |\n| Ver como vai sair a impressão | Arquivo > Imprimir (visualização ao lado) |\n\n## Pontos de memorização\n- **Layout > Configurar Página**: margens, orientação, tamanho, colunas, quebras, números de linha, hifenização.\n- **Medianiz** = margem de encadernação.\n- **Aplicar a** permite configurações diferentes por **seção**.\n- **Marca d'água**, **cor** e **bordas da página**: guia **Design**.\n- **Ctrl+P** abre Imprimir; páginas com **vírgula** e **hífen**.\n- **Agrupado**: imprime cópias completas em sequência.\n\n## Pegadinhas de prova\n> \"A orientação paisagem fica na guia Página Inicial\": **errado**. Fica em **Layout > Configurar Página**.\n> \"Não é possível ter páginas em retrato e em paisagem no mesmo documento\": **errado**. Basta usar **seções**.\n> \"A marca d'água é inserida pela guia Layout\": **errado**. No Word 2016, fica em **Design**.\n> \"Para imprimir as páginas 2 e 5, digita-se 2-5\": **errado**. **2-5** imprime de 2 a 5; para só as duas, **2,5**.\n> \"Medianiz é o espaço entre as colunas do texto\": **errado**. É a margem adicional para **encadernação**.\n\n## Revisão rápida\nMargens, orientação, tamanho do papel, colunas, quebras, números de linha e hifenização estão na guia Layout, grupo Configurar Página. A caixa de diálogo do grupo traz a medianiz (margem para encadernação), as opções de várias páginas e o campo Aplicar a, que permite configurações diferentes por seção, como uma página em paisagem num documento em retrato. Marca d'água, cor e bordas da página ficam na guia Design. A impressão fica em Arquivo > Imprimir (Ctrl+P), com cópias, impressora, páginas específicas (1,3,5-12), frente e verso, agrupamento e páginas por folha, e mostra a visualização ao lado.",
+ "mapa": {
+  "n": "Configuração de página e impressão",
+  "c": [
+   {
+    "n": "Layout > Configurar Página",
+    "c": [
+     {
+      "n": "Margens"
+     },
+     {
+      "n": "Orientação: retrato ou paisagem"
+     },
+     {
+      "n": "Tamanho: A4, Carta"
+     },
+     {
+      "n": "Colunas"
+     },
+     {
+      "n": "Números de linha, hifenização"
+     }
+    ]
+   },
+   {
+    "n": "Caixa Configurar Página",
+    "c": [
+     {
+      "n": "Medianiz"
+     },
+     {
+      "n": "Margens espelho, livro"
+     },
+     {
+      "n": "Aplicar a: seção"
+     },
+     {
+      "n": "Alinhamento vertical"
+     }
+    ]
+   },
+   {
+    "n": "Design",
+    "c": [
+     {
+      "n": "Marca d'água"
+     },
+     {
+      "n": "Cor da página"
+     },
+     {
+      "n": "Bordas de página"
+     }
+    ]
+   },
+   {
+    "n": "Arquivo > Imprimir (Ctrl+P)",
+    "c": [
+     {
+      "n": "Cópias e impressora"
+     },
+     {
+      "n": "Páginas: 1,3,5-12"
+     },
+     {
+      "n": "Frente e verso"
+     },
+     {
+      "n": "Agrupado"
+     },
+     {
+      "n": "Páginas por folha"
+     },
+     {
+      "n": "Visualização ao lado"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Guia e grupo das margens, orientação e tamanho do papel no Word 2016",
+   "Guia Layout, grupo Configurar Página."
+  ],
+  [
+   "O que é a medianiz?",
+   "Espaço de margem adicional reservado para a encadernação do documento."
+  ],
+  [
+   "Como ter uma página em paisagem no meio de um documento em retrato?",
+   "Criar uma seção para ela, por exemplo com Configurar Página > Aplicar a: deste ponto em diante, ou com quebras de seção."
+  ],
+  [
+   "Opções do campo Aplicar a, na caixa Configurar Página",
+   "Documento inteiro, deste ponto em diante ou esta seção."
+  ],
+  [
+   "Onde ficam marca d'água, cor da página e bordas de página no Word 2016?",
+   "Guia Design, grupo Plano de Fundo da Página."
+  ],
+  [
+   "Atalho para abrir a impressão no Word",
+   "Ctrl+P (Arquivo > Imprimir)."
+  ],
+  [
+   "Como imprimir as páginas 1, 3 e de 5 a 12?",
+   "Digitar 1,3,5-12 no campo Páginas."
+  ],
+  [
+   "Diferença entre impressão agrupada e desagrupada",
+   "Agrupada imprime cada cópia completa em sequência (1,2,3 1,2,3); desagrupada repete cada página (1,1 2,2 3,3)."
+  ],
+  [
+   "Recurso que numera as linhas na margem do documento",
+   "Layout > Configurar Página > Números de Linha."
+  ],
+  [
+   "Onde se vê a visualização da impressão no Word 2016?",
+   "No próprio Arquivo > Imprimir, ao lado das configurações."
+  ]
+ ]
+}
