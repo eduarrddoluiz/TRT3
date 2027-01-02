@@ -1,6 +1,6 @@
 # Mapa de cobertura do banco de questões (Anexo II do Edital 01/2022, TRT3)
 
-Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (5405 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
+Gerado em 02/01/2027 (lote 156) por `ferramentas/cobertura.py`, a partir de `edital.json` (172 tópicos), de `ferramentas/subitens.py` (divisão de cada tópico em 522 subitens, pelos institutos que o Anexo II lista) e de `bancos/*.json` (5430 questões). A planilha **EDITAL TRT — Cobertura do app**, no Google Drive (pasta TRT MG), traz os mesmos números.
 
 **Como ler.** Um tópico está *completo* quando tem questões dos três níveis (fácil, média e difícil) e todos os seus subitens têm pelo menos uma questão. A ligação entre questão e subitem é automática, por palavras-chave no enunciado, na alternativa certa e na base legal; ela pode errar, e 121 questões não casaram com nenhum subitem (contam no tópico, não no subitem). Os níveis seguem o critério: **fácil** = um fato direto da lei ou da definição; **média** = aplicar a regra a um caso ou distinguir conceitos próximos; **difícil** = combinar regras, exceções e números, ou três afirmativas que exigem domínio do tópico inteiro.
 
@@ -10,12 +10,12 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Língua Portuguesa | 14 | 14 | 822 | 280 | 310 | 232 | 41 de 41 |
 | Noções de Informática | 24 | 24 | 817 | 283 | 286 | 248 | 74 de 74 |
-| Noções de Direito Constitucional | 22 | 22 | 813 | 273 | 303 | 237 | 78 de 78 |
-| Noções de Direito Administrativo | 23 | 23 | 807 | 270 | 288 | 249 | 86 de 86 |
+| Noções de Direito Constitucional | 22 | 22 | 821 | 276 | 306 | 239 | 78 de 78 |
+| Noções de Direito Administrativo | 23 | 23 | 816 | 273 | 291 | 252 | 86 de 86 |
 | Legislação | 13 | 13 | 814 | 268 | 302 | 244 | 55 de 55 |
 | Noções de Direito do Trabalho | 40 | 40 | 518 | 142 | 227 | 149 | 104 de 104 |
-| Noções de Direito Processual do Trabalho | 36 | 36 | 814 | 252 | 313 | 249 | 84 de 84 |
-| **Total** | **172** | **172** | **5405** | **1768** | **2029** | **1608** | **522 de 522** |
+| Noções de Direito Processual do Trabalho | 36 | 36 | 822 | 255 | 315 | 252 | 84 de 84 |
+| **Total** | **172** | **172** | **5430** | **1777** | **2037** | **1616** | **522 de 522** |
 
 ## O que ainda falta
 
@@ -83,12 +83,12 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t041 | Constituição e direitos fundamentais | Princípios fundamentais | 40 | 24 | 11 | 5 | 4 de 4 | Completo |
 | t042 | Constituição e direitos fundamentais | Direitos individuais e coletivos | 65 | 19 | 25 | 21 | 6 de 6 | Completo |
 | t043 | Constituição e direitos fundamentais | Direitos sociais | 40 | 16 | 16 | 8 | 4 de 4 | Completo |
-| t044 | Constituição e direitos fundamentais | Nacionalidade | 35 | 12 | 14 | 9 | 4 de 4 | Completo |
-| t045 | Constituição e direitos fundamentais | Direitos políticos | 43 | 16 | 14 | 13 | 4 de 4 | Completo |
+| t044 | Constituição e direitos fundamentais | Nacionalidade | 37 | 13 | 15 | 9 | 4 de 4 | Completo |
+| t045 | Constituição e direitos fundamentais | Direitos políticos | 45 | 17 | 14 | 14 | 4 de 4 | Completo |
 | t046 | Organização do Estado e Administração Pública | Organização político-administrativa | 19 | 7 | 9 | 3 | 2 de 2 | Completo |
 | t047 | Organização do Estado e Administração Pública | União, Estados, Municípios, DF e Territórios | 36 | 12 | 13 | 11 | 5 de 5 | Completo |
-| t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 56 | 20 | 22 | 14 | 5 de 5 | Completo |
-| t049 | Organização do Estado e Administração Pública | Servidores públicos | 46 | 10 | 18 | 18 | 4 de 4 | Completo |
+| t048 | Organização do Estado e Administração Pública | Administração Pública (disposições gerais) | 58 | 21 | 23 | 14 | 5 de 5 | Completo |
+| t049 | Organização do Estado e Administração Pública | Servidores públicos | 48 | 10 | 19 | 19 | 4 de 4 | Completo |
 | t050 | Poderes e Justiça do Trabalho | Organização dos Poderes | 22 | 5 | 9 | 8 | 2 de 2 | Completo |
 | t051 | Poderes e Justiça do Trabalho | Congresso Nacional | 50 | 19 | 17 | 14 | 4 de 4 | Completo |
 | t052 | Poderes e Justiça do Trabalho | Câmara e Senado | 18 | 8 | 8 | 2 | 2 de 2 | Completo |
@@ -118,15 +118,15 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t071 | Poderes, atos e agentes | Ato administrativo: atributos | 46 | 20 | 17 | 9 | 4 de 4 | Completo |
 | t072 | Poderes, atos e agentes | Anulação, revogação e convalidação | 33 | 6 | 13 | 14 | 3 de 3 | Completo |
 | t073 | Poderes, atos e agentes | Discricionariedade e vinculação | 29 | 6 | 11 | 12 | 3 de 3 | Completo |
-| t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 14 | 7 | 3 | 4 | 1 de 1 | Completo |
-| t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 47 | 17 | 16 | 14 | 6 de 6 | Completo |
-| t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 27 | 10 | 9 | 8 | 3 de 3 | Completo |
+| t074 | Legislação | Lei 8.112/1990, Bloco 1: disposições preliminares | 15 | 8 | 3 | 4 | 1 de 1 | Completo |
+| t075 | Legislação | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | 48 | 17 | 17 | 14 | 6 de 6 | Completo |
+| t076 | Legislação | Lei 8.112/1990, Bloco 3: vencimento e vantagens | 28 | 10 | 9 | 9 | 3 de 3 | Completo |
 | t077 | Legislação | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | 47 | 13 | 18 | 16 | 5 de 5 | Completo |
 | t078 | Legislação | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | 29 | 13 | 10 | 6 | 3 de 3 | Completo |
 | t079 | Legislação | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | 29 | 10 | 9 | 10 | 4 de 4 | Completo |
-| t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 62 | 19 | 24 | 19 | 7 de 7 | Completo |
+| t080 | Legislação | Lei 14.133/2021 (licitações e contratos) | 64 | 20 | 24 | 20 | 7 de 7 | Completo |
 | t081 | Legislação | Responsabilidade extracontratual do Estado | 41 | 11 | 14 | 16 | 4 de 4 | Completo |
-| t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 48 | 15 | 18 | 15 | 7 de 7 | Completo |
+| t082 | Legislação | Lei 9.784/1999 (processo administrativo federal) | 52 | 16 | 20 | 16 | 7 de 7 | Completo |
 | t083 | Legislação | Lei 8.429/1992 (improbidade administrativa) | 42 | 9 | 14 | 19 | 5 de 5 | Completo |
 
 ### Legislação
@@ -196,7 +196,7 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Assunto | Subtópico | Questões | Fáceis | Médias | Difíceis | Subitens com questão | Situação |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| t137 | Estrutura e competência | Justiça do Trabalho | 34 | 11 | 15 | 8 | 3 de 3 | Completo |
+| t137 | Estrutura e competência | Justiça do Trabalho | 35 | 11 | 16 | 8 | 3 de 3 | Completo |
 | t138 | Estrutura e competência | Varas, TRTs e TST | 27 | 10 | 11 | 6 | 3 de 3 | Completo |
 | t139 | Estrutura e competência | Serviços auxiliares | 30 | 16 | 6 | 8 | 3 de 3 | Completo |
 | t140 | Estrutura e competência | Peritos | 17 | 2 | 11 | 4 | 2 de 2 | Completo |
@@ -207,7 +207,7 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t145 | Atos, partes e conhecimento | Distribuição e valor da causa | 22 | 7 | 9 | 6 | 2 de 2 | Completo |
 | t146 | Atos, partes e conhecimento | Custas | 24 | 9 | 8 | 7 | 3 de 3 | Completo |
 | t147 | Atos, partes e conhecimento | Partes, procuradores e jus postulandi | 17 | 5 | 9 | 3 | 2 de 2 | Completo |
-| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 22 | 7 | 7 | 8 | 3 de 3 | Completo |
+| t148 | Atos, partes e conhecimento | Assistência judiciária e honorários | 24 | 8 | 7 | 9 | 3 de 3 | Completo |
 | t149 | Atos, partes e conhecimento | Conflitos de competência | 12 | 4 | 6 | 2 | 1 de 1 | Completo |
 | t150 | Atos, partes e conhecimento | Audiências | 26 | 9 | 10 | 7 | 3 de 3 | Completo |
 | t151 | Atos, partes e conhecimento | Notificação, arquivamento, revelia e confissão | 34 | 7 | 17 | 10 | 3 de 3 | Completo |
@@ -220,12 +220,12 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t158 | Liquidação, execução e recursos | Liquidação | 17 | 4 | 8 | 5 | 2 de 2 | Completo |
 | t159 | Liquidação, execução e recursos | Execução provisória e definitiva | 22 | 6 | 8 | 8 | 2 de 2 | Completo |
 | t160 | Liquidação, execução e recursos | Execução contra a Fazenda e massa falida | 31 | 9 | 12 | 10 | 3 de 3 | Completo |
-| t161 | Liquidação, execução e recursos | Citação e depósito | 21 | 8 | 7 | 6 | 2 de 2 | Completo |
+| t161 | Liquidação, execução e recursos | Citação e depósito | 23 | 9 | 7 | 7 | 2 de 2 | Completo |
 | t162 | Liquidação, execução e recursos | Garantias da execução | 15 | 4 | 5 | 6 | 2 de 2 | Completo |
 | t163 | Liquidação, execução e recursos | Mandado e penhora | 18 | 6 | 5 | 7 | 2 de 2 | Completo |
 | t164 | Liquidação, execução e recursos | Embargos e impugnação | 27 | 6 | 10 | 11 | 3 de 3 | Completo |
 | t165 | Liquidação, execução e recursos | Praça, leilão e arrematação | 23 | 7 | 9 | 7 | 3 de 3 | Completo |
-| t166 | Liquidação, execução e recursos | Recursos | 44 | 9 | 19 | 16 | 5 de 5 | Completo |
+| t166 | Liquidação, execução e recursos | Recursos | 47 | 10 | 20 | 17 | 5 de 5 | Completo |
 | t167 | Liquidação, execução e recursos | PJe | 15 | 4 | 6 | 5 | 2 de 2 | Completo |
 | t168 | Liquidação, execução e recursos | Reforma Trabalhista no processo | 35 | 8 | 13 | 14 | 3 de 3 | Completo |
 | t169 | Liquidação, execução e recursos | Súmulas e OJs | 15 | 3 | 4 | 8 | 2 de 2 | Completo |
@@ -383,11 +383,11 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t043 | Direitos dos trabalhadores (art. 7º) | 14 | 3 | 8 | 3 | Com questão | CF2-027, CF3-013, CF3-014 |
 | t043 | Liberdade sindical e greve (arts. 8º e 9º) | 14 | 2 | 6 | 6 | Com questão | CF-011, CF3-014, CF7-004 |
 | t043 | Participação e representação (arts. 10 e 11) | 12 | 4 | 4 | 4 | Com questão | CF3-043, CF6-008, CF6-009 |
-| t044 | Brasileiros natos | 22 | 9 | 8 | 5 | Com questão | CF-012, CF-013, CF3-015 |
-| t044 | Naturalização | 14 | 3 | 5 | 6 | Com questão | CF2-022, CF2-023, CF3-016 |
-| t044 | Cargos privativos e distinções | 13 | 5 | 5 | 3 | Com questão | CF-013, CF5-007, CF6-010 |
-| t044 | Perda da nacionalidade | 12 | 2 | 5 | 5 | Com questão | CF2-023, CF8-007, CF10-005 |
-| t045 | Sufrágio, voto e alistamento | 12 | 7 | 2 | 3 | Com questão | CF2-001, CF5-008, CF8-008 |
+| t044 | Brasileiros natos | 24 | 10 | 9 | 5 | Com questão | CF-012, CF-013, CF3-015 |
+| t044 | Naturalização | 15 | 3 | 6 | 6 | Com questão | CF2-022, CF2-023, CF3-016 |
+| t044 | Cargos privativos e distinções | 14 | 6 | 5 | 3 | Com questão | CF-013, CF5-007, CF6-010 |
+| t044 | Perda da nacionalidade | 13 | 2 | 6 | 5 | Com questão | CF2-023, CF8-007, CF10-005 |
+| t045 | Sufrágio, voto e alistamento | 14 | 8 | 2 | 4 | Com questão | CF2-001, CF5-008, CF8-008 |
 | t045 | Condições de elegibilidade e idades mínimas | 14 | 2 | 6 | 6 | Com questão | CF2-002, CF2-004, CF10-006 |
 | t045 | Inelegibilidades | 13 | 3 | 5 | 5 | Com questão | CF2-004, CF5-008, CF10-007 |
 | t045 | Perda e suspensão dos direitos políticos; partidos | 13 | 5 | 4 | 4 | Com questão | CF2-006, CF8-008, CF9-015 |
@@ -399,14 +399,14 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t047 | Distrito Federal e Territórios | 12 | 7 | 3 | 2 | Com questão | CF2-024, CF6-014, CF10-008 |
 | t047 | Intervenção federal e estadual | 12 | 2 | 4 | 6 | Com questão | CF7-006, CF8-010, CF10-009 |
 | t048 | Princípios do art. 37, caput | 11 | 6 | 3 | 2 | Com questão | CF5-013, CF5-014, CF6-015 |
-| t048 | Acesso a cargos, concurso e validade | 13 | 4 | 6 | 3 | Com questão | CF3-022, CF5-014, CF7-007 |
+| t048 | Acesso a cargos, concurso e validade | 15 | 5 | 7 | 3 | Com questão | CF3-022, CF5-014, CF7-007 |
 | t048 | Cargos em comissão, funções de confiança e contratação temporária | 12 | 3 | 7 | 2 | Com questão | CF3-022, CF5-014, CF7-007 |
 | t048 | Teto, remuneração e acumulação | 13 | 3 | 4 | 6 | Com questão | CF3-023, CF8-011, CF10-010 |
 | t048 | Responsabilidade civil do Estado (art. 37, § 6º) e improbidade (art. 37, § 4º) | 13 | 5 | 5 | 3 | Com questão | CF3-025, CF8-012, CF10-011 |
 | t049 | Estabilidade e estágio probatório (art. 41) | 18 | 2 | 7 | 9 | Com questão | CF2-017, CF5-016, CF5-017 |
 | t049 | Aposentadoria do servidor (art. 40) | 12 | 5 | 2 | 5 | Com questão | CF7-008, CF8-013, CF10-012 |
 | t049 | Disponibilidade, reintegração, recondução e aproveitamento | 12 | 1 | 4 | 7 | Com questão | CF2-017, CF5-016, CF5-017 |
-| t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 12 | 2 | 4 | 6 | Com questão | CF8-014, CF9-004, CF12-022 |
+| t049 | Servidor em mandato eletivo (art. 38) e direitos (art. 39) | 14 | 2 | 5 | 7 | Com questão | CF8-014, CF9-004, CF12-022 |
 | t050 | Separação dos Poderes e funções típicas/atípicas | 12 | 4 | 4 | 4 | Com questão | CF3-038, CF4-001, CF5-018 |
 | t050 | Cláusulas pétreas e organização geral | 14 | 4 | 5 | 5 | Com questão | CF4-001, CF5-018, CF7-009 |
 | t051 | Composição e funcionamento do Congresso (sessões, legislatura) | 14 | 5 | 3 | 6 | Com questão | CF4-003, CF6-019, CF10-013 |
@@ -489,15 +489,15 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t073 | Ato vinculado | 13 | 4 | 3 | 6 | Com questão | ADM3-024, ADM3-025, ADM7-010 |
 | t073 | Ato discricionário e mérito administrativo | 21 | 4 | 8 | 9 | Com questão | ADM3-025, ADM3-026, ADM5-016 |
 | t073 | Controle judicial da discricionariedade | 14 | 1 | 6 | 7 | Com questão | ADM3-026, ADM5-016, ADM7-011 |
-| t074 | Âmbito, conceito de servidor e de cargo (arts. 1º a 4º) | 11 | 6 | 2 | 3 | Com questão | ADM7-012, ADM7-014, ADM9-010 |
-| t075 | Provimento: requisitos, nomeação, concurso, posse e exercício | 17 | 8 | 5 | 4 | Com questão | ADM7-015, ADM7-016, ADM7-017 |
+| t074 | Âmbito, conceito de servidor e de cargo (arts. 1º a 4º) | 12 | 7 | 2 | 3 | Com questão | ADM7-012, ADM7-014, ADM9-010 |
+| t075 | Provimento: requisitos, nomeação, concurso, posse e exercício | 18 | 8 | 6 | 4 | Com questão | ADM7-015, ADM7-016, ADM7-017 |
 | t075 | Estágio probatório e estabilidade | 12 | 3 | 4 | 5 | Com questão | ADM7-016, ADM8-014, ADM10-008 |
 | t075 | Readaptação, reversão, aproveitamento, reintegração e recondução | 12 | 4 | 3 | 5 | Com questão | ADM7-016, ADM7-017, ADM10-009 |
-| t075 | Vacância | 11 | 5 | 3 | 3 | Com questão | ADM7-016, ADM7-017, ADM8-014 |
+| t075 | Vacância | 12 | 5 | 4 | 3 | Com questão | ADM7-016, ADM7-017, ADM8-014 |
 | t075 | Remoção e redistribuição | 12 | 5 | 6 | 1 | Com questão | ADM9-011, ADM9-012, ADM10-010 |
 | t075 | Substituição | 11 | 3 | 5 | 3 | Com questão | ADM9-013, ADM9-014, ADM10-011 |
 | t076 | Vencimento e remuneração | 12 | 4 | 5 | 3 | Com questão | ADM7-018, ADM7-019, ADM7-020 |
-| t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 11 | 4 | 3 | 4 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
+| t076 | Indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) | 12 | 4 | 3 | 5 | Com questão | ADM7-019, ADM8-015, ADM9-015 |
 | t076 | Gratificações e adicionais | 12 | 4 | 3 | 5 | Com questão | ADM7-020, ADM8-016, ADM9-015 |
 | t077 | Férias | 12 | 3 | 4 | 5 | Com questão | ADM7-021, ADM8-017, ADM10-012 |
 | t077 | Licenças | 14 | 3 | 5 | 6 | Com questão | ADM7-022, ADM8-018, ADM10-013 |
@@ -511,24 +511,24 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t079 | Penalidades e prescrição | 16 | 4 | 7 | 5 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
 | t079 | Sindicância e afastamento preventivo | 12 | 3 | 4 | 5 | Com questão | ADM7-029, ADM8-023, ADM10-019 |
 | t079 | PAD: comissão, fases e julgamento | 13 | 4 | 5 | 4 | Com questão | ADM7-028, ADM7-029, ADM8-023 |
-| t080 | Princípios, objetivos e agentes da contratação | 11 | 3 | 5 | 3 | Com questão | ADM7-030, ADM8-024, ADM10-020 |
+| t080 | Princípios, objetivos e agentes da contratação | 13 | 4 | 5 | 4 | Com questão | ADM7-030, ADM8-024, ADM10-020 |
 | t080 | Fases do processo licitatório | 20 | 3 | 10 | 7 | Com questão | ADM2-002, ADM2-003, ADM2-010 |
 | t080 | Modalidades (pregão, concorrência, concurso, leilão, diálogo competitivo) | 18 | 7 | 7 | 4 | Com questão | ADM2-001, ADM2-003, ADM5-017 |
 | t080 | Critérios de julgamento | 12 | 3 | 4 | 5 | Com questão | ADM6-024, ADM8-025, ADM10-021 |
 | t080 | Contratação direta (dispensa e inexigibilidade) | 9 | 1 | 5 | 3 | Com questão | ADM2-004, ADM2-005, ADM2-006 |
-| t080 | Contratos administrativos (duração, alteração, extinção, sanções) | 14 | 5 | 6 | 3 | Com questão | ADM2-007, ADM2-008, ADM2-009 |
+| t080 | Contratos administrativos (duração, alteração, extinção, sanções) | 15 | 5 | 6 | 4 | Com questão | ADM2-007, ADM2-008, ADM2-009 |
 | t080 | Procedimentos auxiliares (registro de preços, credenciamento) | 11 | 5 | 2 | 4 | Com questão | ADM2-007, ADM8-026, ADM10-022 |
 | t081 | Responsabilidade objetiva e teoria do risco administrativo | 33 | 10 | 11 | 12 | Com questão | ADM2-026, ADM4-003, ADM5-019 |
 | t081 | Excludentes e atenuantes (culpa da vítima, força maior) | 14 | 7 | 4 | 3 | Com questão | ADM4-003, ADM8-027, ADM10-023 |
 | t081 | Omissão estatal e responsabilidade subjetiva | 11 | 1 | 5 | 5 | Com questão | ADM4-003, ADM6-029, ADM10-024 |
 | t081 | Ação regressiva e prescrição | 14 | 3 | 3 | 8 | Com questão | ADM2-026, ADM5-019, ADM9-021 |
-| t082 | Princípios e critérios do processo (art. 2º) | 11 | 5 | 4 | 2 | Com questão | ADM5-021, ADM8-028, ADM10-025 |
+| t082 | Princípios e critérios do processo (art. 2º) | 12 | 6 | 4 | 2 | Com questão | ADM5-021, ADM8-028, ADM10-025 |
 | t082 | Direitos e deveres do administrado | 12 | 8 | 1 | 3 | Com questão | ADM6-032, ADM8-029, ADM10-026 |
-| t082 | Início, legitimados, competência, impedimento e suspeição | 11 | 2 | 6 | 3 | Com questão | ADM2-012, ADM2-013, ADM9-022 |
-| t082 | Forma, tempo, lugar, comunicação e prazos | 15 | 6 | 2 | 7 | Com questão | ADM2-014, ADM5-021, ADM6-032 |
+| t082 | Início, legitimados, competência, impedimento e suspeição | 13 | 3 | 7 | 3 | Com questão | ADM2-012, ADM2-013, ADM9-022 |
+| t082 | Forma, tempo, lugar, comunicação e prazos | 16 | 6 | 2 | 8 | Com questão | ADM2-014, ADM5-021, ADM6-032 |
 | t082 | Instrução, decisão e motivação | 18 | 4 | 7 | 7 | Com questão | ADM2-015, ADM6-030, ADM6-032 |
 | t082 | Anulação, revogação, convalidação e decadência | 10 | 2 | 3 | 5 | Com questão | ADM2-012, ADM2-015, ADM10-027 |
-| t082 | Recurso administrativo e revisão | 11 | 3 | 5 | 3 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
+| t082 | Recurso administrativo e revisão | 13 | 3 | 6 | 4 | Com questão | ADM2-014, ADM5-022, ADM9-022 |
 | t083 | Atos que importam enriquecimento ilícito (art. 9º) | 13 | 5 | 2 | 6 | Com questão | ADM6-035, ADM8-030, ADM10-028 |
 | t083 | Atos que causam lesão ao erário (art. 10) | 12 | 2 | 4 | 6 | Com questão | ADM6-035, ADM8-031, ADM10-029 |
 | t083 | Atos contra os princípios (art. 11) | 12 | 1 | 2 | 9 | Com questão | ADM2-017, ADM6-034, ADM10-030 |
@@ -708,8 +708,8 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 
 | Tópico | Subitem | Questões | Fáceis | Médias | Difíceis | Situação | Exemplos |
 |---|---|---:|---:|---:|---:|---|---|
-| t137 | Organização da Justiça do Trabalho (órgãos) | 12 | 6 | 4 | 2 | Com questão | DPT-001, DPT6-001, DPT11-001 |
-| t137 | Competência material (art. 114 da CF) | 11 | 2 | 7 | 2 | Com questão | DPT-002, DPT2-001, DPT2-002 |
+| t137 | Organização da Justiça do Trabalho (órgãos) | 13 | 6 | 5 | 2 | Com questão | DPT-001, DPT6-001, DPT11-001 |
+| t137 | Competência material (art. 114 da CF) | 12 | 2 | 8 | 2 | Com questão | DPT-002, DPT2-001, DPT2-002 |
 | t137 | Competência territorial (art. 651 da CLT) | 12 | 3 | 5 | 4 | Com questão | DPT7-001, DPT8-001, DPT10-001 |
 | t138 | Varas do Trabalho (jurisdição e competência) | 13 | 5 | 4 | 4 | Com questão | DPT-005, DPT3-001, DPT5-004 |
 | t138 | TRTs (composição, competência) | 12 | 3 | 5 | 4 | Com questão | DPT-005, DPT5-005, DPT7-002 |
@@ -736,8 +736,8 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t147 | Capacidade postulatória e jus postulandi (art. 791; Súmula 425) | 13 | 4 | 7 | 2 | Com questão | DPT2-009, DPT4-009, DPT5-019 |
 | t147 | Partes, representação e procuração (mandato tácito, preposto) | 12 | 3 | 8 | 1 | Com questão | DPT2-008, DPT2-009, DPT4-009 |
 | t148 | Assistência judiciária gratuita (Lei 5.584; sindicato) | 12 | 4 | 5 | 3 | Com questão | DPT2-013, DPT2-015, DPT5-021 |
-| t148 | Honorários de sucumbência (art. 791-A) | 10 | 2 | 3 | 5 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
-| t148 | Honorários contratados e periciais | 12 | 3 | 3 | 6 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t148 | Honorários de sucumbência (art. 791-A) | 12 | 3 | 3 | 6 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
+| t148 | Honorários contratados e periciais | 14 | 4 | 3 | 7 | Com questão | DPT2-014, DPT2-015, DPT4-011 |
 | t149 | Conflitos de competência: conceito e quem julga (arts. 803 a 811) | 11 | 4 | 5 | 2 | Com questão | DPT2-016, DPT2-017, DPT4-012 |
 | t150 | Audiência: local, horário, presença das partes (arts. 813 a 817) | 24 | 9 | 8 | 7 | Com questão | DPT2-018, DPT2-021, DPT4-014 |
 | t150 | Conciliação obrigatória (arts. 846 e 850) | 12 | 5 | 2 | 5 | Com questão | DPT5-023, DPT8-009, DPT10-003 |
@@ -765,8 +765,8 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t160 | Execução por prestações sucessivas (arts. 890 a 892) | 11 | 4 | 3 | 4 | Com questão | DPT7-014, DPT8-013, DPT10-008 |
 | t160 | Execução contra a Fazenda Pública (precatório, RPV) | 12 | 4 | 4 | 4 | Com questão | DPT4-032, DPT5-039, DPT9-014 |
 | t160 | Execução contra a massa falida e empresa em recuperação | 8 | 1 | 5 | 2 | Com questão | DPT3-014, DPT3-015, DPT4-031 |
-| t161 | Citação na execução (art. 880) | 13 | 7 | 2 | 4 | Com questão | DPT3-016, DPT3-017, DPT5-041 |
-| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 10 | 1 | 5 | 4 | Com questão | DPT4-033, DPT4-034, DPT6-050 |
+| t161 | Citação na execução (art. 880) | 14 | 7 | 2 | 5 | Com questão | DPT3-016, DPT3-017, DPT5-041 |
+| t161 | Depósito da condenação e nomeação de bens (arts. 880 a 883) | 12 | 2 | 5 | 5 | Com questão | DPT4-033, DPT4-034, DPT6-050 |
 | t162 | Garantia do juízo (depósito, nomeação, penhora) | 14 | 4 | 5 | 5 | Com questão | DPT2-043, DPT4-035, DPT4-036 |
 | t162 | Seguro-garantia judicial e fiança bancária | 11 | 3 | 3 | 5 | Com questão | DPT2-043, DPT4-035, DPT8-015 |
 | t163 | Mandado de penhora e avaliação | 11 | 4 | 3 | 4 | Com questão | DPT4-037, DPT4-038, DPT10-009 |
@@ -777,11 +777,11 @@ Gerado em 02/01/2027 (lote 155) por `ferramentas/cobertura.py`, a partir de `edi
 | t165 | Praça e leilão (art. 888) | 13 | 4 | 6 | 3 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
 | t165 | Arrematação, lance e adjudicação; remição | 16 | 5 | 7 | 4 | Com questão | DPT3-020, DPT3-021, DPT4-043 |
 | t165 | Custas na execução (art. 789-A) | 10 | 3 | 4 | 3 | Com questão | DPT4-042, DPT6-055, DPT11-025 |
-| t166 | Recurso ordinário e regras gerais (efeito devolutivo, prazo de 8 dias) | 25 | 9 | 7 | 9 | Com questão | DPT-012, DPT2-034, DPT2-037 |
+| t166 | Recurso ordinário e regras gerais (efeito devolutivo, prazo de 8 dias) | 28 | 10 | 8 | 10 | Com questão | DPT-012, DPT2-034, DPT2-037 |
 | t166 | Recurso de revista (art. 896; transcendência) | 12 | 1 | 4 | 7 | Com questão | DPT-012, DPT2-031, DPT2-035 |
 | t166 | Agravo de petição e agravo de instrumento (art. 897) | 14 | 2 | 7 | 5 | Com questão | DPT-012, DPT2-033, DPT2-036 |
 | t166 | Embargos no TST e recurso extraordinário | 11 | 3 | 3 | 5 | Com questão | DPT2-033, DPT2-034, DPT10-011 |
-| t166 | Depósito recursal e preparo | 10 | 2 | 3 | 5 | Com questão | DPT2-037, DPT2-038, DPT2-039 |
+| t166 | Depósito recursal e preparo | 13 | 3 | 4 | 6 | Com questão | DPT2-037, DPT2-038, DPT2-039 |
 | t167 | PJe e processo eletrônico (Lei 11.419/2006) | 13 | 3 | 5 | 5 | Com questão | DPT2-052, DPT4-044, DPT4-045 |
 | t167 | Prazos e atos no meio eletrônico | 11 | 3 | 4 | 4 | Com questão | DPT2-052, DPT4-044, DPT4-045 |
 | t168 | Reforma Trabalhista no processo: custas, gratuidade e honorários | 11 | 3 | 4 | 4 | Com questão | DPT3-022, DPT4-048, DPT8-017 |
