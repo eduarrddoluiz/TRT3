@@ -1,0 +1,127 @@
+{
+ "t": "t072",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Anulação, revogação e convalidação",
+ "criado": "2027-01-02",
+ "base": "Lei 9.784/1999, arts. 53 a 55; Súmulas 346 e 473 do STF; doutrina de Di Pietro e Carvalho Filho.",
+ "resumo": "## Visão geral\nO ato administrativo pode sair do mundo jurídico de várias formas. As duas mais cobradas são a **anulação**, por **ilegalidade**, e a **revogação**, por **conveniência e oportunidade**. A **convalidação**, ao contrário, **salva** um ato com vício **sanável**. A Lei 9.784 resume: a Administração **deve anular** os atos ilegais e **pode revogar** os inconvenientes ou inoportunos, respeitados os direitos adquiridos (art. 53; Súmula 473).\n\n## 1. Anulação (invalidação)\n- **Motivo**: **ilegalidade** do ato.\n- **Quem**: a própria **Administração** (de ofício ou a pedido, pela **autotutela**) ou o **Judiciário** (quando provocado).\n- **Efeitos**: **ex tunc** (retroagem à origem do ato), ressalvados os efeitos já produzidos perante **terceiros de boa-fé**.\n- **Dever**: a Administração **deve** anular (art. 53).\n- **Prazo decadencial**: **5 anos** para anular atos que gerem **efeitos favoráveis** aos destinatários, contados da data em que foram praticados, **salvo comprovada má-fé** (art. 54). Nos efeitos patrimoniais contínuos, o prazo conta da **percepção do primeiro pagamento** (§ 1º).\n- **Súmulas**: a Administração pode declarar a nulidade dos seus próprios atos (346) e pode anulá-los quando ilegais, porque deles não se originam direitos (473).\n\n## 2. Revogação\n- **Motivo**: o ato é **legal**, mas deixou de ser **conveniente ou oportuno** (mérito).\n- **Quem**: **só a Administração** que o praticou. O **Judiciário não revoga** atos de outro Poder; só revoga os **seus próprios** atos administrativos.\n- **Efeitos**: **ex nunc** (daqui para frente).\n- **Faculdade**: a Administração **pode** revogar.\n- **Não podem ser revogados**: atos **vinculados**; atos **consumados** (que já esgotaram seus efeitos); atos que geraram **direitos adquiridos**; atos **enunciativos** (certidões, atestados); atos que integram um **procedimento** quando já praticado o ato seguinte (preclusão).\n- Não há prazo fixo para revogar, mas o ato deve estar produzindo efeitos.\n\n## 3. Convalidação\n- **Conceito**: correção de um ato com **defeito sanável**, que passa a valer desde a origem (**ex tunc**).\n- **Requisitos** (art. 55): o vício ser **sanável**, o ato **não acarretar lesão ao interesse público** e **não causar prejuízo a terceiros**.\n- **Vícios sanáveis**: **competência** (se não for exclusiva) e **forma** (se não for essencial).\n- **Vícios insanáveis**: finalidade, motivo e objeto.\n- Pela lei é uma **faculdade** (\"poderão ser convalidados\"), mas parte da doutrina a vê como dever quando presentes os requisitos.\n\n## 4. Outras formas de extinção\n- **Cassação**: o **beneficiário descumpre** as condições do ato (licença de funcionamento cassada porque o hotel virou casa de jogos).\n- **Caducidade**: **lei nova** torna o ato incompatível (permissão de circo numa área que passa a ser residencial).\n- **Contraposição**: um **ato novo**, de efeitos opostos, extingue o anterior (exoneração extingue a nomeação).\n- **Renúncia**: o beneficiário **abre mão** da vantagem.\n\n## Quadro comparativo\n| | Anulação | Revogação | Convalidação |\n|---|---|---|---|\n| Fundamento | Ilegalidade | Conveniência e oportunidade | Vício sanável |\n| Quem faz | Administração ou Judiciário | Só a Administração | Administração |\n| Efeitos | Ex tunc | Ex nunc | Ex tunc |\n| Obrigatória? | Sim (deve) | Não (pode) | Pela lei, pode |\n| Prazo | 5 anos para atos favoráveis, salvo má-fé | Sem prazo fixo | Dentro dos limites do art. 55 |\n\n## Pontos de memorização\n- **Anular** = ilegal, **ex tunc**, Administração **ou** Judiciário, **dever**.\n- **Revogar** = legal mas inconveniente, **ex nunc**, **só** a Administração, **faculdade**.\n- Decadência para anular ato favorável: **5 anos**, salvo **má-fé**.\n- Não se revogam: **vinculados, consumados, direitos adquiridos, enunciativos**.\n- Convalida: **competência não exclusiva** e **forma não essencial**, sem lesão ao interesse público nem a terceiros.\n\n## Pegadinhas de prova\n> \"O Judiciário pode revogar ato administrativo do Executivo por inconveniência\": **errado**. Só **anula** por ilegalidade.\n> \"A revogação tem efeitos retroativos\": **errado**. É **ex nunc**.\n> \"A Administração pode anular a qualquer tempo ato ilegal que beneficiou servidor de boa-fé\": **errado**. Há **decadência de 5 anos** (art. 54).\n> \"Atos vinculados podem ser revogados\": **errado**. Não há juízo de conveniência sobre eles.\n> \"Vício de finalidade pode ser convalidado\": **errado**. É **insanável**.\n> \"Cassação é a extinção por lei nova incompatível\": **errado**. Isso é **caducidade**; cassação decorre de **descumprimento** pelo beneficiário.\n\n## Revisão rápida\nA anulação retira o ato ilegal, com efeitos retroativos, e pode ser feita pela própria Administração, que tem o dever de anular, ou pelo Judiciário; para atos favoráveis ao destinatário, há decadência de 5 anos, salvo má-fé. A revogação retira ato legal que deixou de ser conveniente ou oportuno, só pela Administração que o praticou, com efeitos para frente, e não alcança atos vinculados, consumados, enunciativos ou que geraram direitos adquiridos. A convalidação salva o ato com vício sanável (competência não exclusiva ou forma não essencial), desde que sem lesão ao interesse público nem prejuízo a terceiros. Há ainda cassação (descumprimento pelo beneficiário), caducidade (lei nova), contraposição (ato oposto) e renúncia.",
+ "mapa": {
+  "n": "Extinção e convalidação do ato",
+  "c": [
+   {
+    "n": "Anulação",
+    "c": [
+     {
+      "n": "Ilegalidade"
+     },
+     {
+      "n": "Administração ou Judiciário"
+     },
+     {
+      "n": "Ex tunc"
+     },
+     {
+      "n": "Dever"
+     },
+     {
+      "n": "5 anos, salvo má-fé"
+     }
+    ]
+   },
+   {
+    "n": "Revogação",
+    "c": [
+     {
+      "n": "Conveniência e oportunidade"
+     },
+     {
+      "n": "Só a Administração"
+     },
+     {
+      "n": "Ex nunc"
+     },
+     {
+      "n": "Não: vinculados, consumados, direitos adquiridos"
+     }
+    ]
+   },
+   {
+    "n": "Convalidação",
+    "c": [
+     {
+      "n": "Vício sanável"
+     },
+     {
+      "n": "Competência não exclusiva"
+     },
+     {
+      "n": "Forma não essencial"
+     },
+     {
+      "n": "Sem lesão nem prejuízo"
+     }
+    ]
+   },
+   {
+    "n": "Outras",
+    "c": [
+     {
+      "n": "Cassação: descumprimento"
+     },
+     {
+      "n": "Caducidade: lei nova"
+     },
+     {
+      "n": "Contraposição: ato oposto"
+     },
+     {
+      "n": "Renúncia"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Fundamento, efeitos e autores da anulação",
+   "Ilegalidade; efeitos ex tunc; pela Administração (autotutela) ou pelo Judiciário."
+  ],
+  [
+   "Fundamento, efeitos e autor da revogação",
+   "Conveniência e oportunidade; efeitos ex nunc; só pela Administração que praticou o ato."
+  ],
+  [
+   "Prazo para a Administração anular ato com efeitos favoráveis (Lei 9.784, art. 54)",
+   "5 anos da prática do ato, salvo comprovada má-fé."
+  ],
+  [
+   "Conteúdo da Súmula 473 do STF",
+   "A Administração pode anular seus atos ilegais e revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos, ressalvada a apreciação judicial."
+  ],
+  [
+   "Atos que não podem ser revogados",
+   "Vinculados, consumados, que geraram direitos adquiridos, enunciativos e os integrantes de procedimento já superados."
+  ],
+  [
+   "Requisitos da convalidação (art. 55)",
+   "Defeito sanável, ausência de lesão ao interesse público e de prejuízo a terceiros."
+  ],
+  [
+   "Vícios que admitem convalidação",
+   "Competência não exclusiva e forma não essencial."
+  ],
+  [
+   "O que é cassação do ato administrativo?",
+   "Extinção porque o beneficiário descumpriu as condições que deveria manter."
+  ],
+  [
+   "O que é caducidade do ato administrativo?",
+   "Extinção porque uma norma superveniente tornou o ato incompatível com a lei."
+  ],
+  [
+   "O Judiciário pode revogar ato administrativo?",
+   "Só os seus próprios atos administrativos; os dos outros Poderes ele só anula por ilegalidade."
+  ]
+ ]
+}

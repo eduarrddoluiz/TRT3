@@ -1,0 +1,134 @@
+{
+ "t": "t050",
+ "m": "Noções de Direito Constitucional",
+ "a": "Poderes e Justiça do Trabalho",
+ "s": "Organização dos Poderes",
+ "criado": "2027-01-02",
+ "base": "CF/1988, arts. 2º, 44, 49, V, IX e X, 52, I e III, 58, § 3º, 60, § 4º, III, 62, 66, 68, 71, 76, 84, 92, 96, 101 e 102.",
+ "resumo": "## Visão geral\n\"São Poderes da União, **independentes e harmônicos** entre si, o **Legislativo**, o **Executivo** e o **Judiciário**\" (art. 2º). O poder do Estado é **uno**; o que se divide são as **funções**. Cada Poder exerce uma função **típica** (a principal) e funções **atípicas** (as dos outros, em caráter secundário). O equilíbrio vem do sistema de **freios e contrapesos**, e a separação dos Poderes é **cláusula pétrea** (art. 60, § 4º, III).\n\n## 1. Funções típicas e atípicas\n- **Legislativo**: típicas são **legislar** e **fiscalizar** (controle externo, com o TCU). Atípicas: **administrar** (organizar seus serviços, prover seus cargos) e **julgar** (o Senado julga o Presidente por crime de responsabilidade).\n- **Executivo** (art. 76: exercido pelo **Presidente**, auxiliado pelos **Ministros de Estado**): típica é **administrar** e governar. Atípicas: **legislar** (**medida provisória**, art. 62; **lei delegada**, art. 68) e **julgar** (processos administrativos, sem definitividade).\n- **Judiciário**: típica é **julgar** com definitividade. Atípicas: **administrar** (organizar suas secretarias, conceder férias a seus juízes, art. 96) e **legislar** (elaborar seus **regimentos internos**).\n\n## 2. Freios e contrapesos (exemplos)\n- **Veto** do Presidente a projetos de lei e **derrubada do veto** pelo Congresso (art. 66).\n- O **Senado** aprova a escolha de **Ministros do STF** e de outros tribunais superiores, nomeados pelo Presidente (arts. 52, III, e 101).\n- O **Senado processa e julga** o Presidente por **crime de responsabilidade**, depois de autorizado pela Câmara (art. 52, I).\n- O **Congresso** julga as **contas** do Presidente (art. 49, IX), **susta** atos normativos do Executivo que **exorbitem** do poder regulamentar ou dos limites de delegação (art. 49, V) e fiscaliza os atos do Executivo (art. 49, X).\n- **CPIs** investigam fato determinado, com poderes de investigação próprios das autoridades judiciais (art. 58, § 3º).\n- O **STF** faz o **controle de constitucionalidade** das leis e dos atos normativos (art. 102).\n- O Presidente pode editar **medidas provisórias**, que o Congresso aprova ou rejeita (art. 62).\n\n## 3. Órgãos que não são Poderes\n- O **Tribunal de Contas da União** **auxilia** o Congresso no controle externo (art. 71). Não integra o Judiciário e, embora ligado ao Legislativo, **não é subordinado** a ele: é órgão **autônomo**.\n- O **Ministério Público** e a **Defensoria Pública** são **funções essenciais à Justiça**, não Poderes.\n- O **CNJ** integra o Judiciário (art. 92, I-A), mas **não tem função jurisdicional**.\n\n## Quadro comparativo\n| Poder | Função típica | Funções atípicas |\n|---|---|---|\n| Legislativo | Legislar e fiscalizar | Administrar; julgar (crimes de responsabilidade) |\n| Executivo | Administrar e governar | Legislar (MP, lei delegada); julgar sem definitividade |\n| Judiciário | Julgar com definitividade | Administrar; legislar (regimentos) |\n\n## Pontos de memorização\n- Poderes **independentes e harmônicos** (art. 2º).\n- Poder é **uno**; dividem-se as **funções**.\n- Separação dos Poderes: **cláusula pétrea**.\n- Executivo legisla por **medida provisória** e **lei delegada**.\n- Senado **julga** o Presidente por crime de responsabilidade.\n- TCU **auxilia** o Congresso; MP e Defensoria são **funções essenciais**, não Poderes.\n\n## Pegadinhas de prova\n> \"Os Poderes são independentes e subordinados entre si\": **errado**. São **independentes e harmônicos**.\n> \"O Judiciário só exerce função jurisdicional\": **errado**. Também administra e elabora regimentos.\n> \"O Tribunal de Contas da União integra o Poder Judiciário\": **errado**. É órgão **auxiliar** e autônomo do controle externo.\n> \"O Ministério Público é o quarto Poder da República\": **errado**. É **função essencial à Justiça**.\n> \"Emenda constitucional pode abolir a separação dos Poderes se aprovada por 3/5\": **errado**. É **cláusula pétrea**.\n\n## Revisão rápida\nA Constituição divide as funções do poder estatal entre Legislativo, Executivo e Judiciário, independentes e harmônicos entre si, e protege essa separação como cláusula pétrea. Cada Poder tem uma função típica (legislar e fiscalizar; administrar; julgar com definitividade) e exerce as outras de forma atípica, como o Executivo ao editar medidas provisórias e o Senado ao julgar o Presidente. O equilíbrio vem dos freios e contrapesos: veto e derrubada do veto, aprovação de ministros do STF pelo Senado, julgamento das contas do Presidente e sustação de atos normativos pelo Congresso, CPIs e controle de constitucionalidade pelo STF. TCU, Ministério Público e Defensoria não são Poderes.",
+ "mapa": {
+  "n": "Organização dos Poderes",
+  "c": [
+   {
+    "n": "Art. 2º",
+    "c": [
+     {
+      "n": "Independentes e harmônicos"
+     },
+     {
+      "n": "Poder uno, funções divididas"
+     },
+     {
+      "n": "Cláusula pétrea"
+     }
+    ]
+   },
+   {
+    "n": "Legislativo",
+    "c": [
+     {
+      "n": "Típica: legislar e fiscalizar"
+     },
+     {
+      "n": "Atípica: administrar, julgar"
+     }
+    ]
+   },
+   {
+    "n": "Executivo",
+    "c": [
+     {
+      "n": "Típica: administrar"
+     },
+     {
+      "n": "Atípica: MP, lei delegada"
+     }
+    ]
+   },
+   {
+    "n": "Judiciário",
+    "c": [
+     {
+      "n": "Típica: julgar"
+     },
+     {
+      "n": "Atípica: administrar, regimentos"
+     }
+    ]
+   },
+   {
+    "n": "Freios e contrapesos",
+    "c": [
+     {
+      "n": "Veto e derrubada"
+     },
+     {
+      "n": "Senado aprova ministros do STF"
+     },
+     {
+      "n": "Senado julga o Presidente"
+     },
+     {
+      "n": "Congresso julga contas, susta atos"
+     },
+     {
+      "n": "STF controla constitucionalidade"
+     }
+    ]
+   },
+   {
+    "n": "Não são Poderes",
+    "c": [
+     {
+      "n": "TCU: auxiliar"
+     },
+     {
+      "n": "MP e Defensoria: funções essenciais"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Como o art. 2º da CF qualifica os Poderes?",
+   "Independentes e harmônicos entre si."
+  ],
+  [
+   "A separação dos Poderes pode ser abolida por emenda?",
+   "Não; é cláusula pétrea (art. 60, § 4º, III)."
+  ],
+  [
+   "Funções típicas do Legislativo",
+   "Legislar e fiscalizar."
+  ],
+  [
+   "Exemplos de função legislativa atípica do Executivo",
+   "Edição de medidas provisórias (art. 62) e leis delegadas (art. 68)."
+  ],
+  [
+   "Exemplos de funções atípicas do Judiciário",
+   "Administrar seus serviços e cargos e elaborar seus regimentos internos (art. 96)."
+  ],
+  [
+   "Quem processa e julga o Presidente por crime de responsabilidade?",
+   "O Senado Federal, após autorização da Câmara (arts. 51, I, e 52, I)."
+  ],
+  [
+   "Quem julga as contas anuais do Presidente da República?",
+   "O Congresso Nacional (art. 49, IX)."
+  ],
+  [
+   "O Congresso pode sustar atos do Executivo?",
+   "Sim, os atos normativos que exorbitem do poder regulamentar ou dos limites de delegação legislativa (art. 49, V)."
+  ],
+  [
+   "O TCU é subordinado ao Congresso Nacional?",
+   "Não; é órgão autônomo que auxilia o Congresso no controle externo (art. 71) e não integra o Judiciário."
+  ],
+  [
+   "Ministério Público e Defensoria são Poderes?",
+   "Não; são funções essenciais à Justiça."
+  ]
+ ]
+}

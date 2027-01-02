@@ -1,0 +1,147 @@
+{
+ "t": "t081",
+ "m": "Noções de Direito Administrativo",
+ "a": "Legislação",
+ "s": "Responsabilidade extracontratual do Estado",
+ "criado": "2027-01-02",
+ "base": "CF/1988, arts. 5º, LXXV, 21, XXIII, d, e 37, § 6º; Código Civil, art. 43; Decreto 20.910/1932; STF: RE 591.874, RE 841.526 (Tema 592), RE 1.027.633 (Tema 940), RE 842.846 (Tema 777), RE 852.475 (Tema 897) e RE 669.069 (Tema 666).",
+ "resumo": "## Visão geral\nO Estado responde pelos **danos** que seus agentes, **nessa qualidade**, causarem a terceiros (CF, art. 37, § 6º). A regra é a **responsabilidade objetiva**, pela **teoria do risco administrativo**: a vítima prova **conduta, dano e nexo causal**, sem precisar provar **culpa**. O Estado se livra se provar uma **excludente**. Contra o agente, o Estado tem **ação regressiva**, mas aí é preciso provar **dolo ou culpa**.\n\n## 1. Quem responde e como\n- **Pessoas jurídicas de direito público** (União, Estados, DF, Municípios, autarquias, fundações públicas) e **pessoas de direito privado prestadoras de serviço público** (concessionárias, permissionárias, empresas estatais prestadoras).\n- Estatais que **exploram atividade econômica** não entram no art. 37, § 6º: respondem pelas regras do direito privado.\n- A prestadora de serviço público responde objetivamente perante **usuários e não usuários** do serviço (RE 591.874).\n- O dano deve ser causado por agente **nessa qualidade**, isto é, no exercício da função ou a pretexto dela.\n\n## 2. Requisitos e excludentes\n- **Requisitos**: **conduta** do agente, **dano** e **nexo de causalidade**.\n- **Excludentes** (rompem o nexo): **culpa exclusiva da vítima**, **caso fortuito ou força maior** e **fato exclusivo de terceiro**.\n- **Culpa concorrente** da vítima **não exclui**, mas **reduz** a indenização.\n\n## 3. Teorias\n- **Risco administrativo** (regra): objetiva, **admite excludentes**.\n- **Risco integral**: objetiva, **não admite excludentes**. Casos: **dano nuclear** (CF, art. 21, XXIII, d), **dano ambiental** e danos por **atentados terroristas** contra aeronaves brasileiras.\n- **Culpa administrativa** (**faute du service**): usada na **omissão genérica**; a vítima prova que o serviço **não funcionou, funcionou mal ou atrasou**.\n\n## 4. Omissão do Estado\n- **Omissão genérica**: em regra, responsabilidade **subjetiva** (culpa do serviço).\n- **Omissão específica**, quando o Estado tinha o **dever específico** de agir: o STF aplica a responsabilidade **objetiva**. Exemplo: **morte de detento**, pela falta do dever de proteção do art. 5º, XLIX (Tema 592).\n- Pessoas sob **custódia** do Estado (presos, alunos de escola pública, pacientes internados) geram responsabilidade objetiva por danos sofridos.\n\n## 5. Ação contra o agente (Tema 940)\n- A vítima deve processar o **Estado** ou a **prestadora**, e **não o agente** diretamente (tese da **dupla garantia**).\n- O Estado, depois de condenado, cobra do agente em **ação regressiva**, provando **dolo ou culpa**.\n- O **ressarcimento ao erário** por ato **doloso de improbidade** é **imprescritível** (Tema 897); a reparação por **ilícito civil** comum **prescreve** (Tema 666).\n\n## 6. Casos especiais\n- **Atos legislativos**: em regra, **não** geram indenização; a exceção é a **lei de efeitos concretos** ou declarada **inconstitucional** que cause dano.\n- **Atos judiciais**: em regra, não; a CF prevê indenização por **erro judiciário** e por quem ficar **preso além do tempo** da sentença (art. 5º, LXXV).\n- **Cartórios**: o Estado responde **objetivamente** pelos atos de tabeliães e registradores, com regresso em dolo ou culpa (Tema 777).\n- **Prescrição** da ação contra a Fazenda Pública: **5 anos** (Decreto 20.910/1932).\n\n## Quadro comparativo\n| Situação | Tipo de responsabilidade | Admite excludente? |\n|---|---|---|\n| Ação do agente | Objetiva (risco administrativo) | Sim |\n| Omissão genérica | Subjetiva (culpa do serviço) | Sim |\n| Omissão específica ou custódia | Objetiva | Sim |\n| Dano nuclear ou ambiental | Objetiva (risco integral) | Não |\n| Agente perante o Estado (regresso) | Subjetiva (dolo ou culpa) | Não se aplica |\n\n## Pontos de memorização\n- Regra: **objetiva**, **risco administrativo**; prova de **conduta, dano e nexo**.\n- Excludentes: **culpa exclusiva da vítima, caso fortuito ou força maior, fato de terceiro**.\n- Culpa **concorrente**: **reduz**.\n- **Risco integral**: nuclear, ambiental, terrorismo em aeronaves.\n- Vítima processa o **Estado**, não o agente (**Tema 940**); regresso exige **dolo ou culpa**.\n- Prestadora de serviço público responde também perante **não usuário**.\n- Prescrição contra a Fazenda: **5 anos**.\n\n## Pegadinhas de prova\n> \"A vítima pode escolher processar diretamente o servidor causador do dano\": **errado** para o STF (Tema 940).\n> \"A culpa concorrente da vítima exclui a responsabilidade do Estado\": **errado**. Apenas **reduz** a indenização.\n> \"A concessionária só responde objetivamente perante os usuários do serviço\": **errado**. Também perante **não usuários**.\n> \"No dano nuclear, o Estado pode alegar força maior\": **errado**. Aplica-se o **risco integral**.\n> \"Na ação regressiva, o Estado não precisa provar culpa do agente\": **errado**. Precisa de **dolo ou culpa**.\n> \"Empresa pública que explora atividade econômica responde pelo art. 37, § 6º\": **errado**. Segue o **direito privado**.\n\n## Revisão rápida\nAs pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público respondem objetivamente pelos danos que seus agentes causarem nessa qualidade, pela teoria do risco administrativo: basta provar conduta, dano e nexo, e o Estado se exime provando culpa exclusiva da vítima, caso fortuito ou força maior ou fato de terceiro; a culpa concorrente apenas reduz. No dano nuclear e ambiental vale o risco integral, sem excludentes. Na omissão genérica aplica-se a culpa do serviço; na omissão específica, como a morte de preso, o STF aplica a responsabilidade objetiva. A vítima processa o Estado, que depois cobra do agente em regresso se houver dolo ou culpa, e a prescrição contra a Fazenda é de 5 anos.",
+ "mapa": {
+  "n": "Responsabilidade civil do Estado",
+  "c": [
+   {
+    "n": "Quem responde",
+    "c": [
+     {
+      "n": "Pessoas de direito público"
+     },
+     {
+      "n": "Privadas prestadoras de serviço público"
+     },
+     {
+      "n": "Usuário e não usuário"
+     },
+     {
+      "n": "Estatal econômica: direito privado"
+     }
+    ]
+   },
+   {
+    "n": "Regra",
+    "c": [
+     {
+      "n": "Objetiva: risco administrativo"
+     },
+     {
+      "n": "Conduta, dano, nexo"
+     },
+     {
+      "n": "Excludentes: vítima, força maior, terceiro"
+     },
+     {
+      "n": "Culpa concorrente reduz"
+     }
+    ]
+   },
+   {
+    "n": "Risco integral",
+    "c": [
+     {
+      "n": "Nuclear"
+     },
+     {
+      "n": "Ambiental"
+     },
+     {
+      "n": "Terrorismo em aeronaves"
+     }
+    ]
+   },
+   {
+    "n": "Omissão",
+    "c": [
+     {
+      "n": "Genérica: culpa do serviço"
+     },
+     {
+      "n": "Específica e custódia: objetiva"
+     },
+     {
+      "n": "Morte de detento (Tema 592)"
+     }
+    ]
+   },
+   {
+    "n": "Agente",
+    "c": [
+     {
+      "n": "Vítima processa o Estado (Tema 940)"
+     },
+     {
+      "n": "Regresso: dolo ou culpa"
+     }
+    ]
+   },
+   {
+    "n": "Especiais",
+    "c": [
+     {
+      "n": "Erro judiciário e prisão além do tempo"
+     },
+     {
+      "n": "Cartórios: objetiva (Tema 777)"
+     },
+     {
+      "n": "Prescrição: 5 anos"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Teoria adotada como regra pelo art. 37, § 6º, da CF",
+   "Responsabilidade objetiva pelo risco administrativo, que admite excludentes."
+  ],
+  [
+   "Quem responde objetivamente pelo art. 37, § 6º?",
+   "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público."
+  ],
+  [
+   "Excludentes da responsabilidade do Estado",
+   "Culpa exclusiva da vítima, caso fortuito ou força maior e fato exclusivo de terceiro."
+  ],
+  [
+   "Efeito da culpa concorrente da vítima",
+   "Reduz o valor da indenização, sem excluir a responsabilidade."
+  ],
+  [
+   "Hipóteses de risco integral",
+   "Dano nuclear, dano ambiental e atentados terroristas contra aeronaves brasileiras."
+  ],
+  [
+   "Responsabilidade do Estado por omissão genérica",
+   "Em regra subjetiva, pela culpa do serviço (faute du service)."
+  ],
+  [
+   "Responsabilidade do Estado pela morte de detento (Tema 592)",
+   "Objetiva, pela inobservância do dever específico de proteção do art. 5º, XLIX."
+  ],
+  [
+   "A vítima pode processar diretamente o agente público? (Tema 940)",
+   "Não; a ação deve ser proposta contra o Estado ou a prestadora, que depois age em regresso."
+  ],
+  [
+   "Requisito da ação regressiva contra o agente",
+   "Prova de dolo ou culpa do agente."
+  ],
+  [
+   "A prestadora de serviço público responde objetivamente perante não usuários?",
+   "Sim (STF, RE 591.874)."
+  ],
+  [
+   "Prazo de prescrição da ação de indenização contra a Fazenda Pública",
+   "5 anos (Decreto 20.910/1932)."
+  ]
+ ]
+}

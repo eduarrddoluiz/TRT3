@@ -1,0 +1,114 @@
+{
+ "t": "t073",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Discricionariedade e vinculação",
+ "criado": "2027-01-02",
+ "base": "CF/1988, art. 5º, XXXV; Lei 9.784/1999, arts. 2º e 50; Decreto-Lei 4.657/1942 (LINDB), arts. 20 a 22; doutrina de Celso Antônio Bandeira de Mello e Di Pietro.",
+ "resumo": "## Visão geral\nO ato é **vinculado** quando a lei define **todos** os seus elementos e não deixa escolha ao administrador: presentes os requisitos, ele **deve** praticar o ato. É **discricionário** quando a lei deixa uma **margem de escolha**, segundo critérios de **conveniência e oportunidade**. Essa margem é o **mérito administrativo**, que fica no **motivo** e no **objeto**. O Judiciário controla a **legalidade** de ambos, mas **não** substitui o mérito.\n\n## 1. Ato vinculado\n- A lei fixa **todos os elementos**: competência, finalidade, forma, motivo e objeto.\n- Cumpridos os requisitos, o particular tem **direito subjetivo** ao ato.\n- **Exemplos**: **licença** para construir, **aposentadoria compulsória**, concessão de **licença à gestante**, lançamento tributário.\n- **Não pode ser revogado**, porque não há juízo de conveniência.\n\n## 2. Ato discricionário\n- A lei deixa ao administrador a escolha do **momento**, do **conteúdo** ou da **conveniência**.\n- **Competência, finalidade e forma** continuam **vinculadas**; a liberdade está no **motivo** e no **objeto**.\n- **Exemplos**: **autorização** de uso de bem público, **exoneração** de cargo em comissão, **permissão** de uso, licença para tratar de **interesses particulares** da Lei 8.112.\n- **Discricionariedade não é arbitrariedade**: a escolha precisa respeitar a lei, a finalidade pública e os princípios.\n\n## 3. Onde nasce a discricionariedade\n- Quando a lei **expressamente** dá opções (\"a autoridade **poderá**...\").\n- Quando a lei usa **conceitos jurídicos indeterminados**, como \"boa conduta\", \"interesse público\" ou \"notório saber\", que exigem valoração na zona de incerteza.\n- Quando a lei **não prevê** a conduta a adotar, deixando a escolha ao administrador.\n\n## 4. Controle judicial\n- O Judiciário pode examinar **todo ato** quanto à **legalidade** (CF, art. 5º, XXXV).\n- No ato discricionário, ele controla:\n  - os **elementos vinculados** (competência, finalidade, forma);\n  - a **existência e veracidade** dos **motivos** (teoria dos motivos determinantes);\n  - a **razoabilidade e a proporcionalidade** da escolha.\n- Ele **não** pode **substituir** o juízo de conveniência e oportunidade do administrador pelo seu. Um ato desproporcional é **anulado** por ilegalidade, não revogado.\n- A LINDB exige que as decisões considerem as **consequências práticas** e não se baseiem em **valores jurídicos abstratos** sem avaliá-las (art. 20).\n\n## Quadro comparativo\n| | Ato vinculado | Ato discricionário |\n|---|---|---|\n| Margem de escolha | Nenhuma | Há, no motivo e no objeto |\n| Mérito administrativo | Não existe | Existe |\n| Direito do particular | Direito subjetivo ao ato | Sem direito ao ato |\n| Revogação | Não cabe | Cabe |\n| Controle judicial | Legalidade | Legalidade, motivos e razoabilidade, sem rever o mérito |\n| Exemplo | Licença para construir | Autorização de uso de bem público |\n\n## Pontos de memorização\n- **Vinculado**: lei define tudo; cumpriu os requisitos, **deve** praticar.\n- **Discricionário**: escolha no **motivo** e no **objeto** (o **mérito**).\n- Competência, finalidade e forma: **sempre vinculadas**.\n- **Licença** é vinculada; **autorização** e **permissão** são discricionárias.\n- Judiciário: controla **legalidade, motivos e proporcionalidade**; **não** revê o mérito.\n- Ato discricionário desproporcional: **anulação**, não revogação judicial.\n\n## Pegadinhas de prova\n> \"O ato discricionário não se sujeita a controle judicial\": **errado**. Sujeita-se ao controle de **legalidade**.\n> \"No ato discricionário, a competência também é discricionária\": **errado**. É sempre **vinculada**.\n> \"A licença para construir é ato discricionário\": **errado**. É **vinculada**.\n> \"O Judiciário pode revogar ato discricionário que considere inconveniente\": **errado**. Não revê o mérito; pode **anular** se houver ilegalidade.\n> \"Discricionariedade permite escolher qualquer conduta, desde que motivada\": **errado**. A escolha deve estar nos **limites da lei** e ser **razoável**.\n\n## Revisão rápida\nNo ato vinculado, a lei define todos os elementos e o administrador deve agir quando os requisitos estão presentes, como na licença para construir e na aposentadoria compulsória; ele não pode ser revogado. No ato discricionário, a lei dá margem de escolha no motivo e no objeto, que formam o mérito, como na autorização de uso de bem público e na exoneração de cargo em comissão; competência, finalidade e forma continuam vinculadas. A discricionariedade surge da própria lei ou de conceitos jurídicos indeterminados e nunca se confunde com arbitrariedade. O Judiciário controla a legalidade, a existência dos motivos e a razoabilidade do ato discricionário, mas não substitui o juízo de conveniência e oportunidade.",
+ "mapa": {
+  "n": "Discricionariedade e vinculação",
+  "c": [
+   {
+    "n": "Vinculado",
+    "c": [
+     {
+      "n": "Lei define todos os elementos"
+     },
+     {
+      "n": "Direito subjetivo do particular"
+     },
+     {
+      "n": "Não se revoga"
+     },
+     {
+      "n": "Ex.: licença, aposentadoria compulsória"
+     }
+    ]
+   },
+   {
+    "n": "Discricionário",
+    "c": [
+     {
+      "n": "Escolha no motivo e no objeto"
+     },
+     {
+      "n": "Mérito: conveniência e oportunidade"
+     },
+     {
+      "n": "Ex.: autorização, exoneração ad nutum"
+     }
+    ]
+   },
+   {
+    "n": "Origem",
+    "c": [
+     {
+      "n": "Lei dá opções"
+     },
+     {
+      "n": "Conceitos indeterminados"
+     },
+     {
+      "n": "Lei omissa sobre a conduta"
+     }
+    ]
+   },
+   {
+    "n": "Controle judicial",
+    "c": [
+     {
+      "n": "Legalidade sempre"
+     },
+     {
+      "n": "Motivos determinantes"
+     },
+     {
+      "n": "Razoabilidade e proporcionalidade"
+     },
+     {
+      "n": "Não revê o mérito"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "O que é ato vinculado?",
+   "Aquele em que a lei define todos os elementos, sem margem de escolha; presentes os requisitos, a Administração deve praticá-lo."
+  ],
+  [
+   "O que é ato discricionário?",
+   "Aquele em que a lei deixa ao administrador margem de escolha segundo conveniência e oportunidade."
+  ],
+  [
+   "Em quais elementos está o mérito administrativo?",
+   "No motivo e no objeto."
+  ],
+  [
+   "Quais elementos são vinculados mesmo no ato discricionário?",
+   "Competência, finalidade e forma."
+  ],
+  [
+   "Licença e autorização: qual é vinculada e qual é discricionária?",
+   "A licença é vinculada; a autorização é discricionária."
+  ],
+  [
+   "O Judiciário controla o ato discricionário?",
+   "Sim, quanto à legalidade, aos motivos e à razoabilidade e proporcionalidade, sem substituir o mérito."
+  ],
+  [
+   "O que acontece com ato discricionário desproporcional levado ao Judiciário?",
+   "É anulado por ilegalidade; o Judiciário não o revoga."
+  ],
+  [
+   "Discricionariedade é o mesmo que arbitrariedade?",
+   "Não; a discricionariedade atua nos limites da lei, e a arbitrariedade os ultrapassa."
+  ],
+  [
+   "Fontes da discricionariedade",
+   "Opções dadas pela lei, conceitos jurídicos indeterminados e ausência de previsão da conduta."
+  ]
+ ]
+}

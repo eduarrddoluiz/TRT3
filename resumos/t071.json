@@ -1,0 +1,108 @@
+{
+ "t": "t071",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Ato administrativo: atributos",
+ "criado": "2027-01-02",
+ "base": "Doutrina de Hely Lopes Meirelles, Maria Sylvia Di Pietro e Celso Antônio Bandeira de Mello; CTN e Lei 6.830/1980 (execução fiscal), citados para o exemplo da multa.",
+ "resumo": "## Visão geral\nOs **atributos** são as características que distinguem o ato administrativo dos atos privados e decorrem da **supremacia do interesse público**. A doutrina aponta quatro: **presunção de legitimidade e veracidade**, **imperatividade**, **autoexecutoriedade** e **tipicidade** (macete **PATI**). Só a **presunção** está presente em **todos** os atos; imperatividade e autoexecutoriedade **faltam** em vários. A FCC cobra exatamente isso.\n\n## 1. Presunção de legitimidade e veracidade\n- **Legitimidade**: presume-se que o ato foi praticado **conforme a lei**.\n- **Veracidade**: presume-se que os **fatos** afirmados pela Administração são **verdadeiros**.\n- É presunção **relativa** (*juris tantum*): admite **prova em contrário**.\n- Efeito: **inverte o ônus da prova**, que passa a quem contesta o ato, e o ato produz efeitos **até ser anulado**.\n- Existe em **todos** os atos administrativos.\n\n## 2. Imperatividade\n- O ato **impõe obrigações** a terceiros **independentemente da concordância** deles (é o \"poder extroverso\").\n- **Não existe em todos**: falta nos atos **negociais** (licença, autorização, permissão), que atendem a pedido do particular, e nos **enunciativos** (certidão, atestado, parecer).\n\n## 3. Autoexecutoriedade\n- A Administração **executa o ato por seus próprios meios**, **sem precisar do Judiciário**.\n- Divide-se em:\n  - **Exigibilidade**: meios **indiretos** de coerção, como a **multa** ou a negativa de licença enquanto a multa não for paga.\n  - **Executoriedade**: meios **diretos**, como a **demolição** de obra irregular, a **apreensão** de mercadoria e a **interdição** de estabelecimento.\n- Cabe quando a **lei prevê** ou em **situação urgente**.\n- **Não existe em todos**: a **cobrança** da multa não paga exige **execução fiscal** no Judiciário.\n- Não afasta o **controle judicial** posterior nem o **contraditório**, que pode ser diferido em urgência.\n\n## 4. Tipicidade (Di Pietro)\n- O ato deve corresponder a **figuras definidas previamente em lei**, aptas a produzir determinados resultados.\n- Protege o particular contra atos **inominados** e impede a Administração de praticar atos sem previsão legal.\n- Existe nos atos **unilaterais**; não se aplica aos **contratos**, que são bilaterais.\n\n## Quadro comparativo\n| Atributo | O que garante | Está em todos os atos? | Exemplo de ato sem ele |\n|---|---|---|---|\n| Presunção de legitimidade e veracidade | Ato vale até prova em contrário | Sim | Nenhum |\n| Imperatividade | Obriga sem concordância | Não | Licença, certidão |\n| Autoexecutoriedade | Executa sem o Judiciário | Não | Cobrança de multa |\n| Tipicidade | Ato previsto em lei | Nos unilaterais | Contrato |\n\n## Pontos de memorização\n- Macete **PATI**: **P**resunção, **A**utoexecutoriedade, **T**ipicidade, **I**mperatividade.\n- Presunção: **relativa**, **inverte o ônus**, está em **todos** os atos.\n- Imperatividade falta nos atos **negociais** e **enunciativos**.\n- Autoexecutoriedade = **exigibilidade** (indireta) + **executoriedade** (direta).\n- Multa: aplicar é autoexecutório; **cobrar** exige **execução fiscal**.\n\n## Pegadinhas de prova\n> \"A presunção de legitimidade é absoluta\": **errado**. É **relativa**, admite prova em contrário.\n> \"Todos os atos administrativos são dotados de imperatividade\": **errado**. Faltam nos negociais e enunciativos.\n> \"A Administração pode cobrar multa não paga diretamente do patrimônio do particular\": **errado**. Precisa de **execução fiscal**.\n> \"A autoexecutoriedade impede o controle judicial do ato\": **errado**. O controle judicial é sempre possível.\n> \"Pela presunção de veracidade, cabe à Administração provar os fatos que alegou\": **errado**. O ônus passa a **quem contesta**.\n\n## Revisão rápida\nOs atributos do ato administrativo são a presunção de legitimidade e veracidade, a imperatividade, a autoexecutoriedade e a tipicidade. A presunção é relativa, inverte o ônus da prova e está em todos os atos. A imperatividade impõe obrigações sem a concordância do particular e falta nos atos negociais e enunciativos. A autoexecutoriedade permite agir sem o Judiciário, por meios indiretos (exigibilidade) ou diretos (executoriedade), quando a lei prevê ou há urgência, mas não alcança a cobrança forçada de multa. A tipicidade exige que o ato corresponda a uma figura prevista em lei.",
+ "mapa": {
+  "n": "Atributos do ato administrativo",
+  "c": [
+   {
+    "n": "Presunção",
+    "c": [
+     {
+      "n": "Legitimidade: conforme a lei"
+     },
+     {
+      "n": "Veracidade: fatos verdadeiros"
+     },
+     {
+      "n": "Relativa, inverte o ônus"
+     },
+     {
+      "n": "Em todos os atos"
+     }
+    ]
+   },
+   {
+    "n": "Imperatividade",
+    "c": [
+     {
+      "n": "Obriga sem concordância"
+     },
+     {
+      "n": "Falta em negociais e enunciativos"
+     }
+    ]
+   },
+   {
+    "n": "Autoexecutoriedade",
+    "c": [
+     {
+      "n": "Sem o Judiciário"
+     },
+     {
+      "n": "Exigibilidade: meios indiretos"
+     },
+     {
+      "n": "Executoriedade: meios diretos"
+     },
+     {
+      "n": "Cobrar multa: execução fiscal"
+     }
+    ]
+   },
+   {
+    "n": "Tipicidade",
+    "c": [
+     {
+      "n": "Figura prevista em lei"
+     },
+     {
+      "n": "Só atos unilaterais"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Atributos do ato administrativo",
+   "Presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade."
+  ],
+  [
+   "Natureza da presunção de legitimidade",
+   "Relativa (juris tantum): admite prova em contrário e inverte o ônus da prova."
+  ],
+  [
+   "Qual atributo está presente em todos os atos administrativos?",
+   "A presunção de legitimidade e veracidade."
+  ],
+  [
+   "O que é imperatividade?",
+   "A imposição de obrigações a terceiros independentemente de sua concordância."
+  ],
+  [
+   "Atos sem imperatividade",
+   "Os negociais (licença, autorização, permissão) e os enunciativos (certidão, atestado, parecer)."
+  ],
+  [
+   "Diferença entre exigibilidade e executoriedade",
+   "Exigibilidade usa meios indiretos de coerção (multa); executoriedade usa meios diretos (demolição, apreensão)."
+  ],
+  [
+   "A cobrança de multa não paga é autoexecutória?",
+   "Não; exige execução fiscal perante o Judiciário."
+  ],
+  [
+   "Quando há autoexecutoriedade?",
+   "Quando a lei a prevê ou em situações de urgência."
+  ],
+  [
+   "O que é o atributo da tipicidade?",
+   "A correspondência do ato a figuras previamente definidas em lei; aplica-se aos atos unilaterais."
+  ]
+ ]
+}

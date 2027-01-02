@@ -121,3 +121,68 @@ Até quando a EC 57/2008 convalidou a criação de Municípios? (ADCT, art. 96)	
 Vedações do art. 19 aos entes federativos	Estabelecer ou subvencionar cultos (salvo colaboração de interesse público), recusar fé a documentos públicos e criar distinções entre brasileiros ou preferências entre si.	TRT3::Constitucional::t046
 A forma federativa pode ser abolida por emenda constitucional?	Não; é cláusula pétrea (art. 60, § 4º, I).	TRT3::Constitucional::t046
 Capital Federal (art. 18, § 1º)	Brasília.	TRT3::Constitucional::t046
+Natureza da competência do art. 21 da CF	Exclusiva da União, administrativa e indelegável.	TRT3::Constitucional::t047
+Natureza da competência do art. 22 da CF	Privativa da União, legislativa e delegável aos Estados por lei complementar sobre questões específicas.	TRT3::Constitucional::t047
+Quem legisla sobre direito do trabalho e processual?	A União, privativamente (art. 22, I).	TRT3::Constitucional::t047
+Matérias de competência concorrente (art. 24, I)	Direito tributário, financeiro, penitenciário, econômico e urbanístico.	TRT3::Constitucional::t047
+Papel da União e dos Estados na competência concorrente	A União edita normas gerais; os Estados suplementam e, sem lei federal, exercem competência plena.	TRT3::Constitucional::t047
+Efeito da lei federal superveniente sobre a lei estadual na competência concorrente (art. 24, § 4º)	Suspende a eficácia da lei estadual no que lhe for contrário.	TRT3::Constitucional::t047
+Qual a competência dos Estados?	A remanescente: o que não lhes for vedado pela Constituição (art. 25, § 1º).	TRT3::Constitucional::t047
+Requisitos de aprovação da lei orgânica municipal (art. 29)	Dois turnos, interstício mínimo de 10 dias e 2/3 dos membros da Câmara Municipal.	TRT3::Constitucional::t047
+Quem fixa o horário de funcionamento do comércio local? (SV 38)	O Município.	TRT3::Constitucional::t047
+O DF pode ser dividido em Municípios? (art. 32)	Não.	TRT3::Constitucional::t047
+Quem organiza e mantém as polícias e o corpo de bombeiros do DF?	A União (art. 21, XIV).	TRT3::Constitucional::t047
+Número de deputados estaduais (art. 27)	O triplo da representação do Estado na Câmara; atingidos 36, acrescem-se tantos quantos os deputados federais acima de 12.	TRT3::Constitucional::t047
+Princípios expressos da Administração Pública (art. 37, caput)	Legalidade, impessoalidade, moralidade, publicidade e eficiência.	TRT3::Constitucional::t048
+Prazo de validade do concurso público (art. 37, III)	Até 2 anos, prorrogável uma vez por igual período.	TRT3::Constitucional::t048
+Quem pode exercer função de confiança? (art. 37, V)	Exclusivamente servidores ocupantes de cargo efetivo.	TRT3::Constitucional::t048
+A que se destinam funções de confiança e cargos em comissão?	Apenas às atribuições de direção, chefia e assessoramento.	TRT3::Constitucional::t048
+Como se exerce hoje o direito de greve do servidor?	Pela Lei 7.783/1989, no que couber, até a edição de lei específica (STF, MI 670, 708 e 712).	TRT3::Constitucional::t048
+Teto remuneratório geral (art. 37, XI)	O subsídio mensal dos Ministros do STF.	TRT3::Constitucional::t048
+Hipóteses de acumulação lícita de cargos (art. 37, XVI)	Dois de professor; um de professor com outro técnico ou científico; dois privativos de profissionais de saúde; sempre com compatibilidade de horários.	TRT3::Constitucional::t048
+Diferença entre autarquia e empresa pública quanto à criação (art. 37, XIX)	A autarquia é criada por lei específica; a empresa pública tem a criação autorizada por lei específica.	TRT3::Constitucional::t048
+Consequências do ato de improbidade (art. 37, § 4º)	Suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário.	TRT3::Constitucional::t048
+Servidor eleito vereador (art. 38, III)	Com compatibilidade de horários, acumula cargo e mandato; sem ela, afasta-se e pode optar pela remuneração.	TRT3::Constitucional::t048
+Servidor eleito prefeito (art. 38, II)	Afasta-se do cargo e pode optar pela remuneração.	TRT3::Constitucional::t048
+Requisitos da estabilidade (art. 41)	Nomeação para cargo efetivo por concurso, 3 anos de efetivo exercício e avaliação especial de desempenho por comissão.	TRT3::Constitucional::t049
+Hipóteses de perda do cargo pelo servidor estável	Sentença judicial transitada em julgado, processo administrativo com ampla defesa, avaliação periódica de desempenho na forma de LC e excesso de despesa com pessoal (art. 169, § 4º).	TRT3::Constitucional::t049
+O que acontece quando a demissão do estável é invalidada por sentença? (art. 41, § 2º)	Ele é reintegrado; o ocupante da vaga é reconduzido sem indenização, aproveitado em outro cargo ou posto em disponibilidade.	TRT3::Constitucional::t049
+Remuneração do servidor em disponibilidade (art. 41, § 3º)	Proporcional ao tempo de serviço, até o aproveitamento em outro cargo.	TRT3::Constitucional::t049
+O que é subsídio? (art. 39, § 4º)	Remuneração em parcela única, vedado o acréscimo de gratificação, adicional, abono, prêmio ou verba de representação.	TRT3::Constitucional::t049
+Idade da aposentadoria compulsória do servidor	75 anos (LC 152/2015), com proventos proporcionais.	TRT3::Constitucional::t049
+Idades da aposentadoria voluntária do servidor federal após a EC 103/2019	62 anos para a mulher e 65 anos para o homem.	TRT3::Constitucional::t049
+Direitos do art. 7º que o servidor não tem	Entre outros, FGTS, seguro-desemprego e aviso-prévio.	TRT3::Constitucional::t049
+Natureza do regime previdenciário do servidor (art. 40)	Regime próprio, de caráter contributivo e solidário.	TRT3::Constitucional::t049
+Indenização do estável que perde o cargo por excesso de despesa (art. 169, § 5º)	Um mês de remuneração por ano de serviço.	TRT3::Constitucional::t049
+Como o art. 2º da CF qualifica os Poderes?	Independentes e harmônicos entre si.	TRT3::Constitucional::t050
+A separação dos Poderes pode ser abolida por emenda?	Não; é cláusula pétrea (art. 60, § 4º, III).	TRT3::Constitucional::t050
+Funções típicas do Legislativo	Legislar e fiscalizar.	TRT3::Constitucional::t050
+Exemplos de função legislativa atípica do Executivo	Edição de medidas provisórias (art. 62) e leis delegadas (art. 68).	TRT3::Constitucional::t050
+Exemplos de funções atípicas do Judiciário	Administrar seus serviços e cargos e elaborar seus regimentos internos (art. 96).	TRT3::Constitucional::t050
+Quem processa e julga o Presidente por crime de responsabilidade?	O Senado Federal, após autorização da Câmara (arts. 51, I, e 52, I).	TRT3::Constitucional::t050
+Quem julga as contas anuais do Presidente da República?	O Congresso Nacional (art. 49, IX).	TRT3::Constitucional::t050
+O Congresso pode sustar atos do Executivo?	Sim, os atos normativos que exorbitem do poder regulamentar ou dos limites de delegação legislativa (art. 49, V).	TRT3::Constitucional::t050
+O TCU é subordinado ao Congresso Nacional?	Não; é órgão autônomo que auxilia o Congresso no controle externo (art. 71) e não integra o Judiciário.	TRT3::Constitucional::t050
+Ministério Público e Defensoria são Poderes?	Não; são funções essenciais à Justiça.	TRT3::Constitucional::t050
+Número de deputados federais por Estado (art. 45, § 1º)	Mínimo de 8 e máximo de 70, fixado por lei complementar proporcionalmente à população.	TRT3::Constitucional::t051
+Quantos deputados elege cada Território?	4 (art. 45, § 2º).	TRT3::Constitucional::t051
+Senado: número, mandato e renovação (art. 46)	3 senadores por Estado e DF, com 2 suplentes, mandato de 8 anos e renovação de 1/3 e 2/3 a cada 4 anos.	TRT3::Constitucional::t051
+Quórum geral das deliberações do Congresso (art. 47)	Maioria dos votos, presente a maioria absoluta dos membros.	TRT3::Constitucional::t051
+Diferença entre os arts. 48 e 49 da CF	O art. 48 exige sanção presidencial (lei); o art. 49 é competência exclusiva, sem sanção (decreto legislativo).	TRT3::Constitucional::t051
+Quando o Presidente precisa de autorização do Congresso para sair do País?	Quando a ausência exceder 15 dias (art. 49, III).	TRT3::Constitucional::t051
+Período da sessão legislativa ordinária (art. 57)	De 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.	TRT3::Constitucional::t051
+Requisitos para criar CPI (art. 58, § 3º)	Requerimento de 1/3 dos membros, fato determinado e prazo certo.	TRT3::Constitucional::t051
+O que a CPI não pode fazer?	Decretar prisão (salvo flagrante), interceptação telefônica, busca e apreensão domiciliar e indisponibilidade de bens.	TRT3::Constitucional::t051
+Quando o parlamentar pode ser preso? (art. 53, § 2º)	Só em flagrante de crime inafiançável; a Casa decide sobre a prisão pela maioria de seus membros em 24 horas.	TRT3::Constitucional::t051
+Imunidade material dos parlamentares (art. 53)	Inviolabilidade civil e penal por quaisquer opiniões, palavras e votos.	TRT3::Constitucional::t051
+Mandato das Mesas do Congresso (art. 57, § 4º)	2 anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.	TRT3::Constitucional::t051
+Quem autoriza a instauração de processo contra o Presidente da República? (art. 51, I)	A Câmara dos Deputados, por 2/3 de seus membros.	TRT3::Constitucional::t052
+Quem processa e julga o Presidente nos crimes de responsabilidade? (art. 52, I)	O Senado Federal, em sessão presidida pelo Presidente do STF.	TRT3::Constitucional::t052
+Quórum e pena da condenação por crime de responsabilidade	2/3 dos votos do Senado; perda do cargo com inabilitação por 8 anos para função pública.	TRT3::Constitucional::t052
+Prazo máximo de afastamento do Presidente durante o processo (art. 86, § 2º)	180 dias; depois, cessa o afastamento sem prejuízo do processo.	TRT3::Constitucional::t052
+Quando a Câmara procede à tomada de contas do Presidente? (art. 51, II)	Quando não apresentadas ao Congresso em 60 dias após a abertura da sessão legislativa.	TRT3::Constitucional::t052
+Quem julga Ministros do STF, membros do CNJ e do CNMP, PGR e AGU nos crimes de responsabilidade?	O Senado Federal (art. 52, II).	TRT3::Constitucional::t052
+Autoridades cuja escolha o Senado aprova após arguição pública (art. 52, III)	Magistrados nos casos da CF, Ministros do TCU indicados pelo Presidente, Governador de Território, presidente e diretores do Banco Central, PGR e outros previstos em lei.	TRT3::Constitucional::t052
+Como o Senado aprova os chefes de missão diplomática permanente?	Por voto secreto, após arguição em sessão secreta (art. 52, IV).	TRT3::Constitucional::t052
+Papel do Senado no controle difuso de constitucionalidade (art. 52, X)	Suspender a execução de lei declarada inconstitucional por decisão definitiva do STF.	TRT3::Constitucional::t052
+Instrumento das competências privativas da Câmara e do Senado	Resolução, sem sanção presidencial.	TRT3::Constitucional::t052

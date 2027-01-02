@@ -1,0 +1,133 @@
+{
+ "t": "t070",
+ "m": "Noções de Direito Administrativo",
+ "a": "Poderes, atos e agentes",
+ "s": "Ato administrativo: requisitos",
+ "criado": "2027-01-02",
+ "base": "Lei 4.717/1965 (Ação Popular), art. 2º; Lei 9.784/1999, arts. 11 a 17, 50 e 55; doutrina de Hely Lopes Meirelles e Maria Sylvia Di Pietro.",
+ "resumo": "## Visão geral\nTodo ato administrativo tem **cinco requisitos** (ou elementos): **competência**, **finalidade**, **forma**, **motivo** e **objeto** (Lei 4.717, art. 2º). O macete é **COFIFOMOB**. Três deles são sempre **vinculados** (competência, finalidade e forma); **motivo** e **objeto** podem ser **discricionários**, e é neles que está o **mérito administrativo**. Cada requisito tem um **vício** típico, e a FCC cobra a ligação entre eles.\n\n## 1. Competência (ou sujeito)\n- É o **poder atribuído por lei** ao agente para praticar o ato.\n- Características: **irrenunciável**, **intransferível**, **imprescritível** e **improrrogável**, mas admite **delegação** e **avocação** (Lei 9.784, art. 11).\n- **Delegação** (arts. 12 a 14): parcial, a órgão ou agente, **mesmo sem subordinação hierárquica**; revogável a qualquer tempo; publicada no Diário Oficial; o ato é considerado praticado pelo **delegado**.\n- **Não podem ser delegados** (art. 13): **atos normativos**, **decisão de recursos administrativos** e **matérias de competência exclusiva**. Macete: **NORE-CE**.\n- **Avocação** (art. 15): **excepcional e temporária**, por motivos relevantes devidamente justificados, de competência de órgão **hierarquicamente inferior**.\n- **Vícios**: **excesso de poder** (o agente vai além da sua competência), **usurpação de função** e **função de fato**.\n\n## 2. Finalidade\n- É o **resultado** que a Administração quer alcançar. Em sentido amplo, é sempre o **interesse público**; em sentido estrito, é o fim **previsto na lei** para aquele ato.\n- **Sempre vinculada**.\n- **Vício**: **desvio de finalidade** (ou desvio de poder), quando o agente pratica o ato visando fim diverso do previsto. Exemplo: remover um servidor **como punição**.\n\n## 3. Forma\n- É o **modo de exteriorização** do ato. Em regra **escrita**, mas há atos verbais e por sinais (o guarda de trânsito).\n- A Lei 9.784 adota o **formalismo moderado**: os atos não dependem de forma determinada, salvo quando a lei exigir (art. 22).\n- **Vício de forma**: em regra **sanável**, salvo quando a forma é **essencial** à validade do ato.\n\n## 4. Motivo\n- É a **situação de fato e de direito** que **justifica** o ato. Exemplo: a infração cometida é o motivo da multa.\n- **Motivo** não é **motivação**: motivação é a **exposição escrita** dos motivos, exigida nos casos do art. 50 da Lei 9.784.\n- **Teoria dos motivos determinantes**: se a Administração **declara** o motivo, a validade do ato fica **vinculada** a ele. Se o motivo for **falso ou inexistente**, o ato é **nulo**, mesmo que não precisasse de motivação (exemplo: exoneração de cargo em comissão motivada em fato falso).\n\n## 5. Objeto (ou conteúdo)\n- É o **efeito jurídico imediato** que o ato produz: o que ele cria, modifica ou extingue. Exemplo: na demissão, o objeto é o **rompimento do vínculo**.\n- Deve ser **lícito**, **possível**, **certo** e **moral**.\n- **Vício**: objeto ilícito, impossível ou indeterminado; **insanável**.\n\n## Quadro comparativo\n| Requisito | O que é | Vinculado ou discricionário | Vício típico | Sanável? |\n|---|---|---|---|---|\n| Competência | Quem pode praticar | Vinculado | Excesso de poder | Sim, se não for exclusiva |\n| Finalidade | Para que serve | Vinculado | Desvio de finalidade | Não |\n| Forma | Como se exterioriza | Vinculado | Vício de forma | Sim, se não for essencial |\n| Motivo | Por que se pratica | Pode ser discricionário | Motivo falso ou inexistente | Não |\n| Objeto | O que produz | Pode ser discricionário | Objeto ilícito ou impossível | Não |\n\n## Pontos de memorização\n- Cinco requisitos: **competência, finalidade, forma, motivo e objeto**.\n- **Vinculados sempre**: competência, finalidade e forma. **Mérito**: motivo e objeto.\n- Não se delegam: **atos normativos, recursos, competência exclusiva**.\n- Avocação: **excepcional, temporária**, do **inferior** para o superior.\n- **Excesso de poder** = competência; **desvio de finalidade** = finalidade.\n- **Motivos determinantes**: motivo declarado vincula o ato.\n\n## Pegadinhas de prova\n> \"A delegação de competência só é possível para órgão subordinado\": **errado**. Cabe **mesmo sem subordinação** hierárquica (art. 12).\n> \"A decisão de recurso administrativo pode ser delegada\": **errado** (art. 13, II).\n> \"Motivo e motivação são sinônimos\": **errado**. Motivo é o fato; motivação é a sua exposição.\n> \"Remover servidor para puni-lo é vício de competência\": **errado**. É **desvio de finalidade**.\n> \"O ato discricionário não se sujeita à teoria dos motivos determinantes\": **errado**. Se o motivo foi declarado, ele vincula.\n> \"Vício de objeto admite convalidação\": **errado**. Só se convalidam vícios de **competência** (não exclusiva) e de **forma** (não essencial).\n\n## Revisão rápida\nO ato administrativo tem cinco requisitos: competência (quem pode), finalidade (para quê), forma (como), motivo (por quê) e objeto (o quê). Competência, finalidade e forma são sempre vinculados; motivo e objeto podem ser discricionários e formam o mérito. A competência pode ser delegada, mesmo sem hierarquia, salvo atos normativos, decisão de recursos e competência exclusiva, e pode ser avocada de forma excepcional e temporária. O vício de competência é o excesso de poder e o de finalidade é o desvio; os vícios de competência não exclusiva e de forma não essencial são sanáveis. Pela teoria dos motivos determinantes, o motivo declarado vincula a validade do ato.",
+ "mapa": {
+  "n": "Requisitos do ato administrativo",
+  "c": [
+   {
+    "n": "Competência",
+    "c": [
+     {
+      "n": "Irrenunciável, mas delegável"
+     },
+     {
+      "n": "Não delega: normativo, recurso, exclusiva"
+     },
+     {
+      "n": "Avocação excepcional e temporária"
+     },
+     {
+      "n": "Vício: excesso de poder"
+     }
+    ]
+   },
+   {
+    "n": "Finalidade",
+    "c": [
+     {
+      "n": "Interesse público"
+     },
+     {
+      "n": "Sempre vinculada"
+     },
+     {
+      "n": "Vício: desvio de finalidade"
+     }
+    ]
+   },
+   {
+    "n": "Forma",
+    "c": [
+     {
+      "n": "Em regra escrita"
+     },
+     {
+      "n": "Formalismo moderado"
+     },
+     {
+      "n": "Vício sanável se não essencial"
+     }
+    ]
+   },
+   {
+    "n": "Motivo",
+    "c": [
+     {
+      "n": "Fato e direito que justificam"
+     },
+     {
+      "n": "Motivo x motivação"
+     },
+     {
+      "n": "Motivos determinantes"
+     }
+    ]
+   },
+   {
+    "n": "Objeto",
+    "c": [
+     {
+      "n": "Efeito jurídico imediato"
+     },
+     {
+      "n": "Lícito, possível, certo, moral"
+     },
+     {
+      "n": "Vício insanável"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Requisitos do ato administrativo (Lei 4.717, art. 2º)",
+   "Competência, finalidade, forma, motivo e objeto."
+  ],
+  [
+   "Quais requisitos são sempre vinculados?",
+   "Competência, finalidade e forma; motivo e objeto podem ser discricionários (mérito)."
+  ],
+  [
+   "O que não pode ser objeto de delegação (Lei 9.784, art. 13)?",
+   "Edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva."
+  ],
+  [
+   "A delegação exige subordinação hierárquica? (art. 12)",
+   "Não; pode ser feita a órgãos ou titulares mesmo não subordinados."
+  ],
+  [
+   "Características da avocação (art. 15)",
+   "Excepcional e temporária, por motivos relevantes justificados, de competência de órgão hierarquicamente inferior."
+  ],
+  [
+   "Vício de competência",
+   "Excesso de poder: o agente atua além dos limites de sua competência."
+  ],
+  [
+   "Vício de finalidade",
+   "Desvio de finalidade (ou de poder): ato praticado para fim diverso do previsto em lei."
+  ],
+  [
+   "Diferença entre motivo e motivação",
+   "Motivo é o pressuposto de fato e de direito do ato; motivação é a exposição escrita desses motivos."
+  ],
+  [
+   "Teoria dos motivos determinantes",
+   "O motivo declarado vincula a validade do ato; se for falso ou inexistente, o ato é nulo, ainda que fosse discricionário."
+  ],
+  [
+   "Quais vícios admitem convalidação?",
+   "Competência (desde que não exclusiva) e forma (desde que não essencial)."
+  ],
+  [
+   "O que é o objeto do ato administrativo?",
+   "O efeito jurídico imediato que o ato produz, que deve ser lícito, possível, certo e moral."
+  ]
+ ]
+}

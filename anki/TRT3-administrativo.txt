@@ -130,3 +130,64 @@ Quais as espécies de atos administrativos segundo Hely?	Normativos, ordinatóri
 Certidões e pareceres são que espécie de ato?	Enunciativos.	TRT3::Administrativo::t069
 Licença e autorização são que espécie de ato?	Negociais.	TRT3::Administrativo::t069
 Forma dos atos no processo administrativo (Lei 9.784, art. 22)	Não dependem de forma determinada salvo exigência legal; devem ser escritos, em vernáculo, com data, local e assinatura da autoridade.	TRT3::Administrativo::t069
+Requisitos do ato administrativo (Lei 4.717, art. 2º)	Competência, finalidade, forma, motivo e objeto.	TRT3::Administrativo::t070
+Quais requisitos são sempre vinculados?	Competência, finalidade e forma; motivo e objeto podem ser discricionários (mérito).	TRT3::Administrativo::t070
+O que não pode ser objeto de delegação (Lei 9.784, art. 13)?	Edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva.	TRT3::Administrativo::t070
+A delegação exige subordinação hierárquica? (art. 12)	Não; pode ser feita a órgãos ou titulares mesmo não subordinados.	TRT3::Administrativo::t070
+Características da avocação (art. 15)	Excepcional e temporária, por motivos relevantes justificados, de competência de órgão hierarquicamente inferior.	TRT3::Administrativo::t070
+Vício de competência	Excesso de poder: o agente atua além dos limites de sua competência.	TRT3::Administrativo::t070
+Vício de finalidade	Desvio de finalidade (ou de poder): ato praticado para fim diverso do previsto em lei.	TRT3::Administrativo::t070
+Diferença entre motivo e motivação	Motivo é o pressuposto de fato e de direito do ato; motivação é a exposição escrita desses motivos.	TRT3::Administrativo::t070
+Teoria dos motivos determinantes	O motivo declarado vincula a validade do ato; se for falso ou inexistente, o ato é nulo, ainda que fosse discricionário.	TRT3::Administrativo::t070
+Quais vícios admitem convalidação?	Competência (desde que não exclusiva) e forma (desde que não essencial).	TRT3::Administrativo::t070
+O que é o objeto do ato administrativo?	O efeito jurídico imediato que o ato produz, que deve ser lícito, possível, certo e moral.	TRT3::Administrativo::t070
+Atributos do ato administrativo	Presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade.	TRT3::Administrativo::t071
+Natureza da presunção de legitimidade	Relativa (juris tantum): admite prova em contrário e inverte o ônus da prova.	TRT3::Administrativo::t071
+Qual atributo está presente em todos os atos administrativos?	A presunção de legitimidade e veracidade.	TRT3::Administrativo::t071
+O que é imperatividade?	A imposição de obrigações a terceiros independentemente de sua concordância.	TRT3::Administrativo::t071
+Atos sem imperatividade	Os negociais (licença, autorização, permissão) e os enunciativos (certidão, atestado, parecer).	TRT3::Administrativo::t071
+Diferença entre exigibilidade e executoriedade	Exigibilidade usa meios indiretos de coerção (multa); executoriedade usa meios diretos (demolição, apreensão).	TRT3::Administrativo::t071
+A cobrança de multa não paga é autoexecutória?	Não; exige execução fiscal perante o Judiciário.	TRT3::Administrativo::t071
+Quando há autoexecutoriedade?	Quando a lei a prevê ou em situações de urgência.	TRT3::Administrativo::t071
+O que é o atributo da tipicidade?	A correspondência do ato a figuras previamente definidas em lei; aplica-se aos atos unilaterais.	TRT3::Administrativo::t071
+Fundamento, efeitos e autores da anulação	Ilegalidade; efeitos ex tunc; pela Administração (autotutela) ou pelo Judiciário.	TRT3::Administrativo::t072
+Fundamento, efeitos e autor da revogação	Conveniência e oportunidade; efeitos ex nunc; só pela Administração que praticou o ato.	TRT3::Administrativo::t072
+Prazo para a Administração anular ato com efeitos favoráveis (Lei 9.784, art. 54)	5 anos da prática do ato, salvo comprovada má-fé.	TRT3::Administrativo::t072
+Conteúdo da Súmula 473 do STF	A Administração pode anular seus atos ilegais e revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos, ressalvada a apreciação judicial.	TRT3::Administrativo::t072
+Atos que não podem ser revogados	Vinculados, consumados, que geraram direitos adquiridos, enunciativos e os integrantes de procedimento já superados.	TRT3::Administrativo::t072
+Requisitos da convalidação (art. 55)	Defeito sanável, ausência de lesão ao interesse público e de prejuízo a terceiros.	TRT3::Administrativo::t072
+Vícios que admitem convalidação	Competência não exclusiva e forma não essencial.	TRT3::Administrativo::t072
+O que é cassação do ato administrativo?	Extinção porque o beneficiário descumpriu as condições que deveria manter.	TRT3::Administrativo::t072
+O que é caducidade do ato administrativo?	Extinção porque uma norma superveniente tornou o ato incompatível com a lei.	TRT3::Administrativo::t072
+O Judiciário pode revogar ato administrativo?	Só os seus próprios atos administrativos; os dos outros Poderes ele só anula por ilegalidade.	TRT3::Administrativo::t072
+O que é ato vinculado?	Aquele em que a lei define todos os elementos, sem margem de escolha; presentes os requisitos, a Administração deve praticá-lo.	TRT3::Administrativo::t073
+O que é ato discricionário?	Aquele em que a lei deixa ao administrador margem de escolha segundo conveniência e oportunidade.	TRT3::Administrativo::t073
+Em quais elementos está o mérito administrativo?	No motivo e no objeto.	TRT3::Administrativo::t073
+Quais elementos são vinculados mesmo no ato discricionário?	Competência, finalidade e forma.	TRT3::Administrativo::t073
+Licença e autorização: qual é vinculada e qual é discricionária?	A licença é vinculada; a autorização é discricionária.	TRT3::Administrativo::t073
+O Judiciário controla o ato discricionário?	Sim, quanto à legalidade, aos motivos e à razoabilidade e proporcionalidade, sem substituir o mérito.	TRT3::Administrativo::t073
+O que acontece com ato discricionário desproporcional levado ao Judiciário?	É anulado por ilegalidade; o Judiciário não o revoga.	TRT3::Administrativo::t073
+Discricionariedade é o mesmo que arbitrariedade?	Não; a discricionariedade atua nos limites da lei, e a arbitrariedade os ultrapassa.	TRT3::Administrativo::t073
+Fontes da discricionariedade	Opções dadas pela lei, conceitos jurídicos indeterminados e ausência de previsão da conduta.	TRT3::Administrativo::t073
+Modalidades de licitação da Lei 14.133 (art. 28)	Pregão, concorrência, concurso, leilão e diálogo competitivo.	TRT3::Administrativo::t080
+Modalidades extintas pela Lei 14.133	Convite e tomada de preços.	TRT3::Administrativo::t080
+Critérios de julgamento admitidos no pregão	Menor preço ou maior desconto.	TRT3::Administrativo::t080
+Objeto do leilão	Alienação de bens imóveis ou de móveis inservíveis ou legalmente apreendidos, pelo maior lance.	TRT3::Administrativo::t080
+Para que serve o diálogo competitivo?	Contratar objetos que exigem inovação, dialogando com licitantes previamente selecionados para desenvolver alternativas.	TRT3::Administrativo::t080
+Ordem entre julgamento e habilitação na Lei 14.133 (art. 17)	Em regra, o julgamento vem antes da habilitação; a inversão exige motivação e previsão no edital.	TRT3::Administrativo::t080
+Diferença entre dispensa e inexigibilidade	Na inexigibilidade a competição é inviável (rol exemplificativo); na dispensa a competição é possível, mas a lei autoriza não licitar (rol taxativo).	TRT3::Administrativo::t080
+Prazo do contrato por emergência ou calamidade (art. 75, VIII)	Até 1 ano, vedadas a prorrogação e a recontratação da mesma empresa.	TRT3::Administrativo::t080
+Duração dos contratos de serviços contínuos (arts. 106 e 107)	Até 5 anos, prorrogáveis até o limite de 10 anos.	TRT3::Administrativo::t080
+Limite da alteração unilateral de quantidade (art. 125)	Até 25% do valor inicial; até 50% nos acréscimos para reforma de edifício ou equipamento.	TRT3::Administrativo::t080
+Diferença entre impedimento de licitar e declaração de inidoneidade (art. 156)	Impedimento: no ente sancionador, por até 3 anos. Inidoneidade: em todos os entes, de 3 a 6 anos.	TRT3::Administrativo::t080
+Teoria adotada como regra pelo art. 37, § 6º, da CF	Responsabilidade objetiva pelo risco administrativo, que admite excludentes.	TRT3::Administrativo::t081
+Quem responde objetivamente pelo art. 37, § 6º?	As pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público.	TRT3::Administrativo::t081
+Excludentes da responsabilidade do Estado	Culpa exclusiva da vítima, caso fortuito ou força maior e fato exclusivo de terceiro.	TRT3::Administrativo::t081
+Efeito da culpa concorrente da vítima	Reduz o valor da indenização, sem excluir a responsabilidade.	TRT3::Administrativo::t081
+Hipóteses de risco integral	Dano nuclear, dano ambiental e atentados terroristas contra aeronaves brasileiras.	TRT3::Administrativo::t081
+Responsabilidade do Estado por omissão genérica	Em regra subjetiva, pela culpa do serviço (faute du service).	TRT3::Administrativo::t081
+Responsabilidade do Estado pela morte de detento (Tema 592)	Objetiva, pela inobservância do dever específico de proteção do art. 5º, XLIX.	TRT3::Administrativo::t081
+A vítima pode processar diretamente o agente público? (Tema 940)	Não; a ação deve ser proposta contra o Estado ou a prestadora, que depois age em regresso.	TRT3::Administrativo::t081
+Requisito da ação regressiva contra o agente	Prova de dolo ou culpa do agente.	TRT3::Administrativo::t081
+A prestadora de serviço público responde objetivamente perante não usuários?	Sim (STF, RE 591.874).	TRT3::Administrativo::t081
+Prazo de prescrição da ação de indenização contra a Fazenda Pública	5 anos (Decreto 20.910/1932).	TRT3::Administrativo::t081

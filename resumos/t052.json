@@ -1,0 +1,132 @@
+{
+ "t": "t052",
+ "m": "Noções de Direito Constitucional",
+ "a": "Poderes e Justiça do Trabalho",
+ "s": "Câmara e Senado",
+ "criado": "2027-01-02",
+ "base": "CF/1988, arts. 51, 52 e 86.",
+ "resumo": "## Visão geral\nAlém das competências do Congresso, cada Casa tem competências **privativas**: a **Câmara** no **art. 51** e o **Senado** no **art. 52**. Elas são exercidas por **resolução**, **sem sanção** presidencial. O contraste mais cobrado é o do **impeachment**: a **Câmara autoriza** (por **2/3**) e o **Senado processa e julga**. O Senado também **aprova** a nomeação de várias autoridades e pode **suspender** lei declarada inconstitucional pelo STF.\n\n## 1. Câmara dos Deputados (art. 51)\n- **Autorizar**, por **2/3** dos membros, a instauração de processo contra o **Presidente**, o **Vice** e os **Ministros de Estado**.\n- **Proceder à tomada de contas** do Presidente, quando não apresentadas ao Congresso em **60 dias** após a abertura da sessão legislativa.\n- Elaborar seu **regimento interno**.\n- Dispor sobre sua **organização**, **polícia** e criação, transformação ou extinção dos **cargos** de seus serviços, e tomar a **iniciativa da lei** que fixa a remuneração.\n- **Eleger** membros do **Conselho da República**.\n\n## 2. Senado Federal (art. 52)\n- **Processar e julgar** o **Presidente e o Vice** nos **crimes de responsabilidade**, e os **Ministros de Estado** e **Comandantes** das Forças Armadas nos crimes **da mesma natureza conexos** com aqueles (I).\n- **Processar e julgar** os **Ministros do STF**, os membros do **CNJ** e do **CNMP**, o **Procurador-Geral da República** e o **Advogado-Geral da União** nos crimes de responsabilidade (II).\n- **Aprovar previamente**, por **voto secreto**, após **arguição pública**, a escolha de **magistrados** (nos casos da Constituição, como Ministros do STF e do TST), **Ministros do TCU** indicados pelo Presidente, **Governador de Território**, **presidente e diretores do Banco Central**, **Procurador-Geral da República** e outros cargos que a lei determinar (III).\n- Aprovar, por voto secreto, após **arguição secreta**, os **chefes de missão diplomática** permanente (IV).\n- Autorizar **operações externas** de natureza financeira e fixar **limites globais** da dívida (V a IX).\n- **Suspender a execução**, no todo ou em parte, de **lei declarada inconstitucional** por decisão **definitiva** do **STF** (X).\n- Aprovar, por **maioria absoluta** e voto secreto, a **exoneração de ofício** do **PGR** antes do fim do mandato (XI).\n- Avaliar periodicamente o **sistema tributário nacional** (XV).\n\n## 3. Julgamento do Presidente (arts. 52, parágrafo único, e 86)\n- Autorizado o processo pela Câmara, o Presidente fica **suspenso** de suas funções: nos **crimes comuns**, se recebida a denúncia pelo **STF**; nos **crimes de responsabilidade**, após a **instauração** do processo pelo **Senado**.\n- Se o julgamento não terminar em **180 dias**, cessa o afastamento, sem prejuízo do processo.\n- No Senado, a sessão é presidida pelo **Presidente do STF**.\n- A condenação exige **2/3** dos votos do Senado.\n- **Pena**: **perda do cargo**, com **inabilitação** por **8 anos** para o exercício de função pública, sem prejuízo das demais sanções judiciais.\n- Enquanto não houver sentença condenatória nos crimes comuns, o Presidente **não pode ser preso** (art. 86, § 3º), e não responde, durante o mandato, por atos **estranhos** ao exercício de suas funções (§ 4º).\n\n## Quadro comparativo\n| | Câmara (art. 51) | Senado (art. 52) |\n|---|---|---|\n| Impeachment | Autoriza por 2/3 | Processa e julga; condena por 2/3 |\n| Contas do Presidente | Tomada de contas se não apresentadas em 60 dias | Não |\n| Nomeações | Elege membros do Conselho da República | Aprova magistrados, TCU, BC, PGR, diplomatas |\n| Lei inconstitucional | Não | Suspende a execução após decisão definitiva do STF |\n| Instrumento | Resolução | Resolução |\n\n## Pontos de memorização\n- Câmara **autoriza** (2/3); Senado **julga** (2/3, presidido pelo **Presidente do STF**).\n- Pena: **perda do cargo + 8 anos** de inabilitação.\n- Afastamento de até **180 dias**.\n- Tomada de contas pela Câmara: **60 dias** sem apresentação.\n- Senado aprova: **STF, TST, TCU, BC, PGR, Governador de Território**; diplomatas em **arguição secreta**.\n- Senado **suspende** lei declarada inconstitucional pelo STF (controle difuso).\n\n## Pegadinhas de prova\n> \"O Senado autoriza a instauração de processo contra o Presidente\": **errado**. Quem autoriza é a **Câmara**.\n> \"O Presidente da República é julgado pelo STF nos crimes de responsabilidade\": **errado**. Pelo **Senado**; o STF julga os **crimes comuns**.\n> \"A condenação por crime de responsabilidade gera inabilitação por 5 anos\": **errado**. São **8 anos**.\n> \"A Câmara julga os Ministros do STF nos crimes de responsabilidade\": **errado**. É o **Senado**.\n> \"A aprovação dos chefes de missão diplomática é feita em arguição pública\": **errado**. É em **arguição secreta**.\n\n## Revisão rápida\nA Câmara autoriza, por 2/3, o processo contra o Presidente, o Vice e os Ministros, faz a tomada de contas do Presidente que não as apresentar em 60 dias e elege membros do Conselho da República. O Senado processa e julga o Presidente e o Vice nos crimes de responsabilidade, em sessão presidida pelo Presidente do STF, e condena por 2/3, com perda do cargo e inabilitação por 8 anos; também julga Ministros do STF, membros do CNJ e do CNMP, o PGR e o AGU nesses crimes. O Senado aprova a escolha de magistrados, Ministros do TCU, diretores do Banco Central, PGR e diplomatas, e suspende a execução de lei declarada inconstitucional por decisão definitiva do STF. As duas Casas exercem essas competências por resolução, sem sanção.",
+ "mapa": {
+  "n": "Câmara e Senado",
+  "c": [
+   {
+    "n": "Câmara (51)",
+    "c": [
+     {
+      "n": "Autoriza processo: 2/3"
+     },
+     {
+      "n": "Tomada de contas: 60 dias"
+     },
+     {
+      "n": "Regimento e organização"
+     },
+     {
+      "n": "Conselho da República"
+     }
+    ]
+   },
+   {
+    "n": "Senado: julgamentos (52)",
+    "c": [
+     {
+      "n": "Presidente e Vice"
+     },
+     {
+      "n": "Ministros do STF, CNJ, CNMP"
+     },
+     {
+      "n": "PGR e AGU"
+     }
+    ]
+   },
+   {
+    "n": "Senado: aprovações",
+    "c": [
+     {
+      "n": "Magistrados, TCU, BC, PGR"
+     },
+     {
+      "n": "Arguição pública"
+     },
+     {
+      "n": "Diplomatas: arguição secreta"
+     }
+    ]
+   },
+   {
+    "n": "Senado: outros",
+    "c": [
+     {
+      "n": "Suspende lei inconstitucional"
+     },
+     {
+      "n": "Operações externas e dívida"
+     },
+     {
+      "n": "Exoneração do PGR"
+     }
+    ]
+   },
+   {
+    "n": "Impeachment",
+    "c": [
+     {
+      "n": "Presidido pelo Presidente do STF"
+     },
+     {
+      "n": "Condena por 2/3"
+     },
+     {
+      "n": "Perda do cargo + 8 anos"
+     },
+     {
+      "n": "Afastamento de até 180 dias"
+     }
+    ]
+   }
+  ]
+ },
+ "cards": [
+  [
+   "Quem autoriza a instauração de processo contra o Presidente da República? (art. 51, I)",
+   "A Câmara dos Deputados, por 2/3 de seus membros."
+  ],
+  [
+   "Quem processa e julga o Presidente nos crimes de responsabilidade? (art. 52, I)",
+   "O Senado Federal, em sessão presidida pelo Presidente do STF."
+  ],
+  [
+   "Quórum e pena da condenação por crime de responsabilidade",
+   "2/3 dos votos do Senado; perda do cargo com inabilitação por 8 anos para função pública."
+  ],
+  [
+   "Prazo máximo de afastamento do Presidente durante o processo (art. 86, § 2º)",
+   "180 dias; depois, cessa o afastamento sem prejuízo do processo."
+  ],
+  [
+   "Quando a Câmara procede à tomada de contas do Presidente? (art. 51, II)",
+   "Quando não apresentadas ao Congresso em 60 dias após a abertura da sessão legislativa."
+  ],
+  [
+   "Quem julga Ministros do STF, membros do CNJ e do CNMP, PGR e AGU nos crimes de responsabilidade?",
+   "O Senado Federal (art. 52, II)."
+  ],
+  [
+   "Autoridades cuja escolha o Senado aprova após arguição pública (art. 52, III)",
+   "Magistrados nos casos da CF, Ministros do TCU indicados pelo Presidente, Governador de Território, presidente e diretores do Banco Central, PGR e outros previstos em lei."
+  ],
+  [
+   "Como o Senado aprova os chefes de missão diplomática permanente?",
+   "Por voto secreto, após arguição em sessão secreta (art. 52, IV)."
+  ],
+  [
+   "Papel do Senado no controle difuso de constitucionalidade (art. 52, X)",
+   "Suspender a execução de lei declarada inconstitucional por decisão definitiva do STF."
+  ],
+  [
+   "Instrumento das competências privativas da Câmara e do Senado",
+   "Resolução, sem sanção presidencial."
+  ]
+ ]
+}

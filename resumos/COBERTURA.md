@@ -62,12 +62,12 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t044 | Nacionalidade | ✔ | ✔ | 11 | 2026-12-30 |
 | t045 | Direitos políticos | ✔ | ✔ | 11 | 2026-12-30 |
 | t046 | Organização político-administrativa | ✔ | ✔ | 10 | 2026-12-30 |
-| t047 | União, Estados, Municípios, DF e Territórios | | | | |
-| t048 | Administração Pública (disposições gerais) | | | | |
-| t049 | Servidores públicos | | | | |
-| t050 | Organização dos Poderes | | | | |
-| t051 | Congresso Nacional | | | | |
-| t052 | Câmara e Senado | | | | |
+| t047 | União, Estados, Municípios, DF e Territórios | ✔ | ✔ | 12 | 2027-01-02 |
+| t048 | Administração Pública (disposições gerais) | ✔ | ✔ | 11 | 2027-01-02 |
+| t049 | Servidores públicos | ✔ | ✔ | 10 | 2027-01-02 |
+| t050 | Organização dos Poderes | ✔ | ✔ | 10 | 2027-01-02 |
+| t051 | Congresso Nacional | ✔ | ✔ | 12 | 2027-01-02 |
+| t052 | Câmara e Senado | ✔ | ✔ | 10 | 2027-01-02 |
 | t053 | Processo legislativo | | | | |
 | t054 | Presidente e Vice-Presidente | | | | |
 | t055 | Judiciário (disposições gerais) | | | | |
@@ -90,18 +90,18 @@ Gerado por `ferramentas/resumos.py`. R = resumo esquematizado, M = mapa mental, 
 | t067 | Uso e abuso do poder | ✔ | ✔ | 11 | 2026-12-29 |
 | t068 | Cargo, emprego e função | ✔ | ✔ | 10 | 2026-12-29 |
 | t069 | Ato administrativo: conceito | ✔ | ✔ | 13 | 2026-12-29 |
-| t070 | Ato administrativo: requisitos | | | | |
-| t071 | Ato administrativo: atributos | | | | |
-| t072 | Anulação, revogação e convalidação | | | | |
-| t073 | Discricionariedade e vinculação | | | | |
+| t070 | Ato administrativo: requisitos | ✔ | ✔ | 11 | 2027-01-02 |
+| t071 | Ato administrativo: atributos | ✔ | ✔ | 9 | 2027-01-02 |
+| t072 | Anulação, revogação e convalidação | ✔ | ✔ | 10 | 2027-01-02 |
+| t073 | Discricionariedade e vinculação | ✔ | ✔ | 9 | 2027-01-02 |
 | t074 | Lei 8.112/1990, Bloco 1: disposições preliminares | gêmeo de t084 | | | |
 | t075 | Lei 8.112/1990, Bloco 2: provimento, vacância e remoção | gêmeo de t085 | | | |
 | t076 | Lei 8.112/1990, Bloco 3: vencimento e vantagens | gêmeo de t086 | | | |
 | t077 | Lei 8.112/1990, Bloco 4: férias, licenças, afastamentos e direito de petição | gêmeo de t087 | | | |
 | t078 | Lei 8.112/1990, Bloco 5: deveres, proibições e acumulação | gêmeo de t088 | | | |
 | t079 | Lei 8.112/1990, Bloco 6: responsabilidades, penalidades e PAD | gêmeo de t089 | | | |
-| t080 | Lei 14.133/2021 (licitações e contratos) | | | | |
-| t081 | Responsabilidade extracontratual do Estado | | | | |
+| t080 | Lei 14.133/2021 (licitações e contratos) | ✔ | ✔ | 11 | 2027-01-02 |
+| t081 | Responsabilidade extracontratual do Estado | ✔ | ✔ | 11 | 2027-01-02 |
 | t082 | Lei 9.784/1999 (processo administrativo federal) | | | | |
 | t083 | Lei 8.429/1992 (improbidade administrativa) | | | | |
 
